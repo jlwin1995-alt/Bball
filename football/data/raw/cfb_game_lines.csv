@@ -1472,8 +1472,8 @@ id,season,week,home,away,home_spread,total,n_spread,n_total,open_spread,open_tot
 401856880,2026,13,Utah,West Virginia,-24.5,65.25,2,2,-20.75,68.5
 401861969,2026,13,Wyoming,UConn,3.75,44.5,2,2,2.75,49.0
 401856761,2026,13,Kentucky,Louisville,3.0,53.25,2,2,2.25,55.0
+401858318,2026,14,Miami,Wake Forest,-3.25,58.5,2,2,-3.0,57.5
 401856878,2026,13,Iowa State,Kansas State,-6.0,51.5,2,2,-5.0,54.75
-401858318,2026,14,Miami,Wake Forest,-3.0,58.5,2,2,-3.0,57.5
 401856763,2026,13,Missouri,Oklahoma,0.25,42.25,2,2,0.0,42.0
 401871103,2026,13,Old Dominion,Southern Miss,-3.75,48.75,2,2,-5.0,50.75
 401862839,2026,13,South Florida,Tulane,-7.0,45.5,2,2,-7.5,44.0
@@ -1555,6 +1555,6 @@ id,season,week,home,away,home_spread,total,n_spread,n_total,open_spread,open_tot
 401934096,2026,13,North Dakota,Idaho State,-12.5,53.5,1,1,-10.0,54.5
 401869546,2026,14,Georgia Southern,Louisiana Tech,-3.25,51.5,2,2,-3.5,51.5
 401869536,2026,14,Buffalo,Toledo,7.5,49.25,2,2,7.5,49.25
-401869534,2026,14,UCLA,Indiana,13.75,39.5,2,2,13.75,39.5
+401869534,2026,14,UCLA,Indiana,14.0,39.5,2,2,13.75,39.5
 401934100,2026,13,Tennessee Tech,Dayton,-23.5,51.5,1,1,-21.5,55.5
 401934102,2026,13,Montana,Incarnate Word,-7.5,66.5,1,1,-4.5,65.5
