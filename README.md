@@ -171,3 +171,8 @@ feed, so this is inferred, like the college side of the football site, not annou
 an amber chip for a Day-To-Day starter) and walks the list skipping anyone the injury report lists Out, so the next man up takes the spot; regular starters who are out are named. Backtest on 2,678 team-games: with the
 absences known beforehand it names 4.3 of the 5 starters on average (4 or 5 right 90% of the time, exactly right 46%); without that knowledge 3.8 of 5. Coaches' changes are the usual miss. Display only; it does not feed the projections.
 
+
+`pipeline/pp_refresh.py` (a step in `odds.yml`, after the Odds API pull and before `pipeline.lines`) refreshes the **PrizePicks lines** from PrizePicks' own board at `partner-api.prizepicks.com/projections` (NBA, no key, no Odds API credits;
+undocumented, so it may change or block). For every game that has not tipped it replaces the PrizePicks line the Odds API had with the board's current STANDARD line (goblin and demon alternates skipped) and adds standard lines the Odds API
+did not have; sportsbook rows, started games and prices (placeholder -137) are untouched. The board lists pre-game lines only: a game's lines disappear at tip, so nothing is live. On one slate 94 of 712 lines had moved since the Odds API pull.
+Run the workflow with the `pp_only` box ticked for a free PrizePicks-only refresh at any time (for example 20 minutes before a tip). If the board is unavailable the step prints one line and leaves `odds.csv` as it was.
