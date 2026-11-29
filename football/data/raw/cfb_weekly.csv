@@ -18537,6 +18537,62 @@ week,playerId,player,position,team,conference,opponent,home,carries,rushing_yard
 13,5212641,Weston Bryan,QB,Georgia Southern,Sun Belt,Louisiana Tech,1,2.0,59.0,1.0,0.0,0.0,0.0,4.0,4.0,26.0,2.0,0.0,0.0
 13,5291806,Ty Cummings,RB,Georgia Southern,Sun Belt,Louisiana Tech,1,1.0,-2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
 13,5390044,Tyrese Woodgett,RB,Georgia Southern,Sun Belt,Louisiana Tech,1,7.0,46.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5083747,Justin Bowick,WR,Oklahoma State,Big 12,Kansas,1,0.0,0.0,0.0,3.0,39.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5148787,Wyatt Young,WR,Oklahoma State,Big 12,Kansas,1,1.0,2.0,0.0,7.0,129.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5148822,Chris Barnes,WR,Oklahoma State,Big 12,Kansas,1,0.0,0.0,0.0,4.0,78.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5207931,Terrence Lewis,WR,Oklahoma State,Big 12,Kansas,1,0.0,0.0,0.0,3.0,21.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5219834,Drew Mestemaker,QB,Oklahoma State,Big 12,Kansas,1,3.0,23.0,1.0,0.0,0.0,0.0,23.0,44.0,393.0,4.0,0.0,0.0
+13,5219835,Oscar Hammond,TE,Oklahoma State,Big 12,Kansas,1,0.0,0.0,0.0,1.0,29.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5258016,Caleb Hawkins,RB,Oklahoma State,Big 12,Kansas,1,10.0,69.0,1.0,4.0,89.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5390453,William Mason,RB,Oklahoma State,Big 12,Kansas,1,14.0,70.0,0.0,1.0,8.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4869603,Cam Pickett,WR,Kansas,Big 12,Oklahoma State,0,2.0,4.0,0.0,2.0,8.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4869730,Nik McMillan,WR,Kansas,Big 12,Oklahoma State,0,0.0,0.0,0.0,1.0,13.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4918414,Dylan Edwards,RB,Kansas,Big 12,Oklahoma State,0,5.0,21.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4924150,Keaton Kubecka,WR,Kansas,Big 12,Oklahoma State,0,3.0,30.0,0.0,4.0,35.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5079604,Isaiah Marshall,QB,Kansas,Big 12,Oklahoma State,0,17.0,89.0,2.0,0.0,0.0,0.0,15.0,24.0,196.0,0.0,0.0,0.0
+13,5079749,Yasin Willis,RB,Kansas,Big 12,Oklahoma State,0,40.0,216.0,4.0,1.0,-1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5142704,Carson Bruhn,TE,Kansas,Big 12,Oklahoma State,0,0.0,0.0,0.0,4.0,70.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5216559,Tate Nagy,WR,Kansas,Big 12,Oklahoma State,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0
+13,5296407,Nahzae Cox,WR,Kansas,Big 12,Oklahoma State,0,0.0,0.0,0.0,3.0,71.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+13,-6294, Team,,Kansas,Big 12,Oklahoma State,0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4921113,Joshua Manning,WR,Kansas State,Big 12,Iowa State,0,0.0,0.0,0.0,4.0,41.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5078225,Jaron Tibbs,WR,Kansas State,Big 12,Iowa State,0,0.0,0.0,0.0,6.0,117.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+13,5078916,Joe Jackson,RB,Kansas State,Big 12,Iowa State,0,12.0,19.0,0.0,0.0,0.0,0.0,2.0,2.0,8.0,0.0,0.0,0.0
+13,5124584,Blake Barnett,QB,Kansas State,Big 12,Iowa State,0,6.0,11.0,0.0,0.0,0.0,0.0,14.0,18.0,198.0,1.0,0.0,0.0
+13,5125335,Rodney Fields Jr.,RB,Kansas State,Big 12,Iowa State,0,17.0,140.0,1.0,2.0,8.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5164346,Linkon Cure,TE,Kansas State,Big 12,Iowa State,0,0.0,0.0,0.0,2.0,16.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5384681,Derrick Salley Jr.,WR,Kansas State,Big 12,Iowa State,0,0.0,0.0,0.0,2.0,24.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+13,4837269,Omari Hayes,WR,Iowa State,Big 12,Kansas State,1,0.0,0.0,0.0,1.0,40.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4923267,Zane Flores,QB,Iowa State,Big 12,Kansas State,1,1.0,15.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5080403,Jaylen Raynor,QB,Iowa State,Big 12,Kansas State,1,6.0,36.0,1.0,0.0,0.0,0.0,10.0,17.0,229.0,1.0,0.0,0.0
+13,5110516,Arnold Barnes,RB,Iowa State,Big 12,Kansas State,1,3.0,9.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5150693,Vince Benetti,TE,Iowa State,Big 12,Kansas State,1,0.0,0.0,0.0,1.0,9.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5161734,Wyatt Archer,RB,Iowa State,Big 12,Kansas State,1,5.0,12.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5194663,Cameron Pettaway,RB,Iowa State,Big 12,Kansas State,1,2.0,45.0,0.0,3.0,81.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5218664,Tyler Fortenberry,TE,Iowa State,Big 12,Kansas State,1,0.0,0.0,0.0,1.0,15.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5219255,Carson Robbins,WR,Iowa State,Big 12,Kansas State,1,0.0,0.0,0.0,1.0,5.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5219258,Aiden Flora,RB,Iowa State,Big 12,Kansas State,1,21.0,208.0,3.0,2.0,72.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5326123,Jamal Polite Jr.,WR,Iowa State,Big 12,Kansas State,1,0.0,0.0,0.0,1.0,7.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,-6249, Team,,Iowa State,Big 12,Kansas State,1,1.0,-2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4883774,Jayden McGowan,WR,Baylor,Big 12,Houston,0,0.0,0.0,0.0,2.0,56.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4896289,Gavin Freeman,WR,Baylor,Big 12,Houston,0,0.0,0.0,0.0,9.0,90.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4896389,Louis Brown,WR,Baylor,Big 12,Houston,0,0.0,0.0,0.0,1.0,21.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4910222,Hawkins Polley,TE,Baylor,Big 12,Houston,0,0.0,0.0,0.0,1.0,12.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4921517,Dawson Pendergrass,RB,Baylor,Big 12,Houston,0,3.0,26.0,0.0,1.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5079555,D.J. Lagway,QB,Baylor,Big 12,Houston,0,5.0,-3.0,0.0,0.0,0.0,0.0,20.0,39.0,266.0,0.0,1.0,0.0
+13,5079627,Jadon Porter,WR,Baylor,Big 12,Houston,0,0.0,0.0,0.0,3.0,61.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5121893,Tony Livingston,TE,Baylor,Big 12,Houston,0,0.0,0.0,0.0,1.0,16.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5159106,Ryelan Morris,RB,Baylor,Big 12,Houston,0,7.0,20.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5295723,Caden Knighten,RB,Baylor,Big 12,Houston,0,12.0,133.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5295724,Michael Turner,RB,Baylor,Big 12,Houston,0,1.0,24.0,0.0,2.0,8.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4816098,Makhi Hughes,RB,Houston,Big 12,Baylor,1,24.0,93.0,1.0,1.0,5.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4879567,Trent Walker,WR,Houston,Big 12,Baylor,1,0.0,0.0,0.0,3.0,51.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5077060,Amare Thomas,WR,Houston,Big 12,Baylor,1,0.0,0.0,0.0,7.0,79.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5078223,Re'Shaun Sanford II,RB,Houston,Big 12,Baylor,1,11.0,74.0,0.0,1.0,22.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5120299,Patrick Overmyer,TE,Houston,Big 12,Baylor,1,0.0,0.0,0.0,5.0,46.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5146728,Koby Young,WR,Houston,Big 12,Baylor,1,1.0,7.0,0.0,3.0,62.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5149563,DJ Butler,RB,Houston,Big 12,Baylor,1,1.0,8.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5159035,Keisean Henderson,QB,Houston,Big 12,Baylor,1,17.0,93.0,1.0,0.0,0.0,0.0,20.0,30.0,265.0,1.0,1.0,0.0
 13,4695195,Jett Carpenter,TE,Texas Tech,Big 12,TCU,1,0.0,0.0,0.0,1.0,5.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 13,4773919,Thomas Castellanos,QB,Texas Tech,Big 12,TCU,1,7.0,9.0,0.0,1.0,-6.0,0.0,20.0,25.0,374.0,3.0,0.0,0.0
 13,4867887,Terrance Carter,TE,Texas Tech,Big 12,TCU,1,1.0,3.0,1.0,3.0,33.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
@@ -18563,6 +18619,53 @@ week,playerId,player,position,team,conference,opponent,home,carries,rushing_yard
 13,5265297,Jack Daulton,QB,TCU,Big 12,Texas Tech,0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 13,5279208,James Scott,WR,TCU,Big 12,Texas Tech,0,0.0,0.0,0.0,1.0,5.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 13,-7595, Team,,TCU,Big 12,Texas Tech,0,1.0,5.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4714341,Ben Ford,WR,Boise State,Pac-12,Colorado State,0,0.0,0.0,0.0,3.0,33.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4870513,Maddux Madsen,QB,Boise State,Pac-12,Colorado State,0,1.0,1.0,1.0,0.0,0.0,0.0,20.0,27.0,301.0,1.0,1.0,0.0
+13,5080888,Matt Wagner,TE,Boise State,Pac-12,Colorado State,0,0.0,0.0,0.0,1.0,19.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5120669,Akeem Wright,WR,Boise State,Pac-12,Colorado State,0,0.0,0.0,0.0,3.0,76.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5146712,Dylan Riley,RB,Boise State,Pac-12,Colorado State,0,18.0,108.0,3.0,2.0,28.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5147379,Sire Gaines,RB,Boise State,Pac-12,Colorado State,0,16.0,98.0,1.0,1.0,8.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5157187,Cameron Bates,WR,Boise State,Pac-12,Colorado State,0,0.0,0.0,0.0,1.0,8.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5239556,Cash Herrera,QB,Boise State,Pac-12,Colorado State,0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,39.0,0.0,0.0,0.0
+13,5252200,Qumonte Williams Jr.,WR,Boise State,Pac-12,Colorado State,0,0.0,0.0,0.0,1.0,4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5290573,Rasean Jones,WR,Boise State,Pac-12,Colorado State,0,2.0,14.0,1.0,7.0,136.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5302868,Romeo Carter,WR,Boise State,Pac-12,Colorado State,0,0.0,0.0,0.0,1.0,21.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5382290,Keawe Browne,TE,Boise State,Pac-12,Colorado State,0,0.0,0.0,0.0,1.0,7.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4894661,Durell Robinson,RB,Colorado State,Pac-12,Boise State,1,9.0,35.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5077803,Jackson Harper,WR,Colorado State,Pac-12,Boise State,1,0.0,0.0,0.0,8.0,58.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0
+13,5079443,Hauss Hejny,QB,Colorado State,Pac-12,Boise State,1,12.0,67.0,1.0,0.0,0.0,0.0,23.0,38.0,259.0,2.0,1.0,0.0
+13,5095078,Jayden Brown,RB,Colorado State,Pac-12,Boise State,1,6.0,27.0,0.0,1.0,16.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5121898,Nader Chirchi,TE,Colorado State,Pac-12,Boise State,1,0.0,0.0,0.0,1.0,8.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5151385,Ryan McConnell,TE,Colorado State,Pac-12,Boise State,1,0.0,0.0,0.0,1.0,2.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5193168,Terrence Smith Jr.,WR,Colorado State,Pac-12,Boise State,1,0.0,0.0,0.0,2.0,6.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0
+13,5219136,Tommy Maher,WR,Colorado State,Pac-12,Boise State,1,0.0,0.0,0.0,3.0,41.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5281562,Troy Foster,WR,Colorado State,Pac-12,Boise State,1,0.0,0.0,0.0,4.0,69.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+13,5290862,Cedric Ross,RB,Colorado State,Pac-12,Boise State,1,0.0,0.0,0.0,1.0,38.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5295198,Amare Gomez,RB,Colorado State,Pac-12,Boise State,1,6.0,53.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5446708,Daven Amos,WR,Colorado State,Pac-12,Boise State,1,0.0,0.0,0.0,2.0,21.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4685445,Rayshon Luke,RB,Fresno State,Pac-12,Oregon State,1,8.0,35.0,0.0,3.0,16.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4869294,Jake Appleget,TE,Fresno State,Pac-12,Oregon State,1,0.0,0.0,0.0,3.0,64.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5010409,Jayden Mandal,QB,Fresno State,Pac-12,Oregon State,1,10.0,1.0,0.0,0.0,0.0,0.0,16.0,30.0,187.0,1.0,0.0,1.0
+13,5092483,Josiah Freeman,WR,Fresno State,Pac-12,Oregon State,1,0.0,0.0,0.0,6.0,73.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5120905,Brock Lium,TE,Fresno State,Pac-12,Oregon State,1,0.0,0.0,0.0,1.0,12.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5146667,Khristian Martin,QB,Fresno State,Pac-12,Oregon State,1,6.0,2.0,0.0,0.0,0.0,0.0,5.0,14.0,58.0,0.0,1.0,0.0
+13,5175334,Bryson Donelson,RB,Fresno State,Pac-12,Oregon State,1,14.0,57.0,0.0,2.0,31.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5223768,Harold Duvall,WR,Fresno State,Pac-12,Oregon State,1,0.0,0.0,0.0,1.0,19.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5223892,Jaylen Garrison,WR,Fresno State,Pac-12,Oregon State,1,0.0,0.0,0.0,1.0,4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5291743,Dallas Gaius-Anyaegbu,TE,Fresno State,Pac-12,Oregon State,1,0.0,0.0,0.0,1.0,6.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5295221,Gavin Correia,TE,Fresno State,Pac-12,Oregon State,1,0.0,0.0,0.0,3.0,20.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,-6007, Team,,Fresno State,Pac-12,Oregon State,1,1.0,-2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4685497,Maalik Murphy,QB,Oregon State,Pac-12,Fresno State,0,3.0,-3.0,0.0,0.0,0.0,0.0,20.0,26.0,258.0,2.0,0.0,0.0
+13,4869821,D.C. Temple,TE,Oregon State,Pac-12,Fresno State,0,0.0,0.0,0.0,2.0,34.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4917981,AJ Newberry,RB,Oregon State,Pac-12,Fresno State,0,6.0,28.0,0.0,1.0,21.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5085883,Jake Reichle,RB,Oregon State,Pac-12,Fresno State,0,8.0,38.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5088952,Eric Olsen,TE,Oregon State,Pac-12,Fresno State,0,0.0,0.0,0.0,3.0,42.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5160504,Cynai Thomas,WR,Oregon State,Pac-12,Fresno State,0,0.0,0.0,0.0,1.0,4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5167313,Cornell Hatcher Jr.,RB,Oregon State,Pac-12,Fresno State,0,4.0,68.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5209304,Kourdey Glass,RB,Oregon State,Pac-12,Fresno State,0,3.0,12.0,0.0,1.0,9.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5289510,Jesse Legree,WR,Oregon State,Pac-12,Fresno State,0,1.0,-7.0,0.0,10.0,123.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5300309,Adonis McDaniel,WR,Oregon State,Pac-12,Fresno State,0,0.0,0.0,0.0,2.0,25.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,-7048, Team,,Oregon State,Pac-12,Fresno State,0,1.0,-1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 13,4912254,Jordan McCants,WR,North Dakota State,Mountain West,San José State,0,0.0,0.0,0.0,1.0,20.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 13,5154224,DJ Scott,RB,North Dakota State,Mountain West,San José State,0,17.0,86.0,2.0,1.0,9.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 13,5157399,Nyeoti Punni,RB,North Dakota State,Mountain West,San José State,0,5.0,34.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
@@ -18581,6 +18684,68 @@ week,playerId,player,position,team,conference,opponent,home,carries,rushing_yard
 13,5214408,Jase Nix,WR,San José State,Mountain West,North Dakota State,1,0.0,0.0,0.0,1.0,13.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 13,5295238,Luke Weaver,QB,San José State,Mountain West,North Dakota State,1,10.0,22.0,1.0,0.0,0.0,0.0,26.0,50.0,306.0,2.0,3.0,0.0
 13,5296610,Tama Amisone,WR,San José State,Mountain West,North Dakota State,1,0.0,0.0,0.0,1.0,5.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4881032,Taron Dickens,QB,Northern Illinois,Mountain West,UTEP,1,3.0,13.0,0.0,0.0,0.0,0.0,20.0,34.0,212.0,3.0,2.0,0.0
+13,5084310,Kenji Lewis,WR,Northern Illinois,Mountain West,UTEP,1,0.0,0.0,0.0,5.0,60.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5193277,George Dimopoulos,WR,Northern Illinois,Mountain West,UTEP,1,0.0,0.0,0.0,5.0,106.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+13,5193302,Telly Johnson Jr.,RB,Northern Illinois,Mountain West,UTEP,1,12.0,33.0,0.0,1.0,-1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5215176,Liam Russo,TE,Northern Illinois,Mountain West,UTEP,1,0.0,0.0,0.0,1.0,14.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5219932,Elijah Porter,RB,Northern Illinois,Mountain West,UTEP,1,11.0,99.0,0.0,1.0,7.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5264660,Afy Ibekwe,WR,Northern Illinois,Mountain West,UTEP,1,0.0,0.0,0.0,1.0,6.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5296150,DeAree Rogers,WR,Northern Illinois,Mountain West,UTEP,1,0.0,0.0,0.0,6.0,20.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,-6923, Team,,Northern Illinois,Mountain West,UTEP,1,2.0,-8.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4685418,Tavorus Jones,RB,UTEP,Mountain West,Northern Illinois,0,2.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4877714,Jaden Smith,WR,UTEP,Mountain West,Northern Illinois,0,0.0,0.0,0.0,2.0,7.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4879292,Kam Thomas,RB,UTEP,Mountain West,Northern Illinois,0,2.0,37.0,1.0,2.0,85.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5078912,Jayden Wilson,,UTEP,Mountain West,Northern Illinois,0,1.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5141402,Royal Capell,WR,UTEP,Mountain West,Northern Illinois,0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5168770,Carver Cheeks,WR,UTEP,Mountain West,Northern Illinois,0,0.0,0.0,0.0,4.0,47.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5172260,Cash Cheeks,TE,UTEP,Mountain West,Northern Illinois,0,0.0,0.0,0.0,5.0,38.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5197115,Marcus Torres,WR,UTEP,Mountain West,Northern Illinois,0,1.0,-12.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5232049,Raymond Moore III,QB,UTEP,Mountain West,Northern Illinois,0,17.0,55.0,0.0,0.0,0.0,0.0,15.0,34.0,194.0,2.0,2.0,0.0
+13,5390015,Jaden Moore,RB,UTEP,Mountain West,Northern Illinois,0,21.0,73.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5390023,Jeremiah Nash,WR,UTEP,Mountain West,Northern Illinois,0,0.0,0.0,0.0,2.0,17.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4833629,Jace Wilson,WR,Sacramento State,Mid-American,Hawai'i,0,0.0,0.0,0.0,1.0,19.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5077407,Khai Taylor,WR,Sacramento State,Mid-American,Hawai'i,0,0.0,0.0,0.0,2.0,16.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5077669,Diesel Gordon,,Sacramento State,Mid-American,Hawai'i,0,0.0,0.0,0.0,1.0,29.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5082587,Matthew Coleman,WR,Sacramento State,Mid-American,Hawai'i,0,0.0,0.0,0.0,2.0,36.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5083848,Jamar Curtis,RB,Sacramento State,Mid-American,Hawai'i,0,1.0,4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5152796,Onterrio Smith Jr.,WR,Sacramento State,Mid-American,Hawai'i,0,0.0,0.0,0.0,2.0,14.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5158759,Raiden Brown,WR,Sacramento State,Mid-American,Hawai'i,0,0.0,0.0,0.0,2.0,21.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5161820,Isaiah Ene,RB,Sacramento State,Mid-American,Hawai'i,0,14.0,70.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5225866,Luke Slater,,Sacramento State,Mid-American,Hawai'i,0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,29.0,0.0,0.0,0.0
+13,5310132,Daniel Swinney,RB,Sacramento State,Mid-American,Hawai'i,0,7.0,30.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5401458,Brian Salazar,QB,Sacramento State,Mid-American,Hawai'i,0,6.0,18.0,0.0,0.0,0.0,0.0,9.0,20.0,122.0,0.0,0.0,0.0
+13,4869582,Cam Barfield,RB,Hawai'i,Mountain West,Sacramento State,1,9.0,25.0,0.0,2.0,-5.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4917119,Devin Alves,WR,Hawai'i,Mountain West,Sacramento State,1,0.0,0.0,0.0,4.0,34.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5079651,Devon Rice,RB,Hawai'i,Mountain West,Sacramento State,1,7.0,25.0,1.0,1.0,25.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5081863,Carson Brown,WR,Hawai'i,Mountain West,Sacramento State,1,0.0,0.0,0.0,2.0,10.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5085972,Kainoa Carvalho,WR,Hawai'i,Mountain West,Sacramento State,1,0.0,0.0,0.0,4.0,44.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5148777,Titan Lacaden,WR,Hawai'i,Mountain West,Sacramento State,1,1.0,-3.0,0.0,8.0,81.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5150635,Koa Eldredge,WR,Hawai'i,Mountain West,Sacramento State,1,0.0,0.0,0.0,2.0,12.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5158917,Nick Delgadillo,WR,Hawai'i,Mountain West,Sacramento State,1,0.0,0.0,0.0,1.0,17.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5211117,Bjorn Jurgensen,QB,Hawai'i,Mountain West,Sacramento State,1,2.0,44.0,0.0,0.0,0.0,0.0,34.0,50.0,288.0,0.0,0.0,0.0
+13,5218869,Sitani Mikaele,RB,Hawai'i,Mountain West,Sacramento State,1,1.0,-1.0,0.0,1.0,4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5218880,Blaze Kamoku,WR,Hawai'i,Mountain West,Sacramento State,1,0.0,0.0,0.0,7.0,47.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5218881,Tama Uiliata,WR,Hawai'i,Mountain West,Sacramento State,1,3.0,3.0,0.0,1.0,12.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+13,5218882,Josiah Fetui,WR,Hawai'i,Mountain West,Sacramento State,1,0.0,0.0,0.0,1.0,7.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4685311,Jayden Denegal,QB,San Diego State,Pac-12,Washington State,0,1.0,-1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4912453,Lucky Sutton,RB,San Diego State,Pac-12,Washington State,0,19.0,83.0,1.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4918108,Jordan Napier,WR,San Diego State,Pac-12,Washington State,0,1.0,14.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5082315,Nathan Acevedo,WR,San Diego State,Pac-12,Washington State,0,1.0,3.0,0.0,2.0,26.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5141664,Stone Saunders,QB,San Diego State,Pac-12,Washington State,0,1.0,9.0,0.0,0.0,0.0,0.0,7.0,25.0,113.0,1.0,1.0,0.0
+13,5175719,Ryan Wolfer,TE,San Diego State,Pac-12,Washington State,0,0.0,0.0,0.0,1.0,8.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5254150,Javion Kinnard,RB,San Diego State,Pac-12,Washington State,0,1.0,1.0,0.0,1.0,66.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5302266,Donovan Brown,WR,San Diego State,Pac-12,Washington State,0,0.0,0.0,0.0,2.0,12.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4685492,Jack Pedersen,TE,Washington State,Pac-12,San Diego State,1,0.0,0.0,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5076654,Leo Pulalasi,RB,Washington State,Pac-12,San Diego State,1,9.0,39.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5119307,Daniel Blood,WR,Washington State,Pac-12,San Diego State,1,0.0,0.0,0.0,2.0,19.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5153065,Branden Ganashamoorthy,WR,Washington State,Pac-12,San Diego State,1,0.0,0.0,0.0,1.0,12.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5154732,Kirby Vorhees,RB,Washington State,Pac-12,San Diego State,1,15.0,47.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5155864,Julian Dugger,QB,Washington State,Pac-12,San Diego State,1,29.0,185.0,1.0,0.0,0.0,0.0,5.0,6.0,36.0,0.0,0.0,0.0
+13,5222221,Tank Hawkins,WR,Washington State,Pac-12,San Diego State,1,0.0,0.0,0.0,1.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5227814,Maxwell Woods,RB,Washington State,Pac-12,San Diego State,1,7.0,75.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+13,5263246,Owen Eshelman,QB,Washington State,Pac-12,San Diego State,1,2.0,-4.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0
+13,-7862, Team,,Washington State,Pac-12,San Diego State,1,2.0,-4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 13,4898018,Josh Sapp,TE,West Virginia,Big 12,Utah,0,0.0,0.0,0.0,1.0,46.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 13,4918103,Cam Cook,RB,West Virginia,Big 12,Utah,0,13.0,43.0,0.0,2.0,14.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 13,5082584,DJ Epps,WR,West Virginia,Big 12,Utah,0,0.0,0.0,0.0,5.0,97.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
@@ -18610,6 +18775,165 @@ week,playerId,player,position,team,conference,opponent,home,carries,rushing_yard
 13,5294267,Mateaki Helu,RB,Utah,Big 12,West Virginia,1,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 13,5296612,Steve Chavez-Soto,RB,Utah,Big 12,West Virginia,1,3.0,7.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 13,-7771, Team,,Utah,Big 12,West Virginia,1,3.0,-2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5077873,Chris Dawn Jr.,WR,Texas State,Pac-12,Utah State,0,0.0,0.0,0.0,4.0,55.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5085497,Ty Stamey,TE,Texas State,Pac-12,Utah State,0,0.0,0.0,0.0,2.0,45.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5088888,Torrance Burgess Jr.,RB,Texas State,Pac-12,Utah State,0,15.0,57.0,0.0,6.0,39.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5138042,Zechariah Sample,WR,Texas State,Pac-12,Utah State,0,0.0,0.0,0.0,3.0,48.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5148803,Brad Jackson,QB,Texas State,Pac-12,Utah State,0,9.0,50.0,0.0,0.0,0.0,0.0,27.0,45.0,394.0,3.0,1.0,1.0
+13,5149265,Kylen Evans,WR,Texas State,Pac-12,Utah State,0,0.0,0.0,0.0,3.0,41.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5152414,Beau Sparks,WR,Texas State,Pac-12,Utah State,0,1.0,10.0,0.0,8.0,143.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5216509,Davian Jackson,RB,Texas State,Pac-12,Utah State,0,10.0,9.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5217799,Arvis Battle Jr.,TE,Texas State,Pac-12,Utah State,0,0.0,0.0,0.0,1.0,23.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4613165,Demick Starling,WR,Utah State,Pac-12,Texas State,1,1.0,-4.0,0.0,2.0,55.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4816099,Javen Jacobs,RB,Utah State,Pac-12,Texas State,1,13.0,33.0,1.0,1.0,10.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4923285,McCae Hillstead,QB,Utah State,Pac-12,Texas State,1,9.0,37.0,0.0,0.0,0.0,0.0,18.0,31.0,326.0,1.0,0.0,0.0
+13,5081197,Grady Brosterhous,QB,Utah State,Pac-12,Texas State,1,2.0,16.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5125366,Sesi Vailahi,RB,Utah State,Pac-12,Texas State,1,4.0,20.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5151339,Anthony Garcia,WR,Utah State,Pac-12,Texas State,1,1.0,1.0,1.0,3.0,79.0,0.0,0.0,1.0,0.0,0.0,1.0,0.0
+13,5158829,Javon Robinson,WR,Utah State,Pac-12,Texas State,1,1.0,21.0,0.0,3.0,38.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5222789,Kaina Watson,WR,Utah State,Pac-12,Texas State,1,0.0,0.0,0.0,6.0,129.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5265504,Nehemiah Washington,RB,Utah State,Pac-12,Texas State,1,2.0,7.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5297079,Noah White,RB,Utah State,Pac-12,Texas State,1,3.0,23.0,0.0,2.0,12.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5446999,Collin Remenowksy,TE,Utah State,Pac-12,Texas State,1,0.0,0.0,0.0,1.0,3.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4689118,Jay Rockwell,WR,Western Kentucky,Conference USA,Kennesaw State,1,0.0,0.0,0.0,4.0,50.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4716507,Quincy Burroughs,WR,Western Kentucky,Conference USA,Kennesaw State,1,0.0,0.0,0.0,2.0,37.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4878394,Ajay Allen,RB,Western Kentucky,Conference USA,Kennesaw State,1,12.0,47.0,1.0,2.0,5.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4920158,Brock Glenn,QB,Western Kentucky,Conference USA,Kennesaw State,1,31.0,128.0,1.0,1.0,4.0,0.0,25.0,34.0,265.0,2.0,0.0,1.0
+13,4921322,Zion Taylor,WR,Western Kentucky,Conference USA,Kennesaw State,1,3.0,12.0,0.0,2.0,4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5091828,Lofton Howard,TE,Western Kentucky,Conference USA,Kennesaw State,1,0.0,0.0,0.0,2.0,15.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5095915,Moussa Barry,WR,Western Kentucky,Conference USA,Kennesaw State,1,0.0,0.0,0.0,2.0,14.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5125726,CC Ezirim,TE,Western Kentucky,Conference USA,Kennesaw State,1,0.0,0.0,0.0,2.0,51.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5155579,Cameron Flowers,WR,Western Kentucky,Conference USA,Kennesaw State,1,0.0,0.0,0.0,3.0,39.0,0.0,1.0,1.0,4.0,0.0,0.0,0.0
+13,5159815,Coleson Arends,TE,Western Kentucky,Conference USA,Kennesaw State,1,0.0,0.0,0.0,2.0,12.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5196864,Rodney Tisdale Jr.,QB,Western Kentucky,Conference USA,Kennesaw State,1,2.0,-14.0,0.0,0.0,0.0,0.0,2.0,2.0,3.0,0.0,0.0,0.0
+13,5225936,Jaden McGill,RB,Western Kentucky,Conference USA,Kennesaw State,1,1.0,4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5290902,Jonathan Stafford Jr.,WR,Western Kentucky,Conference USA,Kennesaw State,1,3.0,23.0,0.0,6.0,41.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5081089,Dylan Gary,WR,Kennesaw State,Conference USA,Western Kentucky,0,0.0,0.0,0.0,9.0,166.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5083103,Davis Bryson,WR,Kennesaw State,Conference USA,Western Kentucky,0,0.0,0.0,0.0,2.0,28.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5147191,Javon Rogers,WR,Kennesaw State,Conference USA,Western Kentucky,0,0.0,0.0,0.0,1.0,11.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5147382,Reed Jesiolowski,TE,Kennesaw State,Conference USA,Western Kentucky,0,0.0,0.0,0.0,1.0,5.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5154227,Navelle Dean,WR,Kennesaw State,Conference USA,Western Kentucky,0,1.0,-1.0,0.0,3.0,59.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5168788,Brayden Munroe,WR,Kennesaw State,Conference USA,Western Kentucky,0,0.0,0.0,0.0,4.0,28.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5220641,Alan Woods III,RB,Kennesaw State,Conference USA,Western Kentucky,0,9.0,99.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5224714,Latrelle Murrell,RB,Kennesaw State,Conference USA,Western Kentucky,0,7.0,19.0,0.0,2.0,14.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5382898,Landon Varnes,QB,Kennesaw State,Conference USA,Western Kentucky,0,10.0,0.0,0.0,0.0,0.0,0.0,22.0,34.0,311.0,3.0,0.0,0.0
+13,-109170, Team,,Kennesaw State,Conference USA,Western Kentucky,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,4.0,0.0,0.0,0.0,0.0
+13,4870883,J.J. Kohl,QB,Florida International,Conference USA,Sam Houston,1,4.0,25.0,1.0,0.0,0.0,0.0,19.0,30.0,238.0,2.0,2.0,0.0
+13,4879999,Maguire Anderson,WR,Florida International,Conference USA,Sam Houston,1,0.0,0.0,0.0,6.0,61.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5079372,Anthony Carrie,RB,Florida International,Conference USA,Sam Houston,1,2.0,-2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5079684,James Resar,TE,Florida International,Conference USA,Sam Houston,1,0.0,0.0,0.0,1.0,15.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5082009,Donovan Giles,WR,Florida International,Conference USA,Sam Houston,1,0.0,0.0,0.0,1.0,-4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5121664,Kyle Mcneal,WR,Florida International,Conference USA,Sam Houston,1,0.0,0.0,0.0,1.0,12.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5125595,Eric Nelson,WR,Florida International,Conference USA,Sam Houston,1,0.0,0.0,0.0,6.0,144.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5146722,Devonte Lyons,RB,Florida International,Conference USA,Sam Houston,1,23.0,113.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5158421,Zachary Waters,QB,Florida International,Conference USA,Sam Houston,1,1.0,2.0,0.0,0.0,0.0,0.0,1.0,2.0,-4.0,0.0,0.0,0.0
+13,5172097,Jayden Ford,RB,Florida International,Conference USA,Sam Houston,1,6.0,23.0,0.0,1.0,-3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5218988,JoJo Stone,WR,Florida International,Conference USA,Sam Houston,1,0.0,0.0,0.0,1.0,-2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5222534,Tyson Carter,WR,Florida International,Conference USA,Sam Houston,1,0.0,0.0,0.0,2.0,7.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5236210,Jackson Verdugo,TE,Florida International,Conference USA,Sam Houston,1,0.0,0.0,0.0,1.0,4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5273264,Justin Compere,RB,Florida International,Conference USA,Sam Houston,1,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4680018,Alton McCaskill,RB,Sam Houston,Conference USA,Florida International,0,3.0,5.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4895711,Chris Reed,WR,Sam Houston,Conference USA,Florida International,0,0.0,0.0,0.0,3.0,29.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5104888,Grady O'Neill,WR,Sam Houston,Conference USA,Florida International,0,0.0,0.0,0.0,2.0,12.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5160209,Landan Brown,RB,Sam Houston,Conference USA,Florida International,0,4.0,13.0,0.0,3.0,21.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5207795,London Deyon,TE,Sam Houston,Conference USA,Florida International,0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5212648,Mason Holtzclaw,QB,Sam Houston,Conference USA,Florida International,0,5.0,-19.0,0.0,0.0,0.0,0.0,3.0,7.0,10.0,0.0,0.0,0.0
+13,5220443,Darrick Bledsoe III,WR,Sam Houston,Conference USA,Florida International,0,0.0,0.0,0.0,2.0,30.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5225792,Alijah Cason,WR,Sam Houston,Conference USA,Florida International,0,0.0,0.0,0.0,1.0,30.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5227793,Jerrian Parker,RB,Sam Houston,Conference USA,Florida International,0,7.0,55.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5296832,Tim Burns Jr.,WR,Sam Houston,Conference USA,Florida International,0,0.0,0.0,0.0,3.0,62.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5384797,Brett Holloway,QB,Sam Houston,Conference USA,Florida International,0,6.0,21.0,0.0,0.0,0.0,0.0,6.0,10.0,106.0,2.0,0.0,0.0
+13,5384798,Shaan Patel,QB,Sam Houston,Conference USA,Florida International,0,2.0,-10.0,0.0,0.0,0.0,0.0,6.0,13.0,68.0,0.0,2.0,0.0
+13,5384799,MJ Dowdy,RB,Sam Houston,Conference USA,Florida International,0,7.0,34.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4565180,Peter Costelli,QB,Middle Tennessee,Conference USA,New Mexico State,1,2.0,-3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4685436,Antonio Martin,RB,Middle Tennessee,Conference USA,New Mexico State,1,14.0,40.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4870691,Santana Fleming,WR,Middle Tennessee,Conference USA,New Mexico State,1,0.0,0.0,0.0,1.0,19.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5086628,AJ Jones,WR,Middle Tennessee,Conference USA,New Mexico State,1,0.0,0.0,0.0,3.0,99.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5091830,Cam'Ron Lacy,WR,Middle Tennessee,Conference USA,New Mexico State,1,1.0,34.0,0.0,6.0,128.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5194626,Roman Gagliano,QB,Middle Tennessee,Conference USA,New Mexico State,1,3.0,26.0,0.0,0.0,0.0,0.0,16.0,18.0,305.0,5.0,0.0,0.0
+13,5291778,Ziyon Butler,WR,Middle Tennessee,Conference USA,New Mexico State,1,0.0,0.0,0.0,2.0,18.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5296412,DJ Taylor,RB,Middle Tennessee,Conference USA,New Mexico State,1,5.0,10.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5306988,Terrence Brown Jr.,RB,Middle Tennessee,Conference USA,New Mexico State,1,12.0,79.0,1.0,3.0,34.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5383058,Koraun Perdue,TE,Middle Tennessee,Conference USA,New Mexico State,1,0.0,0.0,0.0,1.0,7.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,-6654, Team,,Middle Tennessee,Conference USA,New Mexico State,1,1.0,-2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4922995,Dijon Stanley,RB,New Mexico State,Conference USA,Middle Tennessee,0,1.0,3.0,0.0,4.0,28.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5076584,Terrell Washington Jr.,RB,New Mexico State,Conference USA,Middle Tennessee,0,5.0,29.0,0.0,1.0,11.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5156057,Myles Libman,WR,New Mexico State,Conference USA,Middle Tennessee,0,0.0,0.0,0.0,5.0,60.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5159137,Jayden Bell,,New Mexico State,Conference USA,Middle Tennessee,0,0.0,0.0,0.0,1.0,12.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5159150,Isaiah Rudison,RB,New Mexico State,Conference USA,Middle Tennessee,0,3.0,14.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+13,5219270,Lyndon Ravare,WR,New Mexico State,Conference USA,Middle Tennessee,0,0.0,0.0,0.0,2.0,78.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5220253,James Jones,RB,New Mexico State,Conference USA,Middle Tennessee,0,14.0,57.0,1.0,2.0,9.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5220785,TJ Pride,WR,New Mexico State,Conference USA,Middle Tennessee,0,0.0,0.0,0.0,1.0,12.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5220803,Izeyah Wright,WR,New Mexico State,Conference USA,Middle Tennessee,0,0.0,0.0,0.0,1.0,17.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5224084,Trey Hedden,QB,New Mexico State,Conference USA,Middle Tennessee,0,5.0,18.0,0.0,0.0,0.0,0.0,17.0,29.0,197.0,2.0,2.0,0.0
+13,5295457,Terrione Graves,WR,New Mexico State,Conference USA,Middle Tennessee,0,0.0,0.0,0.0,4.0,64.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5295460,AJ Williams III,WR,New Mexico State,Conference USA,Middle Tennessee,0,0.0,0.0,0.0,4.0,62.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5296210,Carson Su'esu'e,TE,New Mexico State,Conference USA,Middle Tennessee,0,0.0,0.0,0.0,2.0,7.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5384718,Kalani McLeod,QB,New Mexico State,Conference USA,Middle Tennessee,0,3.0,5.0,1.0,0.0,0.0,0.0,10.0,17.0,163.0,1.0,1.0,0.0
+13,-6872, Team,,New Mexico State,Conference USA,Middle Tennessee,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0
+13,4912346,Jayden Mines,WR,James Madison,Sun Belt,Coastal Carolina,1,0.0,0.0,0.0,1.0,11.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5153978,Camden Coleman,QB,James Madison,Sun Belt,Coastal Carolina,1,3.0,14.0,2.0,0.0,0.0,0.0,6.0,7.0,68.0,0.0,0.0,0.0
+13,5165174,Za'Ron Collins,WR,James Madison,Sun Belt,Coastal Carolina,1,0.0,0.0,0.0,2.0,20.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5165803,Corey Scott,WR,James Madison,Sun Belt,Coastal Carolina,1,1.0,-1.0,0.0,4.0,77.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5172036,JC Evans,QB,James Madison,Sun Belt,Coastal Carolina,1,7.0,61.0,0.0,0.0,0.0,0.0,17.0,21.0,199.0,4.0,0.0,0.0
+13,5214955,Michael Scott,WR,James Madison,Sun Belt,Coastal Carolina,1,1.0,9.0,0.0,1.0,5.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5225335,Noah Grevious,WR,James Madison,Sun Belt,Coastal Carolina,1,0.0,0.0,0.0,1.0,10.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5225435,Seth Cromwell,RB,James Madison,Sun Belt,Coastal Carolina,1,20.0,156.0,1.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5257958,Jackson Mccarter,RB,James Madison,Sun Belt,Coastal Carolina,1,7.0,25.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5295796,Miles Halbert,WR,James Madison,Sun Belt,Coastal Carolina,1,0.0,0.0,0.0,1.0,23.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5298748,Nick Herman,RB,James Madison,Sun Belt,Coastal Carolina,1,9.0,50.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5301871,Cole Keller,TE,James Madison,Sun Belt,Coastal Carolina,1,0.0,0.0,0.0,4.0,43.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5301873,Jeremiah Harrison,WR,James Madison,Sun Belt,Coastal Carolina,1,0.0,0.0,0.0,6.0,62.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5390284,Thatcher Miller,TE,James Madison,Sun Belt,Coastal Carolina,1,0.0,0.0,0.0,2.0,13.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4833356,Zach Courtney,TE,Coastal Carolina,Sun Belt,James Madison,0,0.0,0.0,0.0,1.0,30.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4870699,Karmello English,WR,Coastal Carolina,Sun Belt,James Madison,0,0.0,0.0,0.0,1.0,9.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4871022,Robby Washington,WR,Coastal Carolina,Sun Belt,James Madison,0,0.0,0.0,0.0,1.0,7.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5152669,Kente Edwards,RB,Coastal Carolina,Sun Belt,James Madison,0,15.0,33.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5153389,Colton Hinton,WR,Coastal Carolina,Sun Belt,James Madison,0,0.0,0.0,0.0,1.0,15.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5203477,Dominic Knicely,RB,Coastal Carolina,Sun Belt,James Madison,0,7.0,14.0,0.0,1.0,29.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5211952,Osiris Lopez,QB,Coastal Carolina,Sun Belt,James Madison,0,7.0,24.0,0.0,0.0,0.0,0.0,9.0,27.0,124.0,1.0,2.0,0.0
+13,5265446,Clayton Coppock,WR,Coastal Carolina,Sun Belt,James Madison,0,0.0,0.0,0.0,4.0,34.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4432691,Carlos Del Rio-Wilson,QB,Marshall,Sun Belt,UL Monroe,0,10.0,30.0,0.0,0.0,0.0,0.0,11.0,17.0,83.0,0.0,0.0,1.0
+13,4685697,Zion Turner,QB,Marshall,Sun Belt,UL Monroe,0,4.0,10.0,0.0,0.0,0.0,0.0,4.0,5.0,61.0,1.0,0.0,0.0
+13,4869602,Toby Payne,TE,Marshall,Sun Belt,UL Monroe,0,0.0,0.0,0.0,2.0,10.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5081172,Xayvion Turner-Bradshaw,WR,Marshall,Sun Belt,UL Monroe,0,0.0,0.0,0.0,4.0,40.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5084210,Joshon Barbie,RB,Marshall,Sun Belt,UL Monroe,0,11.0,52.0,1.0,1.0,8.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5092695,Shawn Rouse,TE,Marshall,Sun Belt,UL Monroe,0,0.0,0.0,0.0,1.0,6.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5147685,Josiah McLaurin,WR,Marshall,Sun Belt,UL Monroe,0,0.0,0.0,0.0,3.0,10.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5161776,Judah Price,RB,Marshall,Sun Belt,UL Monroe,0,9.0,56.0,0.0,2.0,19.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5225343,Owen Sweeney,WR,Marshall,Sun Belt,UL Monroe,0,0.0,0.0,0.0,2.0,51.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5300926,TJ Lester,RB,Marshall,Sun Belt,UL Monroe,0,16.0,104.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4685184,Donald Chaney Jr.,RB,UL Monroe,Sun Belt,Marshall,1,4.0,19.0,1.0,2.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5122072,Nic Trujillo,WR,UL Monroe,Sun Belt,Marshall,1,0.0,0.0,0.0,1.0,37.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5207934,Austin Carlisle,QB,UL Monroe,Sun Belt,Marshall,1,12.0,66.0,0.0,0.0,0.0,0.0,18.0,25.0,180.0,1.0,1.0,0.0
+13,5218754,Parker Fulghum,WR,UL Monroe,Sun Belt,Marshall,1,0.0,0.0,0.0,1.0,20.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5274368,Jaiden Tucker,WR,UL Monroe,Sun Belt,Marshall,1,0.0,0.0,0.0,3.0,19.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5295371,Bryce Anderson,TE,UL Monroe,Sun Belt,Marshall,1,1.0,0.0,0.0,3.0,56.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5295735,JP Coulter,WR,UL Monroe,Sun Belt,Marshall,1,0.0,0.0,0.0,1.0,-1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5382841,LT Robinson,WR,UL Monroe,Sun Belt,Marshall,1,0.0,0.0,0.0,4.0,21.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5382854,CJ Phillip,RB,UL Monroe,Sun Belt,Marshall,1,2.0,8.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5382856,Bryson Roland,RB,UL Monroe,Sun Belt,Marshall,1,8.0,30.0,0.0,3.0,27.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4832875,Leon Haughton Jr.,TE,Old Dominion,Sun Belt,Southern Miss,1,0.0,0.0,0.0,11.0,112.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4922993,Devin Roche,RB,Old Dominion,Sun Belt,Southern Miss,1,2.0,0.0,0.0,2.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5091836,Jaxon Potter,QB,Old Dominion,Sun Belt,Southern Miss,1,4.0,-26.0,0.0,0.0,0.0,0.0,36.0,53.0,287.0,0.0,4.0,1.0
+13,5153408,Kendall Harris,WR,Old Dominion,Sun Belt,Southern Miss,1,0.0,0.0,0.0,3.0,60.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5193346,Quinn Henicle,QB,Old Dominion,Sun Belt,Southern Miss,1,4.0,11.0,0.0,0.0,0.0,0.0,6.0,9.0,69.0,1.0,0.0,0.0
+13,5193349,Maurki James,RB,Old Dominion,Sun Belt,Southern Miss,1,14.0,44.0,0.0,8.0,29.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5210044,BJ Bedgood,WR,Old Dominion,Sun Belt,Southern Miss,1,0.0,0.0,0.0,1.0,11.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5291747,Zialis Blackmon,WR,Old Dominion,Sun Belt,Southern Miss,1,0.0,0.0,0.0,5.0,48.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5294446,Trey Hall,RB,Old Dominion,Sun Belt,Southern Miss,1,3.0,6.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5295921,Josh Rodriguez,WR,Old Dominion,Sun Belt,Southern Miss,1,0.0,0.0,0.0,8.0,68.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5295939,Chris Warren,TE,Old Dominion,Sun Belt,Southern Miss,1,0.0,0.0,0.0,4.0,25.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4685510,Kaden Saunders,WR,Southern Miss,Sun Belt,Old Dominion,0,1.0,-2.0,0.0,5.0,41.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+13,4702560,Grant Page,WR,Southern Miss,Sun Belt,Old Dominion,0,0.0,0.0,0.0,1.0,18.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4869552,Robert Briggs,RB,Southern Miss,Sun Belt,Old Dominion,0,0.0,0.0,0.0,1.0,6.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4869802,Davis Dalton,WR,Southern Miss,Sun Belt,Old Dominion,0,0.0,0.0,0.0,2.0,49.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5079628,John White,QB,Southern Miss,Sun Belt,Old Dominion,0,6.0,0.0,0.0,0.0,0.0,0.0,21.0,33.0,289.0,1.0,0.0,1.0
+13,5156440,Jamarice Wilder,RB,Southern Miss,Sun Belt,Old Dominion,0,6.0,16.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5218891,Mario Sanders II,WR,Southern Miss,Sun Belt,Old Dominion,0,0.0,0.0,0.0,7.0,153.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5293671,Jeremiah Beck Jr.,TE,Southern Miss,Sun Belt,Old Dominion,0,0.0,0.0,0.0,1.0,-1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5394596,Steven Robinson,RB,Southern Miss,Sun Belt,Old Dominion,0,16.0,62.0,0.0,4.0,23.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,-7384, Team,,Southern Miss,Sun Belt,Old Dominion,0,1.0,-1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 13,4870999,Malachi Singleton,QB,App State,Sun Belt,South Alabama,0,12.0,-1.0,0.0,0.0,0.0,0.0,22.0,28.0,240.0,0.0,2.0,0.0
 13,4885469,Darrin Fugitt,TE,App State,Sun Belt,South Alabama,0,0.0,0.0,0.0,5.0,79.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 13,5092352,Chris Lofton,WR,App State,Sun Belt,South Alabama,0,0.0,0.0,0.0,5.0,51.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0
@@ -18629,6 +18953,95 @@ week,playerId,player,position,team,conference,opponent,home,carries,rushing_yard
 13,5295064,Jeremiah Jones-Thomas,WR,South Alabama,Sun Belt,App State,1,0.0,0.0,0.0,3.0,20.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 13,5295070,Keenan Phillips,RB,South Alabama,Sun Belt,App State,1,10.0,30.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 13,-90985, Team,,South Alabama,Sun Belt,App State,1,2.0,-9.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4812474,DJ Riles,WR,Georgia State,Sun Belt,Louisiana,1,0.0,0.0,0.0,4.0,45.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5083490,Ayden Pereira,QB,Georgia State,Sun Belt,Louisiana,1,10.0,63.0,0.0,0.0,0.0,0.0,24.0,38.0,330.0,4.0,1.0,0.0
+13,5146273,DJ Murray Jr.,RB,Georgia State,Sun Belt,Louisiana,1,13.0,122.0,1.0,3.0,32.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5149004,Kyle Washington,WR,Georgia State,Sun Belt,Louisiana,1,0.0,0.0,0.0,2.0,21.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5193926,Cameran Brown,QB,Georgia State,Sun Belt,Louisiana,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.0,0.0,0.0,1.0,0.0
+13,5217752,Jamari Miller,WR,Georgia State,Sun Belt,Louisiana,1,0.0,0.0,0.0,1.0,11.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5218720,Isaiah Stone,WR,Georgia State,Sun Belt,Louisiana,1,0.0,0.0,0.0,1.0,8.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5220697,Keron Milton,WR,Georgia State,Sun Belt,Louisiana,1,0.0,0.0,0.0,2.0,14.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5225013,Rodshaun Dorsey,WR,Georgia State,Sun Belt,Louisiana,1,0.0,0.0,0.0,3.0,125.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5225717,Savion Hart,RB,Georgia State,Sun Belt,Louisiana,1,2.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5229332,Grant Hollier,TE,Georgia State,Sun Belt,Louisiana,1,0.0,0.0,0.0,5.0,53.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5244023,Qwantavius Wiggins,RB,Georgia State,Sun Belt,Louisiana,1,10.0,9.0,0.0,2.0,19.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5292031,Xavier Butler,RB,Georgia State,Sun Belt,Louisiana,1,4.0,18.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5295783,Kyle Mullenix,TE,Georgia State,Sun Belt,Louisiana,1,0.0,0.0,0.0,1.0,2.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4871091,D'Wayne' Winfield,QB,Louisiana,Sun Belt,Georgia State,0,9.0,13.0,0.0,0.0,0.0,0.0,11.0,16.0,111.0,2.0,0.0,0.0
+13,5122096,Kedarius Wade,WR,Louisiana,Sun Belt,Georgia State,0,0.0,0.0,0.0,3.0,53.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5141364,Russell Babineaux,WR,Louisiana,Sun Belt,Georgia State,0,0.0,0.0,0.0,1.0,5.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5153377,Brock Chappell,TE,Louisiana,Sun Belt,Georgia State,0,0.0,0.0,0.0,2.0,9.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5156928,Caden Jensen,TE,Louisiana,Sun Belt,Georgia State,0,0.0,0.0,0.0,2.0,22.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5194804,Steven Blanco,RB,Louisiana,Sun Belt,Georgia State,0,18.0,133.0,2.0,1.0,14.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5222654,Trenton Chaney,WR,Louisiana,Sun Belt,Georgia State,0,1.0,11.0,0.0,1.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5258999,JJ Garner,RB,Louisiana,Sun Belt,Georgia State,0,10.0,64.0,1.0,1.0,6.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,-6360, Team,,Louisiana,Sun Belt,Georgia State,0,1.0,-1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4432669,Joshua Burrell,TE,Arkansas State,Sun Belt,Troy,1,0.0,0.0,0.0,1.0,3.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4713649,Drew Dickey,QB,Arkansas State,Sun Belt,Troy,1,11.0,55.0,1.0,0.0,0.0,0.0,10.0,13.0,179.0,2.0,0.0,0.0
+13,4870601,Jaylen Bonelli,WR,Arkansas State,Sun Belt,Troy,1,0.0,0.0,0.0,4.0,41.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4877014,Nazeviah Burris,WR,Arkansas State,Sun Belt,Troy,1,0.0,0.0,0.0,6.0,143.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4888886,Kenyon Clay,RB,Arkansas State,Sun Belt,Troy,1,8.0,32.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5085496,Chauncy Cobb,WR,Arkansas State,Sun Belt,Troy,1,2.0,-3.0,0.0,3.0,18.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5123665,Trey Owens,QB,Arkansas State,Sun Belt,Troy,1,5.0,1.0,0.0,0.0,0.0,0.0,6.0,8.0,36.0,0.0,1.0,0.0
+13,5156215,Timothy Carter,RB,Arkansas State,Sun Belt,Troy,1,2.0,9.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5221048,Jabari Bush,TE,Arkansas State,Sun Belt,Troy,1,0.0,0.0,0.0,1.0,6.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5327235,Solomon Baggett,RB,Arkansas State,Sun Belt,Troy,1,6.0,22.0,0.0,1.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5446579,James Lee,RB,Arkansas State,Sun Belt,Troy,1,2.0,4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,-5250, Team,,Arkansas State,Sun Belt,Troy,1,3.0,-4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4431633,Will Crowder,QB,Troy,Sun Belt,Arkansas State,0,12.0,35.0,1.0,0.0,0.0,0.0,14.0,25.0,133.0,0.0,2.0,0.0
+13,4701593,Marquez Dortch,WR,Troy,Sun Belt,Arkansas State,0,0.0,0.0,0.0,2.0,22.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5079632,Noreel White,WR,Troy,Sun Belt,Arkansas State,0,0.0,0.0,0.0,1.0,4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5086097,Jaheim Merriweather,RB,Troy,Sun Belt,Arkansas State,0,6.0,25.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5120317,Jordan Lovett,RB,Troy,Sun Belt,Arkansas State,0,3.0,9.0,0.0,5.0,41.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5148784,TK Keyes,WR,Troy,Sun Belt,Arkansas State,0,0.0,0.0,0.0,1.0,6.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5151527,TJ Thompson,,Troy,Sun Belt,Arkansas State,0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5388754,Gavin Griffin,RB,Troy,Sun Belt,Arkansas State,0,9.0,27.0,0.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5388762,Howard Kinchen,WR,Troy,Sun Belt,Arkansas State,0,0.0,0.0,0.0,4.0,59.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4887640,Kaderris Roberts,RB,Delaware,Conference USA,Jacksonville State,1,1.0,-3.0,0.0,3.0,25.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5086952,Jo'Nathan Silver,RB,Delaware,Conference USA,Jacksonville State,1,7.0,64.0,1.0,2.0,11.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5086956,Elijah Sessoms,TE,Delaware,Conference USA,Jacksonville State,1,0.0,0.0,0.0,3.0,22.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5153846,Nick Minicucci,QB,Delaware,Conference USA,Jacksonville State,1,10.0,17.0,0.0,0.0,0.0,0.0,30.0,46.0,282.0,0.0,1.0,0.0
+13,5153870,Donovan Lewis,WR,Delaware,Conference USA,Jacksonville State,1,0.0,0.0,0.0,2.0,5.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5157266,Bryson Graves,WR,Delaware,Conference USA,Jacksonville State,1,0.0,0.0,0.0,9.0,96.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5161800,Viron Ellison Jr.,RB,Delaware,Conference USA,Jacksonville State,1,5.0,35.0,1.0,2.0,42.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5224764,Sean Wilson,WR,Delaware,Conference USA,Jacksonville State,1,0.0,0.0,0.0,9.0,81.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,-5797, Team,,Delaware,Conference USA,Jacksonville State,1,1.0,-8.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0
+13,5069231,Deondre Johnson,WR,Jacksonville State,Conference USA,Delaware,0,0.0,0.0,0.0,4.0,45.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0
+13,5087930,Jamill Williams,WR,Jacksonville State,Conference USA,Delaware,0,0.0,0.0,0.0,2.0,24.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5122157,Caden Creel,QB,Jacksonville State,Conference USA,Delaware,0,15.0,59.0,3.0,0.0,0.0,0.0,18.0,28.0,243.0,0.0,0.0,1.0
+13,5160197,Darius Cannon,WR,Jacksonville State,Conference USA,Delaware,0,0.0,0.0,0.0,3.0,71.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5161162,Ronnel Johnson,WR,Jacksonville State,Conference USA,Delaware,0,0.0,0.0,0.0,3.0,26.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5176911,Justus Savage,RB,Jacksonville State,Conference USA,Delaware,0,6.0,17.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5219036,Dylan Gentry,WR,Jacksonville State,Conference USA,Delaware,0,0.0,0.0,0.0,1.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5226550,Khristian Lando,RB,Jacksonville State,Conference USA,Delaware,0,9.0,36.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5226551,Jalen Likely,RB,Jacksonville State,Conference USA,Delaware,0,5.0,3.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5265478,Luke Gilbert,TE,Jacksonville State,Conference USA,Delaware,0,0.0,0.0,0.0,3.0,51.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5265499,Jameson Scissum,TE,Jacksonville State,Conference USA,Delaware,0,0.0,0.0,0.0,2.0,24.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5294241,Cedric Kouemi,RB,Jacksonville State,Conference USA,Delaware,0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,-6271, Team,,Jacksonville State,Conference USA,Delaware,0,2.0,-2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4602895,Makai Cope,WR,Missouri State,Conference USA,Liberty,1,0.0,0.0,0.0,3.0,13.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4685252,Henry Belin IV,QB,Missouri State,Conference USA,Liberty,1,6.0,5.0,0.0,0.0,0.0,0.0,22.0,38.0,262.0,2.0,0.0,1.0
+13,4837193,Jmariyae Robinson,WR,Missouri State,Conference USA,Liberty,1,0.0,0.0,0.0,2.0,16.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5085729,Connor Lair,RB,Missouri State,Conference USA,Liberty,1,8.0,16.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5128052,Dillon Hipp,TE,Missouri State,Conference USA,Liberty,1,0.0,0.0,0.0,1.0,14.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5154284,Ramone Green Jr.,RB,Missouri State,Conference USA,Liberty,1,6.0,45.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5164337,King Davis,RB,Missouri State,Conference USA,Liberty,1,2.0,38.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5219476,Isaiah Myers,WR,Missouri State,Conference USA,Liberty,1,0.0,0.0,0.0,14.0,208.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5227770,Brendon McQueen,WR,Missouri State,Conference USA,Liberty,1,0.0,0.0,0.0,2.0,11.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4702826,Kelsey Johnson,TE,Liberty,Conference USA,Missouri State,0,0.0,0.0,0.0,3.0,27.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4832918,Ethan Vasko,QB,Liberty,Conference USA,Missouri State,0,1.0,-2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+13,4880964,Terron Kellman,RB,Liberty,Conference USA,Missouri State,0,8.0,28.0,0.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4923298,Peyton Jones,RB,Liberty,Conference USA,Missouri State,0,6.0,41.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5079364,Kam Davis,RB,Liberty,Conference USA,Missouri State,0,13.0,91.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5081710,Jaylin Belford,RB,Liberty,Conference USA,Missouri State,0,2.0,31.0,0.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5117836,Jamari Person,WR,Liberty,Conference USA,Missouri State,0,0.0,0.0,0.0,5.0,110.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5138131,Deshawn Purdie,QB,Liberty,Conference USA,Missouri State,0,6.0,96.0,2.0,0.0,0.0,0.0,21.0,25.0,361.0,2.0,0.0,0.0
+13,5150313,Kanye Udoh,RB,Liberty,Conference USA,Missouri State,0,1.0,7.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5162399,Darius Copeland,WR,Liberty,Conference USA,Missouri State,0,0.0,0.0,0.0,5.0,76.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5224354,Rashawn Cunningham,WR,Liberty,Conference USA,Missouri State,0,0.0,0.0,0.0,3.0,95.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5295943,Jachin Davis,QB,Liberty,Conference USA,Missouri State,0,3.0,29.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5296294,Jaylon Coleman,RB,Liberty,Conference USA,Missouri State,0,1.0,2.0,0.0,3.0,51.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,-6417, Team,,Liberty,Conference USA,Missouri State,0,1.0,-6.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 13,4689529,Kenji Christian,RB,UConn,FBS Independents,Wyoming,0,11.0,44.0,0.0,1.0,7.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 13,5079619,Kalieb Osborne,QB,UConn,FBS Independents,Wyoming,0,14.0,54.0,0.0,0.0,0.0,0.0,13.0,21.0,194.0,0.0,1.0,0.0
 13,5125750,Jediyah Willoughby,WR,UConn,FBS Independents,Wyoming,0,0.0,0.0,0.0,4.0,86.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
@@ -18648,6 +19061,85 @@ week,playerId,player,position,team,conference,opponent,home,carries,rushing_yard
 13,5258137,Ke'Lyn Washom,WR,Wyoming,Mountain West,UConn,1,0.0,0.0,0.0,3.0,20.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
 13,5296622,Eric Richardson,WR,Wyoming,Mountain West,UConn,1,0.0,0.0,0.0,7.0,73.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 13,5296625,Landon Sims,QB,Wyoming,Mountain West,UConn,1,8.0,31.0,1.0,0.0,0.0,0.0,23.0,34.0,164.0,0.0,0.0,0.0
+13,4870876,Kyler Kasper,WR,BYU,Big 12,Cincinnati,1,0.0,0.0,0.0,4.0,90.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4918126,LJ Martin,RB,BYU,Big 12,Cincinnati,1,17.0,116.0,1.0,1.0,7.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4918421,Tiger Bachmeier,WR,BYU,Big 12,Cincinnati,1,0.0,0.0,0.0,1.0,6.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5092200,Preston Rex,RB,BYU,Big 12,Cincinnati,1,1.0,5.0,0.0,1.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5141367,Bear Bachmeier,QB,BYU,Big 12,Cincinnati,1,9.0,61.0,1.0,0.0,0.0,0.0,21.0,28.0,332.0,3.0,0.0,1.0
+13,5221043,Walker Lyons,TE,BYU,Big 12,Cincinnati,1,0.0,0.0,0.0,6.0,66.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5279329,Legend Glasker,WR,BYU,Big 12,Cincinnati,1,0.0,0.0,0.0,8.0,161.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,-5439, Team,,BYU,Big 12,Cincinnati,1,3.0,-4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4685345,JC French,QB,Cincinnati,Big 12,BYU,0,11.0,47.0,0.0,0.0,0.0,0.0,11.0,23.0,100.0,1.0,1.0,0.0
+13,4917310,Zylan Perry,RB,Cincinnati,Big 12,BYU,0,3.0,26.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5079429,Gavin Grover,TE,Cincinnati,Big 12,BYU,0,0.0,0.0,0.0,4.0,46.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5079474,Elijah Jones,WR,Cincinnati,Big 12,BYU,0,0.0,0.0,0.0,1.0,8.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5107875,Cole Tabb,RB,Cincinnati,Big 12,BYU,0,19.0,128.0,0.0,3.0,23.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5141488,Zion Johnson,RB,Cincinnati,Big 12,BYU,0,7.0,20.0,0.0,1.0,4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5155062,Larenzo Fenner,WR,Cincinnati,Big 12,BYU,0,0.0,0.0,0.0,2.0,19.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4911929,Alonza Barnett,QB,UCF,Big 12,Colorado,0,6.0,-4.0,0.0,0.0,0.0,0.0,11.0,18.0,114.0,1.0,2.0,0.0
+13,5078144,Landen Chambers,RB,UCF,Big 12,Colorado,0,2.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5085337,Keyone Jenkins,QB,UCF,Big 12,Colorado,0,2.0,28.0,0.0,0.0,0.0,0.0,3.0,4.0,56.0,1.0,0.0,0.0
+13,5136049,Duke Watson,RB,UCF,Big 12,Colorado,0,6.0,8.0,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5141668,Taevion Swint,RB,UCF,Big 12,Colorado,0,2.0,9.0,0.0,1.0,6.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5151048,Duane Thomas Jr.,WR,UCF,Big 12,Colorado,0,2.0,8.0,0.0,6.0,20.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5153889,Joshua Derry,WR,UCF,Big 12,Colorado,0,0.0,0.0,0.0,5.0,114.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5160651,Atticus Bertrams,,UCF,Big 12,Colorado,0,1.0,-12.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5168802,Grayson Brousseau,TE,UCF,Big 12,Colorado,0,0.0,0.0,0.0,1.0,16.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5209923,Rocco Marriott,QB,UCF,Big 12,Colorado,0,3.0,72.0,1.0,0.0,0.0,0.0,3.0,6.0,33.0,1.0,0.0,0.0
+13,5385726,Tyren Hornes,WR,UCF,Big 12,Colorado,0,0.0,0.0,0.0,3.0,44.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4870860,DeAndre Moore Jr.,WR,Colorado,Big 12,UCF,1,0.0,0.0,0.0,5.0,58.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4871081,Richard Young,RB,Colorado,Big 12,UCF,1,17.0,102.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4918094,Damian Henderson II,RB,Colorado,Big 12,UCF,1,15.0,101.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5079370,Ernest Campbell,WR,Colorado,Big 12,UCF,1,0.0,0.0,0.0,2.0,24.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5079771,Isaac Wilson,QB,Colorado,Big 12,UCF,1,1.0,1.0,0.0,0.0,0.0,0.0,11.0,16.0,116.0,1.0,0.0,0.0
+13,5096878,Dekalon Taylor,RB,Colorado,Big 12,UCF,1,4.0,8.0,0.0,2.0,9.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5122077,Charlie Williams,TE,Colorado,Big 12,UCF,1,0.0,0.0,0.0,1.0,12.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5189530,Joseph Williams,WR,Colorado,Big 12,UCF,1,0.0,0.0,0.0,4.0,36.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5214655,Kaneal Sweetwyne,QB,Colorado,Big 12,UCF,1,7.0,32.0,0.0,0.0,0.0,0.0,4.0,6.0,35.0,0.0,0.0,0.0
+13,5230274,Titus Bautista,RB,Colorado,Big 12,UCF,1,3.0,5.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5301028,Jaquail Smith,RB,Colorado,Big 12,UCF,1,12.0,57.0,1.0,1.0,12.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4897730,Braylon McReynolds,RB,UAB,American Athletic,North Texas,0,8.0,42.0,0.0,1.0,12.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+13,4918110,Roderick Robinson II,RB,UAB,American Athletic,North Texas,0,7.0,59.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+13,5057381,Ryder Burton,QB,UAB,American Athletic,North Texas,0,7.0,17.0,0.0,0.0,0.0,0.0,11.0,24.0,132.0,1.0,0.0,0.0
+13,5081640,Scott Isacks III,TE,UAB,American Athletic,North Texas,0,0.0,0.0,0.0,1.0,7.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5092470,Tiaquelin Mims,WR,UAB,American Athletic,North Texas,0,1.0,0.0,0.0,2.0,12.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5122390,KJ Daniels,WR,UAB,American Athletic,North Texas,0,0.0,0.0,0.0,2.0,71.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5157261,Ja'Vin Simpkins,RB,UAB,American Athletic,North Texas,0,2.0,-1.0,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5197123,Nate Rogers,QB,UAB,American Athletic,North Texas,0,2.0,6.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5219011,EJ Reid,WR,UAB,American Athletic,North Texas,0,0.0,0.0,0.0,4.0,27.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,-7715, Team,,UAB,American Athletic,North Texas,0,1.0,-2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4911971,Jahiem White,RB,North Texas,American Athletic,UAB,1,8.0,53.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5103852,Dalton Carnes,WR,North Texas,American Athletic,UAB,1,2.0,-1.0,0.0,1.0,18.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5108225,Josiah Martin,WR,North Texas,American Athletic,UAB,1,1.0,4.0,0.0,2.0,13.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5122082,Justin Stevenson,WR,North Texas,American Athletic,UAB,1,0.0,0.0,0.0,4.0,93.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5155720,Victor Aderungboye,TE,North Texas,American Athletic,UAB,1,0.0,0.0,0.0,1.0,2.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5159360,James Tyre,WR,North Texas,American Athletic,UAB,1,15.0,78.0,1.0,0.0,0.0,0.0,9.0,10.0,122.0,1.0,0.0,0.0
+13,5238020,Brendon Haygood,RB,North Texas,American Athletic,UAB,1,31.0,106.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5306635,Keenan Jackson,RB,North Texas,American Athletic,UAB,1,1.0,11.0,0.0,1.0,-4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,-6952, Team,,North Texas,American Athletic,UAB,1,2.0,-5.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4869991,Caden Veltkamp,QB,Florida Atlantic,American Athletic,East Carolina,0,6.0,13.0,0.0,0.0,0.0,0.0,20.0,30.0,253.0,1.0,1.0,0.0
+13,4878788,Antonio Johnson,TE,Florida Atlantic,American Athletic,East Carolina,0,0.0,0.0,0.0,3.0,18.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4914830,Easton Messer,WR,Florida Atlantic,American Athletic,East Carolina,0,0.0,0.0,0.0,2.0,15.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4917048,Dom Henry,WR,Florida Atlantic,American Athletic,East Carolina,0,1.0,9.0,0.0,5.0,104.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4920163,Kelby Valsin,WR,Florida Atlantic,American Athletic,East Carolina,0,0.0,0.0,0.0,8.0,95.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5215467,Branden Hoch,WR,Florida Atlantic,American Athletic,East Carolina,0,0.0,0.0,0.0,1.0,14.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5215500,Ethan Ervin,RB,Florida Atlantic,American Athletic,East Carolina,0,14.0,84.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5390418,Leonard Farrow,RB,Florida Atlantic,American Athletic,East Carolina,0,8.0,35.0,0.0,1.0,7.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,-5975, Team,,Florida Atlantic,American Athletic,East Carolina,0,3.0,-3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4433829,Mitch Griffis,QB,East Carolina,American Athletic,Florida Atlantic,1,7.0,4.0,0.0,0.0,0.0,0.0,14.0,29.0,169.0,2.0,0.0,0.0
+13,4685237,Michael Allen,RB,East Carolina,American Athletic,Florida Atlantic,1,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4869324,Tyler Johnson,WR,East Carolina,American Athletic,Florida Atlantic,1,0.0,0.0,0.0,6.0,74.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4870770,Nathaniel Joseph,WR,East Carolina,American Athletic,Florida Atlantic,1,0.0,0.0,0.0,5.0,43.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4911906,Kanen Hamlett,TE,East Carolina,American Athletic,Florida Atlantic,1,0.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5075800,Emory Williams,QB,East Carolina,American Athletic,Florida Atlantic,1,3.0,5.0,0.0,0.0,0.0,0.0,8.0,13.0,76.0,0.0,0.0,0.0
+13,5079419,TJ Engleman,RB,East Carolina,American Athletic,Florida Atlantic,1,10.0,47.0,0.0,1.0,5.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5122006,Landon Sides,WR,East Carolina,American Athletic,Florida Atlantic,1,0.0,0.0,0.0,6.0,103.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5148837,Dillon Lorick,WR,East Carolina,American Athletic,Florida Atlantic,1,0.0,0.0,0.0,2.0,9.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5159027,Dawson Quarterman,WR,East Carolina,American Athletic,Florida Atlantic,1,0.0,0.0,0.0,1.0,4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5194306,Ashton Gray,RB,East Carolina,American Athletic,Florida Atlantic,1,13.0,42.0,0.0,1.0,8.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5226083,Jason Dickerson,WR,East Carolina,American Athletic,Florida Atlantic,1,0.0,0.0,0.0,2.0,35.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5291709,Trey Burke,QB,East Carolina,American Athletic,Florida Atlantic,1,1.0,-6.0,0.0,0.0,0.0,0.0,3.0,6.0,37.0,0.0,0.0,0.0
+13,5331728,Meliq Mcgowan,RB,East Carolina,American Athletic,Florida Atlantic,1,3.0,6.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 13,4606685,Logan Mauldin,TE,Charlotte,American Athletic,Navy,1,0.0,0.0,0.0,2.0,12.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 13,4801306,Conner Harrell,QB,Charlotte,American Athletic,Navy,1,5.0,11.0,0.0,0.0,0.0,0.0,21.0,27.0,335.0,2.0,0.0,0.0
 13,5148741,Khamani Alexander,RB,Charlotte,American Athletic,Navy,1,9.0,20.0,0.0,2.0,7.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
@@ -18667,6 +19159,24 @@ week,playerId,player,position,team,conference,opponent,home,carries,rushing_yard
 13,5220476,Charles Robinson,WR,Navy,American Athletic,Charlotte,0,3.0,8.0,0.0,3.0,52.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 13,5220492,Jaydn Jones,RB,Navy,American Athletic,Charlotte,0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 13,5222710,Landon Walker,WR,Navy,American Athletic,Charlotte,0,2.0,9.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4685291,Jacurri Brown,QB,Rice,American Athletic,Army,1,4.0,8.0,0.0,4.0,62.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4868249,Davis Lane,WR,Rice,American Athletic,Army,1,1.0,19.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4923288,Barry Jackson Jr.,WR,Rice,American Athletic,Army,1,0.0,0.0,0.0,1.0,4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5087069,Max Mosey,WR,Rice,American Athletic,Army,1,3.0,59.0,0.0,1.0,32.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5144288,Ben Grice,WR,Rice,American Athletic,Army,1,1.0,7.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5145788,Gael Ochoa,QB,Rice,American Athletic,Army,1,6.0,11.0,0.0,0.0,0.0,0.0,5.0,9.0,86.0,0.0,1.0,0.0
+13,5207930,DAndre Hardeman Jr.,RB,Rice,American Athletic,Army,1,14.0,65.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5265445,Jordan Clark,WR,Rice,American Athletic,Army,1,0.0,0.0,0.0,1.0,12.0,0.0,0.0,1.0,0.0,0.0,1.0,0.0
+13,5265447,Patrick Crayton Jr.,QB,Rice,American Athletic,Army,1,6.0,-8.0,0.0,0.0,0.0,0.0,2.0,6.0,24.0,0.0,0.0,0.0
+13,5265453,Colin Leahey,WR,Rice,American Athletic,Army,1,9.0,69.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,-7187, Team,,Rice,American Athletic,Army,1,1.0,-1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5082118,Zach Mundell,WR,Army,American Athletic,Rice,0,5.0,20.0,1.0,1.0,9.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5150297,Cale Hellums,QB,Army,American Athletic,Rice,0,21.0,101.0,2.0,0.0,0.0,0.0,1.0,5.0,9.0,0.0,0.0,0.0
+13,5150316,Samari Howard,WR,Army,American Athletic,Rice,0,2.0,-3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5150329,Jake Rendina,RB,Army,American Athletic,Rice,0,5.0,19.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5293684,Bryson Luter,QB,Army,American Athletic,Rice,0,6.0,95.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5293685,Godspower Nwawuihe,RB,Army,American Athletic,Rice,0,13.0,94.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,-5258, Team,,Army,American Athletic,Rice,0,2.0,-2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 13,4683417,Miles Campbell,TE,UTSA,American Athletic,Tulsa,1,0.0,0.0,0.0,2.0,25.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 13,4775136,Owen McCown,QB,UTSA,American Athletic,Tulsa,1,5.0,17.0,0.0,0.0,0.0,0.0,22.0,32.0,353.0,2.0,1.0,0.0
 13,4916987,TJ West,WR,UTSA,American Athletic,Tulsa,1,0.0,0.0,0.0,2.0,17.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
@@ -18689,6 +19199,180 @@ week,playerId,player,position,team,conference,opponent,home,carries,rushing_yard
 13,5262779,Grant McAtee,TE,Tulsa,American Athletic,UTSA,0,0.0,0.0,0.0,1.0,6.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
 13,5295930,Trequan Jones,RB,Tulsa,American Athletic,UTSA,0,7.0,6.0,0.0,2.0,-2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 13,-7692, Team,,Tulsa,American Athletic,UTSA,0,1.0,-1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4870802,Sedrick Irvin,RB,Stanford,ACC,SMU,1,0.0,0.0,0.0,1.0,43.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4878681,Davis Warren,QB,Stanford,ACC,SMU,1,2.0,6.0,0.0,0.0,0.0,0.0,31.0,46.0,389.0,3.0,2.0,0.0
+13,5094032,Nico Brown,WR,Stanford,ACC,SMU,1,0.0,0.0,0.0,5.0,53.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5114313,Jordan Onovughe,WR,Stanford,ACC,SMU,1,0.0,0.0,0.0,6.0,76.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5143191,Micah Ford,RB,Stanford,ACC,SMU,1,23.0,91.0,1.0,4.0,33.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+13,5146764,Benjamin Blackburn,TE,Stanford,ACC,SMU,1,0.0,0.0,0.0,7.0,68.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5156056,Caleb Hampton,RB,Stanford,ACC,SMU,1,3.0,16.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5219250,Aiden Black,TE,Stanford,ACC,SMU,1,0.0,0.0,0.0,1.0,25.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5231354,Caden High,WR,Stanford,ACC,SMU,1,1.0,5.0,0.0,5.0,52.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5294219,Atticus Joseph,WR,Stanford,ACC,SMU,1,0.0,0.0,0.0,2.0,39.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,-7422, Team,,Stanford,ACC,SMU,1,1.0,-1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4870776,Jalen Hale,WR,SMU,ACC,Stanford,0,1.0,7.0,0.0,1.0,13.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4870843,Theo Melin Ohrstrom,,SMU,ACC,Stanford,0,0.0,0.0,0.0,1.0,7.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4870954,Randy Pittman,TE,SMU,ACC,Stanford,0,0.0,0.0,0.0,2.0,35.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4899368,Kendrick Raphael,RB,SMU,ACC,Stanford,0,20.0,56.0,0.0,1.0,20.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5079523,Derrick McFall,WR,SMU,ACC,Stanford,0,0.0,0.0,0.0,1.0,17.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5084084,Kevin Jennings,QB,SMU,ACC,Stanford,0,5.0,14.0,1.0,0.0,0.0,0.0,26.0,39.0,325.0,2.0,0.0,0.0
+13,5121750,Yamir Knight,WR,SMU,ACC,Stanford,0,0.0,0.0,0.0,12.0,115.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5159083,Zack Turner,TE,SMU,ACC,Stanford,0,0.0,0.0,0.0,1.0,9.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5207842,Jalen Cooper,WR,SMU,ACC,Stanford,0,0.0,0.0,0.0,5.0,79.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5207927,Dramekco Green,RB,SMU,ACC,Stanford,0,9.0,57.0,1.0,2.0,30.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4921110,Chase Hendricks,WR,California,ACC,Pittsburgh,1,0.0,0.0,0.0,14.0,139.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5054036,Jackson Brousseau,QB,California,ACC,Pittsburgh,1,1.0,-9.0,0.0,0.0,0.0,0.0,0.0,2.0,0.0,0.0,0.0,0.0
+13,5075390,Ian Strong,WR,California,ACC,Pittsburgh,1,0.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5141597,Cooper Perry,WR,California,ACC,Pittsburgh,1,0.0,0.0,0.0,2.0,25.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5147861,Adam Mohammed,RB,California,ACC,Pittsburgh,1,14.0,47.0,1.0,5.0,51.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5164313,Jaron-Keawe Sagapolutele,QB,California,ACC,Pittsburgh,1,2.0,-7.0,0.0,0.0,0.0,0.0,31.0,42.0,347.0,2.0,2.0,0.0
+13,5164327,Anthony League,RB,California,ACC,Pittsburgh,1,1.0,4.0,0.0,4.0,38.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5165117,Mark Hamper,WR,California,ACC,Pittsburgh,1,0.0,0.0,0.0,6.0,105.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5192899,Ashten Emory,RB,California,ACC,Pittsburgh,1,5.0,-8.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5218743,Carson Perry-Smith,RB,California,ACC,Pittsburgh,1,1.0,-1.0,0.0,2.0,28.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5296106,Dominic Ingrassia,QB,California,ACC,Pittsburgh,1,4.0,-2.0,0.0,0.0,0.0,0.0,4.0,4.0,46.0,0.0,0.0,0.0
+13,5299014,Sosaia Noa,TE,California,ACC,Pittsburgh,1,0.0,0.0,0.0,1.0,6.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,-5490, Team,,California,ACC,Pittsburgh,1,1.0,-10.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5083135,Carson Kent,TE,Pittsburgh,ACC,California,0,0.0,0.0,0.0,1.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5089539,Censere Lee,WR,Pittsburgh,ACC,California,0,0.0,0.0,0.0,1.0,9.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5089549,Malik Knight,WR,Pittsburgh,ACC,California,0,1.0,-2.0,0.0,3.0,23.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5102556,Cataurus Hicks,WR,Pittsburgh,ACC,California,0,0.0,0.0,0.0,1.0,10.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5141677,Ja'Kyrian Turner,RB,Pittsburgh,ACC,California,0,14.0,73.0,0.0,1.0,8.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+13,5207640,Corey Dailey,QB,Pittsburgh,ACC,California,0,12.0,69.0,0.0,0.0,0.0,0.0,15.0,27.0,180.0,1.0,3.0,0.0
+13,5212611,Tony Kinsler,WR,Pittsburgh,ACC,California,0,0.0,0.0,0.0,1.0,9.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5290504,Wyatt Villarreal,TE,Pittsburgh,ACC,California,0,0.0,0.0,0.0,1.0,18.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5296040,Elijah Lagg,TE,Pittsburgh,ACC,California,0,0.0,0.0,0.0,1.0,5.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5296232,Justin Cook,RB,Pittsburgh,ACC,California,0,5.0,47.0,0.0,5.0,96.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,-7111, Team,,Pittsburgh,ACC,California,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0
+13,4900771,Marquis Gillis,RB,Arizona State,Big 12,Arizona,0,1.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5031157,Reed Harris,WR,Arizona State,Big 12,Arizona,0,0.0,0.0,0.0,12.0,173.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5110535,Kyson Brown,RB,Arizona State,Big 12,Arizona,0,3.0,16.0,0.0,3.0,18.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5159831,Derek Eusebio,WR,Arizona State,Big 12,Arizona,0,0.0,0.0,0.0,5.0,39.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5164354,Cory Butler Jr.,WR,Arizona State,Big 12,Arizona,0,0.0,0.0,0.0,1.0,13.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5164362,Raiden Vines-Bright,WR,Arizona State,Big 12,Arizona,0,0.0,0.0,0.0,4.0,93.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5209295,Jake Fette,QB,Arizona State,Big 12,Arizona,0,20.0,37.0,0.0,0.0,0.0,0.0,30.0,53.0,369.0,2.0,0.0,1.0
+13,5209382,Cardae Mack,RB,Arizona State,Big 12,Arizona,0,15.0,53.0,1.0,4.0,25.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5216317,Demarius Robinson,RB,Arizona State,Big 12,Arizona,0,1.0,5.0,0.0,1.0,8.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5219054,Nick McLarty,,Arizona State,Big 12,Arizona,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,0.0
+13,4612624,Antwan Roberts,RB,Arizona,Big 12,Arizona State,1,2.0,-1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4801717,Noah Fifita,QB,Arizona,Big 12,Arizona State,1,8.0,13.0,1.0,0.0,0.0,0.0,13.0,18.0,232.0,3.0,0.0,0.0
+13,4804879,Quincy Craig,RB,Arizona,Big 12,Arizona State,1,4.0,21.0,0.0,2.0,14.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4899361,Kedrick Reescano,RB,Arizona,Big 12,Arizona State,1,3.0,7.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5093837,Chris Hunter,WR,Arizona,Big 12,Arizona State,1,0.0,0.0,0.0,3.0,94.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5198318,Isaiah Mizell,WR,Arizona,Big 12,Arizona State,1,0.0,0.0,0.0,4.0,43.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5217700,Gio Richardson,WR,Arizona,Big 12,Arizona State,1,1.0,3.0,0.0,4.0,81.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,-5231, Team,,Arizona,Big 12,Arizona State,1,2.0,-5.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4899366,Semaj Morgan,WR,UCLA,Big Ten,USC,1,0.0,0.0,0.0,9.0,132.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4912342,Wayne Knight,RB,UCLA,Big Ten,USC,1,9.0,15.0,0.0,3.0,17.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4917270,Harry Lodge,TE,UCLA,Big Ten,USC,1,0.0,0.0,0.0,1.0,10.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4917945,Aidan Mizell,WR,UCLA,Big Ten,USC,1,0.0,0.0,0.0,2.0,18.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5083175,Anthony Woods,RB,UCLA,Big Ten,USC,1,6.0,17.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5092275,Ty Dieffenbach,QB,UCLA,Big Ten,USC,1,2.0,-8.0,0.0,0.0,0.0,0.0,18.0,35.0,196.0,1.0,3.0,2.0
+13,5114332,Jaivian Thomas,RB,UCLA,Big Ten,USC,1,7.0,20.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5148601,Karson Cox,RB,UCLA,Big Ten,USC,1,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5153994,Landon Ellis,WR,UCLA,Big Ten,USC,1,0.0,0.0,0.0,2.0,12.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5295326,Noah Fox-Flores,TE,UCLA,Big Ten,USC,1,0.0,0.0,0.0,1.0,7.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4685454,Jayden Maiava,QB,USC,Big Ten,UCLA,0,1.0,7.0,0.0,0.0,0.0,0.0,16.0,22.0,179.0,2.0,1.0,0.0
+13,5141975,Tanook Hines,WR,USC,Big Ten,UCLA,0,0.0,0.0,0.0,3.0,15.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5144164,Riley Wormley,RB,USC,Big Ten,UCLA,0,2.0,5.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5158934,Shahn Alston,RB,USC,Big Ten,UCLA,0,7.0,29.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5159076,Deshonne Redeaux,RB,USC,Big Ten,UCLA,0,5.0,12.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5160469,Trent Mosley,WR,USC,Big Ten,UCLA,0,0.0,0.0,0.0,2.0,38.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5161013,Kayden Dixon-Wyatt,WR,USC,Big Ten,UCLA,0,0.0,0.0,0.0,4.0,42.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5161854,Jonas Williams,QB,USC,Big Ten,UCLA,0,2.0,4.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0
+13,5233016,King Miller,RB,USC,Big Ten,UCLA,0,12.0,49.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5264686,Mark Bowman,TE,USC,Big Ten,UCLA,0,0.0,0.0,0.0,4.0,62.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5295318,Waymond Jordan,RB,USC,Big Ten,UCLA,0,19.0,124.0,3.0,3.0,22.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4569262,Alex Honig,TE,Northwestern,Big Ten,Illinois,1,0.0,0.0,0.0,1.0,6.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4685459,Nicco Marchiol,QB,Northwestern,Big Ten,Illinois,1,13.0,33.0,1.0,0.0,0.0,0.0,14.0,20.0,133.0,2.0,1.0,0.0
+13,4685545,Gavin Sawchuk,RB,Northwestern,Big Ten,Illinois,1,2.0,20.0,0.0,3.0,15.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4816307,Joseph Himon II,RB,Northwestern,Big Ten,Illinois,1,3.0,1.0,0.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5078244,Caleb Komolafe,RB,Northwestern,Big Ten,Illinois,1,17.0,127.0,1.0,1.0,-2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5084772,Hayden Eligon Ii,WR,Northwestern,Big Ten,Illinois,1,0.0,0.0,0.0,2.0,28.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5154734,Griffin Wilde,WR,Northwestern,Big Ten,Illinois,1,0.0,0.0,0.0,2.0,36.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5222752,Drew Wagner,WR,Northwestern,Big Ten,Illinois,1,3.0,14.0,0.0,3.0,10.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5328488,Luke Dehnicke,TE,Northwestern,Big Ten,Illinois,1,0.0,0.0,0.0,1.0,39.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,-6958, Team,,Northwestern,Big Ten,Illinois,1,2.0,-2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4826636,Jordan Anderson,RB,Illinois,Big Ten,Northwestern,0,6.0,16.0,0.0,1.0,7.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4827047,Aidan Laughery,RB,Illinois,Big Ten,Northwestern,0,18.0,78.0,0.0,2.0,18.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4923226,Collin Dixon,WR,Illinois,Big Ten,Northwestern,0,0.0,0.0,0.0,7.0,87.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5087240,Eddie Kasper,WR,Illinois,Big Ten,Northwestern,0,0.0,0.0,0.0,1.0,7.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5154729,Davin Stoffel,TE,Illinois,Big Ten,Northwestern,0,0.0,0.0,0.0,1.0,24.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5196352,Carson Boyd,QB,Illinois,Big Ten,Northwestern,0,9.0,56.0,0.0,0.0,0.0,0.0,7.0,11.0,35.0,0.0,2.0,1.0
+13,5211769,Brayden Trimble,WR,Illinois,Big Ten,Northwestern,0,0.0,0.0,0.0,2.0,12.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5217444,Jershaun Newton,WR,Illinois,Big Ten,Northwestern,0,1.0,4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5369892,Dane Eisenmenger,QB,Illinois,Big Ten,Northwestern,0,2.0,2.0,0.0,0.0,0.0,0.0,10.0,13.0,140.0,2.0,1.0,0.0
+13,5369901,BJ Thurman,TE,Illinois,Big Ten,Northwestern,0,0.0,0.0,0.0,3.0,20.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4685401,Josh Hoover,QB,Indiana,Big Ten,Purdue,1,7.0,9.0,0.0,0.0,0.0,0.0,17.0,22.0,284.0,3.0,0.0,0.0
+13,4685464,Tyler Morris,WR,Indiana,Big Ten,Purdue,1,0.0,0.0,0.0,2.0,46.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4685516,Shazz Preston,WR,Indiana,Big Ten,Purdue,1,0.0,0.0,0.0,2.0,18.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5079600,Nick Marsh,WR,Indiana,Big Ten,Purdue,1,0.0,0.0,0.0,4.0,55.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5091725,Lee Beebe,RB,Indiana,Big Ten,Purdue,1,11.0,44.0,0.0,1.0,7.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5142604,Brock Schott,TE,Indiana,Big Ten,Purdue,1,0.0,0.0,0.0,2.0,16.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5146724,Turbo Richard,RB,Indiana,Big Ten,Purdue,1,8.0,38.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5146735,Charlie Becker,WR,Indiana,Big Ten,Purdue,1,1.0,22.0,1.0,5.0,129.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5209424,LeBron Bond,WR,Indiana,Big Ten,Purdue,1,2.0,23.0,0.0,1.0,13.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,-6223, Team,,Indiana,Big Ten,Purdue,1,2.0,-2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4431647,Chauncey Magwood,WR,Purdue,Big Ten,Indiana,0,0.0,0.0,0.0,4.0,30.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4808767,Xavier Townsend,WR,Purdue,Big Ten,Indiana,0,3.0,22.0,0.0,2.0,6.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4871062,Asaad Waseem,WR,Purdue,Big Ten,Indiana,0,0.0,0.0,0.0,8.0,29.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5075912,George Burhenn,TE,Purdue,Big Ten,Indiana,0,0.0,0.0,0.0,1.0,8.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5104738,Ryan Browne,QB,Purdue,Big Ten,Indiana,0,4.0,-11.0,0.0,0.0,0.0,0.0,17.0,24.0,116.0,0.0,2.0,0.0
+13,5146739,Tra'Mar Harris,WR,Purdue,Big Ten,Indiana,0,0.0,0.0,0.0,4.0,72.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5149006,Evans Chuba,QB,Purdue,Big Ten,Indiana,0,1.0,2.0,1.0,0.0,0.0,0.0,5.0,7.0,60.0,1.0,0.0,0.0
+13,5218961,Fame Ijeboi,RB,Purdue,Big Ten,Indiana,0,18.0,99.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5219089,Antonio Harris,RB,Purdue,Big Ten,Indiana,0,9.0,22.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5227400,Travis Terrell Jr.,RB,Purdue,Big Ten,Indiana,0,2.0,5.0,0.0,2.0,14.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5281268,Cooper McCutchan,TE,Purdue,Big Ten,Indiana,0,0.0,0.0,0.0,1.0,17.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4685393,Preston Howard,TE,Maryland,Big Ten,Penn State,1,0.0,0.0,0.0,5.0,37.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4838556,Kaleb Webb,WR,Maryland,Big Ten,Penn State,1,0.0,0.0,0.0,3.0,66.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5092410,Dorian Fleming,TE,Maryland,Big Ten,Penn State,1,0.0,0.0,0.0,5.0,31.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5141522,Iverson Howard,RB,Maryland,Big Ten,Penn State,1,3.0,4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5141695,Malik Washington,QB,Maryland,Big Ten,Penn State,1,4.0,2.0,0.0,0.0,0.0,0.0,22.0,30.0,265.0,2.0,0.0,0.0
+13,5194795,Na'eem Abdul-Rahim Gladding,WR,Maryland,Big Ten,Penn State,1,0.0,0.0,0.0,5.0,74.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5213231,Jayden Kitchens,WR,Maryland,Big Ten,Penn State,1,0.0,0.0,0.0,4.0,57.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+13,5295550,DeJuan Williams,RB,Maryland,Big Ten,Penn State,1,22.0,108.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4801299,Rocco Becht,QB,Penn State,Big Ten,Maryland,0,15.0,83.0,1.0,0.0,0.0,0.0,22.0,35.0,239.0,2.0,1.0,0.0
+13,4869519,Gabe Burkle,TE,Penn State,Big Ten,Maryland,0,0.0,0.0,0.0,1.0,12.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4870608,Benjamin Brahmer,TE,Penn State,Big Ten,Maryland,0,0.0,0.0,0.0,5.0,50.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+13,4899484,Andrew Rappleyea,TE,Penn State,Big Ten,Maryland,0,0.0,0.0,0.0,2.0,11.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4912067,Chase Sowell,WR,Penn State,Big Ten,Maryland,0,0.0,0.0,0.0,4.0,41.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5079577,Quinton Martin Jr.,RB,Penn State,Big Ten,Maryland,0,14.0,60.0,0.0,5.0,27.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5296212,Zay Robinson,WR,Penn State,Big Ten,Maryland,0,1.0,6.0,0.0,5.0,98.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5375166,Jeremy Washington,RB,Penn State,Big Ten,Maryland,0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4869599,Chrishon Mccray,WR,Michigan State,Big Ten,Rutgers,0,1.0,2.0,0.0,5.0,59.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4905609,Fredrick Moore,WR,Michigan State,Big Ten,Rutgers,0,0.0,0.0,0.0,8.0,79.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4911541,Carson Gulker,TE,Michigan State,Big Ten,Rutgers,0,1.0,0.0,0.0,1.0,11.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5081332,Jaziun Patterson,RB,Michigan State,Big Ten,Rutgers,0,22.0,92.0,0.0,4.0,27.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5174993,Kenneth Williams,RB,Michigan State,Big Ten,Rutgers,0,5.0,17.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5207598,Charles Taplin,WR,Michigan State,Big Ten,Rutgers,0,0.0,0.0,0.0,1.0,5.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5211482,Bryson Williams,WR,Michigan State,Big Ten,Rutgers,0,0.0,0.0,0.0,3.0,35.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5215135,Braylon Collier,WR,Michigan State,Big Ten,Rutgers,0,0.0,0.0,0.0,2.0,33.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5266583,Kayd Coffman,QB,Michigan State,Big Ten,Rutgers,0,10.0,25.0,0.0,0.0,0.0,0.0,24.0,34.0,249.0,3.0,3.0,0.0
+13,5277125,Samson Gash,WR,Michigan State,Big Ten,Rutgers,0,1.0,11.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5074243,Logan Blake,TE,Rutgers,Big Ten,Michigan State,1,0.0,0.0,0.0,1.0,10.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5079717,AJ Surace,QB,Rutgers,Big Ten,Michigan State,1,6.0,-5.0,0.0,0.0,0.0,0.0,11.0,24.0,182.0,3.0,1.0,0.0
+13,5147046,Ben Black,WR,Rutgers,Big Ten,Michigan State,1,0.0,0.0,0.0,2.0,82.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5148651,Vernon Allen III,WR,Rutgers,Big Ten,Michigan State,1,0.0,0.0,0.0,2.0,33.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5158944,Elias Coke,WR,Rutgers,Big Ten,Michigan State,1,0.0,0.0,0.0,1.0,20.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5158988,Dyzier Carter,WR,Rutgers,Big Ten,Michigan State,1,0.0,0.0,0.0,1.0,6.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5209945,Antwan Raymond,RB,Rutgers,Big Ten,Michigan State,1,9.0,12.0,0.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5214940,Jourdin Houston,WR,Rutgers,Big Ten,Michigan State,1,0.0,0.0,0.0,2.0,27.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5296378,Clay Thevenin,RB,Rutgers,Big Ten,Michigan State,1,11.0,77.0,0.0,1.0,3.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4899352,Deakon Tonielli,TE,Michigan,Big Ten,Ohio State,0,0.0,0.0,0.0,1.0,5.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5079417,Channing Goodwin,WR,Michigan,Big Ten,Ohio State,0,0.0,0.0,0.0,2.0,9.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5079494,Hogan Hansen,TE,Michigan,Big Ten,Ohio State,0,0.0,0.0,0.0,1.0,19.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5079574,Jordan Marshall,RB,Michigan,Big Ten,Ohio State,0,0.0,0.0,0.0,1.0,-4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5141572,Andrew Marsh,WR,Michigan,Big Ten,Ohio State,0,0.0,0.0,0.0,3.0,36.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5141741,Bryce Underwood,QB,Michigan,Big Ten,Ohio State,0,7.0,12.0,0.0,0.0,0.0,0.0,9.0,17.0,86.0,0.0,1.0,0.0
+13,5159046,Savion Hiter,RB,Michigan,Big Ten,Ohio State,0,20.0,52.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5276673,Mason Bonner,TE,Michigan,Big Ten,Ohio State,0,0.0,0.0,0.0,1.0,21.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5076952,Devin Mccuin,WR,Ohio State,Big Ten,Michigan,1,0.0,0.0,0.0,3.0,27.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5079720,Jeremiah Smith,WR,Ohio State,Big Ten,Michigan,1,0.0,0.0,0.0,8.0,90.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5141517,Bo Jackson,RB,Ohio State,Big Ten,Michigan,1,24.0,170.0,3.0,3.0,69.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5141656,Nate Roberts,TE,Ohio State,Big Ten,Michigan,1,0.0,0.0,0.0,3.0,51.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5141701,Isaiah West,RB,Ohio State,Big Ten,Michigan,1,8.0,46.0,0.0,1.0,16.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5214646,Luke Fahey,QB,Ohio State,Big Ten,Michigan,1,3.0,15.0,0.0,0.0,0.0,0.0,18.0,36.0,253.0,3.0,0.0,0.0
 13,4831976,Javon Tracy,WR,Minnesota,Big Ten,Wisconsin,0,0.0,0.0,0.0,3.0,25.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 13,4920901,Darius Taylor,RB,Minnesota,Big Ten,Wisconsin,0,5.0,14.0,0.0,4.0,15.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 13,5144959,Drake Lindsey,QB,Minnesota,Big Ten,Wisconsin,0,2.0,-13.0,0.0,0.0,0.0,0.0,14.0,28.0,104.0,0.0,0.0,0.0
@@ -18726,6 +19410,25 @@ week,playerId,player,position,team,conference,opponent,home,carries,rushing_yard
 13,5218931,DJ Vonnahme,TE,Iowa,Big Ten,Nebraska,1,0.0,0.0,0.0,3.0,61.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
 13,5295539,Braeden Jackson,RB,Iowa,Big Ten,Nebraska,1,4.0,9.0,0.0,3.0,27.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 13,5300856,Tony Diaz,WR,Iowa,Big Ten,Nebraska,1,0.0,0.0,0.0,3.0,48.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4870868,Jayden Limar,RB,Washington,Big Ten,Oregon,0,6.0,10.0,0.0,1.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4871068,Rashid Williams,WR,Washington,Big Ten,Oregon,0,0.0,0.0,0.0,3.0,22.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5079373,Decker DeGraaf,TE,Washington,Big Ten,Oregon,0,0.0,0.0,0.0,4.0,20.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5079653,Demond Williams Jr.,QB,Washington,Big Ten,Oregon,0,13.0,28.0,1.0,0.0,0.0,0.0,28.0,39.0,270.0,3.0,0.0,0.0
+13,5141559,Chris Lawson,WR,Washington,Big Ten,Oregon,0,0.0,0.0,0.0,7.0,147.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5164338,Baron Naone,TE,Washington,Big Ten,Oregon,0,0.0,0.0,0.0,1.0,14.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5166797,Dezmen Roebuck,WR,Washington,Big Ten,Oregon,0,2.0,8.0,0.0,9.0,71.0,1.0,1.0,1.0,26.0,0.0,0.0,0.0
+13,5200430,Brian Bonner Jr.,RB,Washington,Big Ten,Oregon,0,14.0,30.0,0.0,4.0,20.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4684421,Simeon Price,RB,Oregon,Big Ten,Washington,1,1.0,2.0,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4685565,Evan Stewart,WR,Oregon,Big Ten,Washington,1,0.0,0.0,0.0,3.0,29.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4922988,Jamari Johnson,TE,Oregon,Big Ten,Washington,1,0.0,0.0,0.0,2.0,14.0,1.0,1.0,1.0,10.0,1.0,0.0,0.0
+13,5079519,Jeremiah McClellan,WR,Oregon,Big Ten,Washington,1,0.0,0.0,0.0,2.0,37.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5079572,Dylan Raiola,QB,Oregon,Big Ten,Washington,1,3.0,-8.0,0.0,0.0,0.0,0.0,21.0,35.0,214.0,1.0,0.0,0.0
+13,5141423,Jordon Davison,RB,Oregon,Big Ten,Washington,1,2.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5141586,Dakorien Moore,WR,Oregon,Big Ten,Washington,1,3.0,-6.0,0.0,6.0,67.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5146711,Da'Jaun Riggs,RB,Oregon,Big Ten,Washington,1,2.0,7.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5158995,Jalen Lott,WR,Oregon,Big Ten,Washington,1,0.0,0.0,0.0,2.0,17.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5159026,Kendre Harrison,TE,Oregon,Big Ten,Washington,1,0.0,0.0,0.0,1.0,10.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5198506,Brandon Smith,RB,Oregon,Big Ten,Washington,1,21.0,100.0,1.0,5.0,47.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 13,4871003,Christian Ross,TE,Miami (OH),Mid-American,Western Michigan,0,0.0,0.0,0.0,1.0,5.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 13,4876642,Maleek Huggins,WR,Miami (OH),Mid-American,Western Michigan,0,0.0,0.0,0.0,4.0,77.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 13,5085354,Lynel Billups-Williams,WR,Miami (OH),Mid-American,Western Michigan,0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
@@ -18818,6 +19521,47 @@ week,playerId,player,position,team,conference,opponent,home,carries,rushing_yard
 13,5295590,Da'Realyst Clark,WR,Kent State,Mid-American,Eastern Michigan,0,0.0,0.0,0.0,1.0,14.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 13,5327601,Brandon White,RB,Kent State,Mid-American,Eastern Michigan,0,9.0,23.0,0.0,2.0,16.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 13,5388310,Ethan Thanthanavong,QB,Kent State,Mid-American,Eastern Michigan,0,8.0,-12.0,0.0,0.0,0.0,0.0,16.0,27.0,234.0,1.0,2.0,0.0
+13,4702556,Arlis Boardingham,TE,Auburn,SEC,Alabama,0,0.0,0.0,0.0,1.0,4.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4870642,Jeremiah Cobb,RB,Auburn,SEC,Alabama,0,9.0,31.0,1.0,1.0,-4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4880272,Byrum Brown,QB,Auburn,SEC,Alabama,0,27.0,127.0,2.0,0.0,0.0,0.0,8.0,11.0,134.0,1.0,1.0,1.0
+13,5081367,Chas Nimrod,WR,Auburn,SEC,Alabama,0,0.0,0.0,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5121879,Keshaun Singleton,WR,Auburn,SEC,Alabama,0,0.0,0.0,0.0,2.0,83.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5209337,DeShawn Spencer,WR,Auburn,SEC,Alabama,0,0.0,0.0,0.0,1.0,38.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5209679,Jeremiah Koger,WR,Auburn,SEC,Alabama,0,0.0,0.0,0.0,1.0,5.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5217041,Omar Mabson Ii,RB,Auburn,SEC,Alabama,0,5.0,22.0,0.0,1.0,5.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,-5275, Team,,Auburn,SEC,Alabama,0,3.0,-11.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5079506,Daniel Hill,RB,Alabama,SEC,Auburn,1,14.0,141.0,1.0,2.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+13,5079714,Rico Scott,WR,Alabama,SEC,Auburn,1,0.0,0.0,0.0,3.0,26.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5141394,Lotzeir Brooks,WR,Alabama,SEC,Auburn,1,0.0,0.0,0.0,3.0,44.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5141629,Keelon Russell,QB,Alabama,SEC,Auburn,1,10.0,-6.0,0.0,0.0,0.0,0.0,19.0,31.0,216.0,1.0,1.0,1.0
+13,5141711,Ryan Williams,WR,Alabama,SEC,Auburn,1,0.0,0.0,0.0,4.0,55.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5142264,Jay Lindsey,TE,Alabama,SEC,Auburn,1,0.0,0.0,0.0,1.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5142591,Kaleb Edwards,TE,Alabama,SEC,Auburn,1,0.0,0.0,0.0,1.0,21.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5164343,Marshall Pritchett,TE,Alabama,SEC,Auburn,1,0.0,0.0,0.0,2.0,15.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5209924,Cederian Morgan,WR,Alabama,SEC,Auburn,1,0.0,0.0,0.0,1.0,8.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5264688,EJ Crowell,RB,Alabama,SEC,Auburn,1,2.0,10.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5327659,Trae'shawn Brown,RB,Alabama,SEC,Auburn,1,13.0,39.0,0.0,2.0,43.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,-5154, Team,,Alabama,SEC,Auburn,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0
+13,3116099,Monte Harrison,WR,Arkansas,SEC,LSU,1,0.0,0.0,0.0,1.0,10.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4717430,Chris Marshall,WR,Arkansas,SEC,LSU,1,0.0,0.0,0.0,5.0,57.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4805256,Sutton Smith,RB,Arkansas,SEC,LSU,1,3.0,9.0,0.0,1.0,12.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4870870,Ty Lockwood,TE,Arkansas,SEC,LSU,1,0.0,0.0,0.0,3.0,25.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4899360,Jaden Platt,TE,Arkansas,SEC,LSU,1,0.0,0.0,0.0,2.0,41.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4917349,Jamari Hawkins,WR,Arkansas,SEC,LSU,1,0.0,0.0,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5079516,KJ Jackson,QB,Arkansas,SEC,LSU,1,13.0,37.0,0.0,0.0,0.0,0.0,18.0,35.0,203.0,0.0,1.0,1.0
+13,5079589,Braylen Russell,RB,Arkansas,SEC,LSU,1,4.0,8.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5120970,Ismael Cisse,WR,Arkansas,SEC,LSU,1,0.0,0.0,0.0,2.0,8.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5201871,Antonio Jordan,WR,Arkansas,SEC,LSU,1,0.0,0.0,0.0,2.0,33.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5222564,Cam Settles,RB,Arkansas,SEC,LSU,1,9.0,21.0,0.0,1.0,14.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4870696,Malik Elzy,WR,LSU,SEC,Arkansas,0,0.0,0.0,0.0,2.0,23.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4921154,Eugene Wilson,WR,LSU,SEC,Arkansas,0,2.0,17.0,0.0,4.0,27.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5078810,Sam Leavitt,QB,LSU,SEC,Arkansas,0,9.0,41.0,0.0,0.0,0.0,0.0,23.0,34.0,231.0,1.0,0.0,0.0
+13,5079379,Caden Durham,RB,LSU,SEC,Arkansas,0,1.0,1.0,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5079420,Trey'Dez Green,TE,LSU,SEC,Arkansas,0,0.0,0.0,0.0,6.0,91.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5079482,Dilin Jones,RB,LSU,SEC,Arkansas,0,23.0,184.0,2.0,2.0,13.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5114311,Jackson Harris,WR,LSU,SEC,Arkansas,0,0.0,0.0,0.0,4.0,54.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5141563,Husan Longstreet,QB,LSU,SEC,Arkansas,0,11.0,62.0,0.0,0.0,0.0,0.0,1.0,3.0,17.0,0.0,0.0,0.0
+13,5266919,Corey Barber Jr.,WR,LSU,SEC,Arkansas,0,0.0,0.0,0.0,5.0,37.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 13,4941012,London Montgomery,RB,Florida,SEC,Florida State,0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 13,5079322,Jadan Baugh,RB,Florida,SEC,Florida State,0,19.0,77.0,1.0,1.0,20.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 13,5095360,Eric Singleton Jr.,WR,Florida,SEC,Florida State,0,0.0,0.0,0.0,4.0,71.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
@@ -18836,6 +19580,35 @@ week,playerId,player,position,team,conference,opponent,home,carries,rushing_yard
 13,5164350,Jayvan Boggs,WR,Florida State,ACC,Florida,1,0.0,0.0,0.0,3.0,25.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 13,5218242,Zay Parks,RB,Florida State,ACC,Florida,1,14.0,55.0,0.0,4.0,9.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 13,5222974,Jasen Lopez,WR,Florida State,ACC,Florida,1,0.0,0.0,0.0,7.0,53.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4685578,Gunner Stockton,QB,Georgia,SEC,Georgia Tech,1,2.0,16.0,1.0,0.0,0.0,0.0,20.0,26.0,233.0,4.0,0.0,0.0
+13,4870874,Lawson Luckie,TE,Georgia,SEC,Georgia Tech,1,0.0,0.0,0.0,3.0,15.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4899136,Micah Bell,RB,Georgia,SEC,Georgia Tech,1,2.0,-1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5078453,London Humphreys,WR,Georgia,SEC,Georgia Tech,1,0.0,0.0,0.0,3.0,23.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5079561,Dwight Phillips Jr.,RB,Georgia,SEC,Georgia Tech,1,7.0,55.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5079679,Ryan Puglisi,QB,Georgia,SEC,Georgia Tech,1,0.0,0.0,0.0,0.0,0.0,0.0,10.0,11.0,94.0,1.0,0.0,0.0
+13,5084047,Nate Frazier,RB,Georgia,SEC,Georgia Tech,1,3.0,8.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5105269,Sacovie White,WR,Georgia,SEC,Georgia Tech,1,0.0,0.0,0.0,1.0,15.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5132253,Isiah Canion,WR,Georgia,SEC,Georgia Tech,1,0.0,0.0,0.0,2.0,28.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5141371,Ethan Barbour,TE,Georgia,SEC,Georgia Tech,1,0.0,0.0,0.0,1.0,14.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5141671,Talyn Taylor,WR,Georgia,SEC,Georgia Tech,1,0.0,0.0,0.0,4.0,66.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5141749,CJ Wiley,WR,Georgia,SEC,Georgia Tech,1,0.0,0.0,0.0,1.0,15.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5150831,Jeremy Bell,WR,Georgia,SEC,Georgia Tech,1,0.0,0.0,0.0,1.0,6.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5172095,Bo Walker,RB,Georgia,SEC,Georgia Tech,1,12.0,76.0,1.0,2.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5182804,Kaiden Prothro,TE,Georgia,SEC,Georgia Tech,1,0.0,0.0,0.0,1.0,6.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5212652,Ryan Mosley,WR,Georgia,SEC,Georgia Tech,1,0.0,0.0,0.0,2.0,21.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5218582,Jaden Reddell,TE,Georgia,SEC,Georgia Tech,1,0.0,0.0,0.0,2.0,46.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5244758,Jae Lamar,RB,Georgia,SEC,Georgia Tech,1,8.0,72.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5263766,Craig Dandridge,WR,Georgia,SEC,Georgia Tech,1,1.0,10.0,1.0,3.0,37.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5297763,Tyler Williams,WR,Georgia,SEC,Georgia Tech,1,0.0,0.0,0.0,2.0,17.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5446770,Nick Peal,RB,Georgia,SEC,Georgia Tech,1,7.0,37.0,0.0,2.0,16.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4870760,Justice Haynes,RB,Georgia Tech,ACC,Georgia,0,14.0,88.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5085830,Rahkeem Smith,WR,Georgia Tech,ACC,Georgia,0,2.0,-1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+13,5103639,Trelain Maddox,RB,Georgia Tech,ACC,Georgia,0,5.0,22.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5141362,Jordan Allen,WR,Georgia Tech,ACC,Georgia,0,2.0,5.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5146575,Graham Knowles,QB,Georgia Tech,ACC,Georgia,0,4.0,29.0,0.0,0.0,0.0,0.0,3.0,12.0,23.0,0.0,0.0,0.0
+13,5159873,Ben Guthrie,QB,Georgia Tech,ACC,Georgia,0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5224790,Isaiah Fuhrmann,WR,Georgia Tech,ACC,Georgia,0,0.0,0.0,0.0,2.0,23.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,-6037, Team,,Georgia Tech,ACC,Georgia,0,1.0,-7.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 13,4685269,Jovantae Barnes,RB,Kentucky,SEC,Louisville,1,15.0,56.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 13,4699866,Nic Anderson,WR,Kentucky,SEC,Louisville,1,0.0,0.0,0.0,1.0,4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 13,4918099,Kenny Minchey,QB,Kentucky,SEC,Louisville,1,4.0,-23.0,0.0,0.0,0.0,0.0,10.0,15.0,124.0,1.0,0.0,0.0
@@ -18853,6 +19626,29 @@ week,playerId,player,position,team,conference,opponent,home,carries,rushing_yard
 13,5209960,Lekhy Thompkins,RB,Louisville,ACC,Kentucky,0,0.0,0.0,0.0,1.0,5.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 13,5294063,Tre Richardson,WR,Louisville,ACC,Kentucky,0,2.0,20.0,0.0,3.0,33.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
 13,5296136,Braxton Jennings,RB,Louisville,ACC,Kentucky,0,3.0,15.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4870858,Cayden Lee,WR,Missouri,SEC,Oklahoma,1,0.0,0.0,0.0,9.0,130.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4870869,Brett Norfleet,TE,Missouri,SEC,Oklahoma,1,0.0,0.0,0.0,2.0,32.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4921116,Jamal Roberts,RB,Missouri,SEC,Oklahoma,1,9.0,12.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5120454,Caleb Goodie,WR,Missouri,SEC,Oklahoma,1,0.0,0.0,0.0,1.0,46.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5141584,Naeshaun Montgomery,WR,Missouri,SEC,Oklahoma,1,0.0,0.0,0.0,3.0,133.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5141684,Austin Simmons,QB,Missouri,SEC,Oklahoma,1,2.0,-1.0,0.0,0.0,0.0,0.0,19.0,27.0,385.0,3.0,2.0,0.0
+13,5156379,DaMarion Fowlkes,WR,Missouri,SEC,Oklahoma,1,1.0,-2.0,0.0,1.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5158245,Jude James,TE,Missouri,SEC,Oklahoma,1,0.0,0.0,0.0,1.0,33.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5195617,Shaun Terry II,WR,Missouri,SEC,Oklahoma,1,0.0,0.0,0.0,1.0,9.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+13,5197065,Ahmad Hardy,RB,Missouri,SEC,Oklahoma,1,3.0,5.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5333436,Preston Hatfield,RB,Missouri,SEC,Oklahoma,1,2.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4907786,Rocky Beers,TE,Oklahoma,SEC,Missouri,0,0.0,0.0,0.0,8.0,123.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4915980,John Mateer,QB,Oklahoma,SEC,Missouri,0,19.0,59.0,2.0,0.0,0.0,0.0,24.0,30.0,258.0,1.0,2.0,0.0
+13,5079298,Lloyd Avant,RB,Oklahoma,SEC,Missouri,0,12.0,38.0,0.0,2.0,12.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5079556,Parker Livingstone,WR,Oklahoma,SEC,Missouri,0,0.0,0.0,0.0,2.0,22.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5080703,Isaiah Sategna,WR,Oklahoma,SEC,Missouri,0,3.0,17.0,0.0,6.0,48.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5141386,Tory Blaylock,RB,Oklahoma,SEC,Missouri,0,1.0,3.0,0.0,1.0,6.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5141719,Elijah Thomas,WR,Oklahoma,SEC,Missouri,0,0.0,0.0,0.0,1.0,10.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5141744,Jack Van Dorselaer,,Oklahoma,SEC,Missouri,0,0.0,0.0,0.0,2.0,21.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5159029,Jonathan Hatton Jr.,RB,Oklahoma,SEC,Missouri,0,9.0,42.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5218767,Jacob Jordan,WR,Oklahoma,SEC,Missouri,0,0.0,0.0,0.0,1.0,7.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5293827,Manny Choice,WR,Oklahoma,SEC,Missouri,0,0.0,0.0,0.0,1.0,9.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,-7026, Team,,Oklahoma,SEC,Missouri,0,2.0,-2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 13,4711408,Horatio Fields,WR,Ole Miss,SEC,Mississippi State,1,0.0,0.0,0.0,5.0,63.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
 13,4911529,Trinidad Chambliss,QB,Ole Miss,SEC,Mississippi State,1,8.0,12.0,1.0,0.0,0.0,0.0,23.0,36.0,237.0,2.0,0.0,0.0
 13,5079592,Michael Smith,TE,Ole Miss,SEC,Mississippi State,1,0.0,0.0,0.0,3.0,43.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
@@ -18872,6 +19668,25 @@ week,playerId,player,position,team,conference,opponent,home,carries,rushing_yard
 13,5246589,Camden Capehart,WR,Mississippi State,SEC,Ole Miss,0,0.0,0.0,0.0,2.0,15.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 13,5294646,Parker Puckett,QB,Mississippi State,SEC,Ole Miss,0,10.0,-32.0,0.0,0.0,0.0,0.0,22.0,27.0,201.0,1.0,1.0,0.0
 13,5294654,Jakheem Shumpert,,Mississippi State,SEC,Ole Miss,0,0.0,0.0,0.0,1.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4799991,Cole Spence,TE,Vanderbilt,SEC,Tennessee,1,0.0,0.0,0.0,1.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4870744,Martel Hight,,Vanderbilt,SEC,Tennessee,1,0.0,0.0,0.0,1.0,4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4912302,Makhilyn Young,RB,Vanderbilt,SEC,Tennessee,1,0.0,0.0,0.0,2.0,9.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4918121,Cole Adams,WR,Vanderbilt,SEC,Tennessee,1,0.0,0.0,0.0,3.0,38.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5030333,Sedrick Alexander,RB,Vanderbilt,SEC,Tennessee,1,7.0,46.0,0.0,1.0,8.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5078165,Junior Sherrill,WR,Vanderbilt,SEC,Tennessee,1,0.0,0.0,0.0,7.0,93.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5149910,Tristen Brown,WR,Vanderbilt,SEC,Tennessee,1,0.0,0.0,0.0,1.0,10.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5158948,Jared Curtis,QB,Vanderbilt,SEC,Tennessee,1,7.0,-39.0,0.0,0.0,0.0,0.0,17.0,36.0,171.0,0.0,0.0,0.0
+13,5209910,Jack Elliott,QB,Vanderbilt,SEC,Tennessee,1,2.0,23.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5295920,Ja'Cory Thomas,WR,Vanderbilt,SEC,Tennessee,1,0.0,0.0,0.0,1.0,7.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5081378,Hunter Barnes,RB,Tennessee,SEC,Vanderbilt,0,5.0,13.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5132629,Braylon Staley,WR,Tennessee,SEC,Vanderbilt,0,1.0,1.0,0.0,9.0,77.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5141361,Justin Baker,RB,Tennessee,SEC,Vanderbilt,0,13.0,84.0,0.0,1.0,12.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5141391,Dasaahn Brame,TE,Tennessee,SEC,Vanderbilt,0,0.0,0.0,0.0,1.0,9.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5141571,George MacIntyre,QB,Tennessee,SEC,Vanderbilt,0,1.0,5.0,0.0,0.0,0.0,0.0,19.0,29.0,165.0,2.0,1.0,0.0
+13,5158973,Faizon Brandon,QB,Tennessee,SEC,Vanderbilt,0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5195481,Radarious Jackson,WR,Tennessee,SEC,Vanderbilt,0,0.0,0.0,0.0,6.0,55.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5294293,Javin Gordon,RB,Tennessee,SEC,Vanderbilt,0,31.0,129.0,0.0,2.0,12.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,-7601, Team,,Tennessee,SEC,Vanderbilt,0,1.0,-2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 13,4685383,Isaiah Horton,WR,Texas A&M,SEC,Texas,1,0.0,0.0,0.0,3.0,23.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 13,4870934,Rueben Owens,RB,Texas A&M,SEC,Texas,1,5.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 13,4870971,Marcel Reed,QB,Texas A&M,SEC,Texas,1,2.0,4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
@@ -18895,6 +19710,26 @@ week,playerId,player,position,team,conference,opponent,home,carries,rushing_yard
 13,5203606,Derrek Cooper,RB,Texas,SEC,Texas A&M,0,1.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 13,5218633,Ryan Wingo,WR,Texas,SEC,Texas A&M,0,1.0,2.0,0.0,5.0,37.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 13,-7619, Team,,Texas,SEC,Texas A&M,0,3.0,-6.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4683210,Brady Hunt,TE,South Carolina,SEC,Clemson,0,0.0,0.0,0.0,3.0,31.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4875127,Lanorris Sellers,QB,South Carolina,SEC,Clemson,0,19.0,116.0,1.0,0.0,-4.0,0.0,17.0,29.0,124.0,1.0,0.0,0.0
+13,4921292,Isaiah Augustave,RB,South Carolina,SEC,Clemson,0,2.0,4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5079329,Mazeo Bennett,WR,South Carolina,SEC,Clemson,0,0.0,0.0,0.0,5.0,46.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5081213,DJ Black,WR,South Carolina,SEC,Clemson,0,0.0,0.0,0.0,2.0,8.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5127724,Christian Clark,RB,South Carolina,SEC,Clemson,0,6.0,20.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5141742,Jabree Coleman,RB,South Carolina,SEC,Clemson,0,4.0,5.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5154341,Maurice Brown II,TE,South Carolina,SEC,Clemson,0,0.0,0.0,0.0,1.0,10.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5159232,Jawarn Howell,RB,South Carolina,SEC,Clemson,0,4.0,23.0,0.0,3.0,16.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5200374,Donovan Murph,WR,South Carolina,SEC,Clemson,0,0.0,0.0,0.0,3.0,-2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5079324,Christian Bentancur,TE,Clemson,ACC,South Carolina,1,0.0,0.0,0.0,1.0,9.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5081434,Trent Pearman,QB,Clemson,ACC,South Carolina,1,7.0,45.0,0.0,0.0,0.0,0.0,17.0,27.0,197.0,2.0,0.0,0.0
+13,5093141,Jarvis Green,RB,Clemson,ACC,South Carolina,1,15.0,78.0,1.0,4.0,40.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5112674,Bryant Wesco Jr.,WR,Clemson,ACC,South Carolina,1,0.0,0.0,0.0,3.0,25.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5141422,Gideon Davidson,RB,Clemson,ACC,South Carolina,1,5.0,3.0,0.0,1.0,4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5150561,Olsen Patt-Henry,TE,Clemson,ACC,South Carolina,1,0.0,0.0,0.0,1.0,12.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5158940,Naeem Burroughs,WR,Clemson,ACC,South Carolina,1,1.0,10.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5210003,Chris Denson,QB,Clemson,ACC,South Carolina,1,13.0,51.0,0.0,1.0,4.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+13,5218756,Clark Sanderson,WR,Clemson,ACC,South Carolina,1,0.0,0.0,0.0,2.0,57.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5371961,Gordon Sellars III,WR,Clemson,ACC,South Carolina,1,0.0,0.0,0.0,4.0,46.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 13,5079369,C.J. Carr,QB,Notre Dame,FBS Independents,Syracuse,0,2.0,13.0,1.0,0.0,0.0,0.0,15.0,23.0,269.0,3.0,1.0,0.0
 13,5079444,Mylan Graham,WR,Notre Dame,FBS Independents,Syracuse,0,0.0,0.0,0.0,2.0,58.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 13,5079475,Micah Gilbert,WR,Notre Dame,FBS Independents,Syracuse,0,0.0,0.0,0.0,1.0,8.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
@@ -18921,6 +19756,27 @@ week,playerId,player,position,team,conference,opponent,home,carries,rushing_yard
 13,5210515,Daunte Bacheyie,TE,Syracuse,ACC,Notre Dame,1,1.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 13,5216837,Rich Belin,QB,Syracuse,ACC,Notre Dame,1,3.0,29.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 13,5245415,Davion Kerr,,Syracuse,ACC,Notre Dame,1,6.0,11.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4826505,Mudia Reuben,WR,South Florida,American Athletic,Tulane,1,0.0,0.0,0.0,8.0,74.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4870941,Cameron Seldon,WR,South Florida,American Athletic,Tulane,1,0.0,0.0,0.0,4.0,40.0,0.0,1.0,1.0,-1.0,0.0,0.0,0.0
+13,5079542,Luke Kromenhoek,QB,South Florida,American Athletic,Tulane,1,8.0,1.0,1.0,1.0,-1.0,0.0,23.0,35.0,216.0,0.0,0.0,0.0
+13,5125521,Arhmad Branch,WR,South Florida,American Athletic,Tulane,1,0.0,0.0,0.0,1.0,-4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5146576,Joshua Porter,WR,South Florida,American Athletic,Tulane,1,0.0,0.0,0.0,5.0,81.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0
+13,5154559,Jason Collins Jr.,RB,South Florida,American Athletic,Tulane,1,22.0,82.0,2.0,5.0,25.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5218443,Chase Garnett,RB,South Florida,American Athletic,Tulane,1,3.0,11.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,-7376, Team,,South Florida,American Athletic,Tulane,1,2.0,-3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4837391,Maurice Turner,RB,Tulane,American Athletic,South Florida,0,6.0,8.0,0.0,1.0,15.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4870635,Anthony Brown,WR,Tulane,American Athletic,South Florida,0,0.0,0.0,0.0,2.0,22.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4871148,Jaylin Lucas,RB,Tulane,American Athletic,South Florida,0,5.0,104.0,1.0,4.0,64.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5079501,Zycarl Lewis Jr.,WR,Tulane,American Athletic,South Florida,0,0.0,0.0,0.0,1.0,20.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5079686,Bredell Richardson,WR,Tulane,American Athletic,South Florida,0,0.0,0.0,0.0,3.0,24.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5150834,Destyn Hill,WR,Tulane,American Athletic,South Florida,0,0.0,10.0,0.0,3.0,47.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5199946,Gabe Daniels,WR,Tulane,American Athletic,South Florida,0,0.0,0.0,0.0,1.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5203726,Cameron Roberts,TE,Tulane,American Athletic,South Florida,0,0.0,0.0,0.0,2.0,19.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5215501,Oliver Mitchell Jr.,WR,Tulane,American Athletic,South Florida,0,0.0,0.0,0.0,2.0,15.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5218820,Johnnie Daniels,RB,Tulane,American Athletic,South Florida,0,10.0,34.0,0.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5219709,Dagan Bruno,QB,Tulane,American Athletic,South Florida,0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5222239,Dawson Johnson,TE,Tulane,American Athletic,South Florida,0,0.0,0.0,0.0,1.0,7.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5291713,Trace Johnson,QB,Tulane,American Athletic,South Florida,0,9.0,-18.0,0.0,0.0,0.0,0.0,21.0,36.0,236.0,2.0,2.0,0.0
 13,4258419,Hunter Smith,RB,Temple,American Athletic,Memphis,0,7.0,33.0,0.0,2.0,7.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 13,4726152,Jovanni Bermudez,WR,Temple,American Athletic,Memphis,0,0.0,0.0,0.0,4.0,22.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
 13,4898892,Joey Schlaffer,TE,Temple,American Athletic,Memphis,0,0.0,0.0,0.0,2.0,21.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
@@ -18958,6 +19814,25 @@ week,playerId,player,position,team,conference,opponent,home,carries,rushing_yard
 13,5245125,Israel Briggs,TE,Miami,ACC,Boston College,1,0.0,0.0,0.0,1.0,10.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
 13,5276674,Gavin Mueller,TE,Miami,ACC,Boston College,1,0.0,0.0,0.0,1.0,16.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 13,-6626, Team,,Miami,ACC,Boston College,1,1.0,-3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+13,3949586,Jake Taylor,TE,Duke,ACC,Wake Forest,0,0.0,0.0,0.0,1.0,13.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4694149,Walker Eget,QB,Duke,ACC,Wake Forest,0,1.0,-6.0,0.0,0.0,0.0,0.0,6.0,11.0,50.0,0.0,0.0,1.0
+13,4816323,Nate Kurisky,TE,Duke,ACC,Wake Forest,0,0.0,0.0,0.0,1.0,7.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4869728,Jeremiah Hasley,TE,Duke,ACC,Wake Forest,0,0.0,0.0,0.0,2.0,4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4873588,CJ Campbell,RB,Duke,ACC,Wake Forest,0,2.0,0.0,0.0,1.0,5.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4879192,Jonah Burton,WR,Duke,ACC,Wake Forest,0,0.0,0.0,0.0,2.0,38.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5161004,Brody Keefe,WR,Duke,ACC,Wake Forest,0,0.0,0.0,0.0,1.0,7.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5164332,Nate Sheppard,RB,Duke,ACC,Wake Forest,0,22.0,72.0,1.0,9.0,75.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5185699,Dan Mahan,QB,Duke,ACC,Wake Forest,0,5.0,5.0,0.0,0.0,0.0,0.0,12.0,18.0,109.0,0.0,1.0,0.0
+13,5200108,Jaivon Solomon,WR,Duke,ACC,Wake Forest,0,0.0,0.0,0.0,1.0,10.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4920227,Giovanni Lopez,QB,Wake Forest,ACC,Duke,1,12.0,39.0,1.0,0.0,0.0,0.0,13.0,22.0,216.0,2.0,0.0,1.0
+13,5099305,Antonio Meeks,WR,Wake Forest,ACC,Duke,1,0.0,0.0,0.0,3.0,70.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5121666,Kameran Shanks,WR,Wake Forest,ACC,Duke,1,0.0,0.0,0.0,1.0,12.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5141634,Steele Pizzella,QB,Wake Forest,ACC,Duke,1,1.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5153074,Carlos Hernandez,WR,Wake Forest,ACC,Duke,1,0.0,0.0,0.0,5.0,86.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5216505,Jamar Searcy,RB,Wake Forest,ACC,Duke,1,5.0,29.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5239156,Jack Foley,WR,Wake Forest,ACC,Duke,1,0.0,0.0,0.0,2.0,22.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5382529,Deuce Lawrence,RB,Wake Forest,ACC,Duke,1,19.0,82.0,0.0,2.0,26.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,-7831, Team,,Wake Forest,ACC,Duke,1,2.0,-4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 13,5079301,CJ Bailey,QB,NC State,ACC,North Carolina,0,4.0,0.0,0.0,0.0,0.0,0.0,22.0,37.0,166.0,0.0,3.0,0.0
 13,5079468,Davion Gause,RB,NC State,ACC,North Carolina,0,8.0,11.0,0.0,4.0,13.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 13,5079661,Chance Robinson,WR,NC State,ACC,North Carolina,0,0.0,0.0,0.0,2.0,17.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
@@ -18984,6 +19859,28 @@ week,playerId,player,position,team,conference,opponent,home,carries,rushing_yard
 13,5199937,Travis Burgess,QB,North Carolina,ACC,NC State,1,10.0,1.0,0.0,0.0,0.0,0.0,22.0,32.0,373.0,3.0,0.0,1.0
 13,5215379,Jaden Jefferson,WR,North Carolina,ACC,NC State,1,0.0,0.0,0.0,1.0,9.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 13,5228607,Demon June,RB,North Carolina,ACC,NC State,1,8.0,47.0,0.0,1.0,10.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4685594,Dakota Twitty,TE,Virginia,ACC,Virginia Tech,0,0.0,0.0,0.0,2.0,24.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4685696,Beau Pribula,QB,Virginia,ACC,Virginia Tech,0,9.0,44.0,0.0,0.0,0.0,0.0,11.0,22.0,111.0,0.0,0.0,0.0
+13,4873442,Xavier Brown,RB,Virginia,ACC,Virginia Tech,0,12.0,58.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4900879,Jacquon Gibson,WR,Virginia,ACC,Virginia Tech,0,0.0,0.0,0.0,4.0,38.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5121721,Jekail Middlebrook,RB,Virginia,ACC,Virginia Tech,0,10.0,36.0,0.0,1.0,8.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5210729,Xay Davis,RB,Virginia,ACC,Virginia Tech,0,2.0,13.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5212231,Dillon Newton-Short,WR,Virginia,ACC,Virginia Tech,0,0.0,0.0,0.0,1.0,5.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5219693,Solomon Beebe,RB,Virginia,ACC,Virginia Tech,0,10.0,87.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5222394,Dashawn Martin,WR,Virginia,ACC,Virginia Tech,0,0.0,0.0,0.0,3.0,36.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,-7809, Team,,Virginia,ACC,Virginia Tech,0,3.0,-4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4685366,Benji Gosnell,TE,Virginia Tech,ACC,Virginia,1,0.0,0.0,0.0,1.0,6.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4918417,Ayden Greene,WR,Virginia Tech,ACC,Virginia,1,0.0,0.0,0.0,6.0,73.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5092787,Marlion Jackson,WR,Virginia Tech,ACC,Virginia,1,0.0,0.0,0.0,1.0,12.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5138451,Luke Reynolds,TE,Virginia Tech,ACC,Virginia,1,0.0,0.0,0.0,8.0,85.0,1.0,1.0,1.0,10.0,0.0,0.0,0.0
+13,5141366,Bryce Baker,QB,Virginia Tech,ACC,Virginia,1,2.0,9.0,0.0,0.0,0.0,0.0,3.0,3.0,29.0,0.0,0.0,0.0
+13,5142238,Tyler Mason,RB,Virginia Tech,ACC,Virginia,1,2.0,6.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5144078,Ethan Grunkemeyer,QB,Virginia Tech,ACC,Virginia,1,4.0,-17.0,0.0,0.0,0.0,0.0,24.0,43.0,221.0,2.0,2.0,1.0
+13,5158951,Davion Brown,WR,Virginia Tech,ACC,Virginia,1,1.0,-9.0,0.0,2.0,13.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5159010,Messiah Mickens,RB,Virginia Tech,ACC,Virginia,1,2.0,8.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5213303,Sheldon Robinson,,Virginia Tech,ACC,Virginia,1,0.0,0.0,0.0,1.0,10.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5214409,Jeffrey Overton Jr.,RB,Virginia Tech,ACC,Virginia,1,15.0,28.0,0.0,4.0,9.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5218787,Que'Sean Brown,WR,Virginia Tech,ACC,Virginia,1,3.0,15.0,0.0,5.0,52.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
 13,5122887,Luke Moga,QB,New Mexico,Mountain West,Air Force,1,4.0,-3.0,0.0,0.0,0.0,0.0,19.0,26.0,248.0,3.0,1.0,0.0
 13,5146726,Kiefer Sibley,RB,New Mexico,Mountain West,Air Force,1,16.0,115.0,2.0,4.0,45.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 13,5150694,Tripp Walsh,TE,New Mexico,Mountain West,Air Force,1,0.0,0.0,0.0,2.0,12.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
@@ -19009,3 +19906,23 @@ week,playerId,player,position,team,conference,opponent,home,carries,rushing_yard
 13,5309672,Sylas Maiava-Alaimalo,WR,Air Force,Mountain West,New Mexico,0,1.0,7.0,0.0,1.0,4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 13,5388359,Keegan Sack,,Air Force,Mountain West,New Mexico,0,6.0,15.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
 13,5449066,Howard Fisher IV,QB,Air Force,Mountain West,New Mexico,0,4.0,42.0,0.0,0.0,0.0,0.0,2.0,2.0,43.0,0.0,0.0,0.0
+13,4685289,Keyan Burnett,TE,UNLV,Mountain West,Nevada,1,0.0,0.0,0.0,2.0,26.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4685495,Alex Orji,QB,UNLV,Mountain West,Nevada,1,0.0,0.0,0.0,1.0,7.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4808744,Jaylon Glover,RB,UNLV,Mountain West,Nevada,1,9.0,33.0,0.0,1.0,9.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4870607,Jackson Arnold,QB,UNLV,Mountain West,Nevada,1,15.0,122.0,1.0,0.0,0.0,0.0,15.0,22.0,234.0,2.0,0.0,0.0
+13,4872961,Matt Byrnes,TE,UNLV,Mountain West,Nevada,1,0.0,0.0,0.0,1.0,6.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4940235,Taeshaun Lyons,WR,UNLV,Mountain West,Nevada,1,0.0,0.0,0.0,5.0,123.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5125754,Jai'Den Thomas,RB,UNLV,Mountain West,Nevada,1,17.0,41.0,1.0,2.0,7.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5149831,Kayden McGee,WR,UNLV,Mountain West,Nevada,1,0.0,0.0,0.0,1.0,36.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5161009,Peyton Zachary,WR,UNLV,Mountain West,Nevada,1,0.0,0.0,0.0,1.0,15.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5291092,Vincent Carner,WR,UNLV,Mountain West,Nevada,1,0.0,0.0,0.0,1.0,5.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,-7753, Team,,UNLV,Mountain West,Nevada,1,1.0,-1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,4819250,AJ Bianco,QB,Nevada,Mountain West,UNLV,0,11.0,43.0,1.0,0.0,0.0,0.0,16.0,24.0,162.0,1.0,1.0,0.0
+13,5103836,Marshaun Brown,WR,Nevada,Mountain West,UNLV,0,0.0,0.0,0.0,2.0,47.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5153499,Donnie Cheers,WR,Nevada,Mountain West,UNLV,0,1.0,4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5219598,Trace Estes,TE,Nevada,Mountain West,UNLV,0,0.0,0.0,0.0,2.0,10.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5219600,Carter Eck,TE,Nevada,Mountain West,UNLV,0,0.0,0.0,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5220671,Herschel Turner,RB,Nevada,Mountain West,UNLV,0,9.0,23.0,0.0,7.0,63.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5226511,Gary Givens III,WR,Nevada,Mountain West,UNLV,0,0.0,0.0,0.0,3.0,26.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,5265060,Reeve Slone,QB,Nevada,Mountain West,UNLV,0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,3.0,0.0,0.0,0.0
+13,5265178,Dominic Kelley,RB,Nevada,Mountain West,UNLV,0,7.0,40.0,0.0,2.0,16.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
