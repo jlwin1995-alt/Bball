@@ -5059,69 +5059,70 @@ commence,game,player_id,name,team,stat,cons_line,cons_p_over,n_books,pp_line,ud_
 2026-11-29T00:30:00Z,Auburn @ Alabama,5141711,Ryan Williams,Alabama,rec,4.5,0.4677,1,,,2026-11-28T21:38:17+00:00,13
 2026-11-29T00:30:00Z,Auburn @ Alabama,5141711,Ryan Williams,Alabama,recY,56.5,0.504,1,,,2026-11-28T21:38:17+00:00,13
 2026-11-29T00:30:00Z,Auburn @ Alabama,5327659,Trae'shawn Brown,Alabama,rushY,24.5,0.5132,2,24.5,24.5,2026-11-28T21:38:17+00:00,13
-2026-11-29T02:00:00Z,Nevada @ UNLV,4819250,AJ Bianco,Nevada,passY,143.5,0.499,1,142.5,142.5,2026-11-28T21:38:17+00:00,13
-2026-11-29T02:00:00Z,Arizona State @ Arizona,5209382,Cardae Mack,Arizona State,rec,2.5,0.4431,2,,,2026-11-28T21:38:17+00:00,13
-2026-11-29T02:00:00Z,Arizona State @ Arizona,5209382,Cardae Mack,Arizona State,recY,12.5,0.5005,2,12.5,12.5,2026-11-28T21:38:17+00:00,13
-2026-11-29T02:00:00Z,Arizona State @ Arizona,5209382,Cardae Mack,Arizona State,rushY,80.5,0.4995,2,80.5,80.5,2026-11-28T21:38:17+00:00,13
-2026-11-29T02:00:00Z,Arizona State @ Arizona,5093837,Chris Hunter,Arizona,rec,3.5,0.4906,3,3.5,3.5,2026-11-28T21:38:17+00:00,13
-2026-11-29T02:00:00Z,Arizona State @ Arizona,5093837,Chris Hunter,Arizona,recY,29.5,0.5005,2,28.5,28.5,2026-11-28T21:38:17+00:00,13
-2026-11-29T02:00:00Z,Arizona State @ Arizona,5217700,Gio Richardson,Arizona,rec,7.5,0.4664,3,7.5,,2026-11-28T21:38:17+00:00,13
-2026-11-29T02:00:00Z,Arizona State @ Arizona,5217700,Gio Richardson,Arizona,recY,94.5,0.4847,2,94.5,94.5,2026-11-28T21:38:17+00:00,13
-2026-11-29T02:00:00Z,Nevada @ UNLV,5220671,Herschel Turner,Nevada,rushY,63.5,0.504,1,62.5,62.5,2026-11-28T21:38:17+00:00,13
-2026-11-29T02:00:00Z,Arizona State @ Arizona,5198318,Isaiah Mizell,Arizona,rec,5.5,0.4995,2,5.5,5.5,2026-11-28T21:38:17+00:00,13
-2026-11-29T02:00:00Z,Arizona State @ Arizona,5198318,Isaiah Mizell,Arizona,recY,89.5,0.5005,2,89.5,89.5,2026-11-28T21:38:17+00:00,13
-2026-11-29T02:00:00Z,Nevada @ UNLV,4870607,Jackson Arnold,UNLV,passY,194.5,0.4995,2,193.5,193.5,2026-11-28T21:38:17+00:00,13
-2026-11-29T02:00:00Z,Nevada @ UNLV,4870607,Jackson Arnold,UNLV,rushY,55.5,0.4995,2,55.5,55.5,2026-11-28T21:38:17+00:00,13
-2026-11-29T02:00:00Z,Nevada @ UNLV,5125754,Jai'Den Thomas,UNLV,rushY,65.5,0.494,2,65.5,65.5,2026-11-28T21:38:17+00:00,13
-2026-11-29T02:00:00Z,Arizona State @ Arizona,5209295,Jake Fette,Arizona State,passY,203.5,0.5,1,203.5,203.5,2026-11-28T21:38:17+00:00,13
-2026-11-29T02:00:00Z,Arizona State @ Arizona,5209295,Jake Fette,Arizona State,rushY,13.5,0.502,2,13.5,13.5,2026-11-28T21:38:17+00:00,13
-2026-11-29T02:00:00Z,Nevada @ UNLV,5149831,Kayden McGee,UNLV,rec,2.5,0.417,1,,,2026-11-28T21:38:17+00:00,13
-2026-11-29T02:00:00Z,Nevada @ UNLV,5149831,Kayden McGee,UNLV,recY,43.5,0.5005,2,43.5,43.5,2026-11-28T21:38:17+00:00,13
-2026-11-29T02:00:00Z,Arizona State @ Arizona,4899361,Kedrick Reescano,Arizona,rushY,41.5,0.4965,2,41.5,41.5,2026-11-28T21:38:17+00:00,13
-2026-11-29T02:00:00Z,Nevada @ UNLV,5103836,Marshaun Brown,Nevada,rec,3.5,0.4664,2,,,2026-11-28T21:38:17+00:00,13
-2026-11-29T02:00:00Z,Nevada @ UNLV,5103836,Marshaun Brown,Nevada,recY,40.5,0.5005,2,40.5,40.5,2026-11-28T21:38:17+00:00,13
-2026-11-29T02:00:00Z,Arizona State @ Arizona,4801717,Noah Fifita,Arizona,passY,312.5,0.508,1,306.5,309.5,2026-11-28T21:38:17+00:00,13
-2026-11-29T02:00:00Z,Arizona State @ Arizona,4801717,Noah Fifita,Arizona,rushY,20.5,0.504,1,19.5,19.5,2026-11-28T21:38:17+00:00,13
-2026-11-29T02:00:00Z,Arizona State @ Arizona,5031157,Reed Harris,Arizona State,rec,6.5,0.5633,1,6.5,,2026-11-28T21:38:17+00:00,13
-2026-11-29T02:00:00Z,Arizona State @ Arizona,5031157,Reed Harris,Arizona State,recY,89.5,0.5306,1,92.5,93.5,2026-11-28T21:38:17+00:00,13
-2026-11-29T02:00:00Z,Nevada @ UNLV,4940235,Taeshaun Lyons,UNLV,rec,3.5,0.5905,1,,,2026-11-28T21:38:17+00:00,13
-2026-11-29T02:00:00Z,Nevada @ UNLV,4940235,Taeshaun Lyons,UNLV,recY,35.5,0.5,1,35.5,35.5,2026-11-28T21:38:17+00:00,13
-2026-11-29T02:30:00Z,Texas State @ Utah State,5151339,Anthony Garcia,Utah State,recY,56.5,0.4995,2,56.5,56.5,2026-11-28T21:38:17+00:00,13
-2026-11-29T02:30:00Z,Texas State @ Utah State,5152414,Beau Sparks,Texas State,recY,49.5,0.498,2,48.5,48.5,2026-11-28T21:38:17+00:00,13
-2026-11-29T02:30:00Z,Texas State @ Utah State,5148803,Brad Jackson,Texas State,passY,208.5,0.5,1,209.5,209.5,2026-11-28T21:38:17+00:00,13
-2026-11-29T02:30:00Z,Texas State @ Utah State,5077873,Chris Dawn Jr.,Texas State,recY,51.5,0.502,2,51.5,51.5,2026-11-28T21:38:17+00:00,13
-2026-11-29T02:30:00Z,Baylor @ Houston,5079555,D.J. Lagway,Baylor,passY,252.5,0.499,1,248.5,248.5,2026-11-28T21:38:17+00:00,13
-2026-11-29T02:30:00Z,Baylor @ Houston,5079555,D.J. Lagway,Baylor,rushY,26.5,0.501,1,25.5,25.5,2026-11-28T21:38:17+00:00,13
-2026-11-29T02:30:00Z,Baylor @ Houston,4896289,Gavin Freeman,Baylor,rec,6.5,0.4621,1,,,2026-11-28T21:38:17+00:00,13
-2026-11-29T02:30:00Z,Baylor @ Houston,4896289,Gavin Freeman,Baylor,recY,67.5,0.499,1,66.5,66.5,2026-11-28T21:38:17+00:00,13
-2026-11-29T02:30:00Z,Baylor @ Houston,5079627,Jadon Porter,Baylor,rec,2.5,0.5419,1,,,2026-11-28T21:38:17+00:00,13
-2026-11-29T02:30:00Z,Baylor @ Houston,5079627,Jadon Porter,Baylor,recY,31.5,0.499,1,30.5,30.5,2026-11-28T21:38:17+00:00,13
-2026-11-29T02:30:00Z,Baylor @ Houston,4896389,Louis Brown,Baylor,recY,23.5,0.495,1,22.5,22.5,2026-11-28T21:38:17+00:00,13
-2026-11-29T02:30:00Z,Baylor @ Houston,4816098,Makhi Hughes,Houston,rushY,82.5,0.4985,2,82.5,82.5,2026-11-28T21:38:17+00:00,13
-2026-11-29T02:30:00Z,Texas State @ Utah State,4923285,McCae Hillstead,Utah State,passY,198.5,0.501,1,196.5,196.5,2026-11-28T21:38:17+00:00,13
-2026-11-29T02:30:00Z,Baylor @ Houston,5159106,Ryelan Morris,Baylor,rushY,,,,32.5,32.5,2026-11-28T21:38:17+00:00,13
-2026-11-29T02:30:00Z,Texas State @ Utah State,5088888,Torrance Burgess Jr.,Texas State,rushY,92.5,0.5005,2,92.5,92.5,2026-11-28T21:38:17+00:00,13
-2026-11-29T02:30:00Z,Texas State @ Utah State,5138042,Zechariah Sample,Texas State,recY,38.5,0.5,1,37.5,37.5,2026-11-28T21:38:17+00:00,13
-2026-11-29T03:00:00Z,Oregon State @ Fresno State,5175334,Bryson Donelson,Fresno State,rushY,61.5,0.5015,2,60.5,60.5,2026-11-28T21:38:17+00:00,13
-2026-11-29T03:00:00Z,Oregon State @ Fresno State,5160504,Cynai Thomas,Oregon State,rec,3.5,0.4392,1,,,2026-11-28T21:38:17+00:00,13
-2026-11-29T03:00:00Z,Oregon State @ Fresno State,5160504,Cynai Thomas,Oregon State,recY,36.5,0.504,1,36.5,37.5,2026-11-28T21:38:17+00:00,13
-2026-11-29T03:00:00Z,Oregon State @ Fresno State,5088952,Eric Olsen,Oregon State,rec,3.5,0.567,1,,,2026-11-28T21:38:17+00:00,13
-2026-11-29T03:00:00Z,Oregon State @ Fresno State,5088952,Eric Olsen,Oregon State,recY,39.5,0.4929,2,38.5,38.5,2026-11-28T21:38:17+00:00,13
-2026-11-29T03:00:00Z,Oregon State @ Fresno State,5121384,Ezekiel Avit,Fresno State,rec,2.5,0.5209,3,2.5,,2026-11-28T21:38:17+00:00,13
-2026-11-29T03:00:00Z,Oregon State @ Fresno State,5121384,Ezekiel Avit,Fresno State,recY,36.5,0.504,1,35.5,35.5,2026-11-28T21:38:17+00:00,13
-2026-11-29T03:00:00Z,Oregon State @ Fresno State,4870923,Jahlil McClain,Fresno State,recY,19.5,0.5101,1,19.5,19.5,2026-11-28T21:38:17+00:00,13
-2026-11-29T03:00:00Z,Oregon State @ Fresno State,4869294,Jake Appleget,Fresno State,rec,2.5,0.3831,1,,,2026-11-28T21:38:17+00:00,13
-2026-11-29T03:00:00Z,Oregon State @ Fresno State,4869294,Jake Appleget,Fresno State,recY,19.5,0.5037,3,19.5,19.5,2026-11-28T21:38:17+00:00,13
-2026-11-29T03:00:00Z,Oregon State @ Fresno State,5085883,Jake Reichle,Oregon State,rushY,28.5,0.499,2,28.5,28.5,2026-11-28T21:38:17+00:00,13
-2026-11-29T03:00:00Z,Oregon State @ Fresno State,5010409,Jayden Mandal,Fresno State,passY,242.5,0.5,1,242.5,242.5,2026-11-28T21:38:17+00:00,13
-2026-11-29T03:00:00Z,Oregon State @ Fresno State,5010409,Jayden Mandal,Fresno State,rushY,9.5,0.5037,3,9.5,9.5,2026-11-28T21:38:17+00:00,13
-2026-11-29T03:00:00Z,Oregon State @ Fresno State,5289510,Jesse Legree,Oregon State,rec,6.5,0.4392,1,6.0,,2026-11-28T21:38:17+00:00,13
-2026-11-29T03:00:00Z,Oregon State @ Fresno State,5289510,Jesse Legree,Oregon State,recY,104.5,0.5034,3,104.5,104.5,2026-11-28T21:38:17+00:00,13
-2026-11-29T03:00:00Z,Oregon State @ Fresno State,5092483,Josiah Freeman,Fresno State,rec,5.5,0.533,2,5.5,,2026-11-28T21:38:17+00:00,13
-2026-11-29T03:00:00Z,Oregon State @ Fresno State,5092483,Josiah Freeman,Fresno State,recY,76.5,0.4995,2,76.5,76.5,2026-11-28T21:38:17+00:00,13
-2026-11-29T03:00:00Z,Oregon State @ Fresno State,4685497,Maalik Murphy,Oregon State,passY,296.5,0.4995,2,296.5,296.5,2026-11-28T21:38:17+00:00,13
-2026-11-29T03:00:00Z,Oregon State @ Fresno State,4685445,Rayshon Luke,Fresno State,rec,3.5,0.4195,3,,,2026-11-28T21:38:17+00:00,13
-2026-11-29T03:00:00Z,Oregon State @ Fresno State,4685445,Rayshon Luke,Fresno State,recY,17.5,0.5,1,17.5,17.5,2026-11-28T21:38:17+00:00,13
-2026-11-29T03:00:00Z,Oregon State @ Fresno State,4685445,Rayshon Luke,Fresno State,rushY,44.5,0.5051,2,44.5,44.5,2026-11-28T21:38:17+00:00,13
-2026-11-29T04:00:00Z,Sacramento State @ Hawai'i,5211117,Bjorn Jurgensen,Hawai'i,passY,199.5,0.5,1,,,2026-11-28T21:38:17+00:00,13
-2026-11-29T04:00:00Z,Sacramento State @ Hawai'i,5401458,Brian Salazar,Sacramento State,passY,144.5,0.5,1,,,2026-11-28T21:38:17+00:00,13
+2026-11-29T02:05:00Z,Nevada @ UNLV,4819250,AJ Bianco,Nevada,passY,143.5,0.499,1,142.5,142.5,2026-11-29T01:58:40+00:00,13
+2026-11-29T02:05:00Z,Nevada @ UNLV,5220671,Herschel Turner,Nevada,rushY,63.5,0.504,1,62.5,62.5,2026-11-29T01:58:40+00:00,13
+2026-11-29T02:05:00Z,Nevada @ UNLV,4870607,Jackson Arnold,UNLV,passY,194.5,0.4995,2,195.5,193.5,2026-11-29T01:58:40+00:00,13
+2026-11-29T02:05:00Z,Nevada @ UNLV,4870607,Jackson Arnold,UNLV,rushY,55.5,0.4995,2,56.5,55.5,2026-11-29T01:58:40+00:00,13
+2026-11-29T02:05:00Z,Nevada @ UNLV,5125754,Jai'Den Thomas,UNLV,rushY,65.5,0.494,2,65.5,65.5,2026-11-29T01:58:40+00:00,13
+2026-11-29T02:05:00Z,Nevada @ UNLV,5149831,Kayden McGee,UNLV,rec,2.5,0.4183,1,,,2026-11-29T01:58:40+00:00,13
+2026-11-29T02:05:00Z,Nevada @ UNLV,5149831,Kayden McGee,UNLV,recY,43.5,0.5005,2,43.5,43.5,2026-11-29T01:58:40+00:00,13
+2026-11-29T02:05:00Z,Nevada @ UNLV,5103836,Marshaun Brown,Nevada,rec,3.5,0.4689,2,,,2026-11-29T01:58:40+00:00,13
+2026-11-29T02:05:00Z,Nevada @ UNLV,5103836,Marshaun Brown,Nevada,recY,40.5,0.5005,2,40.5,40.5,2026-11-29T01:58:40+00:00,13
+2026-11-29T02:05:00Z,Nevada @ UNLV,4940235,Taeshaun Lyons,UNLV,rec,3.5,0.5862,1,,,2026-11-29T01:58:40+00:00,13
+2026-11-29T02:05:00Z,Nevada @ UNLV,4940235,Taeshaun Lyons,UNLV,recY,35.5,0.5,2,35.5,35.5,2026-11-29T01:58:40+00:00,13
+2026-11-29T02:10:00Z,Arizona State @ Arizona,5209382,Cardae Mack,Arizona State,rec,2.5,0.4452,2,,,2026-11-29T01:58:40+00:00,13
+2026-11-29T02:10:00Z,Arizona State @ Arizona,5209382,Cardae Mack,Arizona State,recY,12.5,0.5005,2,12.5,12.5,2026-11-29T01:58:40+00:00,13
+2026-11-29T02:10:00Z,Arizona State @ Arizona,5209382,Cardae Mack,Arizona State,rushY,80.5,0.4995,2,80.5,80.5,2026-11-29T01:58:40+00:00,13
+2026-11-29T02:10:00Z,Arizona State @ Arizona,5093837,Chris Hunter,Arizona,rec,3.5,0.4905,3,,3.5,2026-11-29T01:58:40+00:00,13
+2026-11-29T02:10:00Z,Arizona State @ Arizona,5093837,Chris Hunter,Arizona,recY,28.5,0.5005,2,28.5,28.5,2026-11-29T01:58:40+00:00,13
+2026-11-29T02:10:00Z,Arizona State @ Arizona,5217700,Gio Richardson,Arizona,rec,7.5,0.468,3,7.5,,2026-11-29T01:58:40+00:00,13
+2026-11-29T02:10:00Z,Arizona State @ Arizona,5217700,Gio Richardson,Arizona,recY,94.5,0.4847,2,94.5,94.5,2026-11-29T01:58:40+00:00,13
+2026-11-29T02:10:00Z,Arizona State @ Arizona,5198318,Isaiah Mizell,Arizona,rec,5.5,0.4995,2,5.5,5.5,2026-11-29T01:58:40+00:00,13
+2026-11-29T02:10:00Z,Arizona State @ Arizona,5198318,Isaiah Mizell,Arizona,recY,88.5,0.501,1,90.5,89.5,2026-11-29T01:58:40+00:00,13
+2026-11-29T02:10:00Z,Arizona State @ Arizona,5209295,Jake Fette,Arizona State,passY,203.5,0.5,1,203.5,203.5,2026-11-29T01:58:40+00:00,13
+2026-11-29T02:10:00Z,Arizona State @ Arizona,5209295,Jake Fette,Arizona State,rushY,13.5,0.502,2,13.5,13.5,2026-11-29T01:58:40+00:00,13
+2026-11-29T02:10:00Z,Arizona State @ Arizona,4899361,Kedrick Reescano,Arizona,rushY,41.5,0.4964,2,41.5,41.5,2026-11-29T01:58:40+00:00,13
+2026-11-29T02:10:00Z,Arizona State @ Arizona,4801717,Noah Fifita,Arizona,passY,311.5,0.508,1,307.5,309.5,2026-11-29T01:58:40+00:00,13
+2026-11-29T02:10:00Z,Arizona State @ Arizona,4801717,Noah Fifita,Arizona,rushY,20.5,0.504,1,19.5,19.5,2026-11-29T01:58:40+00:00,13
+2026-11-29T02:10:00Z,Arizona State @ Arizona,5031157,Reed Harris,Arizona State,rec,6.5,0.4592,1,6.5,,2026-11-29T01:58:40+00:00,13
+2026-11-29T02:10:00Z,Arizona State @ Arizona,5031157,Reed Harris,Arizona State,recY,84.5,0.5203,1,92.5,,2026-11-29T01:58:40+00:00,13
+2026-11-29T02:30:00Z,Texas State @ Utah State,5151339,Anthony Garcia,Utah State,recY,56.5,0.4995,2,56.5,56.5,2026-11-29T01:58:40+00:00,13
+2026-11-29T02:30:00Z,Texas State @ Utah State,5152414,Beau Sparks,Texas State,recY,49.5,0.498,2,48.5,48.5,2026-11-29T01:58:40+00:00,13
+2026-11-29T02:30:00Z,Texas State @ Utah State,5148803,Brad Jackson,Texas State,passY,209.5,0.5,2,209.5,209.5,2026-11-29T01:58:40+00:00,13
+2026-11-29T02:30:00Z,Texas State @ Utah State,5077873,Chris Dawn Jr.,Texas State,recY,51.5,0.502,2,51.5,51.5,2026-11-29T01:58:40+00:00,13
+2026-11-29T02:30:00Z,Baylor @ Houston,4685574,Conner Weigman,Houston,passY,208.5,0.5,1,208.5,,2026-11-29T01:58:40+00:00,13
+2026-11-29T02:30:00Z,Baylor @ Houston,5079555,D.J. Lagway,Baylor,passY,251.5,0.499,1,248.5,248.5,2026-11-29T01:58:40+00:00,13
+2026-11-29T02:30:00Z,Baylor @ Houston,5079555,D.J. Lagway,Baylor,rushY,26.5,0.501,1,25.5,25.5,2026-11-29T01:58:40+00:00,13
+2026-11-29T02:30:00Z,Baylor @ Houston,4896289,Gavin Freeman,Baylor,rec,6.5,0.4669,1,,,2026-11-29T01:58:40+00:00,13
+2026-11-29T02:30:00Z,Baylor @ Houston,4896289,Gavin Freeman,Baylor,recY,67.5,0.499,1,66.5,66.5,2026-11-29T01:58:40+00:00,13
+2026-11-29T02:30:00Z,Baylor @ Houston,5079627,Jadon Porter,Baylor,rec,2.5,0.5146,1,2.5,,2026-11-29T01:58:40+00:00,13
+2026-11-29T02:30:00Z,Baylor @ Houston,5079627,Jadon Porter,Baylor,recY,32.5,0.5046,2,30.5,30.5,2026-11-29T01:58:40+00:00,13
+2026-11-29T02:30:00Z,Baylor @ Houston,4896389,Louis Brown,Baylor,recY,23.5,0.495,1,22.5,22.5,2026-11-29T01:58:40+00:00,13
+2026-11-29T02:30:00Z,Baylor @ Houston,4816098,Makhi Hughes,Houston,rushY,82.5,0.4985,2,82.5,82.5,2026-11-29T01:58:40+00:00,13
+2026-11-29T02:30:00Z,Texas State @ Utah State,4923285,McCae Hillstead,Utah State,passY,197.5,0.501,1,196.5,196.5,2026-11-29T01:58:40+00:00,13
+2026-11-29T02:30:00Z,Baylor @ Houston,5159106,Ryelan Morris,Baylor,rushY,,,,32.5,32.5,2026-11-29T01:58:40+00:00,13
+2026-11-29T02:30:00Z,Texas State @ Utah State,5088888,Torrance Burgess Jr.,Texas State,rushY,92.5,0.5005,2,92.5,92.5,2026-11-29T01:58:40+00:00,13
+2026-11-29T02:30:00Z,Texas State @ Utah State,5138042,Zechariah Sample,Texas State,recY,37.5,0.5,2,37.5,37.5,2026-11-29T01:58:40+00:00,13
+2026-11-29T03:00:00Z,Oregon State @ Fresno State,5175334,Bryson Donelson,Fresno State,rushY,61.5,0.5015,2,60.5,60.5,2026-11-29T01:58:40+00:00,13
+2026-11-29T03:00:00Z,Oregon State @ Fresno State,5160504,Cynai Thomas,Oregon State,rec,3.5,0.4456,1,,,2026-11-29T01:58:40+00:00,13
+2026-11-29T03:00:00Z,Oregon State @ Fresno State,5160504,Cynai Thomas,Oregon State,recY,36.5,0.5036,2,36.5,36.5,2026-11-29T01:58:40+00:00,13
+2026-11-29T03:00:00Z,Oregon State @ Fresno State,5088952,Eric Olsen,Oregon State,rec,3.5,0.5631,1,,,2026-11-29T01:58:40+00:00,13
+2026-11-29T03:00:00Z,Oregon State @ Fresno State,5088952,Eric Olsen,Oregon State,recY,38.5,0.498,2,39.5,38.5,2026-11-29T01:58:40+00:00,13
+2026-11-29T03:00:00Z,Oregon State @ Fresno State,5121384,Ezekiel Avit,Fresno State,rec,2.5,0.5158,3,2.5,2.5,2026-11-29T01:58:40+00:00,13
+2026-11-29T03:00:00Z,Oregon State @ Fresno State,5121384,Ezekiel Avit,Fresno State,recY,36.5,0.504,1,35.5,35.5,2026-11-29T01:58:40+00:00,13
+2026-11-29T03:00:00Z,Oregon State @ Fresno State,4870923,Jahlil McClain,Fresno State,recY,19.5,0.5101,1,19.5,19.5,2026-11-29T01:58:40+00:00,13
+2026-11-29T03:00:00Z,Oregon State @ Fresno State,4869294,Jake Appleget,Fresno State,rec,2.5,0.3884,1,,,2026-11-29T01:58:40+00:00,13
+2026-11-29T03:00:00Z,Oregon State @ Fresno State,4869294,Jake Appleget,Fresno State,recY,19.5,0.5003,3,19.5,19.5,2026-11-29T01:58:40+00:00,13
+2026-11-29T03:00:00Z,Oregon State @ Fresno State,5085883,Jake Reichle,Oregon State,rushY,,,,28.5,28.5,2026-11-29T01:58:40+00:00,13
+2026-11-29T03:00:00Z,Oregon State @ Fresno State,5010409,Jayden Mandal,Fresno State,passY,242.5,0.5,1,242.5,242.5,2026-11-29T01:58:40+00:00,13
+2026-11-29T03:00:00Z,Oregon State @ Fresno State,5010409,Jayden Mandal,Fresno State,rushY,9.5,0.5037,3,9.5,9.5,2026-11-29T01:58:40+00:00,13
+2026-11-29T03:00:00Z,Oregon State @ Fresno State,5289510,Jesse Legree,Oregon State,rec,6.5,0.4456,1,6.0,,2026-11-29T01:58:40+00:00,13
+2026-11-29T03:00:00Z,Oregon State @ Fresno State,5289510,Jesse Legree,Oregon State,recY,104.5,0.5,3,104.5,104.5,2026-11-29T01:58:40+00:00,13
+2026-11-29T03:00:00Z,Oregon State @ Fresno State,5092483,Josiah Freeman,Fresno State,rec,5.5,0.5327,2,5.5,,2026-11-29T01:58:40+00:00,13
+2026-11-29T03:00:00Z,Oregon State @ Fresno State,5092483,Josiah Freeman,Fresno State,recY,76.5,0.4995,2,76.5,76.5,2026-11-29T01:58:40+00:00,13
+2026-11-29T03:00:00Z,Oregon State @ Fresno State,4685497,Maalik Murphy,Oregon State,passY,296.5,0.4995,2,296.5,296.5,2026-11-29T01:58:40+00:00,13
+2026-11-29T03:00:00Z,Oregon State @ Fresno State,4685445,Rayshon Luke,Fresno State,rec,3.5,0.421,3,,,2026-11-29T01:58:40+00:00,13
+2026-11-29T03:00:00Z,Oregon State @ Fresno State,4685445,Rayshon Luke,Fresno State,recY,17.5,0.5,1,17.5,17.5,2026-11-29T01:58:40+00:00,13
+2026-11-29T03:00:00Z,Oregon State @ Fresno State,4685445,Rayshon Luke,Fresno State,rushY,44.5,0.5051,2,44.5,44.5,2026-11-29T01:58:40+00:00,13
+2026-11-29T04:00:00Z,Sacramento State @ Hawai'i,5211117,Bjorn Jurgensen,Hawai'i,passY,199.5,0.5,1,,,2026-11-29T01:58:40+00:00,13
+2026-11-29T04:00:00Z,Sacramento State @ Hawai'i,5401458,Brian Salazar,Sacramento State,passY,144.5,0.5,1,,,2026-11-29T01:58:40+00:00,13
