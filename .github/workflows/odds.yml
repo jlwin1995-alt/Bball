@@ -15,6 +15,10 @@ on:
         description: "Manual pull: how many hours ahead to pull games (blank = the usual 18). Costs about 8 credits per game"
         type: string
         default: ""
+      pp_only:
+        description: "Free refresh: skip the Odds API (no credits) and only update the PrizePicks lines from PrizePicks' own board, then rebuild and deploy"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -33,7 +37,7 @@ jobs:
       - name: Check for the API key
         id: key
         run: |
-          if [ -z "$ODDS_API_KEY" ]; then echo "::notice::ODDS_API_KEY secret is not set; skipping odds refresh"; echo "skip=1" >> "$GITHUB_OUTPUT"; fi
+          if [ -z "$ODDS_API_KEY" ] && [ "${{ github.event.inputs.pp_only }}" != "true" ]; then echo "::notice::ODDS_API_KEY secret is not set; skipping odds refresh"; echo "skip=1" >> "$GITHUB_OUTPUT"; fi
       - uses: actions/checkout@v4
         if: steps.key.outputs.skip != '1'
       - uses: actions/setup-python@v5
@@ -48,10 +52,14 @@ jobs:
         if: steps.key.outputs.skip != '1' && github.event.inputs.probe == 'true'
         run: python -m pipeline.fetch_odds --probe
       - name: Fetch lines (the events list is free; props cost credits per game)
-        if: steps.key.outputs.skip != '1' && github.event.inputs.probe != 'true'
+        if: steps.key.outputs.skip != '1' && github.event.inputs.probe != 'true' && github.event.inputs.pp_only != 'true'
         env:
           ODDS_HORIZON_HOURS: ${{ github.event.inputs.hours }}
         run: python -m pipeline.fetch_odds --force   # the gate already limits scheduled runs to twice a day, so every run that gets here pulls
+      - name: Refresh PrizePicks lines from PrizePicks' own board (free; games that have not tipped; leaves odds.csv alone if the board is unavailable)
+        if: steps.key.outputs.skip != '1' && github.event.inputs.probe != 'true'
+        continue-on-error: true
+        run: python -m pipeline.pp_refresh
       - name: Build lines.json
         if: steps.key.outputs.skip != '1' && github.event.inputs.probe != 'true'
         run: python -m pipeline.lines
