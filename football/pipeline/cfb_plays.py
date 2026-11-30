@@ -2,7 +2,7 @@
 
     python -m pipeline.cfb_plays [--all] [--data DIR] [--asof ISO]
 
-Rules (README "College plays rules", 2026-11-16): two or more books, raw model confidence 62%+, projection 0.55-1.6 of the line, a depth-chart starter
+Rules (README "College plays rules", 2026-11-16): two or more books, raw model confidence 62-80%, projection 0.55-1.6 of the line, a depth-chart starter
 (not an override / no-line / returning / out player, 3+ games of history), and only the categories with evidence: receptions Under, passing yards Over,
 rushing yards Under. No receiving yards, no other Overs. Guards: Unders only if the player cleared the line in under 40% of his last games; no rushing
 Under when his team is a 6+ point favourite (favourite backs beat their projections); no receptions Under in a 65+ total; no passing Over in a total
@@ -14,6 +14,7 @@ from datetime import datetime, timezone
 from . import prob
 
 BLEND_K = 0.25
+MAX_CONF = 0.80          # plays at 80%+ raw model confidence hit 49.5% (48 of 97, NFL and college) against about 60% at 62-80%: capped out of the list (README 2026-11-30)
 KEY = {"rushY": "ry", "recY": "recy", "rec": "rec", "passY": "py"}
 OK = {("rec", "Under"), ("passY", "Over"), ("rushY", "Under")}
 
@@ -43,6 +44,7 @@ def build(data="site/data/cfb", asof=None):
         why = []
         if c["n_books"] < 2: why.append("one book")
         if conf < 0.62: why.append("model under 62%")
+        if conf > MAX_CONF: why.append("model over 80% (README 2026-11-30)")
         if (s, side) not in OK: why.append("category not on the list")
         if not (p.get("depth") or {}).get("st"): why.append("not depth starter")
         why += [f for f in ("starter", "noline", "returning", "out") if p.get(f)]
