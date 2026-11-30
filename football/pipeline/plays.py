@@ -2,7 +2,7 @@
 
     python -m pipeline.plays [--all] [--data DIR] [--asof ISO]   # --all lists the lines the rules dropped, with the reason; --data/--asof replay an old board
 
-Rules: two or more books, raw model confidence 62%+, depth-chart starter, no shift / returning / moved / status / thin flag, projection 0.55-1.6 of the
+Rules: two or more books, raw model confidence 62-80%, depth-chart starter, no shift / returning / moved / status / thin flag, projection 0.55-1.6 of the
 line, Unders on receptions and receiving yards only (no Overs, no rushing Unders), no Miami pass
 catchers. Display only: a [DOG 7.5, total 54.5] tag marks a player whose team is an underdog of 6+ (FAV for a favourite of 6+). Sort: blend P(side) = market + BLEND_K x (model - market) on the side, BLEND_K 0.25 (README "Model against the market", 2026-11-16).
 """
@@ -11,6 +11,7 @@ from datetime import datetime, timezone
 from . import prob, config as C
 
 BLEND_K = 0.25
+MAX_CONF = 0.80          # plays at 80%+ raw model confidence hit 49.5% (48 of 97, NFL and college) against about 60% at 62-80%: capped out of the list (README 2026-11-30)
 KEY = {"rushY": "ry", "recY": "recy", "rec": "rec", "passY": "py", "comp": "comp"}
 SPEC = {v[0]: dict(a=v[2], b=v[3], law=v[4]) for v in C.ODDS_MARKETS.values()}
 STATS = {"rec", "recY"}
@@ -61,6 +62,7 @@ def build(data="site/data", asof=None):
         why = []
         if c["n_books"] < 2: why.append("one book")
         if conf < 0.62: why.append("model under 62%")
+        if conf > MAX_CONF: why.append("model over 80% (README 2026-11-30)")
         if side != "Under": why.append("Over")
         if s not in STATS: why.append("market not on the list")
         if not (p.get("depth") or {}).get("st"): why.append("not depth starter")
