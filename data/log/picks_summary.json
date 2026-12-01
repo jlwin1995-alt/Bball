@@ -1,64 +1,64 @@
 {
  "version": "v1",
- "graded_through": "2026-11-29",
+ "graded_through": "2026-11-30",
  "break_even": 0.544,
  "rules": {
   "R1": {
    "name": "under_solo",
-   "legs": 124,
-   "hit": 0.379,
+   "legs": 125,
+   "hit": 0.384,
    "hit_range90": [
-    0.311,
-    0.453
+    0.316,
+    0.457
    ],
-   "player_days": 41,
-   "hit_player_day": 0.362,
-   "days": 10,
-   "hit_first_sighting": 0.372,
-   "legs_ever_qualified": 156,
+   "player_days": 42,
+   "hit_player_day": 0.377,
+   "days": 11,
+   "hit_first_sighting": 0.375,
+   "legs_ever_qualified": 160,
    "clv_mean": -0.06,
    "clv_positive_share": 0.04,
-   "clv_n": 124,
+   "clv_n": 125,
    "first_half": 0.352,
-   "second_half": 0.415
+   "second_half": 0.426
   },
   "R2": {
    "name": "over_one",
-   "legs": 295,
-   "hit": 0.573,
+   "legs": 309,
+   "hit": 0.56,
    "hit_range90": [
-    0.525,
-    0.619
+    0.513,
+    0.606
    ],
-   "player_days": 124,
-   "hit_player_day": 0.557,
-   "days": 12,
-   "hit_first_sighting": 0.575,
-   "legs_ever_qualified": 355,
-   "clv_mean": 0.005,
-   "clv_positive_share": 0.041,
-   "clv_n": 295,
+   "player_days": 131,
+   "hit_player_day": 0.554,
+   "days": 13,
+   "hit_first_sighting": 0.559,
+   "legs_ever_qualified": 374,
+   "clv_mean": 0.015,
+   "clv_positive_share": 0.049,
+   "clv_n": 309,
    "first_half": 0.415,
-   "second_half": 0.661
+   "second_half": 0.635
   },
   "R3": {
    "name": "market_gap",
-   "legs": 266,
-   "hit": 0.53,
+   "legs": 282,
+   "hit": 0.532,
    "hit_range90": [
-    0.48,
+    0.483,
     0.58
    ],
-   "player_days": 239,
-   "hit_player_day": 0.542,
-   "days": 12,
-   "hit_first_sighting": 0.555,
-   "legs_ever_qualified": 503,
-   "clv_mean": -0.016,
-   "clv_positive_share": 0.008,
-   "clv_n": 256,
+   "player_days": 254,
+   "hit_player_day": 0.543,
+   "days": 13,
+   "hit_first_sighting": 0.562,
+   "legs_ever_qualified": 537,
+   "clv_mean": -0.015,
+   "clv_positive_share": 0.007,
+   "clv_n": 272,
    "first_half": 0.567,
-   "second_half": 0.492
+   "second_half": 0.5
   }
  }
 }
