@@ -47,6 +47,9 @@ jobs:
         run: python -m pipeline.backtest --every 5 --write-spread
       - name: Build site data (and log the next slate before tip-off)
         run: python -m pipeline.build
+      - name: Log the shadow minutes correction beside the live projections (research only)
+        # data/log/shadow_log.csv: each player's shrunk minutes miss from earlier games, written before tip-off only; python -m pipeline.shadow --report compares live vs shadow error once played. Feeds nothing. Soft-fail.
+        run: python -m pipeline.shadow || echo "::warning::shadow log could not be written"
       - name: Log and grade the frozen pick rules (research)
         # data/log/picks_log.csv (append-only per slate day, player, stat, rule: first and last sighting of each qualifying leg), picks_graded.csv and picks_summary.json (hit rate by leg and by player-day, closing-line value). Rules v1 are frozen in pipeline/picks.py. Soft-fail.
         run: |

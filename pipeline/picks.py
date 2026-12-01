@@ -30,7 +30,7 @@ RULES = {"R1": "under_solo", "R2": "over_one", "R3": "market_gap"}
 R1_PW, R1_MIN, R2_PW, R3_GAP = 0.65, 20.0, 0.60, 1.0
 COLS = ["date", "pid", "name", "team", "game", "stat", "rule", "version", "commence",
         "first_ts", "first_side", "first_line", "first_pw", "first_out", "first_cons",
-        "last_ts", "last_side", "last_line", "last_pw", "last_out", "last_cons", "last_proj", "last_min", "last_gap", "qualifies_last"]
+        "last_ts", "last_side", "last_line", "last_pw", "last_out", "last_cons", "last_proj", "last_min", "last_gap", "qualifies_last", "last_bias"]
 COMBO = H.COMBO
 
 
@@ -43,6 +43,7 @@ def legs_now(out="site/data", raw="data/raw"):
     lp, pp_ = f"{out}/lines.json", f"{out}/projections.json"
     if not (os.path.exists(lp) and os.path.exists(pp_)): return [], None
     sp = H._spread(raw); P = {p["pid"]: p for p in json.load(open(pp_))}
+    from . import player_bias as PB; gt = PB.guard_table()
     ap = f"{out}/absence.json"; stars = json.load(open(ap)).get("stars", {}) if os.path.exists(ap) else {}
     L = json.load(open(lp)); now = pd.Timestamp.now("UTC"); legs = []
     for r in L.get("rows", []):
@@ -54,7 +55,7 @@ def legs_now(out="site/data", raw="data/raw"):
         po, pu = R.sides(pl, m, sd); side = "O" if po >= pu else "U"
         cons = (r.get("cons") or {}).get("line")
         legs.append(dict(date=et_date(r["commence"]), pid=str(r["pid"]), name=p["name"], team=p["team"], game=r["game"], stat=k, commence=r["commence"], line=float(pl), proj=float(m), minutes=float(p["min"]),
-                         side=side, pw=float(max(po, pu)), out=len(stars.get(p["team"], [])), cons=None if cons is None else float(cons), gap=None if cons is None else float(pl) - float(cons)))
+                         side=side, pw=float(max(po, pu)), out=len(stars.get(p["team"], [])), cons=None if cons is None else float(cons), gap=None if cons is None else float(pl) - float(cons), bias=PB.guard(gt, p["pid"], k, side)))
     return legs, L.get("updated")
 
 
@@ -68,6 +69,7 @@ def qualify(rule, leg):
 
 
 def log_picks(out="site/data", raw="data/raw", path=LOG):
+    from . import player_bias as PB; gt = PB.guard_table()
     legs, ts = legs_now(out, raw)
     old = pd.read_csv(path, dtype={"pid": str}) if os.path.exists(path) else pd.DataFrame(columns=COLS)
     idx = {(r.date, r.pid, r.stat, r.rule): i for i, r in enumerate(old.itertuples())}
@@ -76,7 +78,7 @@ def log_picks(out="site/data", raw="data/raw", path=LOG):
         for rule in RULES:
             side, q = qualify(rule, leg); key = (leg["date"], leg["pid"], leg["stat"], rule)
             cur = dict(last_ts=ts, last_side=side, last_line=leg["line"], last_pw=round(leg["pw"], 4), last_out=leg["out"], last_cons=leg["cons"], last_proj=round(leg["proj"], 2),
-                       last_min=round(leg["minutes"], 1), last_gap=leg["gap"], qualifies_last=q)
+                       last_min=round(leg["minutes"], 1), last_gap=leg["gap"], qualifies_last=q, last_bias=PB.guard(gt, leg["pid"], leg["stat"], side))
             if key in idx:
                 rows[idx[key]].update(cur); upd += 1
             elif q:
@@ -108,7 +110,7 @@ def grade(raw="data/raw", log=LOG, voids="data/log/voids.csv"):
         res_f = R.grade(act, d["last_line"], d["last_side"]); res_1 = R.grade(act, d["first_line"], d["first_side"])
         clv = None if d["first_side"] != d["last_side"] else (d["first_line"] - d["last_line"] if d["first_side"] == "U" else d["last_line"] - d["first_line"])
         rows.append(dict(date=d["date"], pid=d["pid"], name=d["name"], team=d["team"], stat=d["stat"], rule=d["rule"], first_side=d["first_side"], first_line=d["first_line"], last_side=d["last_side"], last_line=d["last_line"],
-                         last_pw=d["last_pw"], last_out=d["last_out"], last_min=d["last_min"], qualifies_last=bool(d["qualifies_last"]), actual=act, void=bool(void), hit_final=None if (void or res_f is None) else int(res_f),
+                         last_pw=d["last_pw"], last_out=d["last_out"], last_min=d["last_min"], qualifies_last=bool(d["qualifies_last"]), bias=d.get("last_bias") if isinstance(d.get("last_bias"), str) else "", actual=act, void=bool(void), hit_final=None if (void or res_f is None) else int(res_f),
                          hit_first=None if (void or res_1 is None) else int(res_1), clv=clv))
     G = pd.DataFrame(rows); G.to_csv(GRADED, index=False)
     S = {"version": RULES_VERSION, "graded_through": str(G.date.max()) if len(G) else None, "break_even": C.PP_BREAKEVEN, "rules": {}}
@@ -121,6 +123,7 @@ def grade(raw="data/raw", log=LOG, voids="data/log/voids.csv"):
                             "player_days": int(len(pdv)), "hit_player_day": round(float(pdv.mean()), 3), "days": int(x.date.nunique()),
                             "hit_first_sighting": round(float(f.hit_first.mean()), 3) if len(f) else None, "legs_ever_qualified": int(len(f)),
                             "clv_mean": round(float(c.mean()), 3) if len(c) else None, "clv_positive_share": round(float((c > 0).mean()), 3) if len(c) else None, "clv_n": int(len(c)),
+                            "by_bias": {b: {"legs": int((x.bias == b).sum()), "hit": round(float(x[x.bias == b].hit_final.mean()), 3)} for b in ("conflict", "agree", "") if (x.bias == b).any()},
                             "first_half": round(float(x[x.date < mid].hit_final.mean()), 3) if (x.date < mid).any() else None, "second_half": round(float(x[x.date >= mid].hit_final.mean()), 3) if (x.date >= mid).any() else None}
     with open(SUMMARY, "w") as fh: json.dump(S, fh, indent=1)
     print(f"picks graded through {S['graded_through']}: " + "; ".join(f"{k} {v.get('legs', 0)} legs" + (f" hit {v['hit']:.3f} (player-days {v['hit_player_day']:.3f}, CLV {v['clv_mean']})" if v.get("legs") else "") for k, v in S["rules"].items()))
@@ -158,7 +161,7 @@ def site_json(out="site/data", raw="data/raw", log=LOG, graded=GRADED, summary=S
             actual = float(g.actual) if g.actual == g.actual else None
             res = "V" if bool(g.void) else ("P" if g.hit_final != g.hit_final else ("W" if int(g.hit_final) == 1 else "L"))      # win / loss / push / void; None = not graded yet
         legs.append(dict(rule=r.rule, date=r.date, pid=r.pid, name=r.name, team=r.team, game=r.game, stat=r.stat, side=r.last_side, line=float(r.last_line), first_line=float(r.first_line), pw=float(r.last_pw),
-                         out=int(r.last_out), min=None if r.last_min != r.last_min else float(r.last_min), cons=None if r.last_cons != r.last_cons else float(r.last_cons), agree=bool(side_m == r.last_side),
+                         out=int(r.last_out), bias=(lambda b: b if isinstance(b, str) else "")(getattr(r, "last_bias", "")), min=None if r.last_min != r.last_min else float(r.last_min), cons=None if r.last_cons != r.last_cons else float(r.last_cons), agree=bool(side_m == r.last_side),
                          clv=None if clv is None or clv != clv else float(clv), status=st.get((r.team, r.name), ""), commence=r.commence, last_ts=r.last_ts, res=res, actual=actual))
     by_day = []
     if len(G):
