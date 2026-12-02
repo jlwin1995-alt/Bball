@@ -161,7 +161,7 @@ def site_json(out="site/data", raw="data/raw", log=LOG, graded=GRADED, summary=S
             actual = float(g.actual) if g.actual == g.actual else None
             res = "V" if bool(g.void) else ("P" if g.hit_final != g.hit_final else ("W" if int(g.hit_final) == 1 else "L"))      # win / loss / push / void; None = not graded yet
         legs.append(dict(rule=r.rule, date=r.date, pid=r.pid, name=r.name, team=r.team, game=r.game, stat=r.stat, side=r.last_side, line=float(r.last_line), first_line=float(r.first_line), pw=float(r.last_pw),
-                         out=int(r.last_out), bias=(lambda b: b if isinstance(b, str) else "")(getattr(r, "last_bias", "")), min=None if r.last_min != r.last_min else float(r.last_min), cons=None if r.last_cons != r.last_cons else float(r.last_cons), agree=bool(side_m == r.last_side),
+                         out=int(r.last_out), gain=bool(r.last_out > r.first_out), bias=(lambda b: b if isinstance(b, str) else "")(getattr(r, "last_bias", "")), min=None if r.last_min != r.last_min else float(r.last_min), cons=None if r.last_cons != r.last_cons else float(r.last_cons), agree=bool(side_m == r.last_side),
                          clv=None if clv is None or clv != clv else float(clv), status=st.get((r.team, r.name), ""), commence=r.commence, last_ts=r.last_ts, res=res, actual=actual))
     by_day = []
     if len(G):
