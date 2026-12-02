@@ -101,5 +101,41 @@ def report(path=PATH):
         print("  new absences:", ", ".join(sorted({n for l in x.new_out for n in l})))
 
 
+FORWARD_FROM = "2026-12-03"            # slate days from here are the forward test; earlier days are the in-sample cut the idea was found on (Nov 20 - Dec 1: overs 60.0%, 17 team-days)
+GAIN_OUT = f"{LOG}/absence_over.json"
+
+
+def gain_report(path=PATH, out=GAIN_OUT):
+    """Frozen idea: after a team GAINS a rotation absence between a line's first and last pre-tip sighting, the line under-adjusts, so the OVER on its players wins more than 50%.
+    Grades every such leg against the last PrizePicks line (consensus where there is none), counting legs AND team-days (legs on one team share one absence, so the team-day is the unit
+    that matters), with a bootstrap 90% range over team-days. Writes absence_over.json; research only."""
+    if not os.path.exists(path): print("no line_moves yet"); return None
+    from . import player_bias as PB
+    LM = pd.read_csv(path, dtype={"pid": str}); LM = LM[LM.n_seen >= 2]
+    m = PB.load(); A = pd.concat([m[["date", "pid", s]].rename(columns={s: "act"}).assign(stat=s) for s in PB.STATS if s not in ("min", "fp")])
+    D = LM.merge(A, on=["date", "pid", "stat"]); D["gain"] = D.last_out_n > D.first_out_n
+    D["line"] = D.last_pp.fillna(D.last_cons)
+    D = D.dropna(subset=["line"]); D = D[D.act != D.line]; D["over"] = D.act > D.line
+    rng = np.random.default_rng(7)
+
+    def block(x):
+        if not len(x): return {"legs": 0}
+        t = x.groupby(["date", "team"]).over.agg(["size", "mean"]).reset_index(); v = []
+        for _ in range(1000):
+            s = t.sample(len(t), replace=True, random_state=int(rng.integers(1e9))); v.append((s["mean"] * s["size"]).sum() / s["size"].sum())
+        lo, hi = np.percentile(v, [5, 95])
+        return {"legs": int(len(x)), "team_days": int(len(t)), "over": round(float(x.over.mean()), 3), "team_day_mean": round(float(t["mean"].mean()), 3), "range90": [round(float(lo), 3), round(float(hi), 3)],
+                "by_stat": {s: [int(len(y)), round(float(y.over.mean()), 3)] for s, y in x.groupby("stat")}}
+    G, C = D[D.gain], D[~D.gain]
+    res = {"forward_from": FORWARD_FROM, "break_even": 0.544, "graded_through": str(D.date.max()) if len(D) else None,
+           "insample": block(G[G.date < FORWARD_FROM]), "forward": block(G[G.date >= FORWARD_FROM]),
+           "control_forward": {"legs": int((C.date >= FORWARD_FROM).sum()), "over": round(float(C[C.date >= FORWARD_FROM].over.mean()), 3) if (C.date >= FORWARD_FROM).any() else None}}
+    with open(out, "w") as f: json.dump(res, f, indent=1)
+    i, w = res["insample"], res["forward"]
+    print(f"gained-absence overs: in-sample {i.get('legs', 0)} legs / {i.get('team_days', 0)} team-days over {i.get('over')} {i.get('range90')}; forward {w.get('legs', 0)} legs / {w.get('team_days', 0)} team-days over {w.get('over')} {w.get('range90')}")
+    return res
+
+
 if __name__ == "__main__":
-    report() if "--report" in sys.argv else log_moves()
+    if "--gain" in sys.argv: gain_report()
+    else: report() if "--report" in sys.argv else log_moves()

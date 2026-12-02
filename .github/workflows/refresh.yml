@@ -59,6 +59,9 @@ jobs:
       - name: Log line moves around new absences (research only)
         # data/log/line_moves.csv: first and last pre-tip sighting of EVERY line with the team's rotation players out each time; python -m pipeline.line_moves --report measures how far the books move a teammate's line when someone is ruled out. Soft-fail.
         run: python -m pipeline.line_moves || echo "::warning::line moves could not be logged"
+      - name: Grade the gained-absence overs idea forward (research only)
+        # data/log/absence_over.json: after a team gains a rotation absence between a line's first and last pre-tip sighting, how often the OVER wins (legs and team-days, 90% range); in-sample before 2026-12-03, forward from then. Soft-fail.
+        run: python -m pipeline.line_moves --gain || echo "::warning::gained-absence overs could not be graded"
       - name: Log DARKO's projections beside ours (research only)
         # DARKO's public MCP endpoint needs no key; this only writes data/log/darko_proj.csv on the first run after the pre-tip slate log. Soft-fail.
         run: python -m pipeline.darko_log || echo "::warning::DARKO projections could not be logged"
