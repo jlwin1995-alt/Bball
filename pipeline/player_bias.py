@@ -78,6 +78,24 @@ def build(m=None, L=None, upto=None):
     return pd.DataFrame(rows, columns=COLS).round(3)
 
 
+GUARD_Z = 3.0                          # pick-time guard: only a strong flag (|z| >= 3, both halves the same sign: flag_proj already requires that) counts
+
+
+def guard_table(path=OUT):
+    """(pid, stat) -> 'over'/'under' for every strong flag in the latest player_bias.csv; {} when the file is missing."""
+    if not os.path.exists(path): return {}
+    t = pd.read_csv(path, dtype={"pid": str}, keep_default_na=False)
+    t = t[(t.flag_proj != "") & (pd.to_numeric(t.z, errors="coerce").abs() >= GUARD_Z)]
+    return {(r.pid, r.stat): r.flag_proj for r in t.itertuples()}
+
+
+def guard(table, pid, stat, side):
+    """'conflict' when the leg's side runs against a strong persistent miss (an Under on a player the model keeps under-projecting, an Over on one it keeps over-projecting), 'agree' when it runs with one, '' otherwise. An annotation, never a filter."""
+    f = table.get((str(pid), stat))
+    if not f: return ""
+    return "conflict" if (f == "over" and side == "U") or (f == "under" and side == "O") else "agree"
+
+
 def snapshot(t, asof):
     f = t[t.flag_proj != ""]
     return pd.DataFrame({"asof": asof, "pid": f.pid, "name": f.name, "stat": f.stat, "flag": f.flag_proj, "n": f.n, "vs_league": f.vs_league, "z": f.z}, columns=HCOLS)
