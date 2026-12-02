@@ -1,0 +1,56 @@
+{
+ "forward_from": "2026-12-03",
+ "break_even": 0.544,
+ "graded_through": "2026-12-01",
+ "insample": {
+  "legs": 545,
+  "team_days": 17,
+  "over": 0.582,
+  "team_day_mean": 0.589,
+  "range90": [
+   0.545,
+   0.621
+  ],
+  "by_stat": {
+   "ast": [
+    67,
+    0.582
+   ],
+   "fg3m": [
+    64,
+    0.562
+   ],
+   "pa": [
+    66,
+    0.606
+   ],
+   "pr": [
+    69,
+    0.609
+   ],
+   "pra": [
+    73,
+    0.575
+   ],
+   "pts": [
+    77,
+    0.688
+   ],
+   "ra": [
+    59,
+    0.542
+   ],
+   "reb": [
+    70,
+    0.471
+   ]
+  }
+ },
+ "forward": {
+  "legs": 0
+ },
+ "control_forward": {
+  "legs": 0,
+  "over": null
+ }
+}

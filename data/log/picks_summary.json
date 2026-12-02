@@ -19,6 +19,12 @@
    "clv_mean": -0.057,
    "clv_positive_share": 0.038,
    "clv_n": 132,
+   "by_bias": {
+    "": {
+     "legs": 132,
+     "hit": 0.409
+    }
+   },
    "first_half": 0.403,
    "second_half": 0.418
   },
@@ -38,6 +44,12 @@
    "clv_mean": 0.013,
    "clv_positive_share": 0.045,
    "clv_n": 337,
+   "by_bias": {
+    "": {
+     "legs": 337,
+     "hit": 0.552
+    }
+   },
    "first_half": 0.486,
    "second_half": 0.598
   },
@@ -57,6 +69,12 @@
    "clv_mean": -0.016,
    "clv_positive_share": 0.007,
    "clv_n": 304,
+   "by_bias": {
+    "": {
+     "legs": 315,
+     "hit": 0.517
+    }
+   },
    "first_half": 0.55,
    "second_half": 0.488
   }
