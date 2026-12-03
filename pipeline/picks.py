@@ -109,9 +109,10 @@ def grade(raw="data/raw", log=LOG, voids="data/log/voids.csv"):
         act = comp(d, d["stat"]); void = (d["date"], d["pid"]) in vk or d["min"] <= 0
         res_f = R.grade(act, d["last_line"], d["last_side"]); res_1 = R.grade(act, d["first_line"], d["first_side"])
         clv = None if d["first_side"] != d["last_side"] else (d["first_line"] - d["last_line"] if d["first_side"] == "U" else d["last_line"] - d["first_line"])
+        mv = (d["last_line"] - d["first_line"]) * (1 if d["first_side"] == "O" else -1)              # >0: line moved against the first-seen side (harder to win)
         rows.append(dict(date=d["date"], pid=d["pid"], name=d["name"], team=d["team"], stat=d["stat"], rule=d["rule"], first_side=d["first_side"], first_line=d["first_line"], last_side=d["last_side"], last_line=d["last_line"],
                          last_pw=d["last_pw"], last_out=d["last_out"], last_min=d["last_min"], qualifies_last=bool(d["qualifies_last"]), bias=d.get("last_bias") if isinstance(d.get("last_bias"), str) else "", actual=act, void=bool(void), hit_final=None if (void or res_f is None) else int(res_f),
-                         hit_first=None if (void or res_1 is None) else int(res_1), clv=clv))
+                         hit_first=None if (void or res_1 is None) else int(res_1), clv=clv, move=round(float(mv), 2)))
     G = pd.DataFrame(rows); G.to_csv(GRADED, index=False)
     S = {"version": RULES_VERSION, "graded_through": str(G.date.max()) if len(G) else None, "break_even": C.PP_BREAKEVEN, "rules": {}}
     mid = sorted(G.date.unique())[len(G.date.unique()) // 2] if len(G) else None
@@ -124,6 +125,8 @@ def grade(raw="data/raw", log=LOG, voids="data/log/voids.csv"):
                             "hit_first_sighting": round(float(f.hit_first.mean()), 3) if len(f) else None, "legs_ever_qualified": int(len(f)),
                             "clv_mean": round(float(c.mean()), 3) if len(c) else None, "clv_positive_share": round(float((c > 0).mean()), 3) if len(c) else None, "clv_n": int(len(c)),
                             "by_bias": {b: {"legs": int((x.bias == b).sum()), "hit": round(float(x[x.bias == b].hit_final.mean()), 3)} for b in ("conflict", "agree", "") if (x.bias == b).any()},
+                            "by_move": {b: {"legs": int(len(t)), "hit_first": round(float(t.hit_first.mean()), 3), "hit_final": round(float(t.hit_final.mean()), 3)} for b, t in
+                                        ((b, f[(f.move.apply(lambda m: "harder" if m > 0.01 else ("easier" if m < -0.01 else "flat")) == b) & f.hit_final.notna()]) for b in ("harder", "flat", "easier")) if len(t)},
                             "first_half": round(float(x[x.date < mid].hit_final.mean()), 3) if (x.date < mid).any() else None, "second_half": round(float(x[x.date >= mid].hit_final.mean()), 3) if (x.date >= mid).any() else None}
     with open(SUMMARY, "w") as fh: json.dump(S, fh, indent=1)
     print(f"picks graded through {S['graded_through']}: " + "; ".join(f"{k} {v.get('legs', 0)} legs" + (f" hit {v['hit']:.3f} (player-days {v['hit_player_day']:.3f}, CLV {v['clv_mean']})" if v.get("legs") else "") for k, v in S["rules"].items()))
