@@ -29,6 +29,23 @@
      "hit": 0.404
     }
    },
+   "by_move": {
+    "harder": {
+     "legs": 53,
+     "hit_first": 0.453,
+     "hit_final": 0.434
+    },
+    "flat": {
+     "legs": 126,
+     "hit_first": 0.437,
+     "hit_final": 0.437
+    },
+    "easier": {
+     "legs": 14,
+     "hit_first": 0.143,
+     "hit_final": 0.143
+    }
+   },
    "first_half": 0.403,
    "second_half": 0.417
   },
@@ -56,6 +73,23 @@
     "": {
      "legs": 363,
      "hit": 0.543
+    }
+   },
+   "by_move": {
+    "harder": {
+     "legs": 63,
+     "hit_first": 0.587,
+     "hit_final": 0.444
+    },
+    "flat": {
+     "legs": 379,
+     "hit_first": 0.541,
+     "hit_final": 0.541
+    },
+    "easier": {
+     "legs": 18,
+     "hit_first": 0.611,
+     "hit_final": 0.722
     }
    },
    "first_half": 0.486,
@@ -89,6 +123,23 @@
     "": {
      "legs": 345,
      "hit": 0.525
+    }
+   },
+   "by_move": {
+    "harder": {
+     "legs": 167,
+     "hit_first": 0.503,
+     "hit_final": 0.521
+    },
+    "flat": {
+     "legs": 457,
+     "hit_first": 0.56,
+     "hit_final": 0.53
+    },
+    "easier": {
+     "legs": 16,
+     "hit_first": 0.75,
+     "hit_final": 0.5
     }
    },
    "first_half": 0.55,
