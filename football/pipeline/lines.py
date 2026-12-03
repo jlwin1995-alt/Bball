@@ -12,7 +12,7 @@ from . import config as C
 from .fetch_odds import read_rows
 
 LOG = "data/log/lines_log.csv"
-STAT_OF = {v[0]: v for v in C.ODDS_MARKETS.values()}
+STAT_OF = {v[0]: v for v in [*C.ODDS_MARKETS.values(), *C.PP_VOLUME_MARKETS.values()]}
 
 
 def norm(s):

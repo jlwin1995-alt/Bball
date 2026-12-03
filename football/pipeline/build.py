@@ -267,7 +267,7 @@ def main(raw="data/raw", out="site/data", log=True, fetch_wx=True, force_week=No
               players=len(proj), games=len(games), history_rows=len(hist), history_gaps=gaps[:6], asof_week=int(max(x["week"] for x in rows)),
               weather=dict(on=P["WEATHER_ON"], threshold=P["WX_WIND_THRESHOLD"]),
               edge_min=C.EDGE_MIN * 100, pp_breakeven=C.PP_BREAKEVEN * 100,
-              markets={v[0]: dict(label=v[1], a=v[2], b=v[3], law=v[4]) for v in C.ODDS_MARKETS.values()},
+              markets={v[0]: dict(label=v[1], a=v[2], b=v[3], law=v[4]) for v in [*C.ODDS_MARKETS.values(), *C.PP_VOLUME_MARKETS.values()]},
               depth_ts=(load_csv(f"{raw}/depth.csv")[0]["dt"] if os.path.exists(f"{raw}/depth.csv") and load_csv(f"{raw}/depth.csv") else None),
               first_kick=min((g["ko"] for g in games if g["ko"]), default=None),
               backtests=sorted(f[len("backtest_"):-5] for f in os.listdir(out) if f.startswith("backtest_") and f.endswith(".json"))),
