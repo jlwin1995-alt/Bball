@@ -41,7 +41,21 @@ def graded(season="2026", raw="data/raw", log="data/log"):
             continue
         o, u = prob.sides(line, m, SPEC[st])
         side = "Over" if o >= u else "Under"
-        out.append(dict(stat=st, week=w, side=side, conf=max(o, u), hit=int((v > line) == (side == "Over")), over=int(v > line)))
+        out.append(dict(stat=st, week=w, side=side, conf=max(o, u), hit=int((v > line) == (side == "Over")), over=int(v > line), m=m, line=line, actual=v))
+    return out
+
+
+def accuracy(R):
+    """how close the model's volume, the PrizePicks line and blends of the two came to the box score: MAE, bias (line or projection minus actual) per market. The question: should the board's line be blended into the volume projection?"""
+    out = {}
+    for st, lab in LABEL.items():
+        S = [r for r in R if r["stat"] == st]
+        if len(S) < 5:
+            continue
+        mae = lambda f: sum(abs(f(r) - r["actual"]) for r in S) / len(S)
+        bias = lambda f: sum(f(r) - r["actual"] for r in S) / len(S)
+        fs = dict(model=lambda r: r["m"], board=lambda r: r["line"], blend_50=lambda r: 0.5 * r["m"] + 0.5 * r["line"], blend_30_board=lambda r: 0.7 * r["m"] + 0.3 * r["line"])
+        out[lab] = dict(n=len(S), **{k: (round(mae(f), 2), round(bias(f), 2)) for k, f in fs.items()})
     return out
 
 
@@ -57,6 +71,8 @@ def main():
             continue
         print(f"{lab}: {len(S)} lines graded, the line went Over {sum(r['over'] for r in S) / len(S) * 100:.0f}%; model side {t(S)}; 62%+ {t([r for r in S if r['conf'] >= .62])}; "
               f"Unders {t([r for r in S if r['side'] == 'Under'])}, Overs {t([r for r in S if r['side'] == 'Over'])}")
+    for lab, d in accuracy(R).items():
+        print(f"  {lab} volume error (MAE, bias) over {d['n']} lines: model {d['model']} | PrizePicks line {d['board']} | 50/50 blend {d['blend_50']} | 70% model + 30% line {d['blend_30_board']}")
 
 
 if __name__ == "__main__":

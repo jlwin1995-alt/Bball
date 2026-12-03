@@ -241,11 +241,33 @@ def nfl_core(rows, matchup, wx=None, P=None):
             p[c] += r.get(c, 0.0)
         p["weeks"].append(dict(week=r["week"], car=r["carries"], tgt=r["targets"], att=r["attempts"]))
 
+    team_car, team_ws = {}, {}
+    for r in rows:
+        team_car[(r["team"], r["week"])] = team_car.get((r["team"], r["week"]), 0.0) + (r.get("carries") or 0.0)
+        team_ws.setdefault(r["team"], set()).add(r["week"])
+
+    def riser(p):
+        """a back whose carry share over his team's last 2 games is RB_RISER_SWING+ above his earlier games (pipeline/backfield_swap.py): -> his mean carries over those 2 games, else None"""
+        tws = sorted(team_ws.get(p["team"], ()))
+        if len(tws) < 5:
+            return None
+        by_w = {x["week"]: x["car"] for x in p["weeks"]}
+        sh = [by_w.get(w, 0.0) / team_car[(p["team"], w)] if team_car.get((p["team"], w)) else 0.0 for w in tws]
+        if sum(1 for s in sh if s > 0) < 4 or max(sh) < 0.15:
+            return None
+        if sum(sh[-2:]) / 2 - sum(sh[:-2]) / len(sh[:-2]) < P["RB_RISER_SWING"]:
+            return None
+        return sum(by_w.get(w, 0.0) for w in tws[-2:]) / 2
+
     def blend(p, key):
         w = sorted(p["weeks"], key=lambda x: x["week"])
         if not w:                                                # a hand-named starter with no games at all (see STUBS)
             return 0.0
         season = nsum(x[key] for x in w) / len(w)
+        if key == "car" and P.get("RB_RISER") and p["pos"] in ("RB", "FB"):
+            r2 = riser(p)
+            if r2 is not None:
+                return P["RB_RISER_W"] * r2 + (1 - P["RB_RISER_W"]) * season
         if len(w) < win:
             return season
         recent = w[-win:]

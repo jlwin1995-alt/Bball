@@ -98,6 +98,9 @@ THIN_QB_YPA = 0.80                # multiplier on his yards per attempt (thin-hi
 THIN_QB_CAR = 3.2                 # his carries a game when thin (thin-history QBs who threw 10+ passes averaged 3.24 in 2023-26)
 QB_BACKUP_W = 0.1                 # with a healthy depth-chart QB1, a backup's attempts/carries are at most this fraction of his own history
 OUT_CAP = 1.0                     # how far (as a fraction) a team's carry rescale may rise when a back is out; 1.0 = up to double (3.0 and 6.0 tested, no difference)
+RB_RISER = False                   # a back whose last-2-games carry share is RB_RISER_SWING+ above his earlier games projects on the last 2 games at weight RB_RISER_W (pipeline/backfield_swap.py, README 2026-12-04)
+RB_RISER_SWING = 0.20
+RB_RISER_W = 0.5
 MEAN_FACTOR = 1.17                 # Proj Pts is a MEDIAN; x this gives the mean (scoring is right-skewed)
 
 # Every setting that changes a projection. If one of these moves, rows logged before and after are not the same model's work and must not
