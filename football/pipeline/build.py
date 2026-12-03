@@ -5,6 +5,7 @@
 import argparse, datetime as dt, json, os, re, sys
 from . import config as C, analysis, scorecard, weather, results, legacy, teamstats, pff_roles, pff_matchups, hitrates, cal_prob, prob, lines as lines_mod
 from .model import (load_weekly, nfl_core, derive, params, rnd, td_adj, td_base, opp_pos_factor, pos_group, REC_POS, num)
+from . import nfl_noline
 from .slate import load_csv, target_week, matchups, kickoffs, statuses, manual_statuses, manual_teams, depth_moves, depth_map, week_games, game_label, history_gaps
 
 
@@ -175,38 +176,60 @@ def main(raw="data/raw", out="site/data", log=True, fetch_wx=True, force_week=No
     early_exit = {pid for (pid, wk), v in analysis.partial_games(f"{raw}/snaps.csv", rows, pbp_path=f"{raw}/pbp_slim.csv").items() if wk >= week - P["RET_WEEKS"]}
     pffmu = pff_matchups.matchups(raw, C.SEASON, week)
     pffr = pff_roles.roles(pff_roles.load(f"{raw}/pff_hist/pff_receiving_{C.SEASON}.csv"), week)
-    for pl in core["players"]:
-        d = derive(pl, W, P)
-        d_pos = dpt.get(pl["id"])
-        ret = int(bool(d_pos and d_pos["st"] and pl["pos"] in ("QB", "RB", "WR", "TE") and pl["g"] >= 3
-                       and (len(team_games.get(pl["team"], ())) - pl["g"] >= P["RET_MISSED"] or pl["id"] in early_exit)))
-        away = pl["opp"] if pl["siteTag"] == "vs" else pl["team"]
-        home = pl["team"] if pl["siteTag"] == "vs" else pl["opp"]
-        g = pos_group(pl)
-        rk = pos_rank.get(g, {}).get(pl["opp"])
-        k0 = kick.get(pl["team"])
-        proj.append(dict(
-            id=pl["id"], name=pl["name"], pos=pl["pos"], grp=pl["grp"], team=pl["team"], opp=pl["opp"], home=int(pl["siteTag"] == "vs"),
-            game=game_label(away, home), ko=utc(k0), status=status.get(pl["id"], ""), moved=(old_team.get(pl["id"]) if team_override.get(pl["id"]) not in (None, old_team.get(pl["id"])) else None), depth=dpt.get(pl["id"]), shift=int((pl["team"], pl["pos"]) in shift and pl["id"] not in out_ids), ret=ret, g=pl["g"], rest=pl["rest"], role=role_of(pffr, pl), mu=mu_of(pffmu, pl),
-            wind=r(pl["wind"], 1) if pl["wind"] != "" else None,
-            # volumes (rounded to one decimal, as displayed) and the rates the browser multiplies them by when you override a volume
-            car=d["car"], tgt=d["tgt"], att=d["att"], ypc=r(pl["ypc"], 4), cr=r(pl["cr"], 4), ypr=r(pl["ypr"], 4), ypa=r(pl["ypa"], 4), cmp=r(pl["compRate"], 4),
-            a_rush=r(pl["dr"] * pl["site"], 4), a_catch=r(pl["dc"], 4), a_ypr=r(pl["dy"] * pl["site"], 4), a_pass=r(pl["dp"] * pl["site"], 4),
-            a_comp=r(pl["dcomp"], 4), a_sack=r(pl["dsack"], 4),
-            rtd_r=r(pl["rushTdRate"], 5), rectd_r=r(pl["recTdRate"], 5), ptd_r=r(pl["ptdRate"], 5), int_r=r(pl["intRate"], 5),
-            sack_r=r(pl["sackRate"], 5), fum_t=r(pl["fumTouch"], 6), fum_a=r(pl["fumAtt"], 6), two_r=r(pl["twoRate"], 6),
-            a_rtd=r(td_adj(td_base(pl, "dr"), P["LAMBDA_RUSH_TD"]) * pl["site"], 4),
-            a_rectd=r(td_adj(td_base(pl, "dc") * td_base(pl, "dy"), P["LAMBDA_REC_TD"]) * pl["site"], 4),
-            a_ptd=r(td_adj(td_base(pl, "dp"), P["LAMBDA_PASS_TD"]) * pl["site"], 4),
-            # situational touchdown rates per carry / per target (goal-line and red-zone share), blended with the rates above at meta.sit_w
-            sit_r=r((pl["glFrac"] * P["SIT_R_GL"] + (1 - pl["glFrac"]) * P["SIT_R_OP"]) * pl["site"], 5),
-            sit_c=r((pl["rzFrac"] * P["SIT_R_RZ"] + (1 - pl["rzFrac"]) * P["SIT_R_RO"]) * pl["site"], 5),
-            tcar=r(pl["teamCar"], 1), ttgt=r(pl["teamTgt"], 1), pp=r(pl.get("passPivot"), 4), cp=r(pl.get("compPivot"), 4),
-            # the projection under the default scoring components (the browser recomputes points from these under any scoring preset)
-            ry=r(d["rushY"], 2), rec=r(d["rec"], 3), recy=r(d["recY"], 2), py=r(d["passY"], 2), comp=r(d["comp"], 3), sacks=r(d["sacks"], 3),
-            rtd=r(d["rushTD"], 4), rectd=r(d["recTD"], 4), ptd=r(d["passTD"], 4), int=r(d["int"], 4), fum=r(d["fum"], 4), two=r(d["two"], 5),
-            ovp=r((opp_pos_factor(pl, P) - 1) * 100, 1), ork=f"{rk[0]}/{rk[1]}" if rk else None, pts=r(d["pts"], 2)))
-    proj.sort(key=lambda x: -(x["car"] + x["tgt"] + x["att"] * 0.5))
+    def make_proj(core):
+        proj = []
+        for pl in core["players"]:
+            d = derive(pl, W, P)
+            d_pos = dpt.get(pl["id"])
+            ret = int(bool(d_pos and d_pos["st"] and pl["pos"] in ("QB", "RB", "WR", "TE") and pl["g"] >= 3
+                           and (len(team_games.get(pl["team"], ())) - pl["g"] >= P["RET_MISSED"] or pl["id"] in early_exit)))
+            away = pl["opp"] if pl["siteTag"] == "vs" else pl["team"]
+            home = pl["team"] if pl["siteTag"] == "vs" else pl["opp"]
+            g = pos_group(pl)
+            rk = pos_rank.get(g, {}).get(pl["opp"])
+            k0 = kick.get(pl["team"])
+            proj.append(dict(
+                id=pl["id"], name=pl["name"], pos=pl["pos"], grp=pl["grp"], team=pl["team"], opp=pl["opp"], home=int(pl["siteTag"] == "vs"),
+                game=game_label(away, home), ko=utc(k0), status=status.get(pl["id"], ""), moved=(old_team.get(pl["id"]) if team_override.get(pl["id"]) not in (None, old_team.get(pl["id"])) else None), depth=dpt.get(pl["id"]), shift=int((pl["team"], pl["pos"]) in shift and pl["id"] not in out_ids), ret=ret, g=pl["g"], rest=pl["rest"], role=role_of(pffr, pl), mu=mu_of(pffmu, pl),
+                wind=r(pl["wind"], 1) if pl["wind"] != "" else None,
+                # volumes (rounded to one decimal, as displayed) and the rates the browser multiplies them by when you override a volume
+                car=d["car"], tgt=d["tgt"], att=d["att"], ypc=r(pl["ypc"], 4), cr=r(pl["cr"], 4), ypr=r(pl["ypr"], 4), ypa=r(pl["ypa"], 4), cmp=r(pl["compRate"], 4),
+                a_rush=r(pl["dr"] * pl["site"], 4), a_catch=r(pl["dc"], 4), a_ypr=r(pl["dy"] * pl["site"], 4), a_pass=r(pl["dp"] * pl["site"], 4),
+                a_comp=r(pl["dcomp"], 4), a_sack=r(pl["dsack"], 4),
+                rtd_r=r(pl["rushTdRate"], 5), rectd_r=r(pl["recTdRate"], 5), ptd_r=r(pl["ptdRate"], 5), int_r=r(pl["intRate"], 5),
+                sack_r=r(pl["sackRate"], 5), fum_t=r(pl["fumTouch"], 6), fum_a=r(pl["fumAtt"], 6), two_r=r(pl["twoRate"], 6),
+                a_rtd=r(td_adj(td_base(pl, "dr"), P["LAMBDA_RUSH_TD"]) * pl["site"], 4),
+                a_rectd=r(td_adj(td_base(pl, "dc") * td_base(pl, "dy"), P["LAMBDA_REC_TD"]) * pl["site"], 4),
+                a_ptd=r(td_adj(td_base(pl, "dp"), P["LAMBDA_PASS_TD"]) * pl["site"], 4),
+                # situational touchdown rates per carry / per target (goal-line and red-zone share), blended with the rates above at meta.sit_w
+                sit_r=r((pl["glFrac"] * P["SIT_R_GL"] + (1 - pl["glFrac"]) * P["SIT_R_OP"]) * pl["site"], 5),
+                sit_c=r((pl["rzFrac"] * P["SIT_R_RZ"] + (1 - pl["rzFrac"]) * P["SIT_R_RO"]) * pl["site"], 5),
+                tcar=r(pl["teamCar"], 1), ttgt=r(pl["teamTgt"], 1), pp=r(pl.get("passPivot"), 4), cp=r(pl.get("compPivot"), 4),
+                # the projection under the default scoring components (the browser recomputes points from these under any scoring preset)
+                ry=r(d["rushY"], 2), rec=r(d["rec"], 3), recy=r(d["recY"], 2), py=r(d["passY"], 2), comp=r(d["comp"], 3), sacks=r(d["sacks"], 3),
+                rtd=r(d["rushTD"], 4), rectd=r(d["recTD"], 4), ptd=r(d["passTD"], 4), int=r(d["int"], 4), fum=r(d["fum"], 4), two=r(d["two"], 5),
+                ovp=r((opp_pos_factor(pl, P) - 1) * 100, 1), ork=f"{rk[0]}/{rk[1]}" if rk else None, pts=r(d["pts"], 2)))
+        proj.sort(key=lambda x: -(x["car"] + x["tgt"] + x["att"] * 0.5))
+        return proj
+    proj = make_proj(core)
+    # NFL availability from the prop lines (pipeline/nfl_noline.py, README 2026-12-04): a player with no line on a team the books are pricing is treated as out; a quarterback with no passing line is replaced by
+    # a priced teammate. The core is run again with those ids and the removed players are kept on the page, zeroed and marked.
+    nl_ids, qb_notes, qb_gone = nfl_noline.flags(proj, raw, manual_ids=set(manual))
+    if nl_ids or qb_notes:
+        first = {x["id"]: x for x in proj}
+        core = nfl_core(hist, mu, by_team_wx, dict(P, OUT_IDS=out_ids | nl_ids | qb_gone, STARTER_IDS=starter_ids | set(qb_notes), STUBS=stubs, BACKUP_IDS=backup_ids, TEAM_OVERRIDE=team_override,
+                                                   QB1_IDS={i for i, d in dpt.items() if d["slot"] == "QB1"}, SIT_FRACS=sit_fracs))
+        proj = make_proj(core)
+        for i in nl_ids | qb_gone:
+            if i in first and not any(x["id"] == i for x in proj):
+                z = dict(first[i], status="Out (no line)", note="Auto: no line posted while teammates are priced, so he is treated as out")
+                for k in ("car", "tgt", "att", "ry", "rec", "recy", "py", "comp", "sacks", "rtd", "rectd", "ptd", "int", "fum", "two", "pts"):
+                    z[k] = 0
+                proj.append(z)
+        for x in proj:
+            if x["id"] in qb_notes:
+                x["note"] = qb_notes[x["id"]]
+        print(f"NFL no-line rule: {len(nl_ids)} players treated as out ({', '.join(first[i]['name'] for i in sorted(nl_ids, key=lambda i: -first[i]['pts'])[:12] if i in first)}); {len(qb_notes)} quarterback promotion(s)")
     dump(proj, out, "projections.json")
 
     games = game_rows(sched, week, wx_rows)
