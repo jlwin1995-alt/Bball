@@ -14,6 +14,18 @@ const view = () => document.getElementById("view");
 const SCORE_LABEL = {passYd: "Pass yd", passTd: "Pass TD", intr: "INT", rushYd: "Rush yd", rushTd: "Rush TD", recYd: "Rec yd", recTd: "Rec TD", rec: "Reception", fum: "Fumble lost", two: "2-pt conv"};
 const POS = ["QB", "RB", "WR", "TE"];
 // stat key (as the model and the odds feed name it) -> field on the calc() result
+// PrizePicks volume lines (carries, targets, pass attempts) beside the model's volume: a gap past FLAG_GAP means the board prices a different role than the model's blend (README 2026-12-04).
+const VOL_STATS = [["car", "Car", 2], ["tgt", "Tgt", 1.5], ["att", "Att", 4]];
+let volIdxKey = null, volIdx = {};
+const volLine = (pid, stat) => {
+  const L = D.lines; if (!L || !L.rows) return null;
+  if (volIdxKey !== L.updated) { volIdxKey = L.updated; volIdx = {}; for (const r of L.rows) if (r.dfs && r.dfs.prizepicks != null && (r.stat === "car" || r.stat === "tgt" || r.stat === "att")) volIdx[r.id + "|" + r.stat] = r.dfs.prizepicks; }
+  return volIdx[pid + "|" + stat] ?? null;
+};
+const ppVolCol = () => ({k: "ppvol", h: "PP volume", l: 1, t: "PrizePicks' own line for his carries / targets / pass attempts, and how far it sits from the model's volume. A gap of 2+ carries, 1.5+ targets or 4+ attempts (marked ⚠) usually means the board prices a different role than the model's season blend (a backfield switch, a teammate out): check the news before trusting the projection.",
+  v: r => Math.max(0, ...VOL_STATS.map(([s, , g]) => { const l = volLine(r.id, s); return l == null ? 0 : Math.abs(l - r.c[s]) / g; })),
+  f: r => VOL_STATS.map(([s, lab, g]) => { const l = volLine(r.id, s); if (l == null) return ""; const d = l - r.c[s], flag = Math.abs(d) >= g;
+    return `<span class="${flag ? "warnv" : "mut"}" title="${esc(`PrizePicks ${lab} line ${l}, model ${num(r.c[s], 1)}`)}">${lab} ${l} <b>${d > 0 ? "+" : ""}${num(d, 1)}</b>${flag ? " ⚠" : ""}</span>`; }).filter(Boolean).join(" · ")});
 const MKT = {passY: "passY", rushY: "rushY", recY: "recY", rec: "rec", comp: "comp", sacks: "sacks", tgt: "tgt", car: "car", att: "att"};
 const mktSpec = k => D.meta.markets[k];
 
@@ -263,7 +275,7 @@ const pages = {
         {k: "crec", h: "Rec", v: r => r.c.rec, f: r => rg("rec", r, r.c.rec, num(r.c.rec, 1), 1)}, {k: "crecy", h: "Rec Yds", v: r => r.c.recY, f: r => rg("recY", r, r.c.recY, num(r.c.recY), 0)},
         {k: "catt", h: "Att", v: r => r.c.att, f: r => r.c.att > 0 ? num(r.c.att) : ""}, {k: "cpy", h: "Pass Yds", v: r => r.c.passY, f: r => r.c.att > 0 ? rg("passY", r, r.c.passY, num(r.c.passY), 0) : ""},
         {k: "ctd", h: "TD", v: r => r.c.rushTD + r.c.recTD + r.c.passTD, f: r => num(r.c.rushTD + r.c.recTD + r.c.passTD, 2)},
-        {k: "cpts", h: "Pts", v: r => r.c.shown, f: r => `<b>${num(r.c.shown)}</b>`}, rangeCol(), consistCol(),
+        {k: "cpts", h: "Pts", v: r => r.c.shown, f: r => `<b>${num(r.c.shown)}</b>`}, rangeCol(), consistCol(), ppVolCol(),
         {k: "role", h: "Role (PFF)", l: 1, t: "Alignment and routes per team pass play over the last 3 games (PFF); hover for the split", v: r => r.role?.rr, f: r => r.role ? `${roleCell(r.role)} <span class="mut">${num(r.role.rr, 0)}%</span>` : ""},
         {k: "mu", h: "Matchup (PFF)", l: 1, t: MU_TIP, v: r => r.mu?.rank, f: r => muCell(r.mu)},
         usageCol(r => UT[r.id], false),
