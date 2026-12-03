@@ -7,8 +7,8 @@ WR and TE recY / rec. Every player also gets `fp`: Full PPR fantasy points per g
 import json, os
 
 MAXG = 10
-COLS = {"rushY": "rushing_yards", "recY": "receiving_yards", "rec": "receptions", "passY": "passing_yards", "comp": "completions", "sacks": "sacks_suffered"}
-BY_POS = {"QB": ("passY", "rushY", "comp", "sacks", "fp"), "RB": ("rushY", "recY", "rec", "fp"), "FB": ("rushY", "recY", "rec", "fp"), "WR": ("recY", "rec", "fp"), "TE": ("recY", "rec", "fp")}
+COLS = {"rushY": "rushing_yards", "recY": "receiving_yards", "rec": "receptions", "passY": "passing_yards", "comp": "completions", "sacks": "sacks_suffered", "tgt": "targets", "car": "carries", "att": "attempts"}
+BY_POS = {"QB": ("passY", "rushY", "comp", "sacks", "att", "car", "fp"), "RB": ("rushY", "recY", "rec", "car", "tgt", "fp"), "FB": ("rushY", "recY", "rec", "car", "tgt", "fp"), "WR": ("recY", "rec", "tgt", "fp"), "TE": ("recY", "rec", "tgt", "fp")}
 
 
 def ppr(r, college):
@@ -36,7 +36,7 @@ def build(rows, college=False):
             continue
         d = {}
         for st in stats:
-            if college and st in ("comp", "sacks"):
+            if college and st in ("comp", "sacks", "tgt", "car", "att"):
                 continue
             vals = []
             for r in gs:

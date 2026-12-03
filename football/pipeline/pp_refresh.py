@@ -9,7 +9,7 @@ change or block at any time): league 9 is the NFL, league 15 college football. F
 Games that have started are never touched (their rows are the frozen last pregame line), the board lists pre-game lines only, and the sportsbook rows are never changed. Prices are the
 placeholder (-137) PrizePicks rows already carry. Runs after fetch_odds and before the rebuild (football-odds.yml does), or alone with the workflow's "pp_only" box (free). Any failure (blocked,
 changed shape, timeout) prints one line and leaves the odds file exactly as it was.
-Not pulled yet (the board has them, the model projects them, no market is defined for them): Rec Targets, Rush Attempts, Pass Attempts.
+NFL also pulls the volume markets PrizePicks posts and the Odds API does not (Rec Targets, Rush Attempts, Pass Attempts; config.PP_VOLUME_MARKETS), as PrizePicks-only lines with no consensus.
 """
 import argparse, csv, os, re
 from datetime import datetime, timezone
@@ -19,10 +19,11 @@ from . import config as C
 URL = "https://partner-api.prizepicks.com/projections"
 PRICE = -137
 COLS = ["ts", "event", "commence", "game", "home", "away", "player", "stat", "book", "line", "over", "under"]
-STAT = {"Receptions": "rec", "Receiving Yards": "recY", "Rush Yards": "rushY", "Pass Yards": "passY", "Pass Completions": "comp"}      # PrizePicks "Sacks" are defenders' sacks: not our quarterback-sacks market, so not pulled
+STAT = {"Receptions": "rec", "Receiving Yards": "recY", "Rush Yards": "rushY", "Pass Yards": "passY", "Pass Completions": "comp",
+        "Rec Targets": "tgt", "Rush Attempts": "car", "Pass Attempts": "att"}      # PrizePicks "Sacks" are defenders' sacks: not our quarterback-sacks market, so not pulled
 NFL_TEAM = {"JAC": "JAX", "WSH": "WAS", "LAR": "LA", "OAK": "LV", "SD": "LAC", "STL": "LA"}              # PrizePicks abbreviations -> nflverse's (what odds.csv uses)
 LEAGUES = {
-    "nfl": dict(id=9, tag="NFL", file="odds.csv", stats={v[0] for v in C.ODDS_MARKETS.values()}),
+    "nfl": dict(id=9, tag="NFL", file="odds.csv", stats={v[0] for v in [*C.ODDS_MARKETS.values(), *C.PP_VOLUME_MARKETS.values()]}),
     "cfb": dict(id=15, tag="CFB", file="cfb_odds.csv", stats={C.ODDS_MARKETS[m][0] for m in C.CFB_ODDS_MARKETS}),
 }
 

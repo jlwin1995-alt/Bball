@@ -14,7 +14,7 @@ const view = () => document.getElementById("view");
 const SCORE_LABEL = {passYd: "Pass yd", passTd: "Pass TD", intr: "INT", rushYd: "Rush yd", rushTd: "Rush TD", recYd: "Rec yd", recTd: "Rec TD", rec: "Reception", fum: "Fumble lost", two: "2-pt conv"};
 const POS = ["QB", "RB", "WR", "TE"];
 // stat key (as the model and the odds feed name it) -> field on the calc() result
-const MKT = {passY: "passY", rushY: "rushY", recY: "recY", rec: "rec", comp: "comp", sacks: "sacks"};
+const MKT = {passY: "passY", rushY: "rushY", recY: "recY", rec: "rec", comp: "comp", sacks: "sacks", tgt: "tgt", car: "car", att: "att"};
 const mktSpec = k => D.meta.markets[k];
 
 const warn = e => e != null && Math.abs(e) >= 15 ? ` <span title="An edge this large is usually the model having a player's role wrong (injury news, a depth-chart change, a game that has already started), not a bargain. Check before trusting it." style="cursor:help">⚠</span>` : "";

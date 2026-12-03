@@ -207,6 +207,14 @@ ODDS_MARKETS = {
 # College player props: the same book list, only the four yardage/reception markets (completions are not posted for college). A pull costs
 # (markets x 1 bookmaker group) credits per game, about 4, so a 45-game Saturday is roughly 180 per pull. Props appear late for college, so the
 # window is short and a game is not pulled again within CFB_PROPS_MIN_HOURS.
+# Volume markets PrizePicks posts and the Odds API does not (no sportsbook price, so no consensus): targets, carries, pass attempts. NOT in ODDS_MARKETS on purpose (that dict is the list of markets
+# requested from the API). The model already projects these volumes (p.tgt / p.car / p.att); spread sd = a + b x projection fitted on 2023-26 walk-forward projections (week 5 on; targets n 10,400,
+# carries 3,390, attempts 1,329; the projections ran 0.6 targets, 1.1 carries and 0.8 attempts below the mean outcome, as a median does). NFL only: college has no target data.
+PP_VOLUME_MARKETS = {
+    "pp_rec_targets": ("tgt", "Targets", 1.451, 0.291, "normal"),
+    "pp_rush_attempts": ("car", "Rush Att", 3.461, 0.192, "normal"),
+    "pp_pass_attempts": ("att", "Pass Att", 18.32, -0.297, "normal"),
+}
 CFB_ODDS_MARKETS = ["player_pass_yds", "player_rush_yds", "player_reception_yds", "player_receptions"]
 CFB_PROPS_HORIZON_HOURS = float(__import__("os").environ.get("CFB_PROPS_HORIZON_HOURS") or 30)
 CFB_PROPS_MIN_HOURS = 3
