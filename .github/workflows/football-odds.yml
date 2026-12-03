@@ -30,6 +30,10 @@ on:
         description: "Pull games starting within this many hours (default 72 on schedule; a manual run can reach further). Costs ~6 credits per game."
         type: string
         default: "72"
+      pp_only:
+        description: "Only refresh the PrizePicks lines from PrizePicks' own board (free, no Odds API credits), then rebuild lines.json"
+        type: boolean
+        default: false
       probe:
         description: "Diagnose instead of pull: list what the API has for the next game (spends a few credits; commits and deploys nothing)"
         type: boolean
@@ -58,7 +62,7 @@ jobs:
         id: key
         working-directory: .          # runs before checkout, so football/ does not exist yet
         run: |
-          if [ -z "$ODDS_API_KEY" ]; then echo "::notice::ODDS_API_KEY secret is not set; skipping odds refresh"; echo "skip=1" >> "$GITHUB_OUTPUT"; fi
+          if [ -z "$ODDS_API_KEY" ] && [ "${{ github.event.inputs.pp_only }}" != "true" ]; then echo "::notice::ODDS_API_KEY secret is not set; skipping odds refresh"; echo "skip=1" >> "$GITHUB_OUTPUT"; fi
       - uses: actions/checkout@v4
         if: steps.key.outputs.skip != '1'
       - uses: actions/setup-python@v5
@@ -73,8 +77,11 @@ jobs:
         if: steps.key.outputs.skip != '1' && github.event.inputs.probe == 'true'
         run: python -m pipeline.fetch_odds --probe
       - name: Fetch lines (the events list is free; props cost credits per game)
-        if: steps.key.outputs.skip != '1' && github.event.inputs.probe != 'true'
+        if: steps.key.outputs.skip != '1' && github.event.inputs.probe != 'true' && github.event.inputs.pp_only != 'true'
         run: python -m pipeline.fetch_odds ${{ github.event_name == 'workflow_dispatch' && '--force' || '' }}   # manual runs always pull
+      - name: Refresh the PrizePicks lines from PrizePicks' own board (free; any failure leaves the odds files as they were)
+        if: steps.key.outputs.skip != '1' && github.event.inputs.probe != 'true'
+        run: python -m pipeline.pp_refresh || echo "::warning::PrizePicks board refresh failed"
       - name: "Rebuild lines.json (no re-log - the accuracy log is written once, by the data refresh)"
         if: steps.key.outputs.skip != '1' && github.event.inputs.probe != 'true'
         run: python -m pipeline.build --no-log
