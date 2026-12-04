@@ -9,13 +9,12 @@ pid,name,team,status,note,ts
 5061575,Kon Knueppel,CHA,Out,Knueppel (hamstring) was diagnosed with a left hamstring strain Sunday and will be re-evaluated in four weeks.,2026-11-08T22:31Z
 2595516,Norman Powell,CHI,Out,Powell (hamstring) has been ruled out for Thursday's game against the Cavaliers.,2026-12-02T20:19Z
 5095151,Caleb Wilson,CHI,Out,"Wilson (hand) is expected to miss four to six weeks, Shams Charania of ESPN reports.",2026-11-12T21:35Z
-3992,James Harden,CLE,Day-To-Day,Harden (illness) is questionable for Thursday's game against Chicago.,2026-12-02T23:04Z
 4702134,Norchad Omier,CLE,Out,"Omier has agreed to a two-way contract with the Timberwolves, Michael Scotto of HoopsHype.com reports.",2026-12-01T19:07Z
 5106268,Nae'Qwan Tomlin,CLE,Out,"Tomlin was recently re-evaluated, with imaging revealing no significant improvement in the back injury.",2026-11-30T18:16Z
 4432158,Evan Mobley,CLE,Out,Mobley (toe) has been cleared for full basketball activities and is expected to progress toward a return to play over the next 1-2 weeks.,2026-11-30T18:11Z
-4432107,Marcus Sasser,DAL,Day-To-Day,Sasser is out for Wednesday's game against the Magic due to left tibialis posterior tendinopathy.,2026-12-03T05:53Z
-3138160,Caleb Martin,DAL,Day-To-Day,Martin (ankle) has been ruled out for Wednesday's game against the Magic.,2026-12-03T05:53Z
-5106040,Tobi Lawal,DAL,Out,Lawal (groin) won't play Wednesday versus the Magic.,2026-12-01T23:31Z
+4432107,Marcus Sasser,DAL,Day-To-Day,Sasser (leg) is listed as doubtful for Friday's game against the Spurs.,2026-12-03T22:51Z
+3138160,Caleb Martin,DAL,Day-To-Day,Martin (ankle) is doubtful for Friday's game against the Spurs.,2026-12-03T22:50Z
+5106040,Tobi Lawal,DAL,Out,Lawal (groin) is questionable for Friday's game against San Antonio.,2026-12-03T22:48Z
 5148538,Tarik Biberovic,DAL,Out,Biberovic (heel) will remain on the inactive list for Wednesday's game against the Magic.,2026-12-01T23:22Z
 4683688,Dereck Lively II,DAL,Out,Lively (foot) has been ruled out for Monday's game against Boston.,2026-11-29T22:57Z
 5279129,Sergio de Larrea,DAL,Out,De Larrea (knee) is out for Friday's game against the Suns.,2026-11-26T23:59Z
@@ -47,6 +46,7 @@ pid,name,team,status,note,ts
 2991070,Jerami Grant,MEM,Out,Grant was diagnosed with a grade 1 left calf strain and will be re-evaluated in two weeks.,2026-11-23T04:04Z
 5105550,GG Jackson,MEM,Out,Jackson underwent a procedure Wednesday to repair a broken fifth metatarsal in his left foot. He is expected to recover fully and will be re-evaluated in approximately three months.,2026-11-17T23:18Z
 5105462,Richie Saunders,MEM,Out,"Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN reports.",2026-11-07T17:24Z
+4601025,Pelle Larsson,MIA,Day-To-Day,"Larsson (ankle) won't return to Thursday's game against the Wizards, Anthony Chiang of the Miami Herald reports.",2026-12-04T02:15Z
 5214640,Kasparas Jakucionis,MIL,Out,Milwaukee recalled Jakucionis from the G League's Wisconsin Herd on Wednesday.,2026-12-03T15:34Z
 4397114,Cormac Ryan,MIL,Day-To-Day,"Ryan contributed 14 points (4-9 FG, 3-7 3Pt, 3-5 FT), six rebounds and one steal in 26 minutes during Wednesday's 125-104 preseason defeat against the Bulls.",2026-12-02T16:01Z
 3133628,Myles Turner,MIL,Out,"The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma City. An MRI confirmed the injury, and Turner will undergo treatment before being re-evaluated in six weeks.",2026-11-30T19:18Z
@@ -84,9 +84,8 @@ pid,name,team,status,note,ts
 4914336,Shaedon Sharpe,POR,Out,"Sharpe suffered a torn meniscus in his knee and is expected to miss six months, per Shams Charania of ESPN.",2026-08-24T20:23Z
 3064440,Zach LaVine,SAC,Out,"LaVine (knee) remains sidelined for at least two more weeks after an MRI revealed patellofemoral pain, James Ham of ESPN 1320 Sacramento reports.",2026-12-02T22:46Z
 3907387,Ben Simmons,SAC,Out,"Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports.",2026-10-21T04:22Z
-4845367,Stephon Castle,SA,Day-To-Day,Castle (hip) is listed as out for Wednesday's game against the Raptors.,2026-12-03T05:54Z
-6440,Tobias Harris,SA,Out,"Head coach Mitch Johnson said Sunday that Harris (calf) has been ramping up with live reps, and the coach expects him to return to game action ""soon,"" NBA reporter Matthew Tynan reports.",2026-11-29T19:26Z
-5101845,Jayden Quaintance,SA,Out,"Quaintance has been around the team but has not yet been cleared for basketball activities, Matt Guzman of SI.com reports.",2026-10-05T21:43Z
+5101845,Jayden Quaintance,SA,Out,Quaintance (knee) has been ruled out for Friday's game against the Mavericks.,2026-12-03T23:20Z
+6440,Tobias Harris,SA,Out,Harris (calf) is out for Friday's game against the Mavericks.,2026-12-03T23:19Z
 5093267,Collin Murray-Boyles,TOR,Day-To-Day,"Murray-Boyles (shin) is out for Wednesday against the Spurs, Josh Lewenberg of TSN.ca reports.",2026-12-03T05:55Z
 4431684,Trayce Jackson-Davis,TOR,Day-To-Day,"Jackson-Davis (ankle) won't return to Wednesday's game against the Spurs, Josh Lewenberg of TSN.ca reports.",2026-12-03T05:54Z
 4433134,Scottie Barnes,TOR,Day-To-Day,"Barnes (knee) is listed as out for Wednesday's game against the Spurs, Josh Lewenberg of TSN.ca reports.",2026-12-03T05:54Z
