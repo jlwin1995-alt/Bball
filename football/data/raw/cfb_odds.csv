@@ -1,383 +1,430 @@
 ts,event,commence,game,home,away,player,stat,book,line,over,under
-2026-12-03T20:36:26+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Caden Creel,passY,fanduel,203.5,-114,-114
-2026-12-03T20:36:26+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Deshawn Purdie,passY,fanduel,191.5,-114,-114
-2026-12-03T20:36:26+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Luke Gilbert,recY,fanduel,39.5,-114,-114
-2026-12-03T20:36:26+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Jamill Williams,recY,fanduel,24.5,-114,-114
-2026-12-03T20:36:26+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Deondre Johnson,recY,fanduel,47.5,-114,-114
-2026-12-03T20:36:26+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Darius Cannon,recY,fanduel,25.5,-118,-112
-2026-12-03T20:36:26+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Darius Cannon,rec,fanduel,2.5,106,-140
-2026-12-03T20:36:26+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Jamill Williams,rec,fanduel,2.5,-158,118
-2026-12-03T20:36:26+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Luke Gilbert,rec,fanduel,3.5,106,-140
-2026-12-03T20:36:26+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Deondre Johnson,rec,fanduel,3.5,-114,-114
-2026-12-03T20:36:26+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Deshawn Purdie,rushY,fanduel,30.5,-114,-114
-2026-12-03T20:36:26+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Caden Creel,rushY,fanduel,49.5,-114,-114
-2026-12-03T20:36:26+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Kam Davis,rushY,fanduel,78.5,-114,-114
-2026-12-03T20:36:26+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Terron Kellman,rushY,fanduel,34.5,-114,-114
-2026-12-03T20:36:26+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Caden Creel,passY,williamhill_us,203.5,-114,-115
-2026-12-03T20:36:26+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Deshawn Purdie,passY,williamhill_us,192.5,-114,-117
-2026-12-03T20:36:26+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Deondre Johnson,recY,williamhill_us,49.5,-117,-114
-2026-12-03T20:36:26+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Makai Jackson,recY,williamhill_us,73.5,-114,
-2026-12-03T20:36:26+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Darius Copeland,recY,williamhill_us,25.5,-115,
-2026-12-03T20:36:26+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Jamari Person,recY,williamhill_us,41.5,-113,-117
-2026-12-03T20:36:26+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Luke Gilbert,recY,williamhill_us,39.5,-117,-114
-2026-12-03T20:36:26+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Darius Cannon,recY,williamhill_us,25.5,-117,-114
-2026-12-03T20:36:26+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Jamill Williams,recY,williamhill_us,25.5,-114,-115
-2026-12-03T20:36:26+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Jamill Williams,rec,williamhill_us,2.5,-148,112
-2026-12-03T20:36:26+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Deondre Johnson,rec,williamhill_us,3.5,-121,-109
-2026-12-03T20:36:26+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Luke Gilbert,rec,williamhill_us,3.5,102,-136
-2026-12-03T20:36:26+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Darius Cannon,rec,williamhill_us,2.5,107,-141
-2026-12-03T20:36:26+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Deshawn Purdie,rushY,williamhill_us,31.5,-114,-115
-2026-12-03T20:36:26+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Kam Davis,rushY,williamhill_us,79.5,-115,-115
-2026-12-03T20:36:26+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Terron Kellman,rushY,williamhill_us,34.5,-127,-107
-2026-12-03T20:36:26+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Caden Creel,rushY,williamhill_us,49.5,-115,-114
-2026-12-03T20:36:26+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Caden Creel,passY,espnbet,204.5,-110,-120
-2026-12-03T20:36:26+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Deshawn Purdie,passY,espnbet,194.5,-110,-120
-2026-12-03T20:36:26+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Deondre Johnson,recY,espnbet,53.5,-105,-125
-2026-12-03T20:36:26+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Jamari Person,recY,espnbet,39.5,-130,100
-2026-12-03T20:36:26+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Darius Cannon,recY,espnbet,24.5,-130,100
-2026-12-03T20:36:26+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Darius Copeland,recY,espnbet,25.5,-120,-110
-2026-12-03T20:36:26+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Jamari Person,rec,espnbet,3.5,110,-140
-2026-12-03T20:36:26+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Darius Cannon,rec,espnbet,2.5,105,-135
-2026-12-03T20:36:26+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Deondre Johnson,rec,espnbet,3.5,-120,-110
-2026-12-03T20:36:26+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Darius Copeland,rec,espnbet,1.5,-300,210
-2026-12-03T20:36:26+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Kam Davis,rushY,espnbet,84.5,-110,-120
-2026-12-03T20:36:26+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Caden Creel,rushY,espnbet,49.5,-105,-125
-2026-12-03T20:36:26+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Deshawn Purdie,rushY,espnbet,34.5,100,-130
-2026-12-03T20:36:26+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Caden Creel,passY,prizepicks,203.5,-137,-137
-2026-12-03T20:36:26+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Deshawn Purdie,passY,prizepicks,191.5,-137,-137
-2026-12-03T20:36:26+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Makai Jackson,recY,prizepicks,71.5,-137,-137
-2026-12-03T20:36:26+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Deondre Johnson,recY,prizepicks,47.5,-137,-137
-2026-12-03T20:36:26+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Jamari Person,recY,prizepicks,41.5,-137,-137
-2026-12-03T20:36:26+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Luke Gilbert,recY,prizepicks,39.5,-137,-137
-2026-12-03T20:36:26+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Darius Copeland,recY,prizepicks,26.5,-137,-137
-2026-12-03T20:36:26+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Darius Cannon,recY,prizepicks,24.5,-137,-137
-2026-12-03T20:36:26+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Jamill Williams,recY,prizepicks,24.5,-137,-137
-2026-12-03T20:36:26+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Deondre Johnson,rec,prizepicks,3.5,-137,-137
-2026-12-03T20:36:26+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Kam Davis,rushY,prizepicks,78.5,-137,-137
-2026-12-03T20:36:26+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Caden Creel,rushY,prizepicks,49.5,-137,-137
-2026-12-03T20:36:26+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Terron Kellman,rushY,prizepicks,34.5,-137,-137
-2026-12-03T20:36:26+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Deshawn Purdie,rushY,prizepicks,30.5,-137,-137
-2026-12-03T20:36:26+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Jalen Likely,rushY,prizepicks,17.5,-137,-137
-2026-12-03T20:36:26+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Max Johnson,passY,fanduel,243.5,-114,-114
-2026-12-03T20:36:26+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Blake Baker,passY,fanduel,182.5,-114,-114
-2026-12-03T20:36:26+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Jalen Mickens,recY,fanduel,56.5,-114,-114
-2026-12-03T20:36:26+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Alex Taylor,recY,fanduel,71.5,-114,-114
-2026-12-03T20:36:26+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Eli Finley,recY,fanduel,55.5,-114,-114
-2026-12-03T20:36:26+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Marcus Calwise Jr.,recY,fanduel,44.5,-114,-114
-2026-12-03T20:36:26+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Talyn Shettron,recY,fanduel,20.5,-114,-114
-2026-12-03T20:36:26+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Josh Dallas,recY,fanduel,44.5,-114,-114
-2026-12-03T20:36:26+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Eli Finley,rec,fanduel,4.5,-122,-108
-2026-12-03T20:36:26+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Marcus Calwise Jr.,rec,fanduel,3.5,106,-140
-2026-12-03T20:36:26+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Jalen Mickens,rec,fanduel,4.5,-130,-102
-2026-12-03T20:36:26+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Josh Dallas,rec,fanduel,4.5,-102,-130
-2026-12-03T20:36:26+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Alex Taylor,rec,fanduel,5.5,-114,-114
-2026-12-03T20:36:26+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Talyn Shettron,rec,fanduel,1.5,-158,118
-2026-12-03T20:36:26+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Taeo Todd,rushY,fanduel,25.5,-114,-114
-2026-12-03T20:36:26+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,David Mbadinga,rushY,fanduel,28.5,-114,-114
-2026-12-03T20:36:26+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Rayshun Hurt,rushY,fanduel,27.5,-114,-114
-2026-12-03T20:36:26+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Blake Baker,passY,williamhill_us,183.5,-115,-114
-2026-12-03T20:36:26+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Max Johnson,passY,williamhill_us,243.5,-114,-115
-2026-12-03T20:36:26+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Josh Dallas,recY,williamhill_us,44.5,-113,-117
-2026-12-03T20:36:26+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Alex Taylor,recY,williamhill_us,72.5,-114,-115
-2026-12-03T20:36:26+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Marcus Calwise Jr.,recY,williamhill_us,44.5,-115,-114
-2026-12-03T20:36:26+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Jalen Mickens,recY,williamhill_us,57.5,-117,-113
-2026-12-03T20:36:26+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Talyn Shettron,recY,williamhill_us,20.5,-113,-118
-2026-12-03T20:36:26+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Eli Finley,recY,williamhill_us,55.5,-115,-115
-2026-12-03T20:36:26+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Josh Dallas,rec,williamhill_us,4.5,107,-138
-2026-12-03T20:36:26+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Marcus Calwise Jr.,rec,williamhill_us,3.5,101,-132
-2026-12-03T20:36:26+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Talyn Shettron,rec,williamhill_us,1.5,-143,109
-2026-12-03T20:36:26+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Alex Taylor,rec,williamhill_us,5.5,-117,-113
-2026-12-03T20:36:26+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Jalen Mickens,rec,williamhill_us,4.5,-134,101
-2026-12-03T20:36:26+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Eli Finley,rec,williamhill_us,4.5,-124,-107
-2026-12-03T20:36:26+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Rayshun Hurt,rushY,williamhill_us,27.5,-112,-120
-2026-12-03T20:36:26+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,David Mbadinga,rushY,williamhill_us,28.5,-115,-114
-2026-12-03T20:36:26+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Taeo Todd,rushY,williamhill_us,26.5,-115,-115
-2026-12-03T20:36:26+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Max Johnson,passY,betrivers,245.5,-120,
-2026-12-03T20:36:26+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Blake Baker,passY,betrivers,183.5,-120,
-2026-12-03T20:36:26+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Jalen Mickens,recY,betrivers,55.5,-122,
-2026-12-03T20:36:26+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Josh Dallas,recY,betrivers,45.5,-122,
-2026-12-03T20:36:26+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Talyn Shettron,recY,betrivers,23.5,-122,
-2026-12-03T20:36:26+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Marcus Calwise Jr.,recY,betrivers,41.5,-122,
-2026-12-03T20:36:26+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Alex Taylor,recY,betrivers,72.5,-118,
-2026-12-03T20:36:26+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Eli Finley,recY,betrivers,54.5,-122,
-2026-12-03T20:36:26+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Rayshun Hurt,rushY,betrivers,27.5,-124,
-2026-12-03T20:36:26+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,David Mbadinga,rushY,betrivers,28.5,-121,
-2026-12-03T20:36:26+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Taeo Todd,rushY,betrivers,25.5,-120,
-2026-12-03T20:36:26+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Max Johnson,passY,espnbet,248.5,-110,-120
-2026-12-03T20:36:26+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Eli Finley,recY,espnbet,54.5,-125,-105
-2026-12-03T20:36:26+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Jalen Mickens,recY,espnbet,59.5,-115,-115
-2026-12-03T20:36:26+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Alex Taylor,recY,espnbet,71.5,-130,100
-2026-12-03T20:36:26+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Josh Dallas,recY,espnbet,45.5,-105,-125
-2026-12-03T20:36:26+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Alex Taylor,rec,espnbet,5.5,-115,-115
-2026-12-03T20:36:26+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Eli Finley,rec,espnbet,4.5,-125,-105
-2026-12-03T20:36:26+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Jalen Mickens,rec,espnbet,5.5,135,-180
-2026-12-03T20:36:26+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Josh Dallas,rec,espnbet,3.5,-220,160
-2026-12-03T20:36:26+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Max Johnson,passY,prizepicks,243.5,-137,-137
-2026-12-03T20:36:26+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Blake Baker,passY,prizepicks,182.5,-137,-137
-2026-12-03T20:36:26+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Alex Taylor,recY,prizepicks,71.5,-137,-137
-2026-12-03T20:36:26+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Jalen Mickens,recY,prizepicks,56.5,-137,-137
-2026-12-03T20:36:26+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Eli Finley,recY,prizepicks,55.5,-137,-137
-2026-12-03T20:36:26+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Marcus Calwise Jr.,recY,prizepicks,44.5,-137,-137
-2026-12-03T20:36:26+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Josh Dallas,recY,prizepicks,44.5,-137,-137
-2026-12-03T20:36:26+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Talyn Shettron,recY,prizepicks,20.5,-137,-137
-2026-12-03T20:36:26+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Alex Taylor,rec,prizepicks,5.5,-137,-137
-2026-12-03T20:36:26+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Jalen Mickens,rec,prizepicks,4.5,-137,-137
-2026-12-03T20:36:26+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Eli Finley,rec,prizepicks,4.5,-137,-137
-2026-12-03T20:36:26+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Josh Dallas,rec,prizepicks,4.5,-137,-137
-2026-12-03T20:36:26+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Marcus Calwise Jr.,rec,prizepicks,3.5,-137,-137
-2026-12-03T20:36:26+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,David Mbadinga,rushY,prizepicks,28.5,-137,-137
-2026-12-03T20:36:26+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Rayshun Hurt,rushY,prizepicks,27.5,-137,-137
-2026-12-03T20:36:26+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Taeo Todd,rushY,prizepicks,25.5,-137,-137
-2026-12-03T20:36:26+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Blake Baker,rushY,prizepicks,6.5,-137,-137
-2026-12-03T20:36:26+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Blake Baker,passY,underdog,182.5,-137,-137
-2026-12-03T20:36:26+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Max Johnson,passY,underdog,243.5,-137,-137
-2026-12-03T20:36:26+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Talyn Shettron,recY,underdog,20.5,-137,-137
-2026-12-03T20:36:26+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Jalen Mickens,recY,underdog,56.5,-137,-137
-2026-12-03T20:36:26+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Alex Taylor,recY,underdog,71.5,-137,-137
-2026-12-03T20:36:26+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Marcus Calwise Jr.,recY,underdog,44.5,-137,-137
-2026-12-03T20:36:26+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Josh Dallas,recY,underdog,44.5,-137,-137
-2026-12-03T20:36:26+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Eli Finley,recY,underdog,55.5,-137,-137
-2026-12-03T20:36:26+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Alex Taylor,rec,underdog,5.5,-137,-137
-2026-12-03T20:36:26+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Eli Finley,rec,underdog,4.5,-137,-137
-2026-12-03T20:36:26+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Blake Baker,rushY,underdog,6.5,-137,
-2026-12-03T20:36:26+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,David Mbadinga,rushY,underdog,28.5,-137,-137
-2026-12-03T20:36:26+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Taeo Todd,rushY,underdog,25.5,-137,-137
-2026-12-03T20:36:26+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Rayshun Hurt,rushY,underdog,27.5,-137,-137
-2026-12-03T20:36:26+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Maddux Madsen,passY,fanduel,240.5,-114,-114
-2026-12-03T20:36:26+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Stone Saunders,passY,fanduel,172.5,-114,-114
-2026-12-03T20:36:26+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Dylan Riley,recY,fanduel,23.5,-112,-118
-2026-12-03T20:36:26+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Matt Wagner,recY,fanduel,32.5,-114,-114
-2026-12-03T20:36:26+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Nathan Acevedo,recY,fanduel,34.5,-114,-114
-2026-12-03T20:36:26+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Rasean Jones,recY,fanduel,86.5,-114,-114
-2026-12-03T20:36:26+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Akeem Wright,recY,fanduel,30.5,-114,-114
-2026-12-03T20:36:26+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Matt Wagner,rec,fanduel,2.5,-138,104
-2026-12-03T20:36:26+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Dylan Riley,rec,fanduel,2.5,112,-148
-2026-12-03T20:36:26+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Nathan Acevedo,rec,fanduel,2.5,-172,128
-2026-12-03T20:36:26+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Akeem Wright,rec,fanduel,2.5,106,-140
-2026-12-03T20:36:26+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Rasean Jones,rec,fanduel,5.5,-112,-118
-2026-12-03T20:36:26+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Sire Gaines,rushY,fanduel,66.5,-114,-114
-2026-12-03T20:36:26+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Maddux Madsen,rushY,fanduel,12.5,-114,-114
-2026-12-03T20:36:26+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Dylan Riley,rushY,fanduel,94.5,-114,-114
-2026-12-03T20:36:26+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Maddux Madsen,passY,williamhill_us,243.5,-130,-102
-2026-12-03T20:36:26+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Stone Saunders,passY,williamhill_us,174.5,-115,-115
-2026-12-03T20:36:26+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Matt Wagner,recY,williamhill_us,31.5,-113,-117
-2026-12-03T20:36:26+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Jaylon Hawkins,recY,williamhill_us,57.5,-115,-114
-2026-12-03T20:36:26+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Rasean Jones,recY,williamhill_us,87.5,-114,-115
-2026-12-03T20:36:26+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Akeem Wright,recY,williamhill_us,31.5,-113,-117
-2026-12-03T20:36:26+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Dylan Riley,recY,williamhill_us,22.5,-117,-113
-2026-12-03T20:36:26+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Nathan Acevedo,recY,williamhill_us,34.5,-115,-115
-2026-12-03T20:36:26+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Nathan Acevedo,rec,williamhill_us,2.5,-162,121
-2026-12-03T20:36:26+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Akeem Wright,rec,williamhill_us,2.5,104,-137
-2026-12-03T20:36:26+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Matt Wagner,rec,williamhill_us,2.5,-134,102
-2026-12-03T20:36:26+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Dylan Riley,rec,williamhill_us,2.5,101,-132
-2026-12-03T20:36:26+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Rasean Jones,rec,williamhill_us,5.5,-115,-114
-2026-12-03T20:36:26+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Sire Gaines,rushY,williamhill_us,67.5,-114,-115
-2026-12-03T20:36:26+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Dylan Riley,rushY,williamhill_us,94.5,-114,-117
-2026-12-03T20:36:26+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Maddux Madsen,rushY,williamhill_us,12.5,-112,-120
-2026-12-03T20:36:26+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Maddux Madsen,passY,espnbet,249.5,-110,-120
-2026-12-03T20:36:26+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Rasean Jones,recY,espnbet,89.5,-110,-120
-2026-12-03T20:36:26+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Jaylon Hawkins,recY,espnbet,59.5,-110,-120
-2026-12-03T20:36:26+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Akeem Wright,recY,espnbet,30.5,-125,-105
-2026-12-03T20:36:26+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Nathan Acevedo,recY,espnbet,35.5,-105,-125
-2026-12-03T20:36:26+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Matt Wagner,recY,espnbet,32.5,-110,-120
-2026-12-03T20:36:26+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Dylan Riley,recY,espnbet,25.5,100,-130
-2026-12-03T20:36:26+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Rasean Jones,rec,espnbet,5.5,-115,-115
-2026-12-03T20:36:26+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Dylan Riley,rec,espnbet,2.5,110,-140
-2026-12-03T20:36:26+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Akeem Wright,rec,espnbet,2.5,105,-135
-2026-12-03T20:36:26+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Matt Wagner,rec,espnbet,2.5,-135,105
-2026-12-03T20:36:26+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Sire Gaines,rushY,espnbet,69.5,-115,-115
-2026-12-03T20:36:26+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Dylan Riley,rushY,espnbet,94.5,-115,-115
-2026-12-03T20:36:26+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Lucky Sutton,rushY,espnbet,84.5,115,-150
-2026-12-03T20:36:26+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Maddux Madsen,rushY,espnbet,12.5,-120,-110
-2026-12-03T20:36:26+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Maddux Madsen,passY,prizepicks,240.5,-137,-137
-2026-12-03T20:36:26+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Stone Saunders,passY,prizepicks,172.5,-137,-137
-2026-12-03T20:36:26+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Rasean Jones,recY,prizepicks,86.5,-137,-137
-2026-12-03T20:36:26+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Jaylon Hawkins,recY,prizepicks,57.5,-137,-137
-2026-12-03T20:36:26+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Nathan Acevedo,recY,prizepicks,34.5,-137,-137
-2026-12-03T20:36:26+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Akeem Wright,recY,prizepicks,30.5,-137,-137
-2026-12-03T20:36:26+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Matt Wagner,recY,prizepicks,29.5,-137,-137
-2026-12-03T20:36:26+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Dylan Riley,recY,prizepicks,21.5,-137,-137
-2026-12-03T20:36:26+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Rasean Jones,rec,prizepicks,5.5,-137,-137
-2026-12-03T20:36:26+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Matt Wagner,rec,prizepicks,2.5,-137,-137
-2026-12-03T20:36:26+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Dylan Riley,rushY,prizepicks,94.5,-137,-137
-2026-12-03T20:36:26+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Lucky Sutton,rushY,prizepicks,76.5,-137,-137
-2026-12-03T20:36:26+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Sire Gaines,rushY,prizepicks,66.5,-137,-137
-2026-12-03T20:36:26+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Maddux Madsen,rushY,prizepicks,12.5,-137,-137
-2026-12-03T20:36:26+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Stone Saunders,passY,underdog,172.5,-137,-137
-2026-12-03T20:36:26+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Maddux Madsen,passY,underdog,240.5,-137,-137
-2026-12-03T20:36:26+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Dylan Riley,recY,underdog,20.5,-137,-137
-2026-12-03T20:36:26+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Nathan Acevedo,recY,underdog,34.5,-137,-137
-2026-12-03T20:36:26+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Jaylon Hawkins,recY,underdog,59.5,-137,
-2026-12-03T20:36:26+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Matt Wagner,recY,underdog,32.5,-137,-137
-2026-12-03T20:36:26+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Rasean Jones,recY,underdog,86.5,-137,-137
-2026-12-03T20:36:26+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Akeem Wright,recY,underdog,30.5,-137,-137
-2026-12-03T20:36:26+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Rasean Jones,rec,underdog,5.5,-137,-137
-2026-12-03T20:36:26+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Maddux Madsen,rushY,underdog,12.5,-137,-137
-2026-12-03T20:36:26+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Lucky Sutton,rushY,underdog,76.5,-137,
-2026-12-03T20:36:26+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Sire Gaines,rushY,underdog,66.5,-137,-137
-2026-12-03T20:36:26+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Dylan Riley,rushY,underdog,94.5,-137,-137
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Thomas Castellanos,passY,fanduel,225.5,-114,-114
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Devon Dampier,passY,fanduel,238.5,-114,-114
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,J'Koby Williams,recY,fanduel,17.5,-110,-120
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Kenny Johnson,recY,fanduel,59.5,-114,-114
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Terrance Carter Jr.,recY,fanduel,32.5,-114,-114
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Creed Whittemore,recY,fanduel,32.5,-114,-114
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Braden Pegan,recY,fanduel,59.5,-114,-114
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Larry Simmons,recY,fanduel,32.5,-114,-114
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Micah Hudson,recY,fanduel,25.5,-114,-114
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Hunter Andrews,recY,fanduel,8.5,-114,-114
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Noah Bennee,recY,fanduel,21.5,-114,-114
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Wayshawn Parker,recY,fanduel,13.5,-114,-114
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,J'Koby Williams,rec,fanduel,2.5,106,-140
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Kenny Johnson,rec,fanduel,3.5,-130,-102
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Braden Pegan,rec,fanduel,4.5,116,-154
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Wayshawn Parker,rec,fanduel,2.5,112,-148
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Ricky Johnson,rec,fanduel,1.5,130,-174
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Creed Whittemore,rec,fanduel,2.5,106,-140
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Larry Simmons,rec,fanduel,2.5,124,-166
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Terrance Carter Jr.,rec,fanduel,3.5,102,-136
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Noah Bennee,rec,fanduel,1.5,-205,152
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Hunter Andrews,rushY,fanduel,0.5,-130,-102
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,J'Koby Williams,rushY,fanduel,82.5,-114,-114
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Thomas Castellanos,rushY,fanduel,54.5,-114,-114
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Daniel Bray,rushY,fanduel,30.5,-118,-112
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Wayshawn Parker,rushY,fanduel,44.5,-114,-114
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Devon Dampier,rushY,fanduel,64.5,-114,-114
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Devon Dampier,passY,williamhill_us,241.5,-114,-115
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Thomas Castellanos,passY,williamhill_us,225.5,-115,-114
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Noah Bennee,recY,williamhill_us,21.5,-115,-115
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Ricky Johnson,recY,williamhill_us,15.5,-113,
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Braden Pegan,recY,williamhill_us,61.5,-114,-115
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Wayshawn Parker,recY,williamhill_us,16.5,-118,-112
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Hunter Andrews,recY,williamhill_us,7.5,-118,-113
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Kenny Johnson,recY,williamhill_us,60.5,-114,-115
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Terrance Carter Jr.,recY,williamhill_us,37.5,-115,-115
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Larry Simmons,recY,williamhill_us,32.5,-115,-115
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Creed Whittemore,recY,williamhill_us,33.5,-117,-113
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Micah Hudson,recY,williamhill_us,25.5,-114,-115
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,J'Koby Williams,recY,williamhill_us,17.5,-113,-117
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Larry Simmons,rec,williamhill_us,2.5,121,-159
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Terrance Carter Jr.,rec,williamhill_us,3.5,103,-136
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Kenny Johnson,rec,williamhill_us,3.5,-122,-108
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Ricky Johnson,rec,williamhill_us,1.5,125,-164
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,J'Koby Williams,rec,williamhill_us,2.5,104,-137
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Wayshawn Parker,rec,williamhill_us,2.5,116,-154
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Noah Bennee,rec,williamhill_us,2.5,132,-176
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Braden Pegan,rec,williamhill_us,4.5,114,-150
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Creed Whittemore,rec,williamhill_us,2.5,107,-141
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,J'Koby Williams,rushY,williamhill_us,82.5,-120,-113
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Wayshawn Parker,rushY,williamhill_us,53.5,-114,-115
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Devon Dampier,rushY,williamhill_us,66.5,-115,-115
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Daniel Bray,rushY,williamhill_us,32.5,-115,-114
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Thomas Castellanos,rushY,williamhill_us,56.5,-114,-115
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Devon Dampier,passY,espnbet,239.5,-125,-105
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Thomas Castellanos,passY,espnbet,224.5,-120,-110
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Kenny Johnson,recY,espnbet,64.5,-105,-125
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Braden Pegan,recY,espnbet,64.5,-105,-125
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Creed Whittemore,recY,espnbet,34.5,-105,-125
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Micah Hudson,recY,espnbet,24.5,-125,-105
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,J'Koby Williams,recY,espnbet,17.5,-110,-120
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Ricky Johnson,recY,espnbet,14.5,-130,100
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Jackson Bennee,recY,espnbet,22.5,-105,-125
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Larry Simmons,recY,espnbet,34.5,100,-130
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Wayshawn Parker,recY,espnbet,17.5,100,-130
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Kenny Johnson,rec,espnbet,3.5,-130,100
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Creed Whittemore,rec,espnbet,3.5,230,-330
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Braden Pegan,rec,espnbet,3.5,-190,140
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,J'Koby Williams,rec,espnbet,2.5,105,-135
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Wayshawn Parker,rec,espnbet,2.5,115,-150
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Jackson Bennee,rec,espnbet,2.5,135,-180
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Ricky Johnson,rec,espnbet,1.5,130,-170
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Larry Simmons,rec,espnbet,2.5,125,-160
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Micah Hudson,rec,espnbet,1.5,105,-135
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,J'Koby Williams,rushY,espnbet,84.5,-120,-110
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Thomas Castellanos,rushY,espnbet,59.5,-110,-120
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Wayshawn Parker,rushY,espnbet,54.5,-115,-115
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Devon Dampier,rushY,espnbet,69.5,-125,-105
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Devon Dampier,passY,betmgm,246.5,-115,-115
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Thomas Castellanos,passY,betmgm,222.5,-115,-115
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Micah Hudson,recY,betmgm,25.5,-115,-115
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Terrance Carter Jr.,recY,betmgm,38.5,-115,-115
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Kenny Johnson,recY,betmgm,57.5,-115,-115
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Larry Simmons,recY,betmgm,33.5,-115,-115
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Noah Bennee,recY,betmgm,20.5,-115,-115
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Wayshawn Parker,recY,betmgm,20.5,115,-155
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Braden Pegan,recY,betmgm,63.5,-115,-115
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Creed Whittemore,recY,betmgm,36.5,-111,-118
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Daniel Bray,rushY,betmgm,31.5,-115,-115
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,J'Koby Williams,rushY,betmgm,80.5,-115,-115
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Devon Dampier,rushY,betmgm,65.5,-115,-115
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Wayshawn Parker,rushY,betmgm,54.5,-115,-115
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Thomas Castellanos,rushY,betmgm,57.5,-115,-115
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Thomas Castellanos,passY,underdog,225.5,-137,-137
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Devon Dampier,passY,underdog,238.5,-137,-137
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,J'Koby Williams,recY,underdog,17.5,-137,-137
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Wayshawn Parker,recY,underdog,16.5,-137,-137
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Creed Whittemore,recY,underdog,32.5,-137,-137
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Braden Pegan,recY,underdog,59.5,-137,-137
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Micah Hudson,recY,underdog,25.5,-137,-137
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Kenny Johnson,recY,underdog,59.5,-137,-137
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Larry Simmons,recY,underdog,32.5,-137,-137
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Terrance Carter Jr.,recY,underdog,32.5,-137,-137
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Noah Bennee,recY,underdog,21.5,-137,-137
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Hunter Andrews,recY,underdog,8.5,-137,-137
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Thomas Castellanos,rushY,underdog,54.5,-137,-137
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Devon Dampier,rushY,underdog,64.5,-137,-137
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,J'Koby Williams,rushY,underdog,82.5,-137,-137
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Daniel Bray,rushY,underdog,30.5,-137,-137
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Wayshawn Parker,rushY,underdog,49.5,-137,-137
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Devon Dampier,passY,prizepicks,238.5,-137,-137
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Thomas Castellanos,passY,prizepicks,225.5,-137,-137
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Braden Pegan,recY,prizepicks,59.5,-137,-137
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Kenny Johnson,recY,prizepicks,59.5,-137,-137
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Terrance Carter Jr.,recY,prizepicks,32.5,-137,-137
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Creed Whittemore,recY,prizepicks,32.5,-137,-137
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Larry Simmons,recY,prizepicks,32.5,-137,-137
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Micah Hudson,recY,prizepicks,25.5,-137,-137
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Noah Bennee,recY,prizepicks,21.5,-137,-137
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Ricky Johnson,recY,prizepicks,18.5,-137,-137
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,J'Koby Williams,recY,prizepicks,17.5,-137,-137
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Wayshawn Parker,recY,prizepicks,16.5,-137,-137
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Hunter Andrews,recY,prizepicks,8.5,-137,-137
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Braden Pegan,rec,prizepicks,4.0,-137,-137
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Kenny Johnson,rec,prizepicks,3.5,-137,-137
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,J'Koby Williams,rushY,prizepicks,82.5,-137,-137
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Devon Dampier,rushY,prizepicks,64.5,-137,-137
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Thomas Castellanos,rushY,prizepicks,54.5,-137,-137
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Wayshawn Parker,rushY,prizepicks,54.5,-137,-137
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Daniel Bray,rushY,prizepicks,30.5,-137,-137
-2026-12-03T20:36:26+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Hunter Andrews,rushY,prizepicks,0.5,-137,-137
-2026-12-03T20:36:26+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,Luke Moga,passY,fanduel,192.5,-114,-114
-2026-12-03T20:36:26+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,Chris Kiel,recY,fanduel,15.5,-114,-114
-2026-12-03T20:36:26+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,Bailen George,recY,fanduel,65.5,-114,-114
-2026-12-03T20:36:26+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,Reis Kessel,recY,fanduel,23.5,-114,-114
-2026-12-03T20:36:26+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,Jackson Williams,recY,fanduel,60.5,-114,-114
-2026-12-03T20:36:26+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,Mekhi Collins,recY,fanduel,26.5,-114,-114
-2026-12-03T20:36:26+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,Mekhi Collins,rec,fanduel,2.5,124,-166
-2026-12-03T20:36:26+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,Bailen George,rec,fanduel,4.5,106,-140
-2026-12-03T20:36:26+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,Reis Kessel,rec,fanduel,2.5,130,-174
-2026-12-03T20:36:26+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,Jackson Williams,rec,fanduel,4.5,-114,-114
-2026-12-03T20:36:26+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,Nathan Hayes,rushY,fanduel,13.5,-114,-114
-2026-12-03T20:36:26+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,Nathan Hayes,passY,williamhill_us,168.5,-114,-115
-2026-12-03T20:36:26+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,Luke Moga,passY,williamhill_us,193.5,-117,-114
-2026-12-03T20:36:26+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,Chris Kiel,recY,williamhill_us,14.5,-114,-115
-2026-12-03T20:36:26+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,Bailen George,recY,williamhill_us,64.5,-130,-102
-2026-12-03T20:36:26+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,Mekhi Collins,recY,williamhill_us,25.5,-115,-114
-2026-12-03T20:36:26+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,Reis Kessel,recY,williamhill_us,23.5,-115,-114
-2026-12-03T20:36:26+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,Jackson Williams,recY,williamhill_us,60.5,-115,-115
-2026-12-03T20:36:26+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,Jackson Williams,rec,williamhill_us,4.5,-113,-118
-2026-12-03T20:36:26+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,Bailen George,rec,williamhill_us,4.5,103,-136
-2026-12-03T20:36:26+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,Mekhi Collins,rec,williamhill_us,2.5,128,-170
-2026-12-03T20:36:26+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,Nathan Hayes,rushY,williamhill_us,12.5,-118,-112
-2026-12-03T20:36:26+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,Nathan Hayes,passY,betrivers,173.5,-113,
-2026-12-03T20:36:26+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,Luke Moga,passY,betrivers,197.5,-125,
-2026-12-03T20:36:26+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,Jackson Williams,recY,betrivers,56.5,-118,
-2026-12-03T20:36:26+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,Cade Keith,recY,betrivers,33.5,-122,
-2026-12-03T20:36:26+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,Bailen George,recY,betrivers,63.5,-125,
-2026-12-03T20:36:26+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,Chris Kiel,recY,betrivers,13.5,-118,
-2026-12-03T20:36:26+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,Reis Kessel,recY,betrivers,22.5,-118,
-2026-12-03T20:36:26+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,Mekhi Collins,recY,betrivers,25.5,-115,
-2026-12-03T20:36:26+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,Kiefer Sibley,rushY,betrivers,75.5,-127,
-2026-12-03T20:36:26+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,Nathan Hayes,rushY,betrivers,13.5,-122,
-2026-12-03T20:36:26+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,DJ Scott,rushY,betrivers,44.5,-118,
-2026-12-03T20:36:26+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,Luke Moga,passY,espnbet,194.5,-115,-115
+2026-12-04T08:33:04+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Caden Creel,passY,fanduel,199.5,-114,-114
+2026-12-04T08:33:04+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Deshawn Purdie,passY,fanduel,188.5,-114,-114
+2026-12-04T08:33:04+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Ronnel Johnson,recY,fanduel,22.5,-114,-114
+2026-12-04T08:33:04+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Jamill Williams,recY,fanduel,24.5,-114,-114
+2026-12-04T08:33:04+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Deondre Johnson,recY,fanduel,47.5,-114,-114
+2026-12-04T08:33:04+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Darius Cannon,recY,fanduel,25.5,-118,-112
+2026-12-04T08:33:04+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Luke Gilbert,recY,fanduel,39.5,-114,-114
+2026-12-04T08:33:04+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Ronnel Johnson,rec,fanduel,2.5,-114,-114
+2026-12-04T08:33:04+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Luke Gilbert,rec,fanduel,3.5,106,-140
+2026-12-04T08:33:04+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Deondre Johnson,rec,fanduel,3.5,-114,-114
+2026-12-04T08:33:04+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Darius Cannon,rec,fanduel,2.5,106,-140
+2026-12-04T08:33:04+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Jamill Williams,rec,fanduel,2.5,-158,118
+2026-12-04T08:33:04+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Deshawn Purdie,rushY,fanduel,32.5,-114,-114
+2026-12-04T08:33:04+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Caden Creel,rushY,fanduel,49.5,-114,-114
+2026-12-04T08:33:04+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Kam Davis,rushY,fanduel,78.5,-114,-114
+2026-12-04T08:33:04+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Terron Kellman,rushY,fanduel,32.5,-114,-114
+2026-12-04T08:33:04+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Caden Creel,passY,williamhill_us,200.5,-114,-115
+2026-12-04T08:33:04+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Deshawn Purdie,passY,williamhill_us,190.5,-114,-117
+2026-12-04T08:33:04+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Deondre Johnson,recY,williamhill_us,49.5,-117,-114
+2026-12-04T08:33:04+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Makai Jackson,recY,williamhill_us,73.5,-114,
+2026-12-04T08:33:04+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Darius Copeland,recY,williamhill_us,25.5,-115,
+2026-12-04T08:33:04+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Jamari Person,recY,williamhill_us,41.5,-113,-117
+2026-12-04T08:33:04+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Ronnel Johnson,recY,williamhill_us,22.5,-115,-114
+2026-12-04T08:33:04+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Luke Gilbert,recY,williamhill_us,40.5,-117,-114
+2026-12-04T08:33:04+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Darius Cannon,recY,williamhill_us,25.5,-117,-114
+2026-12-04T08:33:04+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Jamill Williams,recY,williamhill_us,25.5,-114,-115
+2026-12-04T08:33:04+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Jamill Williams,rec,williamhill_us,2.5,-148,112
+2026-12-04T08:33:04+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Deondre Johnson,rec,williamhill_us,3.5,-121,-109
+2026-12-04T08:33:04+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Luke Gilbert,rec,williamhill_us,3.5,102,-136
+2026-12-04T08:33:04+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Darius Cannon,rec,williamhill_us,2.5,107,-141
+2026-12-04T08:33:04+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Deshawn Purdie,rushY,williamhill_us,36.5,-114,-115
+2026-12-04T08:33:04+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Kam Davis,rushY,williamhill_us,79.5,-115,-115
+2026-12-04T08:33:04+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Terron Kellman,rushY,williamhill_us,32.5,-127,-107
+2026-12-04T08:33:04+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Caden Creel,rushY,williamhill_us,49.5,-115,-114
+2026-12-04T08:33:04+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Caden Creel,passY,espnbet,204.5,-105,-125
+2026-12-04T08:33:04+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Deshawn Purdie,passY,espnbet,189.5,-125,-105
+2026-12-04T08:33:04+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Deondre Johnson,recY,espnbet,49.5,-125,-105
+2026-12-04T08:33:04+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Jamari Person,recY,espnbet,39.5,-125,-105
+2026-12-04T08:33:04+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Darius Cannon,recY,espnbet,24.5,-130,100
+2026-12-04T08:33:04+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Darius Copeland,recY,espnbet,25.5,-115,-115
+2026-12-04T08:33:04+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Jamari Person,rec,espnbet,3.5,115,-150
+2026-12-04T08:33:04+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Darius Cannon,rec,espnbet,2.5,105,-135
+2026-12-04T08:33:04+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Deondre Johnson,rec,espnbet,3.5,-120,-110
+2026-12-04T08:33:04+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Darius Copeland,rec,espnbet,2.5,120,-155
+2026-12-04T08:33:04+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Kam Davis,rushY,espnbet,79.5,-125,-105
+2026-12-04T08:33:04+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Caden Creel,rushY,espnbet,49.5,-120,-110
+2026-12-04T08:33:04+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Deshawn Purdie,rushY,espnbet,34.5,-125,-105
+2026-12-04T08:33:04+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Max Johnson,passY,fanduel,243.5,-114,-114
+2026-12-04T08:33:04+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Blake Baker,passY,fanduel,182.5,-114,-114
+2026-12-04T08:33:04+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Jalen Mickens,recY,fanduel,56.5,-114,-114
+2026-12-04T08:33:04+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Alex Taylor,recY,fanduel,71.5,-114,-114
+2026-12-04T08:33:04+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Eli Finley,recY,fanduel,55.5,-114,-114
+2026-12-04T08:33:04+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Marcus Calwise Jr.,recY,fanduel,44.5,-114,-114
+2026-12-04T08:33:04+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Andre Greene Jr.,recY,fanduel,33.5,-114,-114
+2026-12-04T08:33:04+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Talyn Shettron,recY,fanduel,20.5,-114,-114
+2026-12-04T08:33:04+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Josh Dallas,recY,fanduel,44.5,-114,-114
+2026-12-04T08:33:04+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,River Helms,recY,fanduel,39.5,-114,-114
+2026-12-04T08:33:04+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Eli Finley,rec,fanduel,4.5,-130,-102
+2026-12-04T08:33:04+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Marcus Calwise Jr.,rec,fanduel,3.5,106,-140
+2026-12-04T08:33:04+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Jalen Mickens,rec,fanduel,4.5,-130,-102
+2026-12-04T08:33:04+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Josh Dallas,rec,fanduel,4.5,-102,-130
+2026-12-04T08:33:04+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Andre Greene Jr.,rec,fanduel,3.5,102,-136
+2026-12-04T08:33:04+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Alex Taylor,rec,fanduel,5.5,-114,-114
+2026-12-04T08:33:04+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Talyn Shettron,rec,fanduel,1.5,-158,118
+2026-12-04T08:33:04+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,River Helms,rec,fanduel,3.5,102,-136
+2026-12-04T08:33:04+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Taeo Todd,rushY,fanduel,25.5,-114,-114
+2026-12-04T08:33:04+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,David Mbadinga,rushY,fanduel,28.5,-114,-114
+2026-12-04T08:33:04+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Weston Bryan,rushY,fanduel,14.5,-114,-114
+2026-12-04T08:33:04+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Rayshun Hurt,rushY,fanduel,23.5,-114,-114
+2026-12-04T08:33:04+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Blake Baker,passY,williamhill_us,183.5,-115,-114
+2026-12-04T08:33:04+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Max Johnson,passY,williamhill_us,243.5,-114,-115
+2026-12-04T08:33:04+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Josh Dallas,recY,williamhill_us,44.5,-113,-117
+2026-12-04T08:33:04+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Alex Taylor,recY,williamhill_us,72.5,-114,-115
+2026-12-04T08:33:04+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Andre Greene Jr.,recY,williamhill_us,33.5,-117,-114
+2026-12-04T08:33:04+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Marcus Calwise Jr.,recY,williamhill_us,45.5,-115,-114
+2026-12-04T08:33:04+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Jalen Mickens,recY,williamhill_us,57.5,-117,-113
+2026-12-04T08:33:04+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,River Helms,recY,williamhill_us,39.5,-117,-114
+2026-12-04T08:33:04+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Talyn Shettron,recY,williamhill_us,20.5,-113,-118
+2026-12-04T08:33:04+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Eli Finley,recY,williamhill_us,55.5,-115,-115
+2026-12-04T08:33:04+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Josh Dallas,rec,williamhill_us,4.5,107,-138
+2026-12-04T08:33:04+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Marcus Calwise Jr.,rec,williamhill_us,3.5,101,-132
+2026-12-04T08:33:04+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Talyn Shettron,rec,williamhill_us,1.5,-143,109
+2026-12-04T08:33:04+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Alex Taylor,rec,williamhill_us,5.5,-117,-113
+2026-12-04T08:33:04+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Jalen Mickens,rec,williamhill_us,4.5,-139,106
+2026-12-04T08:33:04+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Eli Finley,rec,williamhill_us,4.5,-124,-107
+2026-12-04T08:33:04+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Rayshun Hurt,rushY,williamhill_us,23.5,-112,-118
+2026-12-04T08:33:04+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,David Mbadinga,rushY,williamhill_us,28.5,-115,-114
+2026-12-04T08:33:04+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Weston Bryan,rushY,williamhill_us,14.5,-115,-114
+2026-12-04T08:33:04+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Taeo Todd,rushY,williamhill_us,26.5,-115,-115
+2026-12-04T08:33:04+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Max Johnson,passY,betrivers,245.5,-120,
+2026-12-04T08:33:04+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Blake Baker,passY,betrivers,183.5,-120,
+2026-12-04T08:33:04+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Jalen Mickens,recY,betrivers,55.5,-122,
+2026-12-04T08:33:04+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Josh Dallas,recY,betrivers,45.5,-122,
+2026-12-04T08:33:04+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Talyn Shettron,recY,betrivers,23.5,-117,
+2026-12-04T08:33:04+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Marcus Calwise Jr.,recY,betrivers,41.5,-127,
+2026-12-04T08:33:04+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Alex Taylor,recY,betrivers,72.5,-118,
+2026-12-04T08:33:04+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Eli Finley,recY,betrivers,54.5,-122,
+2026-12-04T08:33:04+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Rayshun Hurt,rushY,betrivers,27.5,-124,
+2026-12-04T08:33:04+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,David Mbadinga,rushY,betrivers,28.5,-121,
+2026-12-04T08:33:04+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Taeo Todd,rushY,betrivers,25.5,-120,
+2026-12-04T08:33:04+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Max Johnson,passY,espnbet,243.5,-120,-110
+2026-12-04T08:33:04+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Alex Taylor,recY,espnbet,76.5,-110,-120
+2026-12-04T08:33:04+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Eli Finley,recY,espnbet,54.5,-125,-105
+2026-12-04T08:33:04+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Jalen Mickens,recY,espnbet,59.5,-115,-115
+2026-12-04T08:33:04+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Josh Dallas,recY,espnbet,45.5,-105,-125
+2026-12-04T08:33:04+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Alex Taylor,rec,espnbet,5.5,-115,-115
+2026-12-04T08:33:04+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Eli Finley,rec,espnbet,4.5,-130,100
+2026-12-04T08:33:04+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Jalen Mickens,rec,espnbet,4.5,-130,100
+2026-12-04T08:33:04+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Josh Dallas,rec,espnbet,4.5,100,-130
+2026-12-04T08:33:04+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Max Johnson,passY,underdog,243.5,-137,-137
+2026-12-04T08:33:04+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Blake Baker,passY,underdog,182.5,-137,-137
+2026-12-04T08:33:04+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Talyn Shettron,recY,underdog,20.5,-137,-137
+2026-12-04T08:33:04+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Alex Taylor,recY,underdog,71.5,-137,-137
+2026-12-04T08:33:04+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Jalen Mickens,recY,underdog,56.5,-137,-137
+2026-12-04T08:33:04+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Marcus Calwise Jr.,recY,underdog,44.5,-137,-137
+2026-12-04T08:33:04+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Josh Dallas,recY,underdog,44.5,-137,-137
+2026-12-04T08:33:04+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Eli Finley,recY,underdog,55.5,-137,-137
+2026-12-04T08:33:04+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Alex Taylor,rec,underdog,5.5,-137,-137
+2026-12-04T08:33:04+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Blake Baker,rushY,underdog,6.5,-137,
+2026-12-04T08:33:04+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Taeo Todd,rushY,underdog,25.5,-137,-137
+2026-12-04T08:33:04+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,David Mbadinga,rushY,underdog,28.5,-137,-137
+2026-12-04T08:33:04+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Rayshun Hurt,rushY,underdog,23.5,-137,-137
+2026-12-04T08:33:04+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Maddux Madsen,passY,fanduel,240.5,-114,-114
+2026-12-04T08:33:04+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Stone Saunders,passY,fanduel,172.5,-114,-114
+2026-12-04T08:33:04+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Dylan Riley,recY,fanduel,23.5,-112,-118
+2026-12-04T08:33:04+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Matt Wagner,recY,fanduel,32.5,-114,-114
+2026-12-04T08:33:04+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Nathan Acevedo,recY,fanduel,34.5,-114,-114
+2026-12-04T08:33:04+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Rasean Jones,recY,fanduel,86.5,-114,-114
+2026-12-04T08:33:04+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Akeem Wright,recY,fanduel,30.5,-114,-114
+2026-12-04T08:33:04+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Matt Wagner,rec,fanduel,2.5,-138,104
+2026-12-04T08:33:04+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Dylan Riley,rec,fanduel,2.5,112,-148
+2026-12-04T08:33:04+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Nathan Acevedo,rec,fanduel,2.5,-172,128
+2026-12-04T08:33:04+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Akeem Wright,rec,fanduel,2.5,106,-140
+2026-12-04T08:33:04+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Rasean Jones,rec,fanduel,5.5,-112,-118
+2026-12-04T08:33:04+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Sire Gaines,rushY,fanduel,66.5,-114,-114
+2026-12-04T08:33:04+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Maddux Madsen,rushY,fanduel,12.5,-114,-114
+2026-12-04T08:33:04+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Dylan Riley,rushY,fanduel,94.5,-114,-114
+2026-12-04T08:33:04+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Lucky Sutton,rushY,fanduel,73.5,-114,-114
+2026-12-04T08:33:04+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Maddux Madsen,passY,williamhill_us,243.5,-130,-102
+2026-12-04T08:33:04+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Stone Saunders,passY,williamhill_us,174.5,-115,-115
+2026-12-04T08:33:04+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Matt Wagner,recY,williamhill_us,32.5,-113,-117
+2026-12-04T08:33:04+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Jaylon Hawkins,recY,williamhill_us,57.5,-115,
+2026-12-04T08:33:04+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Rasean Jones,recY,williamhill_us,87.5,-114,-115
+2026-12-04T08:33:04+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Akeem Wright,recY,williamhill_us,30.5,-113,-117
+2026-12-04T08:33:04+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Dylan Riley,recY,williamhill_us,23.5,-117,-113
+2026-12-04T08:33:04+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Nathan Acevedo,recY,williamhill_us,34.5,-115,-115
+2026-12-04T08:33:04+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Nathan Acevedo,rec,williamhill_us,2.5,-162,121
+2026-12-04T08:33:04+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Akeem Wright,rec,williamhill_us,2.5,104,-137
+2026-12-04T08:33:04+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Matt Wagner,rec,williamhill_us,2.5,-129,-103
+2026-12-04T08:33:04+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Dylan Riley,rec,williamhill_us,2.5,101,-132
+2026-12-04T08:33:04+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Rasean Jones,rec,williamhill_us,5.5,-115,-114
+2026-12-04T08:33:04+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Lucky Sutton,rushY,williamhill_us,73.5,-114,-117
+2026-12-04T08:33:04+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Sire Gaines,rushY,williamhill_us,67.5,-114,-115
+2026-12-04T08:33:04+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Dylan Riley,rushY,williamhill_us,95.5,-114,-117
+2026-12-04T08:33:04+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Maddux Madsen,rushY,williamhill_us,12.5,-112,-120
+2026-12-04T08:33:04+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Maddux Madsen,passY,betmgm,241.5,-115,-115
+2026-12-04T08:33:04+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Matt Wagner,recY,betmgm,32.5,-115,-115
+2026-12-04T08:33:04+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Dylan Riley,recY,betmgm,23.5,-111,-118
+2026-12-04T08:33:04+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Akeem Wright,recY,betmgm,30.5,-115,-115
+2026-12-04T08:33:04+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Nathan Acevedo,recY,betmgm,35.5,-111,-120
+2026-12-04T08:33:04+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Rasean Jones,recY,betmgm,88.5,-111,-120
+2026-12-04T08:33:04+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Dylan Riley,rushY,betmgm,95.5,-115,-115
+2026-12-04T08:33:04+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Sire Gaines,rushY,betmgm,66.5,-115,-115
+2026-12-04T08:33:04+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Maddux Madsen,passY,espnbet,249.5,-110,-120
+2026-12-04T08:33:04+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Rasean Jones,recY,espnbet,89.5,-115,-115
+2026-12-04T08:33:04+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Jaylon Hawkins,recY,espnbet,59.5,-120,-110
+2026-12-04T08:33:04+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Akeem Wright,recY,espnbet,30.5,-120,-110
+2026-12-04T08:33:04+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Nathan Acevedo,recY,espnbet,35.5,-105,-125
+2026-12-04T08:33:04+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Matt Wagner,recY,espnbet,32.5,-110,-120
+2026-12-04T08:33:04+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Dylan Riley,recY,espnbet,25.5,-105,-125
+2026-12-04T08:33:04+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Rasean Jones,rec,espnbet,5.5,-115,-115
+2026-12-04T08:33:04+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Matt Wagner,rec,espnbet,2.5,-135,105
+2026-12-04T08:33:04+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Dylan Riley,rec,espnbet,2.5,110,-140
+2026-12-04T08:33:04+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Nathan Acevedo,rec,espnbet,2.5,-180,135
+2026-12-04T08:33:04+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Akeem Wright,rec,espnbet,2.5,105,-135
+2026-12-04T08:33:04+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Sire Gaines,rushY,espnbet,69.5,-105,-125
+2026-12-04T08:33:04+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Dylan Riley,rushY,espnbet,99.5,-120,-110
+2026-12-04T08:33:04+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Lucky Sutton,rushY,espnbet,74.5,-120,-110
+2026-12-04T08:33:04+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Maddux Madsen,rushY,espnbet,12.5,-120,-110
+2026-12-04T08:33:04+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Stone Saunders,passY,underdog,172.5,-137,-137
+2026-12-04T08:33:04+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Maddux Madsen,passY,underdog,240.5,-137,-137
+2026-12-04T08:33:04+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Dylan Riley,recY,underdog,23.5,-137,-137
+2026-12-04T08:33:04+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Jaylon Hawkins,recY,underdog,59.5,-137,
+2026-12-04T08:33:04+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Nathan Acevedo,recY,underdog,34.5,-137,-137
+2026-12-04T08:33:04+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Matt Wagner,recY,underdog,32.5,-137,-137
+2026-12-04T08:33:04+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Rasean Jones,recY,underdog,86.5,-137,-137
+2026-12-04T08:33:04+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Akeem Wright,recY,underdog,30.5,-137,-137
+2026-12-04T08:33:04+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Rasean Jones,rec,underdog,5.5,-137,-137
+2026-12-04T08:33:04+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Maddux Madsen,rushY,underdog,12.5,-137,-137
+2026-12-04T08:33:04+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Dylan Riley,rushY,underdog,94.5,-137,-137
+2026-12-04T08:33:04+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Sire Gaines,rushY,underdog,66.5,-137,-137
+2026-12-04T08:33:04+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Lucky Sutton,rushY,underdog,73.5,-137,-137
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Thomas Castellanos,passY,fanduel,225.5,-114,-114
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Devon Dampier,passY,fanduel,238.5,-114,-114
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Kenny Johnson,recY,fanduel,59.5,-114,-114
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Terrance Carter Jr.,recY,fanduel,32.5,-114,-114
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Braden Pegan,recY,fanduel,59.5,-114,-114
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Wayshawn Parker,recY,fanduel,14.5,-114,-114
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Micah Hudson,recY,fanduel,25.5,-114,-114
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Noah Bennee,recY,fanduel,21.5,-114,-114
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,J'Koby Williams,recY,fanduel,17.5,-110,-120
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Creed Whittemore,recY,fanduel,32.5,-114,-114
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Larry Simmons,recY,fanduel,32.5,-114,-114
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Hunter Andrews,recY,fanduel,8.5,-114,-114
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Kenny Johnson,rec,fanduel,3.5,-102,-130
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Braden Pegan,rec,fanduel,4.5,112,-148
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Wayshawn Parker,rec,fanduel,2.5,102,-136
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Ricky Johnson,rec,fanduel,1.5,130,-174
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Terrance Carter Jr.,rec,fanduel,2.5,-188,140
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Noah Bennee,rec,fanduel,1.5,-205,152
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,J'Koby Williams,rec,fanduel,2.5,134,-180
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Creed Whittemore,rec,fanduel,2.5,106,-140
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Larry Simmons,rec,fanduel,2.5,124,-166
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Hunter Andrews,rushY,fanduel,0.5,-130,-102
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,J'Koby Williams,rushY,fanduel,82.5,-114,-114
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Thomas Castellanos,rushY,fanduel,54.5,-114,-114
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Daniel Bray,rushY,fanduel,30.5,-118,-112
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Wayshawn Parker,rushY,fanduel,45.5,-118,-112
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Devon Dampier,rushY,fanduel,64.5,-114,-114
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Devon Dampier,passY,williamhill_us,241.5,-114,-115
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Thomas Castellanos,passY,williamhill_us,225.5,-115,-114
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Noah Bennee,recY,williamhill_us,21.5,-115,-115
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Hunter Andrews,recY,williamhill_us,8.5,-118,-113
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Kenny Johnson,recY,williamhill_us,59.5,-114,-115
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Terrance Carter Jr.,recY,williamhill_us,37.5,-115,-115
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Ricky Johnson,recY,williamhill_us,15.5,-113,
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Larry Simmons,recY,williamhill_us,33.5,-115,-115
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Creed Whittemore,recY,williamhill_us,33.5,-117,-113
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Micah Hudson,recY,williamhill_us,25.5,-114,-115
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,J'Koby Williams,recY,williamhill_us,17.5,-113,-117
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Braden Pegan,recY,williamhill_us,61.5,-114,-115
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Wayshawn Parker,recY,williamhill_us,15.5,-118,-112
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Larry Simmons,rec,williamhill_us,2.5,121,-159
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Kenny Johnson,rec,williamhill_us,3.5,-108,-122
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Terrance Carter Jr.,rec,williamhill_us,2.5,-170,129
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Ricky Johnson,rec,williamhill_us,1.5,125,-164
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,J'Koby Williams,rec,williamhill_us,2.5,134,-179
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Wayshawn Parker,rec,williamhill_us,2.5,-104,-127
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Noah Bennee,rec,williamhill_us,1.5,-193,143
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Braden Pegan,rec,williamhill_us,4.5,114,-150
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Creed Whittemore,rec,williamhill_us,2.5,107,-141
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Wayshawn Parker,rushY,williamhill_us,53.5,-114,-115
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Devon Dampier,rushY,williamhill_us,66.5,-115,-115
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Daniel Bray,rushY,williamhill_us,32.5,-115,-114
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Thomas Castellanos,rushY,williamhill_us,56.5,-114,-115
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,J'Koby Williams,rushY,williamhill_us,82.5,-120,-113
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Devon Dampier,passY,espnbet,239.5,-120,-110
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Thomas Castellanos,passY,espnbet,229.5,-110,-120
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Kenny Johnson,recY,espnbet,59.5,-120,-110
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Braden Pegan,recY,espnbet,64.5,100,-130
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Creed Whittemore,recY,espnbet,34.5,-105,-125
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Micah Hudson,recY,espnbet,24.5,-120,-110
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,J'Koby Williams,recY,espnbet,17.5,-110,-120
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Ricky Johnson,recY,espnbet,19.5,100,-130
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Jackson Bennee,recY,espnbet,22.5,-105,-125
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Larry Simmons,recY,espnbet,34.5,100,-130
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Wayshawn Parker,recY,espnbet,17.5,-105,-125
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Kenny Johnson,rec,espnbet,3.5,-110,-120
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Braden Pegan,rec,espnbet,4.5,115,-150
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Creed Whittemore,rec,espnbet,2.5,105,-135
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,J'Koby Williams,rec,espnbet,2.5,140,-190
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Micah Hudson,rec,espnbet,1.5,105,-135
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Wayshawn Parker,rec,espnbet,2.5,100,-130
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Jackson Bennee,rec,espnbet,2.5,135,-180
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Ricky Johnson,rec,espnbet,1.5,130,-170
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Larry Simmons,rec,espnbet,2.5,125,-160
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,J'Koby Williams,rushY,espnbet,84.5,-110,-120
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Thomas Castellanos,rushY,espnbet,59.5,-110,-120
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Wayshawn Parker,rushY,espnbet,54.5,-120,-110
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Devon Dampier,rushY,espnbet,69.5,-110,-120
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Devon Dampier,passY,betmgm,246.5,-115,-115
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Thomas Castellanos,passY,betmgm,222.5,-115,-115
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Micah Hudson,recY,betmgm,25.5,-115,-115
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Terrance Carter Jr.,recY,betmgm,38.5,-115,-115
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Kenny Johnson,recY,betmgm,57.5,-115,-115
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Larry Simmons,recY,betmgm,33.5,-115,-115
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Noah Bennee,recY,betmgm,20.5,-115,-115
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Wayshawn Parker,recY,betmgm,20.5,115,-155
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Braden Pegan,recY,betmgm,63.5,-115,-115
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Creed Whittemore,recY,betmgm,36.5,-111,-118
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Daniel Bray,rushY,betmgm,31.5,-115,-115
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,J'Koby Williams,rushY,betmgm,80.5,-115,-115
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Devon Dampier,rushY,betmgm,65.5,-115,-115
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Wayshawn Parker,rushY,betmgm,54.5,-115,-115
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Thomas Castellanos,rushY,betmgm,57.5,-115,-115
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Thomas Castellanos,passY,underdog,225.5,-137,-137
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Devon Dampier,passY,underdog,238.5,-137,-137
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,J'Koby Williams,recY,underdog,17.5,-137,-137
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Wayshawn Parker,recY,underdog,14.5,-137,-137
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Braden Pegan,recY,underdog,59.5,-137,-137
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Creed Whittemore,recY,underdog,32.5,-137,-137
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Larry Simmons,recY,underdog,32.5,-137,-137
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Micah Hudson,recY,underdog,25.5,-137,-137
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Kenny Johnson,recY,underdog,59.5,-137,-137
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Terrance Carter Jr.,recY,underdog,32.5,-137,-137
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Hunter Andrews,recY,underdog,8.5,-137,-137
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Noah Bennee,recY,underdog,21.5,-137,-137
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Wayshawn Parker,rec,underdog,2.5,-137,-137
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Thomas Castellanos,rushY,underdog,54.5,-137,-137
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Devon Dampier,rushY,underdog,64.5,-137,-137
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Daniel Bray,rushY,underdog,30.5,-137,-137
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,J'Koby Williams,rushY,underdog,82.5,-137,-137
+2026-12-04T08:33:04+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Wayshawn Parker,rushY,underdog,45.5,-137,-137
+2026-12-04T08:33:04+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,Luke Moga,passY,fanduel,192.5,-114,-114
+2026-12-04T08:33:04+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,Reis Kessel,recY,fanduel,23.5,-114,-114
+2026-12-04T08:33:04+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,Chris Kiel,recY,fanduel,15.5,-114,-114
+2026-12-04T08:33:04+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,Bailen George,recY,fanduel,65.5,-114,-114
+2026-12-04T08:33:04+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,Jackson Williams,recY,fanduel,57.5,-114,-114
+2026-12-04T08:33:04+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,Mekhi Collins,recY,fanduel,26.5,-114,-114
+2026-12-04T08:33:04+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,Reis Kessel,rec,fanduel,2.5,130,-174
+2026-12-04T08:33:04+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,Mekhi Collins,rec,fanduel,2.5,124,-166
+2026-12-04T08:33:04+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,Bailen George,rec,fanduel,4.5,106,-140
+2026-12-04T08:33:04+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,Jackson Williams,rec,fanduel,4.5,-114,-114
+2026-12-04T08:33:04+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,Luke Moga,passY,williamhill_us,193.5,-117,-114
+2026-12-04T08:33:04+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,Chris Kiel,recY,williamhill_us,14.5,-114,-115
+2026-12-04T08:33:04+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,Bailen George,recY,williamhill_us,64.5,-130,-102
+2026-12-04T08:33:04+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,Mekhi Collins,recY,williamhill_us,26.5,-115,-114
+2026-12-04T08:33:04+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,Reis Kessel,recY,williamhill_us,23.5,-115,-114
+2026-12-04T08:33:04+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,Jackson Williams,recY,williamhill_us,58.5,-115,-115
+2026-12-04T08:33:04+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,Mekhi Collins,rec,williamhill_us,2.5,128,-170
+2026-12-04T08:33:04+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,Jackson Williams,rec,williamhill_us,4.5,-113,-118
+2026-12-04T08:33:04+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,Bailen George,rec,williamhill_us,4.5,103,-136
+2026-12-04T08:33:04+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,Nathan Hayes,rushY,williamhill_us,12.5,-113,
+2026-12-04T08:33:04+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,Nathan Hayes,passY,betrivers,167.5,-121,
+2026-12-04T08:33:04+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,Luke Moga,passY,betrivers,198.5,-125,
+2026-12-04T08:33:04+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,Chris Kiel,recY,betrivers,12.5,-124,
+2026-12-04T08:33:04+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,Cade Keith,recY,betrivers,33.5,-122,
+2026-12-04T08:33:04+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,Bailen George,recY,betrivers,64.5,-122,
+2026-12-04T08:33:04+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,Mekhi Collins,recY,betrivers,24.5,-125,
+2026-12-04T08:33:04+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,Reis Kessel,recY,betrivers,21.5,-122,
+2026-12-04T08:33:04+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,Jackson Williams,recY,betrivers,54.5,-120,
+2026-12-04T08:33:04+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,DJ Scott,rushY,betrivers,43.5,-122,
+2026-12-04T08:33:04+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,Kiefer Sibley,rushY,betrivers,77.5,-117,
+2026-12-04T08:33:04+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,Nathan Hayes,rushY,betrivers,13.5,-122,
+2026-12-04T08:33:04+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,Luke Moga,passY,betmgm,192.5,-115,-115
+2026-12-04T08:33:04+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,Chris Kiel,recY,betmgm,14.5,-111,-118
+2026-12-04T08:33:04+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,Mekhi Collins,recY,betmgm,26.5,-120,-111
+2026-12-04T08:33:04+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,Reis Kessel,recY,betmgm,20.5,-120,-111
+2026-12-04T08:33:04+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,Bailen George,recY,betmgm,62.5,-115,-115
+2026-12-04T08:33:04+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,Jackson Williams,recY,betmgm,57.5,-115,-115
+2026-12-04T08:33:04+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,Luke Moga,passY,espnbet,194.5,-115,-115
+2026-12-04T08:33:09+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Alex Taylor,recY,prizepicks,71.5,-137,-137
+2026-12-04T08:33:09+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Akeem Wright,recY,prizepicks,30.5,-137,-137
+2026-12-04T08:33:09+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Nathan Acevedo,recY,prizepicks,34.5,-137,-137
+2026-12-04T08:33:09+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Braden Pegan,rec,prizepicks,4.0,-137,-137
+2026-12-04T08:33:09+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Rasean Jones,rec,prizepicks,5.5,-137,-137
+2026-12-04T08:33:09+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Rasean Jones,recY,prizepicks,86.5,-137,-137
+2026-12-04T08:33:09+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Eli Finley,rec,prizepicks,4.5,-137,-137
+2026-12-04T08:33:09+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Marcus Calwise Jr.,recY,prizepicks,44.5,-137,-137
+2026-12-04T08:33:09+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Micah Hudson,recY,prizepicks,25.5,-137,-137
+2026-12-04T08:33:09+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Darius Cannon,recY,prizepicks,24.5,-137,-137
+2026-12-04T08:33:09+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Luke Gilbert,recY,prizepicks,39.5,-137,-137
+2026-12-04T08:33:09+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Josh Dallas,recY,prizepicks,44.5,-137,-137
+2026-12-04T08:33:09+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Caden Creel,rushY,prizepicks,49.5,-137,-137
+2026-12-04T08:33:09+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Eli Finley,recY,prizepicks,55.5,-137,-137
+2026-12-04T08:33:09+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Jalen Mickens,recY,prizepicks,56.5,-137,-137
+2026-12-04T08:33:09+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,Cade Keith,rec,prizepicks,3.0,-137,-137
+2026-12-04T08:33:09+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Sire Gaines,rushY,prizepicks,66.5,-137,-137
+2026-12-04T08:33:09+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,David Mbadinga,rushY,prizepicks,28.5,-137,-137
+2026-12-04T08:33:09+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Taeo Todd,rushY,prizepicks,25.5,-137,-137
+2026-12-04T08:33:09+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,J'Koby Williams,rushY,prizepicks,82.5,-137,-137
+2026-12-04T08:33:09+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Noah Bennee,recY,prizepicks,21.5,-137,-137
+2026-12-04T08:33:09+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Creed Whittemore,recY,prizepicks,32.5,-137,-137
+2026-12-04T08:33:09+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Ricky Johnson,recY,prizepicks,18.5,-137,-137
+2026-12-04T08:33:09+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Hunter Andrews,recY,prizepicks,8.5,-137,-137
+2026-12-04T08:33:09+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Devon Dampier,passY,prizepicks,238.5,-137,-137
+2026-12-04T08:33:09+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Larry Simmons,recY,prizepicks,32.5,-137,-137
+2026-12-04T08:33:09+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Josh Dallas,rec,prizepicks,4.5,-137,-137
+2026-12-04T08:33:09+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Blake Baker,passY,prizepicks,182.5,-137,-137
+2026-12-04T08:33:09+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Dylan Riley,rushY,prizepicks,94.5,-137,-137
+2026-12-04T08:33:09+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Max Johnson,passY,prizepicks,243.5,-137,-137
+2026-12-04T08:33:09+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,Jackson Williams,rec,prizepicks,4.5,-137,-137
+2026-12-04T08:33:09+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Jamill Williams,recY,prizepicks,24.5,-137,-137
+2026-12-04T08:33:09+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Matt Wagner,rec,prizepicks,2.5,-137,-137
+2026-12-04T08:33:09+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,Luke Moga,passY,prizepicks,192.5,-137,-137
+2026-12-04T08:33:09+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Alex Taylor,rec,prizepicks,5.5,-137,-137
+2026-12-04T08:33:09+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Talyn Shettron,recY,prizepicks,20.5,-137,-137
+2026-12-04T08:33:09+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Makai Jackson,recY,prizepicks,71.5,-137,-137
+2026-12-04T08:33:09+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Deondre Johnson,rec,prizepicks,3.5,-137,-137
+2026-12-04T08:33:09+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Kam Davis,rushY,prizepicks,78.5,-137,-137
+2026-12-04T08:33:09+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Marcus Calwise Jr.,rec,prizepicks,3.5,-137,-137
+2026-12-04T08:33:09+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Jaylon Hawkins,recY,prizepicks,57.5,-137,-137
+2026-12-04T08:33:09+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Devon Dampier,rushY,prizepicks,64.5,-137,-137
+2026-12-04T08:33:09+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Thomas Castellanos,passY,prizepicks,225.5,-137,-137
+2026-12-04T08:33:09+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Stone Saunders,passY,prizepicks,172.5,-137,-137
+2026-12-04T08:33:09+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,DJ Scott,recY,prizepicks,5.5,-137,-137
+2026-12-04T08:33:09+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Deondre Johnson,recY,prizepicks,47.5,-137,-137
+2026-12-04T08:33:09+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,DJ Scott,rushY,prizepicks,44.5,-137,-137
+2026-12-04T08:33:09+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,Kiefer Sibley,rushY,prizepicks,76.5,-137,-137
+2026-12-04T08:33:09+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,Nathan Hayes,rushY,prizepicks,11.5,-137,-137
+2026-12-04T08:33:09+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Weston Bryan,rushY,prizepicks,14.5,-137,-137
+2026-12-04T08:33:09+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,Jackson Williams,recY,prizepicks,57.5,-137,-137
+2026-12-04T08:33:09+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,River Helms,recY,prizepicks,39.5,-137,-137
+2026-12-04T08:33:09+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Matt Wagner,recY,prizepicks,32.5,-137,-137
+2026-12-04T08:33:09+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Jalen Mickens,rec,prizepicks,5.0,-137,-137
+2026-12-04T08:33:09+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Wayshawn Parker,rushY,prizepicks,54.5,-137,-137
+2026-12-04T08:33:09+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Maddux Madsen,rushY,prizepicks,12.5,-137,-137
+2026-12-04T08:33:09+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Terron Kellman,rushY,prizepicks,32.5,-137,-137
+2026-12-04T08:33:09+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Caden Creel,passY,prizepicks,199.5,-137,-137
+2026-12-04T08:33:09+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,Chris Kiel,rec,prizepicks,1.5,-137,-137
+2026-12-04T08:33:09+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,Cade Keith,recY,prizepicks,35.5,-137,-137
+2026-12-04T08:33:09+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,Nathan Hayes,passY,prizepicks,160.5,-137,-137
+2026-12-04T08:33:09+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Maddux Madsen,passY,prizepicks,240.5,-137,-137
+2026-12-04T08:33:09+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Deshawn Purdie,passY,prizepicks,188.5,-137,-137
+2026-12-04T08:33:09+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Kenny Johnson,rec,prizepicks,3.5,-137,-137
+2026-12-04T08:33:09+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Wayshawn Parker,recY,prizepicks,14.5,-137,-137
+2026-12-04T08:33:09+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Blake Baker,rushY,prizepicks,6.5,-137,-137
+2026-12-04T08:33:09+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Wayshawn Parker,rec,prizepicks,2.5,-137,-137
+2026-12-04T08:33:09+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Deshawn Purdie,rushY,prizepicks,33.5,-137,-137
+2026-12-04T08:33:09+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Ronnel Johnson,recY,prizepicks,22.5,-137,-137
+2026-12-04T08:33:09+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Darius Copeland,recY,prizepicks,25.5,-137,-137
+2026-12-04T08:33:09+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Jalen Likely,rushY,prizepicks,17.5,-137,-137
+2026-12-04T08:33:09+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Jamari Person,recY,prizepicks,40.5,-137,-137
+2026-12-04T08:33:09+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Ronnel Johnson,rec,prizepicks,2.5,-137,-137
+2026-12-04T08:33:09+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Terrance Carter Jr.,recY,prizepicks,32.5,-137,-137
+2026-12-04T08:33:09+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,Bailen George,recY,prizepicks,65.5,-137,-137
+2026-12-04T08:33:09+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Thomas Castellanos,rushY,prizepicks,54.5,-137,-137
+2026-12-04T08:33:09+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Braden Pegan,recY,prizepicks,59.5,-137,-137
+2026-12-04T08:33:09+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Kenny Johnson,recY,prizepicks,59.5,-137,-137
+2026-12-04T08:33:09+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Hunter Andrews,rushY,prizepicks,0.5,-137,-137
+2026-12-04T08:33:09+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,Reis Kessel,recY,prizepicks,23.5,-137,-137
+2026-12-04T08:33:09+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Andre Greene Jr.,recY,prizepicks,33.5,-137,-137
+2026-12-04T08:33:09+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Daniel Bray,rushY,prizepicks,30.5,-137,-137
+2026-12-04T08:33:09+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Lucky Sutton,rushY,prizepicks,73.5,-137,-137
+2026-12-04T08:33:09+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Dylan Riley,recY,prizepicks,23.5,-137,-137
+2026-12-04T08:33:09+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Rayshun Hurt,rushY,prizepicks,23.5,-137,-137
+2026-12-04T08:33:09+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,Chris Kiel,recY,prizepicks,15.5,-137,-137
+2026-12-04T08:33:09+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,Mekhi Collins,recY,prizepicks,26.5,-137,-137
+2026-12-04T08:33:09+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,J'Koby Williams,recY,prizepicks,17.5,-137,-137

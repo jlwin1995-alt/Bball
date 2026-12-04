@@ -1797,8 +1797,6 @@ commence,game,player_id,stat,book,line,over,under,ts,week
 2026-11-22T02:30:00Z,San Diego State @ Boise State,5254150,rushY,fanduel,59.5,-112.0,-112.0,2026-11-22T01:10:39+00:00,12
 2026-11-22T02:30:00Z,San Diego State @ Boise State,5254150,rushY,williamhill_us,60.5,-114.0,-115.0,2026-11-22T01:10:39+00:00,12
 2026-11-22T02:30:00Z,San Diego State @ Boise State,5216639,recY,fanduel,48.5,-112.0,-112.0,2026-11-22T01:10:39+00:00,12
-2026-11-22T02:30:00Z,San Diego State @ Boise State,4912453,rushY,fanduel,60.5,-112.0,-112.0,2026-11-22T01:10:39+00:00,12
-2026-11-22T02:30:00Z,San Diego State @ Boise State,4912453,rushY,williamhill_us,61.5,-117.0,-113.0,2026-11-22T01:10:39+00:00,12
 2026-11-22T03:15:00Z,Oklahoma State @ Arizona State,5258016,rushY,fanduel,98.5,-116.0,-112.0,2026-11-22T01:10:39+00:00,12
 2026-11-22T03:15:00Z,Oklahoma State @ Arizona State,5258016,rushY,williamhill_us,98.5,-114.0,-115.0,2026-11-22T01:10:39+00:00,12
 2026-11-22T03:15:00Z,Oklahoma State @ Arizona State,5209382,rushY,fanduel,101.5,-112.0,-112.0,2026-11-22T01:10:39+00:00,12
@@ -3921,269 +3919,300 @@ commence,game,player_id,stat,book,line,over,under,ts,week
 2026-11-29T03:00:00Z,Oregon State @ Fresno State,4685445,rushY,espnbet,44.5,-120.0,-110.0,2026-11-29T01:58:40+00:00,13
 2026-11-29T04:00:00Z,Sacramento State @ Hawai'i,5211117,passY,fanduel,199.5,-112.0,-112.0,2026-11-29T01:58:40+00:00,13
 2026-11-29T04:00:00Z,Sacramento State @ Hawai'i,5401458,passY,fanduel,144.5,-112.0,-112.0,2026-11-29T01:58:40+00:00,13
-2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5122157,passY,fanduel,203.5,-114.0,-114.0,2026-12-03T20:36:26+00:00,14
-2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5122157,passY,williamhill_us,203.5,-114.0,-115.0,2026-12-03T20:36:26+00:00,14
-2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5122157,passY,espnbet,204.5,-110.0,-120.0,2026-12-03T20:36:26+00:00,14
-2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5122157,rushY,fanduel,49.5,-114.0,-114.0,2026-12-03T20:36:26+00:00,14
-2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5122157,rushY,williamhill_us,49.5,-115.0,-114.0,2026-12-03T20:36:26+00:00,14
-2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5122157,rushY,espnbet,49.5,-105.0,-125.0,2026-12-03T20:36:26+00:00,14
-2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5160197,rec,fanduel,2.5,106.0,-140.0,2026-12-03T20:36:26+00:00,14
-2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5160197,rec,williamhill_us,2.5,107.0,-141.0,2026-12-03T20:36:26+00:00,14
-2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5160197,rec,espnbet,2.5,105.0,-135.0,2026-12-03T20:36:26+00:00,14
-2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5160197,recY,fanduel,25.5,-118.0,-112.0,2026-12-03T20:36:26+00:00,14
-2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5160197,recY,williamhill_us,25.5,-117.0,-114.0,2026-12-03T20:36:26+00:00,14
-2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5160197,recY,espnbet,24.5,-130.0,100.0,2026-12-03T20:36:26+00:00,14
-2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5162399,rec,espnbet,1.5,-300.0,210.0,2026-12-03T20:36:26+00:00,14
-2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5162399,recY,williamhill_us,25.5,-115.0,,2026-12-03T20:36:26+00:00,14
-2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5162399,recY,espnbet,25.5,-120.0,-110.0,2026-12-03T20:36:26+00:00,14
-2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5069231,rec,fanduel,3.5,-114.0,-114.0,2026-12-03T20:36:26+00:00,14
-2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5069231,rec,williamhill_us,3.5,-121.0,-109.0,2026-12-03T20:36:26+00:00,14
-2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5069231,rec,espnbet,3.5,-120.0,-110.0,2026-12-03T20:36:26+00:00,14
-2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5069231,recY,fanduel,47.5,-114.0,-114.0,2026-12-03T20:36:26+00:00,14
-2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5069231,recY,williamhill_us,49.5,-117.0,-114.0,2026-12-03T20:36:26+00:00,14
-2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5069231,recY,espnbet,53.5,-105.0,-125.0,2026-12-03T20:36:26+00:00,14
-2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5138131,passY,fanduel,191.5,-114.0,-114.0,2026-12-03T20:36:26+00:00,14
-2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5138131,passY,williamhill_us,192.5,-114.0,-117.0,2026-12-03T20:36:26+00:00,14
-2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5138131,passY,espnbet,194.5,-110.0,-120.0,2026-12-03T20:36:26+00:00,14
-2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5138131,rushY,fanduel,30.5,-114.0,-114.0,2026-12-03T20:36:26+00:00,14
-2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5138131,rushY,williamhill_us,31.5,-114.0,-115.0,2026-12-03T20:36:26+00:00,14
-2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5138131,rushY,espnbet,34.5,100.0,-130.0,2026-12-03T20:36:26+00:00,14
-2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5117836,rec,espnbet,3.5,110.0,-140.0,2026-12-03T20:36:26+00:00,14
-2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5117836,recY,williamhill_us,41.5,-113.0,-117.0,2026-12-03T20:36:26+00:00,14
-2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5117836,recY,espnbet,39.5,-130.0,100.0,2026-12-03T20:36:26+00:00,14
-2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5087930,rec,fanduel,2.5,-158.0,118.0,2026-12-03T20:36:26+00:00,14
-2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5087930,rec,williamhill_us,2.5,-148.0,112.0,2026-12-03T20:36:26+00:00,14
-2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5087930,recY,fanduel,24.5,-114.0,-114.0,2026-12-03T20:36:26+00:00,14
-2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5087930,recY,williamhill_us,25.5,-114.0,-115.0,2026-12-03T20:36:26+00:00,14
-2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5079364,rushY,fanduel,78.5,-114.0,-114.0,2026-12-03T20:36:26+00:00,14
-2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5079364,rushY,williamhill_us,79.5,-115.0,-115.0,2026-12-03T20:36:26+00:00,14
-2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5079364,rushY,espnbet,84.5,-110.0,-120.0,2026-12-03T20:36:26+00:00,14
-2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5265478,rec,fanduel,3.5,106.0,-140.0,2026-12-03T20:36:26+00:00,14
-2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5265478,rec,williamhill_us,3.5,102.0,-136.0,2026-12-03T20:36:26+00:00,14
-2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5265478,recY,fanduel,39.5,-114.0,-114.0,2026-12-03T20:36:26+00:00,14
-2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5265478,recY,williamhill_us,39.5,-117.0,-114.0,2026-12-03T20:36:26+00:00,14
-2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5088336,recY,williamhill_us,73.5,-114.0,,2026-12-03T20:36:26+00:00,14
-2026-12-04T23:00:00Z,Jacksonville State @ Liberty,4880964,rushY,fanduel,34.5,-114.0,-114.0,2026-12-03T20:36:26+00:00,14
-2026-12-04T23:00:00Z,Jacksonville State @ Liberty,4880964,rushY,williamhill_us,34.5,-127.0,-107.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5079736,rec,fanduel,5.5,-114.0,-114.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5079736,rec,williamhill_us,5.5,-117.0,-113.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5079736,rec,espnbet,5.5,-115.0,-115.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5079736,recY,fanduel,71.5,-114.0,-114.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5079736,recY,williamhill_us,72.5,-114.0,-115.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5079736,recY,betrivers,72.5,-118.0,,2026-12-03T20:36:26+00:00,14
-2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5079736,recY,espnbet,71.5,-130.0,100.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5150998,passY,fanduel,182.5,-114.0,-114.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5150998,passY,williamhill_us,183.5,-115.0,-114.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5150998,passY,betrivers,183.5,-120.0,,2026-12-03T20:36:26+00:00,14
-2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5151112,rushY,fanduel,28.5,-114.0,-114.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5151112,rushY,williamhill_us,28.5,-115.0,-114.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5151112,rushY,betrivers,28.5,-121.0,,2026-12-03T20:36:26+00:00,14
-2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5121453,rec,fanduel,4.5,-122.0,-108.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5121453,rec,williamhill_us,4.5,-124.0,-107.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5121453,rec,espnbet,4.5,-125.0,-105.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5121453,recY,fanduel,55.5,-114.0,-114.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5121453,recY,williamhill_us,55.5,-115.0,-115.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5121453,recY,betrivers,54.5,-122.0,,2026-12-03T20:36:26+00:00,14
-2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5121453,recY,espnbet,54.5,-125.0,-105.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5218381,rec,fanduel,4.5,-130.0,-102.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5218381,rec,williamhill_us,4.5,-134.0,101.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5218381,rec,espnbet,5.5,135.0,-180.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5218381,recY,fanduel,56.5,-114.0,-114.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5218381,recY,williamhill_us,57.5,-117.0,-113.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5218381,recY,betrivers,55.5,-122.0,,2026-12-03T20:36:26+00:00,14
-2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5218381,recY,espnbet,59.5,-115.0,-115.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,4838527,rec,fanduel,4.5,-102.0,-130.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,4838527,rec,williamhill_us,4.5,107.0,-138.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,4838527,rec,espnbet,3.5,-220.0,160.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,4838527,recY,fanduel,44.5,-114.0,-114.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,4838527,recY,williamhill_us,44.5,-113.0,-117.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,4838527,recY,betrivers,45.5,-122.0,,2026-12-03T20:36:26+00:00,14
-2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,4838527,recY,espnbet,45.5,-105.0,-125.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5224217,rec,fanduel,3.5,106.0,-140.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5224217,rec,williamhill_us,3.5,101.0,-132.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5224217,recY,fanduel,44.5,-114.0,-114.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5224217,recY,williamhill_us,44.5,-115.0,-114.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5224217,recY,betrivers,41.5,-122.0,,2026-12-03T20:36:26+00:00,14
-2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,4685740,passY,fanduel,243.5,-114.0,-114.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,4685740,passY,williamhill_us,243.5,-114.0,-115.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,4685740,passY,betrivers,245.5,-120.0,,2026-12-03T20:36:26+00:00,14
-2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,4685740,passY,espnbet,248.5,-110.0,-120.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5382992,rushY,fanduel,27.5,-114.0,-114.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5382992,rushY,williamhill_us,27.5,-112.0,-120.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5382992,rushY,betrivers,27.5,-124.0,,2026-12-03T20:36:26+00:00,14
-2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5155780,rushY,fanduel,25.5,-114.0,-114.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5155780,rushY,williamhill_us,26.5,-115.0,-115.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5155780,rushY,betrivers,25.5,-120.0,,2026-12-03T20:36:26+00:00,14
-2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,4685517,rec,fanduel,1.5,-158.0,118.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,4685517,rec,williamhill_us,1.5,-143.0,109.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,4685517,recY,fanduel,20.5,-114.0,-114.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,4685517,recY,williamhill_us,20.5,-113.0,-118.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,4685517,recY,betrivers,23.5,-122.0,,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,San Diego State @ Boise State,5120669,rec,fanduel,2.5,106.0,-140.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,San Diego State @ Boise State,5120669,rec,williamhill_us,2.5,104.0,-137.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,San Diego State @ Boise State,5120669,rec,espnbet,2.5,105.0,-135.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,San Diego State @ Boise State,5120669,recY,fanduel,30.5,-114.0,-114.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,San Diego State @ Boise State,5120669,recY,williamhill_us,31.5,-113.0,-117.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,San Diego State @ Boise State,5120669,recY,espnbet,30.5,-125.0,-105.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,4869422,rec,fanduel,4.5,116.0,-154.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,4869422,rec,williamhill_us,4.5,114.0,-150.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,4869422,rec,espnbet,3.5,-190.0,140.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,4869422,recY,fanduel,59.5,-114.0,-114.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,4869422,recY,williamhill_us,61.5,-114.0,-115.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,4869422,recY,espnbet,64.5,-105.0,-125.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,4869422,recY,betmgm,63.5,-115.0,-115.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,4871040,rec,fanduel,2.5,106.0,-140.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,4871040,rec,williamhill_us,2.5,107.0,-141.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,4871040,rec,espnbet,3.5,230.0,-330.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,4871040,recY,fanduel,32.5,-114.0,-114.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,4871040,recY,williamhill_us,33.5,-117.0,-113.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,4871040,recY,espnbet,34.5,-105.0,-125.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,4871040,recY,betmgm,36.5,-111.0,-118.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,5203476,rushY,fanduel,30.5,-118.0,-112.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,5203476,rushY,williamhill_us,32.5,-115.0,-114.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,5203476,rushY,betmgm,31.5,-115.0,-115.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,5105849,passY,fanduel,238.5,-114.0,-114.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,5105849,passY,williamhill_us,241.5,-114.0,-115.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,5105849,passY,espnbet,239.5,-125.0,-105.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,5105849,passY,betmgm,246.5,-115.0,-115.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,5105849,rushY,fanduel,64.5,-114.0,-114.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,5105849,rushY,williamhill_us,66.5,-115.0,-115.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,5105849,rushY,espnbet,69.5,-125.0,-105.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,5105849,rushY,betmgm,65.5,-115.0,-115.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,San Diego State @ Boise State,5146712,rec,fanduel,2.5,112.0,-148.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,San Diego State @ Boise State,5146712,rec,williamhill_us,2.5,101.0,-132.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,San Diego State @ Boise State,5146712,rec,espnbet,2.5,110.0,-140.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,San Diego State @ Boise State,5146712,recY,fanduel,23.5,-112.0,-118.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,San Diego State @ Boise State,5146712,recY,williamhill_us,22.5,-117.0,-113.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,San Diego State @ Boise State,5146712,recY,espnbet,25.5,100.0,-130.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,San Diego State @ Boise State,5146712,rushY,fanduel,94.5,-114.0,-114.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,San Diego State @ Boise State,5146712,rushY,williamhill_us,94.5,-114.0,-117.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,San Diego State @ Boise State,5146712,rushY,espnbet,94.5,-115.0,-115.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,5148821,recY,fanduel,8.5,-114.0,-114.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,5148821,recY,williamhill_us,7.5,-118.0,-113.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,5148821,rushY,fanduel,0.5,-130.0,-102.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,5086393,rec,fanduel,2.5,106.0,-140.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,5086393,rec,williamhill_us,2.5,104.0,-137.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,5086393,rec,espnbet,2.5,105.0,-135.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,5086393,recY,fanduel,17.5,-110.0,-120.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,5086393,recY,williamhill_us,17.5,-113.0,-117.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,5086393,recY,espnbet,17.5,-110.0,-120.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,5086393,rushY,fanduel,82.5,-114.0,-114.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,5086393,rushY,williamhill_us,82.5,-120.0,-113.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,5086393,rushY,espnbet,84.5,-120.0,-110.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,5086393,rushY,betmgm,80.5,-115.0,-115.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,San Diego State @ Boise State,5216639,recY,williamhill_us,57.5,-115.0,-114.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,San Diego State @ Boise State,5216639,recY,espnbet,59.5,-110.0,-120.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,4923295,rec,fanduel,3.5,-130.0,-102.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,4923295,rec,williamhill_us,3.5,-122.0,-108.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,4923295,rec,espnbet,3.5,-130.0,100.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,4923295,recY,fanduel,59.5,-114.0,-114.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,4923295,recY,williamhill_us,60.5,-114.0,-115.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,4923295,recY,espnbet,64.5,-105.0,-125.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,4923295,recY,betmgm,57.5,-115.0,-115.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,4685704,rec,fanduel,2.5,124.0,-166.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,4685704,rec,williamhill_us,2.5,121.0,-159.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,4685704,rec,espnbet,2.5,125.0,-160.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,4685704,recY,fanduel,32.5,-114.0,-114.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,4685704,recY,williamhill_us,32.5,-115.0,-115.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,4685704,recY,espnbet,34.5,100.0,-130.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,4685704,recY,betmgm,33.5,-115.0,-115.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,San Diego State @ Boise State,4912453,rushY,espnbet,84.5,115.0,-150.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,San Diego State @ Boise State,4870513,passY,fanduel,240.5,-114.0,-114.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,San Diego State @ Boise State,4870513,passY,williamhill_us,243.5,-130.0,-102.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,San Diego State @ Boise State,4870513,passY,espnbet,249.5,-110.0,-120.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,San Diego State @ Boise State,4870513,rushY,fanduel,12.5,-114.0,-114.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,San Diego State @ Boise State,4870513,rushY,williamhill_us,12.5,-112.0,-120.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,San Diego State @ Boise State,4870513,rushY,espnbet,12.5,-120.0,-110.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,San Diego State @ Boise State,5080888,rec,fanduel,2.5,-138.0,104.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,San Diego State @ Boise State,5080888,rec,williamhill_us,2.5,-134.0,102.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,San Diego State @ Boise State,5080888,rec,espnbet,2.5,-135.0,105.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,San Diego State @ Boise State,5080888,recY,fanduel,32.5,-114.0,-114.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,San Diego State @ Boise State,5080888,recY,williamhill_us,31.5,-113.0,-117.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,San Diego State @ Boise State,5080888,recY,espnbet,32.5,-110.0,-120.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,5079492,rec,espnbet,1.5,105.0,-135.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,5079492,recY,fanduel,25.5,-114.0,-114.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,5079492,recY,williamhill_us,25.5,-114.0,-115.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,5079492,recY,espnbet,24.5,-125.0,-105.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,5079492,recY,betmgm,25.5,-115.0,-115.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,San Diego State @ Boise State,5082315,rec,fanduel,2.5,-172.0,128.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,San Diego State @ Boise State,5082315,rec,williamhill_us,2.5,-162.0,121.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,San Diego State @ Boise State,5082315,recY,fanduel,34.5,-114.0,-114.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,San Diego State @ Boise State,5082315,recY,williamhill_us,34.5,-115.0,-115.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,San Diego State @ Boise State,5082315,recY,espnbet,35.5,-105.0,-125.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,4900351,rec,fanduel,1.5,-205.0,152.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,4900351,rec,williamhill_us,2.5,132.0,-176.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,4900351,recY,fanduel,21.5,-114.0,-114.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,4900351,recY,williamhill_us,21.5,-115.0,-115.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,4900351,recY,betmgm,20.5,-115.0,-115.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,San Diego State @ Boise State,5290573,rec,fanduel,5.5,-112.0,-118.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,San Diego State @ Boise State,5290573,rec,williamhill_us,5.5,-115.0,-114.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,San Diego State @ Boise State,5290573,rec,espnbet,5.5,-115.0,-115.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,San Diego State @ Boise State,5290573,recY,fanduel,86.5,-114.0,-114.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,San Diego State @ Boise State,5290573,recY,williamhill_us,87.5,-114.0,-115.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,San Diego State @ Boise State,5290573,recY,espnbet,89.5,-110.0,-120.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,5132652,rec,fanduel,1.5,130.0,-174.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,5132652,rec,williamhill_us,1.5,125.0,-164.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,5132652,rec,espnbet,1.5,130.0,-170.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,5132652,recY,williamhill_us,15.5,-113.0,,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,5132652,recY,espnbet,14.5,-130.0,100.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,San Diego State @ Boise State,5147379,rushY,fanduel,66.5,-114.0,-114.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,San Diego State @ Boise State,5147379,rushY,williamhill_us,67.5,-114.0,-115.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,San Diego State @ Boise State,5147379,rushY,espnbet,69.5,-115.0,-115.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,San Diego State @ Boise State,5141664,passY,fanduel,172.5,-114.0,-114.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,San Diego State @ Boise State,5141664,passY,williamhill_us,174.5,-115.0,-115.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,4867887,rec,fanduel,3.5,102.0,-136.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,4867887,rec,williamhill_us,3.5,103.0,-136.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,4867887,recY,fanduel,32.5,-114.0,-114.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,4867887,recY,williamhill_us,37.5,-115.0,-115.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,4867887,recY,betmgm,38.5,-115.0,-115.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,4773919,passY,fanduel,225.5,-114.0,-114.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,4773919,passY,williamhill_us,225.5,-115.0,-114.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,4773919,passY,espnbet,224.5,-120.0,-110.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,4773919,passY,betmgm,222.5,-115.0,-115.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,4773919,rushY,fanduel,54.5,-114.0,-114.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,4773919,rushY,williamhill_us,56.5,-114.0,-115.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,4773919,rushY,espnbet,59.5,-110.0,-120.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,4773919,rushY,betmgm,57.5,-115.0,-115.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,5173431,rec,fanduel,2.5,112.0,-148.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,5173431,rec,williamhill_us,2.5,116.0,-154.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,5173431,rec,espnbet,2.5,115.0,-150.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,5173431,recY,fanduel,13.5,-114.0,-114.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,5173431,recY,williamhill_us,16.5,-118.0,-112.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,5173431,recY,espnbet,17.5,100.0,-130.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,5173431,recY,betmgm,20.5,115.0,-155.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,5173431,rushY,fanduel,44.5,-114.0,-114.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,5173431,rushY,williamhill_us,53.5,-114.0,-115.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,5173431,rushY,espnbet,54.5,-115.0,-115.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,5173431,rushY,betmgm,54.5,-115.0,-115.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T02:00:00Z,North Dakota State @ New Mexico,5326947,rec,fanduel,4.5,106.0,-140.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T02:00:00Z,North Dakota State @ New Mexico,5326947,rec,williamhill_us,4.5,103.0,-136.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T02:00:00Z,North Dakota State @ New Mexico,5326947,recY,fanduel,65.5,-114.0,-114.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T02:00:00Z,North Dakota State @ New Mexico,5326947,recY,williamhill_us,64.5,-130.0,-102.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T02:00:00Z,North Dakota State @ New Mexico,5326947,recY,betrivers,63.5,-125.0,,2026-12-03T20:36:26+00:00,14
-2026-12-05T02:00:00Z,North Dakota State @ New Mexico,5297929,recY,fanduel,15.5,-114.0,-114.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T02:00:00Z,North Dakota State @ New Mexico,5297929,recY,williamhill_us,14.5,-114.0,-115.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T02:00:00Z,North Dakota State @ New Mexico,5297929,recY,betrivers,13.5,-118.0,,2026-12-03T20:36:26+00:00,14
-2026-12-05T02:00:00Z,North Dakota State @ New Mexico,5228002,rec,fanduel,4.5,-114.0,-114.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T02:00:00Z,North Dakota State @ New Mexico,5228002,rec,williamhill_us,4.5,-113.0,-118.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T02:00:00Z,North Dakota State @ New Mexico,5228002,recY,fanduel,60.5,-114.0,-114.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T02:00:00Z,North Dakota State @ New Mexico,5228002,recY,williamhill_us,60.5,-115.0,-115.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T02:00:00Z,North Dakota State @ New Mexico,5228002,recY,betrivers,56.5,-118.0,,2026-12-03T20:36:26+00:00,14
-2026-12-05T02:00:00Z,North Dakota State @ New Mexico,5122887,passY,fanduel,192.5,-114.0,-114.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T02:00:00Z,North Dakota State @ New Mexico,5122887,passY,williamhill_us,193.5,-117.0,-114.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T02:00:00Z,North Dakota State @ New Mexico,5122887,passY,betrivers,197.5,-125.0,,2026-12-03T20:36:26+00:00,14
-2026-12-05T02:00:00Z,North Dakota State @ New Mexico,5122887,passY,espnbet,194.5,-115.0,-115.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T02:00:00Z,North Dakota State @ New Mexico,4832952,rec,fanduel,2.5,124.0,-166.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T02:00:00Z,North Dakota State @ New Mexico,4832952,rec,williamhill_us,2.5,128.0,-170.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T02:00:00Z,North Dakota State @ New Mexico,4832952,recY,fanduel,26.5,-114.0,-114.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T02:00:00Z,North Dakota State @ New Mexico,4832952,recY,williamhill_us,25.5,-115.0,-114.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T02:00:00Z,North Dakota State @ New Mexico,4832952,recY,betrivers,25.5,-115.0,,2026-12-03T20:36:26+00:00,14
 2026-12-05T02:00:00Z,North Dakota State @ New Mexico,5087156,passY,williamhill_us,168.5,-114.0,-115.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T02:00:00Z,North Dakota State @ New Mexico,5087156,passY,betrivers,173.5,-113.0,,2026-12-03T20:36:26+00:00,14
 2026-12-05T02:00:00Z,North Dakota State @ New Mexico,5087156,rushY,fanduel,13.5,-114.0,-114.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T02:00:00Z,North Dakota State @ New Mexico,5087156,rushY,williamhill_us,12.5,-118.0,-112.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T02:00:00Z,North Dakota State @ New Mexico,5087156,rushY,betrivers,13.5,-122.0,,2026-12-03T20:36:26+00:00,14
-2026-12-05T02:00:00Z,North Dakota State @ New Mexico,5228015,rec,fanduel,2.5,130.0,-174.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T02:00:00Z,North Dakota State @ New Mexico,5228015,recY,fanduel,23.5,-114.0,-114.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T02:00:00Z,North Dakota State @ New Mexico,5228015,recY,williamhill_us,23.5,-115.0,-114.0,2026-12-03T20:36:26+00:00,14
-2026-12-05T02:00:00Z,North Dakota State @ New Mexico,5228015,recY,betrivers,22.5,-118.0,,2026-12-03T20:36:26+00:00,14
+2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5122157,passY,fanduel,199.5,-114.0,-114.0,2026-12-04T08:33:09+00:00,14
+2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5122157,passY,williamhill_us,200.5,-114.0,-115.0,2026-12-04T08:33:09+00:00,14
+2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5122157,passY,espnbet,204.5,-105.0,-125.0,2026-12-04T08:33:09+00:00,14
+2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5122157,rushY,fanduel,49.5,-114.0,-114.0,2026-12-04T08:33:09+00:00,14
+2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5122157,rushY,williamhill_us,49.5,-115.0,-114.0,2026-12-04T08:33:09+00:00,14
+2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5122157,rushY,espnbet,49.5,-120.0,-110.0,2026-12-04T08:33:09+00:00,14
+2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5160197,rec,fanduel,2.5,106.0,-140.0,2026-12-04T08:33:09+00:00,14
+2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5160197,rec,williamhill_us,2.5,107.0,-141.0,2026-12-04T08:33:09+00:00,14
+2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5160197,rec,espnbet,2.5,105.0,-135.0,2026-12-04T08:33:09+00:00,14
+2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5160197,recY,fanduel,25.5,-118.0,-112.0,2026-12-04T08:33:09+00:00,14
+2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5160197,recY,williamhill_us,25.5,-117.0,-114.0,2026-12-04T08:33:09+00:00,14
+2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5160197,recY,espnbet,24.5,-130.0,100.0,2026-12-04T08:33:09+00:00,14
+2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5162399,rec,espnbet,2.5,120.0,-155.0,2026-12-04T08:33:09+00:00,14
+2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5162399,recY,williamhill_us,25.5,-115.0,,2026-12-04T08:33:09+00:00,14
+2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5162399,recY,espnbet,25.5,-115.0,-115.0,2026-12-04T08:33:09+00:00,14
+2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5069231,rec,fanduel,3.5,-114.0,-114.0,2026-12-04T08:33:09+00:00,14
+2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5069231,rec,williamhill_us,3.5,-121.0,-109.0,2026-12-04T08:33:09+00:00,14
+2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5069231,rec,espnbet,3.5,-120.0,-110.0,2026-12-04T08:33:09+00:00,14
+2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5069231,recY,fanduel,47.5,-114.0,-114.0,2026-12-04T08:33:09+00:00,14
+2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5069231,recY,williamhill_us,49.5,-117.0,-114.0,2026-12-04T08:33:09+00:00,14
+2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5069231,recY,espnbet,49.5,-125.0,-105.0,2026-12-04T08:33:09+00:00,14
+2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5138131,passY,fanduel,188.5,-114.0,-114.0,2026-12-04T08:33:09+00:00,14
+2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5138131,passY,williamhill_us,190.5,-114.0,-117.0,2026-12-04T08:33:09+00:00,14
+2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5138131,passY,espnbet,189.5,-125.0,-105.0,2026-12-04T08:33:09+00:00,14
+2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5138131,rushY,fanduel,32.5,-114.0,-114.0,2026-12-04T08:33:09+00:00,14
+2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5138131,rushY,williamhill_us,36.5,-114.0,-115.0,2026-12-04T08:33:09+00:00,14
+2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5138131,rushY,espnbet,34.5,-125.0,-105.0,2026-12-04T08:33:09+00:00,14
+2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5117836,rec,espnbet,3.5,115.0,-150.0,2026-12-04T08:33:09+00:00,14
+2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5117836,recY,williamhill_us,41.5,-113.0,-117.0,2026-12-04T08:33:09+00:00,14
+2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5117836,recY,espnbet,39.5,-125.0,-105.0,2026-12-04T08:33:09+00:00,14
+2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5087930,rec,fanduel,2.5,-158.0,118.0,2026-12-04T08:33:09+00:00,14
+2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5087930,rec,williamhill_us,2.5,-148.0,112.0,2026-12-04T08:33:09+00:00,14
+2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5087930,recY,fanduel,24.5,-114.0,-114.0,2026-12-04T08:33:09+00:00,14
+2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5087930,recY,williamhill_us,25.5,-114.0,-115.0,2026-12-04T08:33:09+00:00,14
+2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5079364,rushY,fanduel,78.5,-114.0,-114.0,2026-12-04T08:33:09+00:00,14
+2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5079364,rushY,williamhill_us,79.5,-115.0,-115.0,2026-12-04T08:33:09+00:00,14
+2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5079364,rushY,espnbet,79.5,-125.0,-105.0,2026-12-04T08:33:09+00:00,14
+2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5265478,rec,fanduel,3.5,106.0,-140.0,2026-12-04T08:33:09+00:00,14
+2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5265478,rec,williamhill_us,3.5,102.0,-136.0,2026-12-04T08:33:09+00:00,14
+2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5265478,recY,fanduel,39.5,-114.0,-114.0,2026-12-04T08:33:09+00:00,14
+2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5265478,recY,williamhill_us,40.5,-117.0,-114.0,2026-12-04T08:33:09+00:00,14
+2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5088336,recY,williamhill_us,73.5,-114.0,,2026-12-04T08:33:09+00:00,14
+2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5161162,rec,fanduel,2.5,-114.0,-114.0,2026-12-04T08:33:09+00:00,14
+2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5161162,recY,fanduel,22.5,-114.0,-114.0,2026-12-04T08:33:09+00:00,14
+2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5161162,recY,williamhill_us,22.5,-115.0,-114.0,2026-12-04T08:33:09+00:00,14
+2026-12-04T23:00:00Z,Jacksonville State @ Liberty,4880964,rushY,fanduel,32.5,-114.0,-114.0,2026-12-04T08:33:09+00:00,14
+2026-12-04T23:00:00Z,Jacksonville State @ Liberty,4880964,rushY,williamhill_us,32.5,-127.0,-107.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5079736,rec,fanduel,5.5,-114.0,-114.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5079736,rec,williamhill_us,5.5,-117.0,-113.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5079736,rec,espnbet,5.5,-115.0,-115.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5079736,recY,fanduel,71.5,-114.0,-114.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5079736,recY,williamhill_us,72.5,-114.0,-115.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5079736,recY,betrivers,72.5,-118.0,,2026-12-04T08:33:09+00:00,14
+2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5079736,recY,espnbet,76.5,-110.0,-120.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,4685364,rec,fanduel,3.5,102.0,-136.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,4685364,recY,fanduel,33.5,-114.0,-114.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,4685364,recY,williamhill_us,33.5,-117.0,-114.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5150998,passY,fanduel,182.5,-114.0,-114.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5150998,passY,williamhill_us,183.5,-115.0,-114.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5150998,passY,betrivers,183.5,-120.0,,2026-12-04T08:33:09+00:00,14
+2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5151112,rushY,fanduel,28.5,-114.0,-114.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5151112,rushY,williamhill_us,28.5,-115.0,-114.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5151112,rushY,betrivers,28.5,-121.0,,2026-12-04T08:33:09+00:00,14
+2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5121453,rec,fanduel,4.5,-130.0,-102.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5121453,rec,williamhill_us,4.5,-124.0,-107.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5121453,rec,espnbet,4.5,-130.0,100.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5121453,recY,fanduel,55.5,-114.0,-114.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5121453,recY,williamhill_us,55.5,-115.0,-115.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5121453,recY,betrivers,54.5,-122.0,,2026-12-04T08:33:09+00:00,14
+2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5121453,recY,espnbet,54.5,-125.0,-105.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5218381,rec,fanduel,4.5,-130.0,-102.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5218381,rec,williamhill_us,4.5,-139.0,106.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5218381,rec,espnbet,4.5,-130.0,100.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5218381,recY,fanduel,56.5,-114.0,-114.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5218381,recY,williamhill_us,57.5,-117.0,-113.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5218381,recY,betrivers,55.5,-122.0,,2026-12-04T08:33:09+00:00,14
+2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5218381,recY,espnbet,59.5,-115.0,-115.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,4838527,rec,fanduel,4.5,-102.0,-130.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,4838527,rec,williamhill_us,4.5,107.0,-138.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,4838527,rec,espnbet,4.5,100.0,-130.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,4838527,recY,fanduel,44.5,-114.0,-114.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,4838527,recY,williamhill_us,44.5,-113.0,-117.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,4838527,recY,betrivers,45.5,-122.0,,2026-12-04T08:33:09+00:00,14
+2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,4838527,recY,espnbet,45.5,-105.0,-125.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5224217,rec,fanduel,3.5,106.0,-140.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5224217,rec,williamhill_us,3.5,101.0,-132.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5224217,recY,fanduel,44.5,-114.0,-114.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5224217,recY,williamhill_us,45.5,-115.0,-114.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5224217,recY,betrivers,41.5,-127.0,,2026-12-04T08:33:09+00:00,14
+2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,4685740,passY,fanduel,243.5,-114.0,-114.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,4685740,passY,williamhill_us,243.5,-114.0,-115.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,4685740,passY,betrivers,245.5,-120.0,,2026-12-04T08:33:09+00:00,14
+2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,4685740,passY,espnbet,243.5,-120.0,-110.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5382992,rushY,fanduel,23.5,-114.0,-114.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5382992,rushY,williamhill_us,23.5,-112.0,-118.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5382992,rushY,betrivers,27.5,-124.0,,2026-12-04T08:33:09+00:00,14
+2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,4698179,rec,fanduel,3.5,102.0,-136.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,4698179,recY,fanduel,39.5,-114.0,-114.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,4698179,recY,williamhill_us,39.5,-117.0,-114.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5155780,rushY,fanduel,25.5,-114.0,-114.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5155780,rushY,williamhill_us,26.5,-115.0,-115.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5155780,rushY,betrivers,25.5,-120.0,,2026-12-04T08:33:09+00:00,14
+2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,4685517,rec,fanduel,1.5,-158.0,118.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,4685517,rec,williamhill_us,1.5,-143.0,109.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,4685517,recY,fanduel,20.5,-114.0,-114.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,4685517,recY,williamhill_us,20.5,-113.0,-118.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,4685517,recY,betrivers,23.5,-117.0,,2026-12-04T08:33:09+00:00,14
+2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5212641,rushY,fanduel,14.5,-114.0,-114.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5212641,rushY,williamhill_us,14.5,-115.0,-114.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,San Diego State @ Boise State,5120669,rec,fanduel,2.5,106.0,-140.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,San Diego State @ Boise State,5120669,rec,williamhill_us,2.5,104.0,-137.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,San Diego State @ Boise State,5120669,rec,espnbet,2.5,105.0,-135.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,San Diego State @ Boise State,5120669,recY,fanduel,30.5,-114.0,-114.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,San Diego State @ Boise State,5120669,recY,williamhill_us,30.5,-113.0,-117.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,San Diego State @ Boise State,5120669,recY,betmgm,30.5,-115.0,-115.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,San Diego State @ Boise State,5120669,recY,espnbet,30.5,-120.0,-110.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,4869422,rec,fanduel,4.5,112.0,-148.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,4869422,rec,williamhill_us,4.5,114.0,-150.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,4869422,rec,espnbet,4.5,115.0,-150.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,4869422,recY,fanduel,59.5,-114.0,-114.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,4869422,recY,williamhill_us,61.5,-114.0,-115.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,4869422,recY,espnbet,64.5,100.0,-130.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,4869422,recY,betmgm,63.5,-115.0,-115.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,4871040,rec,fanduel,2.5,106.0,-140.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,4871040,rec,williamhill_us,2.5,107.0,-141.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,4871040,rec,espnbet,2.5,105.0,-135.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,4871040,recY,fanduel,32.5,-114.0,-114.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,4871040,recY,williamhill_us,33.5,-117.0,-113.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,4871040,recY,espnbet,34.5,-105.0,-125.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,4871040,recY,betmgm,36.5,-111.0,-118.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,5203476,rushY,fanduel,30.5,-118.0,-112.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,5203476,rushY,williamhill_us,32.5,-115.0,-114.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,5203476,rushY,betmgm,31.5,-115.0,-115.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,5105849,passY,fanduel,238.5,-114.0,-114.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,5105849,passY,williamhill_us,241.5,-114.0,-115.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,5105849,passY,espnbet,239.5,-120.0,-110.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,5105849,passY,betmgm,246.5,-115.0,-115.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,5105849,rushY,fanduel,64.5,-114.0,-114.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,5105849,rushY,williamhill_us,66.5,-115.0,-115.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,5105849,rushY,espnbet,69.5,-110.0,-120.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,5105849,rushY,betmgm,65.5,-115.0,-115.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,San Diego State @ Boise State,5146712,rec,fanduel,2.5,112.0,-148.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,San Diego State @ Boise State,5146712,rec,williamhill_us,2.5,101.0,-132.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,San Diego State @ Boise State,5146712,rec,espnbet,2.5,110.0,-140.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,San Diego State @ Boise State,5146712,recY,fanduel,23.5,-112.0,-118.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,San Diego State @ Boise State,5146712,recY,williamhill_us,23.5,-117.0,-113.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,San Diego State @ Boise State,5146712,recY,betmgm,23.5,-111.0,-118.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,San Diego State @ Boise State,5146712,recY,espnbet,25.5,-105.0,-125.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,San Diego State @ Boise State,5146712,rushY,fanduel,94.5,-114.0,-114.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,San Diego State @ Boise State,5146712,rushY,williamhill_us,95.5,-114.0,-117.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,San Diego State @ Boise State,5146712,rushY,betmgm,95.5,-115.0,-115.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,San Diego State @ Boise State,5146712,rushY,espnbet,99.5,-120.0,-110.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,5148821,recY,fanduel,8.5,-114.0,-114.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,5148821,recY,williamhill_us,8.5,-118.0,-113.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,5148821,rushY,fanduel,0.5,-130.0,-102.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,5086393,rec,fanduel,2.5,134.0,-180.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,5086393,rec,williamhill_us,2.5,134.0,-179.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,5086393,rec,espnbet,2.5,140.0,-190.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,5086393,recY,fanduel,17.5,-110.0,-120.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,5086393,recY,williamhill_us,17.5,-113.0,-117.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,5086393,recY,espnbet,17.5,-110.0,-120.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,5086393,rushY,fanduel,82.5,-114.0,-114.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,5086393,rushY,williamhill_us,82.5,-120.0,-113.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,5086393,rushY,espnbet,84.5,-110.0,-120.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,5086393,rushY,betmgm,80.5,-115.0,-115.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,San Diego State @ Boise State,5216639,recY,williamhill_us,57.5,-115.0,,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,San Diego State @ Boise State,5216639,recY,espnbet,59.5,-120.0,-110.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,4923295,rec,fanduel,3.5,-102.0,-130.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,4923295,rec,williamhill_us,3.5,-108.0,-122.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,4923295,rec,espnbet,3.5,-110.0,-120.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,4923295,recY,fanduel,59.5,-114.0,-114.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,4923295,recY,williamhill_us,59.5,-114.0,-115.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,4923295,recY,espnbet,59.5,-120.0,-110.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,4923295,recY,betmgm,57.5,-115.0,-115.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,4685704,rec,fanduel,2.5,124.0,-166.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,4685704,rec,williamhill_us,2.5,121.0,-159.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,4685704,rec,espnbet,2.5,125.0,-160.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,4685704,recY,fanduel,32.5,-114.0,-114.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,4685704,recY,williamhill_us,33.5,-115.0,-115.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,4685704,recY,espnbet,34.5,100.0,-130.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,4685704,recY,betmgm,33.5,-115.0,-115.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,San Diego State @ Boise State,4912453,rushY,fanduel,73.5,-114.0,-114.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,San Diego State @ Boise State,4912453,rushY,williamhill_us,73.5,-114.0,-117.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,San Diego State @ Boise State,4912453,rushY,espnbet,74.5,-120.0,-110.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,San Diego State @ Boise State,4870513,passY,fanduel,240.5,-114.0,-114.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,San Diego State @ Boise State,4870513,passY,williamhill_us,243.5,-130.0,-102.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,San Diego State @ Boise State,4870513,passY,betmgm,241.5,-115.0,-115.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,San Diego State @ Boise State,4870513,passY,espnbet,249.5,-110.0,-120.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,San Diego State @ Boise State,4870513,rushY,fanduel,12.5,-114.0,-114.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,San Diego State @ Boise State,4870513,rushY,williamhill_us,12.5,-112.0,-120.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,San Diego State @ Boise State,4870513,rushY,espnbet,12.5,-120.0,-110.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,San Diego State @ Boise State,5080888,rec,fanduel,2.5,-138.0,104.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,San Diego State @ Boise State,5080888,rec,williamhill_us,2.5,-129.0,-103.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,San Diego State @ Boise State,5080888,rec,espnbet,2.5,-135.0,105.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,San Diego State @ Boise State,5080888,recY,fanduel,32.5,-114.0,-114.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,San Diego State @ Boise State,5080888,recY,williamhill_us,32.5,-113.0,-117.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,San Diego State @ Boise State,5080888,recY,betmgm,32.5,-115.0,-115.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,San Diego State @ Boise State,5080888,recY,espnbet,32.5,-110.0,-120.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,5079492,rec,espnbet,1.5,105.0,-135.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,5079492,recY,fanduel,25.5,-114.0,-114.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,5079492,recY,williamhill_us,25.5,-114.0,-115.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,5079492,recY,espnbet,24.5,-120.0,-110.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,5079492,recY,betmgm,25.5,-115.0,-115.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,San Diego State @ Boise State,5082315,rec,fanduel,2.5,-172.0,128.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,San Diego State @ Boise State,5082315,rec,williamhill_us,2.5,-162.0,121.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,San Diego State @ Boise State,5082315,rec,espnbet,2.5,-180.0,135.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,San Diego State @ Boise State,5082315,recY,fanduel,34.5,-114.0,-114.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,San Diego State @ Boise State,5082315,recY,williamhill_us,34.5,-115.0,-115.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,San Diego State @ Boise State,5082315,recY,betmgm,35.5,-111.0,-120.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,San Diego State @ Boise State,5082315,recY,espnbet,35.5,-105.0,-125.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,4900351,rec,fanduel,1.5,-205.0,152.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,4900351,rec,williamhill_us,1.5,-193.0,143.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,4900351,recY,fanduel,21.5,-114.0,-114.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,4900351,recY,williamhill_us,21.5,-115.0,-115.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,4900351,recY,betmgm,20.5,-115.0,-115.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,San Diego State @ Boise State,5290573,rec,fanduel,5.5,-112.0,-118.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,San Diego State @ Boise State,5290573,rec,williamhill_us,5.5,-115.0,-114.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,San Diego State @ Boise State,5290573,rec,espnbet,5.5,-115.0,-115.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,San Diego State @ Boise State,5290573,recY,fanduel,86.5,-114.0,-114.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,San Diego State @ Boise State,5290573,recY,williamhill_us,87.5,-114.0,-115.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,San Diego State @ Boise State,5290573,recY,betmgm,88.5,-111.0,-120.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,San Diego State @ Boise State,5290573,recY,espnbet,89.5,-115.0,-115.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,5132652,rec,fanduel,1.5,130.0,-174.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,5132652,rec,williamhill_us,1.5,125.0,-164.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,5132652,rec,espnbet,1.5,130.0,-170.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,5132652,recY,williamhill_us,15.5,-113.0,,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,5132652,recY,espnbet,19.5,100.0,-130.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,San Diego State @ Boise State,5147379,rushY,fanduel,66.5,-114.0,-114.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,San Diego State @ Boise State,5147379,rushY,williamhill_us,67.5,-114.0,-115.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,San Diego State @ Boise State,5147379,rushY,betmgm,66.5,-115.0,-115.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,San Diego State @ Boise State,5147379,rushY,espnbet,69.5,-105.0,-125.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,San Diego State @ Boise State,5141664,passY,fanduel,172.5,-114.0,-114.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,San Diego State @ Boise State,5141664,passY,williamhill_us,174.5,-115.0,-115.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,4867887,rec,fanduel,2.5,-188.0,140.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,4867887,rec,williamhill_us,2.5,-170.0,129.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,4867887,recY,fanduel,32.5,-114.0,-114.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,4867887,recY,williamhill_us,37.5,-115.0,-115.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,4867887,recY,betmgm,38.5,-115.0,-115.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,4773919,passY,fanduel,225.5,-114.0,-114.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,4773919,passY,williamhill_us,225.5,-115.0,-114.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,4773919,passY,espnbet,229.5,-110.0,-120.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,4773919,passY,betmgm,222.5,-115.0,-115.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,4773919,rushY,fanduel,54.5,-114.0,-114.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,4773919,rushY,williamhill_us,56.5,-114.0,-115.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,4773919,rushY,espnbet,59.5,-110.0,-120.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,4773919,rushY,betmgm,57.5,-115.0,-115.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,5173431,rec,fanduel,2.5,102.0,-136.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,5173431,rec,williamhill_us,2.5,-104.0,-127.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,5173431,rec,espnbet,2.5,100.0,-130.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,5173431,recY,fanduel,14.5,-114.0,-114.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,5173431,recY,williamhill_us,15.5,-118.0,-112.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,5173431,recY,espnbet,17.5,-105.0,-125.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,5173431,recY,betmgm,20.5,115.0,-155.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,5173431,rushY,fanduel,45.5,-118.0,-112.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,5173431,rushY,williamhill_us,53.5,-114.0,-115.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,5173431,rushY,espnbet,54.5,-120.0,-110.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,5173431,rushY,betmgm,54.5,-115.0,-115.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T02:00:00Z,North Dakota State @ New Mexico,5326947,rec,fanduel,4.5,106.0,-140.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T02:00:00Z,North Dakota State @ New Mexico,5326947,rec,williamhill_us,4.5,103.0,-136.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T02:00:00Z,North Dakota State @ New Mexico,5326947,recY,fanduel,65.5,-114.0,-114.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T02:00:00Z,North Dakota State @ New Mexico,5326947,recY,williamhill_us,64.5,-130.0,-102.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T02:00:00Z,North Dakota State @ New Mexico,5326947,recY,betrivers,64.5,-122.0,,2026-12-04T08:33:09+00:00,14
+2026-12-05T02:00:00Z,North Dakota State @ New Mexico,5326947,recY,betmgm,62.5,-115.0,-115.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T02:00:00Z,North Dakota State @ New Mexico,5219572,recY,betrivers,33.5,-122.0,,2026-12-04T08:33:09+00:00,14
+2026-12-05T02:00:00Z,North Dakota State @ New Mexico,5297929,recY,fanduel,15.5,-114.0,-114.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T02:00:00Z,North Dakota State @ New Mexico,5297929,recY,williamhill_us,14.5,-114.0,-115.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T02:00:00Z,North Dakota State @ New Mexico,5297929,recY,betrivers,12.5,-124.0,,2026-12-04T08:33:09+00:00,14
+2026-12-05T02:00:00Z,North Dakota State @ New Mexico,5297929,recY,betmgm,14.5,-111.0,-118.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T02:00:00Z,North Dakota State @ New Mexico,5154224,rushY,betrivers,43.5,-122.0,,2026-12-04T08:33:09+00:00,14
+2026-12-05T02:00:00Z,North Dakota State @ New Mexico,5228002,rec,fanduel,4.5,-114.0,-114.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T02:00:00Z,North Dakota State @ New Mexico,5228002,rec,williamhill_us,4.5,-113.0,-118.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T02:00:00Z,North Dakota State @ New Mexico,5228002,recY,fanduel,57.5,-114.0,-114.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T02:00:00Z,North Dakota State @ New Mexico,5228002,recY,williamhill_us,58.5,-115.0,-115.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T02:00:00Z,North Dakota State @ New Mexico,5228002,recY,betrivers,54.5,-120.0,,2026-12-04T08:33:09+00:00,14
+2026-12-05T02:00:00Z,North Dakota State @ New Mexico,5228002,recY,betmgm,57.5,-115.0,-115.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T02:00:00Z,North Dakota State @ New Mexico,5146726,rushY,betrivers,77.5,-117.0,,2026-12-04T08:33:09+00:00,14
+2026-12-05T02:00:00Z,North Dakota State @ New Mexico,5122887,passY,fanduel,192.5,-114.0,-114.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T02:00:00Z,North Dakota State @ New Mexico,5122887,passY,williamhill_us,193.5,-117.0,-114.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T02:00:00Z,North Dakota State @ New Mexico,5122887,passY,betrivers,198.5,-125.0,,2026-12-04T08:33:09+00:00,14
+2026-12-05T02:00:00Z,North Dakota State @ New Mexico,5122887,passY,betmgm,192.5,-115.0,-115.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T02:00:00Z,North Dakota State @ New Mexico,5122887,passY,espnbet,194.5,-115.0,-115.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T02:00:00Z,North Dakota State @ New Mexico,4832952,rec,fanduel,2.5,124.0,-166.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T02:00:00Z,North Dakota State @ New Mexico,4832952,rec,williamhill_us,2.5,128.0,-170.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T02:00:00Z,North Dakota State @ New Mexico,4832952,recY,fanduel,26.5,-114.0,-114.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T02:00:00Z,North Dakota State @ New Mexico,4832952,recY,williamhill_us,26.5,-115.0,-114.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T02:00:00Z,North Dakota State @ New Mexico,4832952,recY,betrivers,24.5,-125.0,,2026-12-04T08:33:09+00:00,14
+2026-12-05T02:00:00Z,North Dakota State @ New Mexico,4832952,recY,betmgm,26.5,-120.0,-111.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T02:00:00Z,North Dakota State @ New Mexico,5087156,passY,betrivers,167.5,-121.0,,2026-12-04T08:33:09+00:00,14
+2026-12-05T02:00:00Z,North Dakota State @ New Mexico,5087156,rushY,williamhill_us,12.5,-113.0,,2026-12-04T08:33:09+00:00,14
+2026-12-05T02:00:00Z,North Dakota State @ New Mexico,5087156,rushY,betrivers,13.5,-122.0,,2026-12-04T08:33:09+00:00,14
+2026-12-05T02:00:00Z,North Dakota State @ New Mexico,5228015,rec,fanduel,2.5,130.0,-174.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T02:00:00Z,North Dakota State @ New Mexico,5228015,recY,fanduel,23.5,-114.0,-114.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T02:00:00Z,North Dakota State @ New Mexico,5228015,recY,williamhill_us,23.5,-115.0,-114.0,2026-12-04T08:33:09+00:00,14
+2026-12-05T02:00:00Z,North Dakota State @ New Mexico,5228015,recY,betrivers,21.5,-122.0,,2026-12-04T08:33:09+00:00,14
+2026-12-05T02:00:00Z,North Dakota State @ New Mexico,5228015,recY,betmgm,20.5,-120.0,-111.0,2026-12-04T08:33:09+00:00,14
