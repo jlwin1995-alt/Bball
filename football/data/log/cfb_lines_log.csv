@@ -5102,112 +5102,201 @@ commence,game,player_id,name,team,stat,cons_line,cons_p_over,n_books,pp_line,ud_
 2026-11-29T03:00:00Z,Oregon State @ Fresno State,4685445,Rayshon Luke,Fresno State,rushY,44.5,0.5051,2,44.5,44.5,2026-11-29T01:58:40+00:00,13
 2026-11-29T04:00:00Z,Sacramento State @ Hawai'i,5211117,Bjorn Jurgensen,Hawai'i,passY,199.5,0.5,1,,,2026-11-29T01:58:40+00:00,13
 2026-11-29T04:00:00Z,Sacramento State @ Hawai'i,5401458,Brian Salazar,Sacramento State,passY,144.5,0.5,1,,,2026-11-29T01:58:40+00:00,13
-2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5122157,Caden Creel,Jacksonville State,passY,200.5,0.499,1,199.5,,2026-12-04T08:41:08+00:00,14
-2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5122157,Caden Creel,Jacksonville State,rushY,49.5,0.5037,3,49.5,,2026-12-04T08:41:08+00:00,14
-2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5160197,Darius Cannon,Jacksonville State,rec,2.5,0.4552,3,,,2026-12-04T08:41:08+00:00,14
-2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5160197,Darius Cannon,Jacksonville State,recY,25.5,0.5045,2,24.5,,2026-12-04T08:41:08+00:00,14
-2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5162399,Darius Copeland,Liberty,rec,2.5,0.4279,1,,,2026-12-04T08:41:08+00:00,14
-2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5162399,Darius Copeland,Liberty,recY,25.5,0.5,1,25.5,,2026-12-04T08:41:08+00:00,14
-2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5069231,Deondre Johnson,Jacksonville State,rec,3.5,0.5074,3,3.5,,2026-12-04T08:41:08+00:00,14
-2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5069231,Deondre Johnson,Jacksonville State,recY,49.5,0.5117,2,47.5,,2026-12-04T08:41:08+00:00,14
-2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5138131,Deshawn Purdie,Liberty,passY,189.5,0.5203,1,188.5,,2026-12-04T08:41:08+00:00,14
-2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5138131,Deshawn Purdie,Liberty,rushY,34.5,0.5203,1,33.5,,2026-12-04T08:41:08+00:00,14
-2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5226551,Jalen Likely,Jacksonville State,rushY,,,,17.5,,2026-12-04T08:41:08+00:00,14
-2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5117836,Jamari Person,Liberty,rec,3.5,0.4367,1,,,2026-12-04T08:41:08+00:00,14
-2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5117836,Jamari Person,Liberty,recY,39.5,0.5203,1,40.5,,2026-12-04T08:41:08+00:00,14
-2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5087930,Jamill Williams,Jacksonville State,rec,2.5,0.5651,2,,,2026-12-04T08:41:08+00:00,14
-2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5087930,Jamill Williams,Jacksonville State,recY,24.5,0.5,1,24.5,,2026-12-04T08:41:08+00:00,14
-2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5079364,Kam Davis,Liberty,rushY,79.5,0.5102,2,78.5,,2026-12-04T08:41:08+00:00,14
-2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5265478,Luke Gilbert,Jacksonville State,rec,3.5,0.4581,2,,,2026-12-04T08:41:08+00:00,14
-2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5265478,Luke Gilbert,Jacksonville State,recY,39.5,0.5,1,39.5,,2026-12-04T08:41:08+00:00,14
-2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5088336,Makai Jackson,Liberty,recY,,,,71.5,,2026-12-04T08:41:08+00:00,14
-2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5161162,Ronnel Johnson,Jacksonville State,rec,2.5,0.5,1,2.5,,2026-12-04T08:41:08+00:00,14
-2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5161162,Ronnel Johnson,Jacksonville State,recY,22.5,0.5005,2,22.5,,2026-12-04T08:41:08+00:00,14
-2026-12-04T23:00:00Z,Jacksonville State @ Liberty,4880964,Terron Kellman,Liberty,rushY,32.5,0.5099,2,32.5,,2026-12-04T08:41:08+00:00,14
-2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5079736,Alex Taylor,Georgia Southern,rec,5.5,0.5013,3,5.5,5.5,2026-12-04T08:41:08+00:00,14
-2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5079736,Alex Taylor,Georgia Southern,recY,72.5,0.499,1,71.5,71.5,2026-12-04T08:41:08+00:00,14
-2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,4685364,Andre Greene Jr.,Georgia Southern,rec,3.5,0.4621,1,,,2026-12-04T08:41:08+00:00,14
-2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,4685364,Andre Greene Jr.,Georgia Southern,recY,33.5,0.5015,2,33.5,,2026-12-04T08:41:08+00:00,14
-2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5150998,Blake Baker,Louisiana Tech,passY,182.5,0.5,1,182.5,182.5,2026-12-04T08:41:08+00:00,14
-2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5150998,Blake Baker,Louisiana Tech,rushY,,,,6.5,6.5,2026-12-04T08:41:08+00:00,14
-2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5151112,David Mbadinga,Georgia Southern,rushY,28.5,0.5005,2,28.5,28.5,2026-12-04T08:41:08+00:00,14
-2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5121453,Eli Finley,Louisiana Tech,rec,4.5,0.5253,3,4.5,,2026-12-04T08:41:08+00:00,14
-2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5121453,Eli Finley,Louisiana Tech,recY,55.5,0.5,2,55.5,55.5,2026-12-04T08:41:08+00:00,14
-2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5218381,Jalen Mickens,Louisiana Tech,rec,4.5,0.5346,3,5.0,,2026-12-04T08:41:08+00:00,14
-2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5218381,Jalen Mickens,Louisiana Tech,recY,57.5,0.504,1,56.5,56.5,2026-12-04T08:41:08+00:00,14
-2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,4838527,Josh Dallas,Georgia Southern,rec,4.5,0.4652,3,4.5,,2026-12-04T08:41:08+00:00,14
-2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,4838527,Josh Dallas,Georgia Southern,recY,44.5,0.498,2,44.5,44.5,2026-12-04T08:41:08+00:00,14
-2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5224217,Marcus Calwise Jr.,Louisiana Tech,rec,3.5,0.4604,2,3.5,,2026-12-04T08:41:08+00:00,14
-2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5224217,Marcus Calwise Jr.,Louisiana Tech,recY,44.5,0.5,1,44.5,44.5,2026-12-04T08:41:08+00:00,14
-2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,4685740,Max Johnson,Georgia Southern,passY,243.5,0.503,3,243.5,243.5,2026-12-04T08:41:08+00:00,14
-2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5382992,Rayshun Hurt,Louisiana Tech,rushY,23.5,0.497,2,23.5,23.5,2026-12-04T08:41:08+00:00,14
-2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,4698179,River Helms,Georgia Southern,rec,3.5,0.4621,1,,,2026-12-04T08:41:08+00:00,14
-2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,4698179,River Helms,Georgia Southern,recY,39.5,0.5015,2,39.5,,2026-12-04T08:41:08+00:00,14
-2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5155780,Taeo Todd,Georgia Southern,rushY,25.5,0.5,1,25.5,25.5,2026-12-04T08:41:08+00:00,14
-2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,4685517,Talyn Shettron,Louisiana Tech,rec,1.5,0.5616,2,,,2026-12-04T08:41:08+00:00,14
-2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,4685517,Talyn Shettron,Louisiana Tech,recY,20.5,0.4975,2,20.5,20.5,2026-12-04T08:41:08+00:00,14
-2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5212641,Weston Bryan,Georgia Southern,rushY,14.5,0.5005,2,14.5,,2026-12-04T08:41:08+00:00,14
-2026-12-05T01:00:00Z,San Diego State @ Boise State,5120669,Akeem Wright,Boise State,rec,2.5,0.4574,3,,,2026-12-04T08:41:08+00:00,14
-2026-12-05T01:00:00Z,San Diego State @ Boise State,5120669,Akeem Wright,Boise State,recY,30.5,0.5015,4,30.5,30.5,2026-12-04T08:41:08+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,4869422,Braden Pegan,Utah,rec,4.5,0.4387,3,4.0,,2026-12-04T08:41:08+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,4869422,Braden Pegan,Utah,recY,61.5,0.499,1,59.5,59.5,2026-12-04T08:41:08+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,4871040,Creed Whittemore,Utah,rec,2.5,0.4552,3,,,2026-12-04T08:41:08+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,4871040,Creed Whittemore,Utah,recY,33.5,0.504,1,32.5,32.5,2026-12-04T08:41:08+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,5203476,Daniel Bray,Utah,rushY,31.5,0.5,1,30.5,30.5,2026-12-04T08:41:08+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,5105849,Devon Dampier,Utah,passY,239.5,0.5101,1,238.5,238.5,2026-12-04T08:41:08+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,5105849,Devon Dampier,Utah,rushY,65.5,0.5,1,64.5,64.5,2026-12-04T08:41:08+00:00,14
-2026-12-05T01:00:00Z,San Diego State @ Boise State,5146712,Dylan Riley,Boise State,rec,2.5,0.4525,3,,,2026-12-04T08:41:08+00:00,14
-2026-12-05T01:00:00Z,San Diego State @ Boise State,5146712,Dylan Riley,Boise State,recY,23.5,0.4969,3,23.5,23.5,2026-12-04T08:41:08+00:00,14
-2026-12-05T01:00:00Z,San Diego State @ Boise State,5146712,Dylan Riley,Boise State,rushY,95.5,0.4985,2,94.5,94.5,2026-12-04T08:41:08+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,5148821,Hunter Andrews,Utah,recY,8.5,0.5025,2,8.5,8.5,2026-12-04T08:41:08+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,5148821,Hunter Andrews,Utah,rushY,0.5,0.5282,1,0.5,,2026-12-04T08:41:08+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,5086393,J'Koby Williams,Texas Tech,rec,2.5,0.3959,3,,,2026-12-04T08:41:08+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,5086393,J'Koby Williams,Texas Tech,recY,17.5,0.4919,3,17.5,17.5,2026-12-04T08:41:08+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,5086393,J'Koby Williams,Texas Tech,rushY,82.5,0.5035,2,82.5,82.5,2026-12-04T08:41:08+00:00,14
-2026-12-05T01:00:00Z,San Diego State @ Boise State,5216639,Jaylon Hawkins,San Diego State,recY,59.5,0.5101,1,57.5,59.5,2026-12-04T08:41:08+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,4923295,Kenny Johnson,Texas Tech,rec,3.5,0.4825,3,3.5,,2026-12-04T08:41:08+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,4923295,Kenny Johnson,Texas Tech,recY,59.5,0.503,3,59.5,59.5,2026-12-04T08:41:08+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,4685704,Larry Simmons,Utah,rec,2.5,0.4202,3,,,2026-12-04T08:41:08+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,4685704,Larry Simmons,Utah,recY,33.5,0.5,2,32.5,32.5,2026-12-04T08:41:08+00:00,14
-2026-12-05T01:00:00Z,San Diego State @ Boise State,4912453,Lucky Sutton,San Diego State,rushY,73.5,0.4985,2,73.5,73.5,2026-12-04T08:41:08+00:00,14
-2026-12-05T01:00:00Z,San Diego State @ Boise State,4870513,Maddux Madsen,Boise State,passY,241.5,0.5,1,240.5,240.5,2026-12-04T08:41:08+00:00,14
-2026-12-05T01:00:00Z,San Diego State @ Boise State,4870513,Maddux Madsen,Boise State,rushY,12.5,0.5007,3,12.5,12.5,2026-12-04T08:41:08+00:00,14
-2026-12-05T01:00:00Z,San Diego State @ Boise State,5080888,Matt Wagner,Boise State,rec,2.5,0.5363,3,2.5,,2026-12-04T08:41:08+00:00,14
-2026-12-05T01:00:00Z,San Diego State @ Boise State,5080888,Matt Wagner,Boise State,recY,32.5,0.4965,4,32.5,32.5,2026-12-04T08:41:08+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,5079492,Micah Hudson,Texas Tech,rec,1.5,0.4592,1,,,2026-12-04T08:41:08+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,5079492,Micah Hudson,Texas Tech,recY,25.5,0.4997,3,25.5,25.5,2026-12-04T08:41:08+00:00,14
-2026-12-05T01:00:00Z,San Diego State @ Boise State,5082315,Nathan Acevedo,San Diego State,rec,2.5,0.5899,3,,,2026-12-04T08:41:08+00:00,14
-2026-12-05T01:00:00Z,San Diego State @ Boise State,5082315,Nathan Acevedo,San Diego State,recY,34.5,0.5,2,34.5,34.5,2026-12-04T08:41:08+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,4900351,Noah Bennee,Utah,rec,1.5,0.6221,2,,,2026-12-04T08:41:08+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,4900351,Noah Bennee,Utah,recY,21.5,0.5,2,21.5,21.5,2026-12-04T08:41:08+00:00,14
-2026-12-05T01:00:00Z,San Diego State @ Boise State,5290573,Rasean Jones,Boise State,rec,5.5,0.4983,3,5.5,5.5,2026-12-04T08:41:08+00:00,14
-2026-12-05T01:00:00Z,San Diego State @ Boise State,5290573,Rasean Jones,Boise State,recY,87.5,0.499,1,86.5,86.5,2026-12-04T08:41:08+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,5132652,Ricky Johnson,Utah,rec,1.5,0.4106,3,,,2026-12-04T08:41:08+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,5132652,Ricky Johnson,Utah,recY,19.5,0.4694,1,18.5,,2026-12-04T08:41:08+00:00,14
-2026-12-05T01:00:00Z,San Diego State @ Boise State,5147379,Sire Gaines,Boise State,rushY,66.5,0.5,2,66.5,66.5,2026-12-04T08:41:08+00:00,14
-2026-12-05T01:00:00Z,San Diego State @ Boise State,5141664,Stone Saunders,San Diego State,passY,172.5,0.5,1,172.5,172.5,2026-12-04T08:41:08+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,4867887,Terrance Carter,Texas Tech,rec,2.5,0.6004,2,,,2026-12-04T08:41:08+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,4867887,Terrance Carter,Texas Tech,recY,37.5,0.5,1,32.5,32.5,2026-12-04T08:41:08+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,4773919,Thomas Castellanos,Texas Tech,passY,225.5,0.5005,2,225.5,225.5,2026-12-04T08:41:08+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,4773919,Thomas Castellanos,Texas Tech,rushY,56.5,0.499,1,54.5,54.5,2026-12-04T08:41:08+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,5173431,Wayshawn Parker,Utah,rec,2.5,0.4694,3,2.5,2.5,2026-12-04T08:41:08+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,5173431,Wayshawn Parker,Utah,recY,15.5,0.5061,1,14.5,14.5,2026-12-04T08:41:08+00:00,14
-2026-12-05T01:00:00Z,Texas Tech @ Utah,5173431,Wayshawn Parker,Utah,rushY,53.5,0.499,1,54.5,45.5,2026-12-04T08:41:08+00:00,14
-2026-12-05T02:00:00Z,North Dakota State @ New Mexico,5326947,Bailen George,New Mexico,rec,4.5,0.4575,2,,,2026-12-04T08:41:08+00:00,14
-2026-12-05T02:00:00Z,North Dakota State @ New Mexico,5326947,Bailen George,New Mexico,recY,64.5,0.5282,1,65.5,,2026-12-04T08:41:08+00:00,14
-2026-12-05T02:00:00Z,North Dakota State @ New Mexico,5219572,Cade Keith,New Mexico,rec,,,,3.0,,2026-12-04T08:41:08+00:00,14
-2026-12-05T02:00:00Z,North Dakota State @ New Mexico,5219572,Cade Keith,New Mexico,recY,,,,35.5,,2026-12-04T08:41:08+00:00,14
-2026-12-05T02:00:00Z,North Dakota State @ New Mexico,5297929,Chris Kiel,North Dakota State,rec,,,,1.5,,2026-12-04T08:41:08+00:00,14
-2026-12-05T02:00:00Z,North Dakota State @ New Mexico,5297929,Chris Kiel,North Dakota State,recY,14.5,0.4959,2,15.5,,2026-12-04T08:41:08+00:00,14
-2026-12-05T02:00:00Z,North Dakota State @ New Mexico,5154224,DJ Scott,North Dakota State,recY,,,,5.5,,2026-12-04T08:41:08+00:00,14
-2026-12-05T02:00:00Z,North Dakota State @ New Mexico,5154224,DJ Scott,North Dakota State,rushY,,,,44.5,,2026-12-04T08:41:08+00:00,14
-2026-12-05T02:00:00Z,North Dakota State @ New Mexico,5228002,Jackson Williams,North Dakota State,rec,4.5,0.4975,2,4.5,,2026-12-04T08:41:08+00:00,14
-2026-12-05T02:00:00Z,North Dakota State @ New Mexico,5228002,Jackson Williams,North Dakota State,recY,57.5,0.5,2,57.5,,2026-12-04T08:41:08+00:00,14
-2026-12-05T02:00:00Z,North Dakota State @ New Mexico,5146726,Kiefer Sibley,New Mexico,rushY,,,,76.5,,2026-12-04T08:41:08+00:00,14
-2026-12-05T02:00:00Z,North Dakota State @ New Mexico,5122887,Luke Moga,New Mexico,passY,192.5,0.5,2,192.5,,2026-12-04T08:41:08+00:00,14
-2026-12-05T02:00:00Z,North Dakota State @ New Mexico,4832952,Mekhi Collins,North Dakota State,rec,2.5,0.4138,2,,,2026-12-04T08:41:08+00:00,14
-2026-12-05T02:00:00Z,North Dakota State @ New Mexico,4832952,Mekhi Collins,North Dakota State,recY,26.5,0.5034,3,26.5,,2026-12-04T08:41:08+00:00,14
-2026-12-05T02:00:00Z,North Dakota State @ New Mexico,5087156,Nathan Hayes,North Dakota State,passY,,,,160.5,,2026-12-04T08:41:08+00:00,14
-2026-12-05T02:00:00Z,North Dakota State @ New Mexico,5087156,Nathan Hayes,North Dakota State,rushY,,,,11.5,,2026-12-04T08:41:08+00:00,14
-2026-12-05T02:00:00Z,North Dakota State @ New Mexico,5228015,Reis Kessel,North Dakota State,rec,2.5,0.4064,1,,,2026-12-04T08:41:08+00:00,14
-2026-12-05T02:00:00Z,North Dakota State @ New Mexico,5228015,Reis Kessel,North Dakota State,recY,23.5,0.5005,2,23.5,,2026-12-04T08:41:08+00:00,14
+2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5122157,Caden Creel,Jacksonville State,passY,199.5,0.4963,3,199.5,,2026-12-04T18:51:03+00:00,14
+2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5122157,Caden Creel,Jacksonville State,rushY,50.5,0.501,1,49.5,,2026-12-04T18:51:03+00:00,14
+2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5160197,Darius Cannon,Jacksonville State,rec,2.5,0.4552,3,,,2026-12-04T18:51:03+00:00,14
+2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5160197,Darius Cannon,Jacksonville State,recY,25.5,0.5045,2,24.5,,2026-12-04T18:51:03+00:00,14
+2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5162399,Darius Copeland,Liberty,rec,2.5,0.4494,1,,,2026-12-04T18:51:03+00:00,14
+2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5162399,Darius Copeland,Liberty,recY,25.5,0.5101,1,26.5,,2026-12-04T18:51:03+00:00,14
+2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5069231,Deondre Johnson,Jacksonville State,rec,3.5,0.5074,3,3.5,,2026-12-04T18:51:03+00:00,14
+2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5069231,Deondre Johnson,Jacksonville State,recY,49.5,0.5183,2,49.5,,2026-12-04T18:51:03+00:00,14
+2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5138131,Deshawn Purdie,Liberty,passY,189.5,0.5101,1,188.5,,2026-12-04T18:51:03+00:00,14
+2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5138131,Deshawn Purdie,Liberty,rushY,34.5,0.4849,2,33.5,,2026-12-04T18:51:03+00:00,14
+2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5226551,Jalen Likely,Jacksonville State,rushY,19.5,0.5101,1,19.5,,2026-12-04T18:51:03+00:00,14
+2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5117836,Jamari Person,Liberty,rec,3.5,0.4367,1,,,2026-12-04T18:51:03+00:00,14
+2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5117836,Jamari Person,Liberty,recY,39.5,0.5306,1,41.5,,2026-12-04T18:51:03+00:00,14
+2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5087930,Jamill Williams,Jacksonville State,rec,2.5,0.5675,3,,,2026-12-04T18:51:03+00:00,14
+2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5087930,Jamill Williams,Jacksonville State,recY,22.5,0.4995,2,22.5,,2026-12-04T18:51:03+00:00,14
+2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5079364,Kam Davis,Liberty,rushY,84.5,0.4949,2,85.5,,2026-12-04T18:51:03+00:00,14
+2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5265478,Luke Gilbert,Jacksonville State,rec,3.5,0.4552,3,,,2026-12-04T18:51:03+00:00,14
+2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5265478,Luke Gilbert,Jacksonville State,recY,39.5,0.4942,3,39.5,,2026-12-04T18:51:03+00:00,14
+2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5088336,Makai Jackson,Liberty,recY,74.5,0.5101,1,70.5,,2026-12-04T18:51:03+00:00,14
+2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5161162,Ronnel Johnson,Jacksonville State,rec,2.5,0.4949,2,2.5,,2026-12-04T18:51:03+00:00,14
+2026-12-04T23:00:00Z,Jacksonville State @ Liberty,5161162,Ronnel Johnson,Jacksonville State,recY,19.5,0.5005,2,19.5,,2026-12-04T18:51:03+00:00,14
+2026-12-04T23:00:00Z,Jacksonville State @ Liberty,4880964,Terron Kellman,Liberty,rushY,33.5,0.5198,1,32.5,,2026-12-04T18:51:03+00:00,14
+2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5079736,Alex Taylor,Georgia Southern,rec,5.5,0.5013,3,5.5,5.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5079736,Alex Taylor,Georgia Southern,recY,72.5,0.499,1,71.5,71.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,4685364,Andre Greene Jr.,Georgia Southern,rec,3.5,0.4601,3,,,2026-12-04T18:51:03+00:00,14
+2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,4685364,Andre Greene Jr.,Georgia Southern,recY,33.5,0.5015,2,33.5,33.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5150998,Blake Baker,Louisiana Tech,passY,182.5,0.5,1,182.5,182.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5150998,Blake Baker,Louisiana Tech,rushY,,,,6.5,6.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5151112,David Mbadinga,Georgia Southern,rushY,28.5,0.5005,2,28.5,28.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5121453,Eli Finley,Louisiana Tech,rec,4.5,0.5253,3,4.5,,2026-12-04T18:51:03+00:00,14
+2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5121453,Eli Finley,Louisiana Tech,recY,56.5,0.5,1,55.5,55.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5218381,Jalen Mickens,Louisiana Tech,rec,4.5,0.5346,3,5.0,,2026-12-04T18:51:03+00:00,14
+2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5218381,Jalen Mickens,Louisiana Tech,recY,57.5,0.512,1,56.5,56.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,4838527,Josh Dallas,Georgia Southern,rec,4.5,0.4652,3,4.5,,2026-12-04T18:51:03+00:00,14
+2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,4838527,Josh Dallas,Georgia Southern,recY,44.5,0.498,2,44.5,44.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5224217,Marcus Calwise Jr.,Louisiana Tech,rec,3.5,0.46,3,3.5,,2026-12-04T18:51:03+00:00,14
+2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5224217,Marcus Calwise Jr.,Louisiana Tech,recY,44.5,0.5003,3,44.5,44.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,4685740,Max Johnson,Georgia Southern,passY,244.5,0.4995,2,244.5,244.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5382992,Rayshun Hurt,Louisiana Tech,rushY,24.5,0.491,2,24.5,24.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,4698179,River Helms,Georgia Southern,rec,3.5,0.465,3,,,2026-12-04T18:51:03+00:00,14
+2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,4698179,River Helms,Georgia Southern,recY,38.5,0.503,1,37.5,37.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5155780,Taeo Todd,Georgia Southern,rushY,26.5,0.5,1,25.5,25.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,4685517,Talyn Shettron,Louisiana Tech,rec,1.5,0.5687,3,,,2026-12-04T18:51:03+00:00,14
+2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,4685517,Talyn Shettron,Louisiana Tech,recY,21.5,0.5005,2,21.5,21.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,5212641,Weston Bryan,Georgia Southern,rushY,14.5,0.5005,2,14.5,14.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T01:00:00Z,San Diego State @ Boise State,5120669,Akeem Wright,Boise State,rec,2.5,0.454,3,,,2026-12-04T18:51:03+00:00,14
+2026-12-05T01:00:00Z,San Diego State @ Boise State,5120669,Akeem Wright,Boise State,recY,30.5,0.5015,4,30.5,30.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,4869422,Braden Pegan,Utah,rec,4.5,0.4387,3,4.0,,2026-12-04T18:51:03+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,4869422,Braden Pegan,Utah,recY,61.5,0.499,1,63.5,61.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,4871040,Creed Whittemore,Utah,rec,2.5,0.4552,3,,,2026-12-04T18:51:03+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,4871040,Creed Whittemore,Utah,recY,34.5,0.497,2,32.5,32.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,5203476,Daniel Bray,Utah,rushY,30.5,0.503,2,30.5,30.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,5105849,Devon Dampier,Utah,passY,243.5,0.499,1,243.5,242.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,5105849,Devon Dampier,Utah,rushY,64.5,0.5,2,64.5,64.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T01:00:00Z,San Diego State @ Boise State,5146712,Dylan Riley,Boise State,rec,2.5,0.4445,3,,,2026-12-04T18:51:03+00:00,14
+2026-12-05T01:00:00Z,San Diego State @ Boise State,5146712,Dylan Riley,Boise State,recY,19.5,0.4919,2,18.5,18.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T01:00:00Z,San Diego State @ Boise State,5146712,Dylan Riley,Boise State,rushY,94.5,0.5102,2,94.5,94.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,5148821,Hunter Andrews,Utah,recY,8.5,0.5025,2,8.5,8.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,5148821,Hunter Andrews,Utah,rushY,0.5,0.5282,1,0.5,,2026-12-04T18:51:03+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,5086393,J'Koby Williams,Texas Tech,rec,2.5,0.3911,2,,,2026-12-04T18:51:03+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,5086393,J'Koby Williams,Texas Tech,recY,19.5,0.502,3,19.5,19.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,5086393,J'Koby Williams,Texas Tech,rushY,82.5,0.5,1,82.5,82.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T01:00:00Z,San Diego State @ Boise State,5216639,Jaylon Hawkins,San Diego State,recY,59.5,0.4797,1,57.5,59.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,4695195,Jett Carpenter,Texas Tech,recY,,,,0.5,,2026-12-04T18:51:03+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,4923295,Kenny Johnson,Texas Tech,rec,3.5,0.5283,3,3.5,,2026-12-04T18:51:03+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,4923295,Kenny Johnson,Texas Tech,recY,60.5,0.4995,2,60.5,60.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,4685704,Larry Simmons,Utah,rec,2.5,0.4202,3,,,2026-12-04T18:51:03+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,4685704,Larry Simmons,Utah,recY,33.5,0.5,2,32.5,32.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T01:00:00Z,San Diego State @ Boise State,4912453,Lucky Sutton,San Diego State,rushY,69.5,0.497,1,68.5,68.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T01:00:00Z,San Diego State @ Boise State,4870513,Maddux Madsen,Boise State,passY,241.5,0.5,1,240.5,240.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T01:00:00Z,San Diego State @ Boise State,4870513,Maddux Madsen,Boise State,rushY,12.5,0.5007,3,12.5,12.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,5079691,Malcolm Simmons,Texas Tech,rec,1.5,0.5005,2,1.5,,2026-12-04T18:51:03+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,5079691,Malcolm Simmons,Texas Tech,recY,25.5,0.4995,2,25.5,,2026-12-04T18:51:03+00:00,14
+2026-12-05T01:00:00Z,San Diego State @ Boise State,5080888,Matt Wagner,Boise State,rec,2.5,0.5397,3,2.5,,2026-12-04T18:51:03+00:00,14
+2026-12-05T01:00:00Z,San Diego State @ Boise State,5080888,Matt Wagner,Boise State,recY,32.5,0.499,4,32.5,32.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,5079492,Micah Hudson,Texas Tech,rec,1.5,0.4899,1,1.5,,2026-12-04T18:51:03+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,5079492,Micah Hudson,Texas Tech,recY,24.5,0.5046,2,22.5,22.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T01:00:00Z,San Diego State @ Boise State,5082315,Nathan Acevedo,San Diego State,rec,2.5,0.5931,3,,,2026-12-04T18:51:03+00:00,14
+2026-12-05T01:00:00Z,San Diego State @ Boise State,5082315,Nathan Acevedo,San Diego State,recY,34.5,0.5,2,34.5,34.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,4900351,Noah Bennee,Utah,rec,1.5,0.6221,2,,,2026-12-04T18:51:03+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,4900351,Noah Bennee,Utah,recY,21.5,0.5,2,21.5,21.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T01:00:00Z,San Diego State @ Boise State,5290573,Rasean Jones,Boise State,rec,5.5,0.4983,3,5.5,5.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T01:00:00Z,San Diego State @ Boise State,5290573,Rasean Jones,Boise State,recY,87.5,0.499,1,86.5,86.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,5132652,Ricky Johnson,Utah,rec,1.5,0.4073,3,,,2026-12-04T18:51:03+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,5132652,Ricky Johnson,Utah,recY,14.5,0.5306,1,18.5,,2026-12-04T18:51:03+00:00,14
+2026-12-05T01:00:00Z,San Diego State @ Boise State,5147379,Sire Gaines,Boise State,rushY,66.5,0.5,2,66.5,66.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T01:00:00Z,San Diego State @ Boise State,5141664,Stone Saunders,San Diego State,passY,176.5,0.5,1,176.5,176.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,4867887,Terrance Carter,Texas Tech,rec,2.5,0.6084,2,,,2026-12-04T18:51:03+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,4867887,Terrance Carter,Texas Tech,recY,39.5,0.5,2,38.5,38.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,4773919,Thomas Castellanos,Texas Tech,passY,231.5,0.5005,2,231.5,231.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,4773919,Thomas Castellanos,Texas Tech,rushY,56.5,0.499,1,54.5,56.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,5173431,Wayshawn Parker,Utah,rec,2.5,0.4704,3,2.5,,2026-12-04T18:51:03+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,5173431,Wayshawn Parker,Utah,recY,15.5,0.504,1,14.5,14.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T01:00:00Z,Texas Tech @ Utah,5173431,Wayshawn Parker,Utah,rushY,49.5,0.4797,1,52.5,49.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T02:00:00Z,North Dakota State @ New Mexico,5326947,Bailen George,New Mexico,rec,4.5,0.4575,2,,,2026-12-04T18:51:03+00:00,14
+2026-12-05T02:00:00Z,North Dakota State @ New Mexico,5326947,Bailen George,New Mexico,recY,64.5,0.5282,1,65.5,,2026-12-04T18:51:03+00:00,14
+2026-12-05T02:00:00Z,North Dakota State @ New Mexico,5219572,Cade Keith,New Mexico,rec,,,,3.0,,2026-12-04T18:51:03+00:00,14
+2026-12-05T02:00:00Z,North Dakota State @ New Mexico,5219572,Cade Keith,New Mexico,recY,,,,34.5,,2026-12-04T18:51:03+00:00,14
+2026-12-05T02:00:00Z,North Dakota State @ New Mexico,5297929,Chris Kiel,North Dakota State,rec,,,,1.5,,2026-12-04T18:51:03+00:00,14
+2026-12-05T02:00:00Z,North Dakota State @ New Mexico,5297929,Chris Kiel,North Dakota State,recY,14.5,0.4959,2,15.5,,2026-12-04T18:51:03+00:00,14
+2026-12-05T02:00:00Z,North Dakota State @ New Mexico,5154224,DJ Scott,North Dakota State,recY,,,,4.5,,2026-12-04T18:51:03+00:00,14
+2026-12-05T02:00:00Z,North Dakota State @ New Mexico,5154224,DJ Scott,North Dakota State,rushY,49.5,0.4694,1,46.5,,2026-12-04T18:51:03+00:00,14
+2026-12-05T02:00:00Z,North Dakota State @ New Mexico,5228002,Jackson Williams,North Dakota State,rec,4.5,0.4851,3,4.5,,2026-12-04T18:51:03+00:00,14
+2026-12-05T02:00:00Z,North Dakota State @ New Mexico,5228002,Jackson Williams,North Dakota State,recY,57.5,0.5,2,57.5,,2026-12-04T18:51:03+00:00,14
+2026-12-05T02:00:00Z,North Dakota State @ New Mexico,5146726,Kiefer Sibley,New Mexico,rushY,79.5,0.4797,1,77.5,,2026-12-04T18:51:03+00:00,14
+2026-12-05T02:00:00Z,North Dakota State @ New Mexico,5122887,Luke Moga,New Mexico,passY,197.5,0.503,1,198.5,,2026-12-04T18:51:03+00:00,14
+2026-12-05T02:00:00Z,North Dakota State @ New Mexico,5122887,Luke Moga,New Mexico,rushY,,,,6.5,,2026-12-04T18:51:03+00:00,14
+2026-12-05T02:00:00Z,North Dakota State @ New Mexico,4832952,Mekhi Collins,North Dakota State,rec,2.5,0.4157,3,,,2026-12-04T18:51:03+00:00,14
+2026-12-05T02:00:00Z,North Dakota State @ New Mexico,4832952,Mekhi Collins,North Dakota State,recY,26.5,0.5034,3,26.5,,2026-12-04T18:51:03+00:00,14
+2026-12-05T02:00:00Z,North Dakota State @ New Mexico,5087156,Nathan Hayes,North Dakota State,passY,159.5,0.5101,1,159.5,,2026-12-04T18:51:03+00:00,14
+2026-12-05T02:00:00Z,North Dakota State @ New Mexico,5087156,Nathan Hayes,North Dakota State,rushY,,,,10.5,,2026-12-04T18:51:03+00:00,14
+2026-12-05T02:00:00Z,North Dakota State @ New Mexico,5228015,Reis Kessel,North Dakota State,rec,2.5,0.3831,1,,,2026-12-04T18:51:03+00:00,14
+2026-12-05T02:00:00Z,North Dakota State @ New Mexico,5228015,Reis Kessel,North Dakota State,recY,21.5,0.5005,2,21.5,,2026-12-04T18:51:03+00:00,14
+2026-12-05T17:00:00Z,Toledo @ Buffalo,5153399,Adjatay Dabbs,Toledo,rec,4.5,0.4798,3,4.5,,2026-12-04T18:51:03+00:00,14
+2026-12-05T17:00:00Z,Toledo @ Buffalo,5153399,Adjatay Dabbs,Toledo,recY,63.5,0.499,1,62.5,62.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T17:00:00Z,Wake Forest @ Miami,5099305,Antonio Meeks,Wake Forest,rec,2.5,0.5257,3,2.5,,2026-12-04T18:51:03+00:00,14
+2026-12-05T17:00:00Z,Wake Forest @ Miami,5099305,Antonio Meeks,Wake Forest,recY,34.5,0.497,2,33.5,33.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T17:00:00Z,Toledo @ Buffalo,5162858,Bryson Hammer,Toledo,rec,3.5,0.5408,1,3.5,,2026-12-04T18:51:03+00:00,14
+2026-12-05T17:00:00Z,Toledo @ Buffalo,5162858,Bryson Hammer,Toledo,recY,44.5,0.5101,1,43.5,43.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T17:00:00Z,Toledo @ Buffalo,5092811,CJ Miller,Toledo,recY,,,,,7.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T17:00:00Z,Toledo @ Buffalo,5092811,CJ Miller,Toledo,rushY,74.5,0.5018,4,74.5,74.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T17:00:00Z,Wake Forest @ Miami,5153074,Carlos Hernandez,Wake Forest,rec,6.5,0.5698,2,7.0,,2026-12-04T18:51:03+00:00,14
+2026-12-05T17:00:00Z,Wake Forest @ Miami,5153074,Carlos Hernandez,Wake Forest,recY,98.5,0.5,1,98.5,98.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T17:00:00Z,Toledo @ Buffalo,4869601,Chance Morrow,Buffalo,rec,3.5,0.5243,3,3.5,,2026-12-04T18:51:03+00:00,14
+2026-12-05T17:00:00Z,Toledo @ Buffalo,4869601,Chance Morrow,Buffalo,recY,50.5,0.488,1,52.5,52.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T17:00:00Z,Toledo @ Buffalo,5387612,Clint Walker,Buffalo,rec,1.5,0.6073,3,,,2026-12-04T18:51:03+00:00,14
+2026-12-05T17:00:00Z,Toledo @ Buffalo,5387612,Clint Walker,Buffalo,recY,17.5,0.4995,2,19.5,17.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T17:00:00Z,Toledo @ Buffalo,5078063,Connor Walendzak,Toledo,rec,,,,1.5,1.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T17:00:00Z,Toledo @ Buffalo,5078063,Connor Walendzak,Toledo,recY,,,,9.5,9.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T17:00:00Z,Toledo @ Buffalo,5078063,Connor Walendzak,Toledo,rushY,62.5,0.5005,2,63.5,67.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T17:00:00Z,Wake Forest @ Miami,4804878,Cooper Barkate,Miami,rec,4.5,0.4805,3,4.5,,2026-12-04T18:51:03+00:00,14
+2026-12-05T17:00:00Z,Wake Forest @ Miami,4804878,Cooper Barkate,Miami,recY,59.5,0.5153,2,62.5,62.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T17:00:00Z,Wake Forest @ Miami,5121169,Darian Mensah,Miami,passY,272.5,0.5,1,272.5,272.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T17:00:00Z,Wake Forest @ Miami,5121169,Darian Mensah,Miami,rushY,9.5,0.503,2,9.5,9.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T17:00:00Z,Toledo @ Buffalo,5230932,Daryl Barnett Jr.,Toledo,rec,3.5,0.4503,2,,,2026-12-04T18:51:03+00:00,14
+2026-12-05T17:00:00Z,Toledo @ Buffalo,5230932,Daryl Barnett Jr.,Toledo,recY,44.5,0.4797,1,42.5,43.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T17:00:00Z,Wake Forest @ Miami,5164365,Daylyn Upshaw,Miami,rec,3.5,0.4674,3,,,2026-12-04T18:51:03+00:00,14
+2026-12-05T17:00:00Z,Wake Forest @ Miami,5164365,Daylyn Upshaw,Miami,recY,31.5,0.4995,2,29.5,29.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T17:00:00Z,Wake Forest @ Miami,5382529,Deuce Lawrence,Wake Forest,rec,1.5,0.4594,3,,,2026-12-04T18:51:03+00:00,14
+2026-12-05T17:00:00Z,Wake Forest @ Miami,5382529,Deuce Lawrence,Wake Forest,recY,11.5,0.4899,1,11.5,11.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T17:00:00Z,Wake Forest @ Miami,5382529,Deuce Lawrence,Wake Forest,rushY,60.5,0.4995,2,60.5,60.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T17:00:00Z,Toledo @ Buffalo,5295436,Dwayne Early Jr.,Buffalo,rec,1.5,0.5675,3,,,2026-12-04T18:51:03+00:00,14
+2026-12-05T17:00:00Z,Toledo @ Buffalo,5295436,Dwayne Early Jr.,Buffalo,recY,19.5,0.499,3,19.5,19.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T17:00:00Z,Wake Forest @ Miami,5079503,Elija Lofton,Miami,rec,2.5,0.5422,3,,,2026-12-04T18:51:03+00:00,14
+2026-12-05T17:00:00Z,Wake Forest @ Miami,5079503,Elija Lofton,Miami,recY,30.5,0.5025,2,30.5,30.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T17:00:00Z,Wake Forest @ Miami,5239156,Jack Foley,Wake Forest,rec,2.5,0.5413,3,,,2026-12-04T18:51:03+00:00,14
+2026-12-05T17:00:00Z,Wake Forest @ Miami,5239156,Jack Foley,Wake Forest,recY,40.5,0.5,1,40.5,40.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T17:00:00Z,Wake Forest @ Miami,5216505,Jamar Searcy,Wake Forest,rushY,17.5,0.5025,2,17.5,17.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T17:00:00Z,Toledo @ Buffalo,5222591,Jason Wright,Buffalo,passY,156.5,0.4995,2,156.5,156.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T17:00:00Z,Toledo @ Buffalo,5222591,Jason Wright,Buffalo,rushY,7.5,0.504,2,7.5,7.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T17:00:00Z,Wake Forest @ Miami,5160496,Javian Mallory,Miami,rushY,31.5,0.5015,2,31.5,31.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T17:00:00Z,Toledo @ Buffalo,5387611,Jaylen Andrews,Buffalo,rec,1.5,0.5413,2,,,2026-12-04T18:51:03+00:00,14
+2026-12-05T17:00:00Z,Toledo @ Buffalo,5387611,Jaylen Andrews,Buffalo,recY,18.5,0.498,2,18.5,18.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T17:00:00Z,Toledo @ Buffalo,5082330,John Alan Richter,Toledo,passY,211.5,0.5,1,210.5,210.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T17:00:00Z,Toledo @ Buffalo,5082330,John Alan Richter,Toledo,rushY,,,,0.5,,2026-12-04T18:51:03+00:00,14
+2026-12-05T17:00:00Z,Wake Forest @ Miami,5159175,Malachi Toney,Miami,rec,7.5,0.502,3,7.5,7.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T17:00:00Z,Wake Forest @ Miami,5159175,Malachi Toney,Miami,recY,88.5,0.504,1,85.5,85.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T17:00:00Z,Wake Forest @ Miami,5159175,Malachi Toney,Miami,rushY,2.5,0.433,1,,,2026-12-04T18:51:03+00:00,14
+2026-12-05T17:00:00Z,Wake Forest @ Miami,4870736,Mark Fletcher Jr.,Miami,rec,1.5,0.4922,3,1.5,1.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T17:00:00Z,Wake Forest @ Miami,4870736,Mark Fletcher Jr.,Miami,recY,10.5,0.5051,2,10.5,10.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T17:00:00Z,Wake Forest @ Miami,4870736,Mark Fletcher Jr.,Miami,rushY,64.5,0.497,3,64.5,64.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T17:00:00Z,Toledo @ Buffalo,5151369,Messiah Burch,Buffalo,rushY,106.5,0.5,1,106.5,106.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T17:00:00Z,Toledo @ Buffalo,5084704,Patrick Clacks III,Buffalo,rec,1.5,0.5255,2,,,2026-12-04T18:51:03+00:00,14
+2026-12-05T17:00:00Z,Toledo @ Buffalo,5084704,Patrick Clacks III,Buffalo,recY,19.5,0.5101,1,18.5,20.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T17:00:00Z,Toledo @ Buffalo,5220133,Sam Lee,Toledo,rec,1.5,0.5408,1,,,2026-12-04T18:51:03+00:00,14
+2026-12-05T17:00:00Z,Toledo @ Buffalo,5220133,Sam Lee,Toledo,recY,14.5,0.5408,1,15.5,,2026-12-04T18:51:03+00:00,14
+2026-12-05T17:00:00Z,Toledo @ Buffalo,5150003,Terrance Shelton Jr.,Buffalo,rushY,28.5,0.5061,1,28.5,28.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T21:00:00Z,Texas @ Georgia,4870906,Arch Manning,Texas,passY,197.5,0.499,1,196.5,196.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T21:00:00Z,Texas @ Georgia,4870906,Arch Manning,Texas,rushY,18.5,0.498,2,18.5,18.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T21:00:00Z,Texas @ Georgia,5079376,Cam Coleman,Texas,rec,2.5,0.5192,3,2.5,2.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T21:00:00Z,Texas @ Georgia,5079376,Cam Coleman,Texas,recY,34.5,0.4944,2,33.5,33.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T21:00:00Z,Texas @ Georgia,5263766,Craig Dandridge,Georgia,rec,3.5,0.4531,3,,,2026-12-04T18:51:03+00:00,14
+2026-12-05T21:00:00Z,Texas @ Georgia,5263766,Craig Dandridge,Georgia,recY,42.5,0.501,1,41.5,41.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T21:00:00Z,Texas @ Georgia,5141757,Emaree Winston,Texas,rec,1.5,0.4581,3,,,2026-12-04T18:51:03+00:00,14
+2026-12-05T21:00:00Z,Texas @ Georgia,5141757,Emaree Winston,Texas,recY,8.5,0.4995,2,8.5,8.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T21:00:00Z,Texas @ Georgia,5079613,Emmett Mosley V,Texas,rec,3.5,0.529,3,4.0,,2026-12-04T18:51:03+00:00,14
+2026-12-05T21:00:00Z,Texas @ Georgia,5079613,Emmett Mosley V,Texas,recY,45.5,0.4966,3,45.5,45.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T21:00:00Z,Texas @ Georgia,4685578,Gunner Stockton,Georgia,passY,220.5,0.5,1,220.5,220.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T21:00:00Z,Texas @ Georgia,4685578,Gunner Stockton,Georgia,rushY,15.5,0.503,2,17.5,15.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T21:00:00Z,Texas @ Georgia,5132253,Isiah Canion,Georgia,rec,2.5,0.4374,3,,,2026-12-04T18:51:03+00:00,14
+2026-12-05T21:00:00Z,Texas @ Georgia,5132253,Isiah Canion,Georgia,recY,26.5,0.498,2,26.5,26.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T21:00:00Z,Texas @ Georgia,5218582,Jaden Reddell,Georgia,rec,1.5,0.5003,3,1.5,1.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T21:00:00Z,Texas @ Georgia,5218582,Jaden Reddell,Georgia,recY,19.5,0.5,3,19.5,19.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T21:00:00Z,Texas @ Georgia,5161011,Jermaine Bishop Jr.,Texas,rec,1.5,0.6104,1,,,2026-12-04T18:51:03+00:00,14
+2026-12-05T21:00:00Z,Texas @ Georgia,5161011,Jermaine Bishop Jr.,Texas,recY,15.5,0.5037,3,,15.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T21:00:00Z,Texas @ Georgia,4870874,Lawson Luckie,Georgia,rec,1.5,0.433,1,,,2026-12-04T18:51:03+00:00,14
+2026-12-05T21:00:00Z,Texas @ Georgia,4870874,Lawson Luckie,Georgia,recY,14.5,0.5025,2,14.5,14.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T21:00:00Z,Texas @ Georgia,5078453,London Humphreys,Georgia,rec,1.5,0.5419,1,,,2026-12-04T18:51:03+00:00,14
+2026-12-05T21:00:00Z,Texas @ Georgia,5078453,London Humphreys,Georgia,recY,16.5,0.5037,3,16.5,16.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T21:00:00Z,Texas @ Georgia,5141729,Michael Terry III,Texas,rushY,21.5,0.4939,2,21.5,21.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T21:00:00Z,Texas @ Georgia,5084047,Nate Frazier,Georgia,rushY,57.5,0.4797,1,55.5,55.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T21:00:00Z,Texas @ Georgia,4685268,Raleek Brown,Texas,rec,2.5,0.4674,3,,,2026-12-04T18:51:03+00:00,14
+2026-12-05T21:00:00Z,Texas @ Georgia,4685268,Raleek Brown,Texas,recY,12.5,0.5024,3,12.5,12.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T21:00:00Z,Texas @ Georgia,4685268,Raleek Brown,Texas,rushY,35.5,0.5,1,35.5,35.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T21:00:00Z,Texas @ Georgia,5218633,Ryan Wingo,Texas,rec,4.5,0.5349,3,4.5,,2026-12-04T18:51:03+00:00,14
+2026-12-05T21:00:00Z,Texas @ Georgia,5218633,Ryan Wingo,Texas,recY,47.5,0.5005,2,47.5,47.5,2026-12-04T18:51:03+00:00,14
+2026-12-05T21:00:00Z,Texas @ Georgia,5141671,Talyn Taylor,Georgia,rec,3.5,0.4671,3,3.5,,2026-12-04T18:51:03+00:00,14
+2026-12-05T21:00:00Z,Texas @ Georgia,5141671,Talyn Taylor,Georgia,recY,45.5,0.5,1,48.5,44.5,2026-12-04T18:51:03+00:00,14
