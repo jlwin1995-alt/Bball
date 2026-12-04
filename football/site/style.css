@@ -72,3 +72,4 @@ a.plink{color:inherit;text-decoration:underline dotted;cursor:pointer}a.plink:ho
 details.gsec{position:static;margin:10px 0;border:1px solid var(--line);border-radius:8px;padding:0}details.gsec>summary{padding:8px 12px;background:var(--head);border-radius:8px;display:block}details.gsec[open]>summary{border-bottom:1px solid var(--line);border-radius:8px 8px 0 0}details.gsec>summary::before{content:"▸ ";color:var(--mut)}details.gsec[open]>summary::before{content:"▾ "}details.gsec>*:not(summary){margin:8px 12px}details.gsec small{opacity:.7}
 
 .warnv{color:var(--warn)}.warnv b{font-weight:650}
+.pill.bias-up{color:var(--good);border-color:var(--good)}.pill.bias-dn{color:var(--bad);border-color:var(--bad)}

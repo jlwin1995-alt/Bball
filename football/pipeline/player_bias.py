@@ -14,11 +14,13 @@ and left out of the miss, so an injury is not read as a trait.
   flag_proj: 'over' / 'under' when n >= MIN_N, |z| >= Z_FLAG and both halves have the same sign.  flag_line: over_rate >= 0.75 or <= 0.25 on n_line >= MIN_N.
 A flag describes the past. Whether it predicts the future is what --report / --backtest measure; football has only 4-9 games a player a season, so the thresholds are looser than basketball's.
 """
-import csv, math, os, statistics as S, sys
+import csv, json, math, os, statistics as S, sys
 from collections import defaultdict
 
 LOG, RAW = "data/log", "data/raw"
 MIN_N, Z_FLAG, LINE_HI, LINE_LO = 4, 1.5, 0.75, 0.25
+Z_LEAGUE = {"nfl": 1.5, "cfb": 2.0}                       # flag cutoff by league: college lists were 695 long at 1.5 (README 2026-12-04); 454 at 2.0
+SHOW = {"nfl": ("rushY", "car"), "cfb": ("rushY", "recY")}   # the stats whose flags persisted (NFL receiving flags reversed): only these reach the site tag
 FLOOR = {"pts": 4.0, "rushY": 10.0, "recY": 10.0, "rec": 1.0, "passY": 100.0, "car": 4.0, "tgt": 2.0, "att": 10.0}
 COLS = ["pid", "name", "team", "pos", "stat", "n", "exits", "mean_proj", "mean_actual", "mean_resid", "vs_league", "resid_pct", "se", "z", "first_half", "second_half", "last3", "flag_proj",
         "n_line", "over_rate", "mean_vs_line", "flag_line", "last_week"]
@@ -84,7 +86,7 @@ def lines(league):
     return out
 
 
-def build(gs, L, upto=None):
+def build(gs, L, upto=None, z_flag=None):
     """the table using only games up to week `upto` (default: everything)"""
     if upto is not None:
         gs = [g for g in gs if g["week"] <= upto]
@@ -110,7 +112,7 @@ def build(gs, L, upto=None):
             mr = S.mean(res); se = (S.stdev(res) / math.sqrt(n)) if n > 1 else float("nan"); z = mr / se if se and se > 0 else float("nan")
             h = n // 2; a1, a2 = S.mean(res[:h]), S.mean(res[h:])
             fl_ = ""
-            if n >= MIN_N and z == z and abs(z) >= Z_FLAG and a1 * a2 > 0:
+            if n >= MIN_N and z == z and abs(z) >= (Z_FLAG if z_flag is None else z_flag) and a1 * a2 > 0:
                 fl_ = "over" if mr > 0 else "under"
             ys = [(a, L[(pid, s, g["kickoff"])]) for g, p, a in xs if (pid, s, g["kickoff"]) in L and a != L[(pid, s, g["kickoff"])]]
             nl = len(ys); orr = sum(a > l for a, l in ys) / nl if nl else float("nan")
@@ -121,6 +123,18 @@ def build(gs, L, upto=None):
                              resid_pct=(mr + lgmean[s]) / mp if mp else float("nan"), se=se, z=z, first_half=a1, second_half=a2, last3=S.mean(res[-3:]), flag_proj=fl_, n_line=nl, over_rate=orr,
                              mean_vs_line=S.mean(a - l for a, l in ys) if nl else float("nan"), flag_line=fll, last_week=xs[-1][0]["week"]))
     return rows, lgmean
+
+
+def write_site(path, rows, lg):
+    """site/data/bias.json (NFL) and site/data/cfb/bias.json: {player id: {stat: [direction, mean miss vs the league's, games, z, last-3 miss]}} for the flagged players in the SHOW stats; display only"""
+    out = {}
+    for r in rows:
+        if r["flag_proj"] and r["stat"] in SHOW[lg]:
+            out.setdefault(r["pid"], {})[r["stat"]] = [r["flag_proj"], round(r["vs_league"], 1), r["n"], round(r["z"], 2), round(r["last3"], 1)]
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with open(path, "w") as fh:
+        json.dump(out, fh, separators=(",", ":"))
+    return len(out)
 
 
 def write(path, rows):
@@ -160,9 +174,10 @@ def main():
     os.makedirs(LOG, exist_ok=True)
     for lg, out, hist in (("nfl", f"{LOG}/player_bias.csv", f"{LOG}/player_bias_hist.csv"), ("cfb", f"{LOG}/cfb_player_bias.csv", f"{LOG}/cfb_player_bias_hist.csv")):
         gs = games(lg); L = lines(lg)
-        rows, _ = build(gs, L)
+        rows, _ = build(gs, L, z_flag=Z_LEAGUE[lg])
         rows.sort(key=lambda r: (r["flag_proj"] == "", r["n"] < MIN_N, -abs(r["z"]) if r["z"] == r["z"] else 0))     # flagged first, then the most extreme
         write(out, rows)
+        write_site("site/data/bias.json" if lg == "nfl" else "site/data/cfb/bias.json", rows, lg)
         wk = max((g["week"] for g in gs), default=0)
         h = list(csv.DictReader(open(hist))) if os.path.exists(hist) else []
         if str(wk) not in {x["asof"] for x in h}:
@@ -195,7 +210,7 @@ def backtest():
         weeks = sorted({g["week"] for g in gs})
         allres = []
         for w in weeks[:-1]:
-            rows, _ = build(gs, L, upto=w)
+            rows, _ = build(gs, L, upto=w, z_flag=Z_LEAGUE[lg])
             allres += forward(gs, rows, None, w)
         summarise(allres, f"{lg.upper()} backtest, every week's flags against the weeks after (weeks {weeks[0]}-{weeks[-1]})")
 

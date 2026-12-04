@@ -45,7 +45,7 @@ function calcFor(p) {
 }
 const proj = () => D.projections.map(p => ({...p, c: calcFor(p)}));
 
-const nameCols = [{k: "name", h: "Player", l: 1}, {k: "pos", h: "Pos", l: 1}, {k: "team", h: "Team", l: 1, f: r => r.moved ? `${esc(r.team)} <span class="pill start" title="${esc("Moved from " + r.moved + " since his last game (the depth chart or a manual entry shows the new team); his history goes with him, but his new role is not known.")}">NEW</span>` : esc(r.team)}];
+const nameCols = [{k: "name", h: "Player", l: 1, f: r => esc(r.name) + biasTag(r.id)}, {k: "pos", h: "Pos", l: 1}, {k: "team", h: "Team", l: 1, f: r => r.moved ? `${esc(r.team)} <span class="pill start" title="${esc("Moved from " + r.moved + " since his last game (the depth chart or a manual entry shows the new team); his history goes with him, but his new role is not known.")}">NEW</span>` : esc(r.team)}];
 const F = {q: "", pos: "", team: "", hideStarted: false, game: "", effView: "QB", usView: "Season share", year: "", minG: 0, lstat: "", lgame: "", lpicks: false, lstrong: false, rweek: "", rmkt: "pts", rlines: false, rpicks: false};
 function teams() { return [...new Set(D.projections.map(p => p.team))].sort(); }
 function filters(extra = "", {team = false} = {}) {
@@ -269,7 +269,7 @@ const pages = {
     const UT = Object.fromEntries((D.usage_trend || []).map(u => [u.id, u]));
     const mk = t => {
       const rows = all.filter(p => p.team === t && p.game === g.game);
-      const cols = [{k: "name", h: "Player", l: 1}, {k: "pos", h: "Pos", l: 1}, {k: "status", h: "Status", l: 1, f: r => statusPill(r.status)}, depthCol(depthTip(false, D.meta.depth_ts)),
+      const cols = [{k: "name", h: "Player", l: 1, f: r => esc(r.name) + biasTag(r.id)}, {k: "pos", h: "Pos", l: 1}, {k: "status", h: "Status", l: 1, f: r => statusPill(r.status)}, depthCol(depthTip(false, D.meta.depth_ts)),
         {k: "ccar", h: "Car", v: r => r.c.car, f: r => num(r.c.car)}, {k: "cry", h: "Rush", v: r => r.c.rushY, f: r => rg("rushY", r, r.c.rushY, num(r.c.rushY), 0)},
         {k: "ctgt", h: "Tgt", t: "Projected targets", v: r => r.c.tgt, f: r => num(r.c.tgt)}, {k: "ctsh", h: "Tgt %", t: "Share of the team's projected targets", v: r => r.c.tgtSh, f: r => r.c.tgt > 0 ? num(r.c.tgtSh, 0) : ""},
         {k: "crec", h: "Rec", v: r => r.c.rec, f: r => rg("rec", r, r.c.rec, num(r.c.rec, 1), 1)}, {k: "crecy", h: "Rec Yds", v: r => r.c.recY, f: r => rg("recY", r, r.c.recY, num(r.c.recY), 0)},
@@ -638,7 +638,7 @@ async function boot() {
   { const sv = store.get("cfg", {}); if (sv.ppBE === 57.7) delete sv.ppBE; CFG = {...CFG, ...sv}; }   // break-even default changed to 54.4% (Oct 29): drop the old default from saved settings
   OVR = store.get("ovr", {}); LINES = store.get("lines", []);
   if (!CFG.scoring || Object.keys(CFG.scoring).some(k => !(k in SCORE_LABEL))) CFG = {...CFG, preset: "Full PPR", scoring: {...FB.SCORING["Full PPR"]}};
-  const names = ["projections", "games", "teams", "matchups", "efficiency", "usage", "trends", "weather", "usage_trend", "hitrates", "calprob", "ranges", "hist", "coverage", "scorecard", "meta", "lines", "fp_lines"];
+  const names = ["bias", "projections", "games", "teams", "matchups", "efficiency", "usage", "trends", "weather", "usage_trend", "hitrates", "calprob", "ranges", "hist", "coverage", "scorecard", "meta", "lines", "fp_lines"];
   await Promise.all(names.map(async n => { try { const r = await fetch(`data/${n}.json`, {cache: "no-cache"}); if (r.ok) D[n] = await r.json(); } catch (e) {} }));
   if (!D.projections || !D.meta) { view().innerHTML = "<p>No data found in <code>data/</code>. Run <code>python -m pipeline.build</code>.</p>"; return; }
   await loadBacktests();

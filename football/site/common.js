@@ -244,6 +244,13 @@ const consistCell = id => {
 };
 const consistCol = () => ({k: "cons", h: "Consistency", l: 1, t: "How steady his Full PPR points have been over the last 10 games (hover a row for the games). Volatile = sd / mean 0.75 or more; Spiky = mostly flat with upward spikes; Boom/bust = both big and small games. A description of the past, not a lean.",
   v: r => consistOf(r.id)?.cv ?? null, f: r => consistCell(r.id)});
+// Player bias tag (display only; pipeline/player_bias.py writes bias.json): a player who has beaten (▲) or missed (▼) his projection by a lot, game after game, in a stat where such flags have kept their direction
+// (NFL rushing yards and carries 63-69%, college rushing and receiving yards 60-66%; README 2026-12-04). Mean miss is against the league's average miss, per game. A description of the past, not a lean.
+const BIAS_LAB = {rushY: "rush", car: "carries", recY: "rec yds"};
+const biasTag = id => {
+  const b = D.bias?.[id]; if (!b) return "";
+  return Object.entries(b).map(([st, [dir, mean, n, z, l3]]) => `<span class="pill bias-${dir === "over" ? "up" : "dn"}" title="${esc(`Has run ${Math.abs(mean)} ${dir === "over" ? "above" : "below"} his projection per game in ${BIAS_LAB[st] || st} over ${n} games (z ${z}, last 3 ${l3 > 0 ? "+" : ""}${l3}), against the league's average miss. In 2026, flags like this kept their direction about 60-69% of the time. A description of the past, not a lean.`)}">${dir === "over" ? "▲" : "▼"} ${BIAS_LAB[st] || st} ${mean > 0 ? "+" : ""}${Math.round(mean)}</span>`).join(" ");
+};
 const histOf = (id, stat) => D.hist?.[id]?.[stat] || null;
 const histRate = (id, stat, line) => { const h = histOf(id, stat); return h && line != null && h.length >= 3 ? h.filter(v => v > line).length / h.length : null; };
 const histCell = (id, stat, line, z) => {
