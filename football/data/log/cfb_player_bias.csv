@@ -125,7 +125,7 @@ pid,name,team,pos,stat,n,exits,mean_proj,mean_actual,mean_resid,vs_league,resid_
 5222591,Jason Wright,Buffalo,QB,rushY,7,0,17.93,12.857,-5.073,-15.151,-0.283,4.044,-3.747,-6.836,-21.388,-21.262,under,4,0.25,-11.25,under,13
 5260847,Marcellous Hawkins,Virginia Tech,RB,rushY,4,1,39.786,26.5,-13.286,-23.365,-0.334,6.247,-3.74,-13.424,-33.305,-24.666,under,1,0.0,-6.5,,10
 5079643,Zion Ragins,Mississippi State,WR,recY,7,0,19.623,12.857,-6.766,-13.264,-0.345,3.552,-3.734,-15.461,-11.616,-14.121,under,5,0.2,-10.3,under,13
-5146726,Kiefer Sibley,New Mexico,RB,rushY,7,0,44.866,86.429,41.562,31.484,0.926,8.481,3.712,47.646,19.362,26.376,over,3,0.667,15.5,,13
+5146726,Kiefer Sibley,New Mexico,RB,rushY,7,0,44.866,86.429,41.562,31.484,0.926,8.481,3.712,47.646,19.362,26.376,over,2,0.5,-1.0,,13
 5218988,JoJo Stone,Florida International,WR,rec,5,0,2.34,1.4,-0.94,-1.413,-0.402,0.383,-3.692,-1.823,-1.14,-1.14,under,0,nan,nan,,13
 5217041,Omar Mabson Ii,Auburn,RB,pts,7,0,5.562,3.743,-1.819,-3.399,-0.327,0.922,-3.687,-3.767,-3.123,-1.887,under,0,nan,nan,,13
 5158756,Damien Moun,Nevada,WR,recY,4,0,37.493,18.25,-19.243,-25.741,-0.513,6.993,-3.681,-36.999,-14.484,-19.908,under,0,nan,nan,,10
@@ -2294,7 +2294,7 @@ pid,name,team,pos,stat,n,exits,mean_proj,mean_actual,mean_resid,vs_league,resid_
 5294646,Parker Puckett,Mississippi State,QB,pts,5,0,7.263,8.168,0.905,-0.676,0.125,3.635,-0.186,-1.09,-0.4,-0.4,,0,nan,nan,,13
 4685740,Max Johnson,Georgia Southern,QB,passY,7,0,217.854,225.143,7.289,7.995,0.033,43.071,0.186,30.153,-8.623,-17.514,,0,nan,nan,,13
 5203476,Daniel Bray,Utah,RB,rec,8,0,1.66,2.0,0.34,-0.134,0.205,0.721,-0.185,-0.923,0.656,1.166,,0,nan,nan,,13
-5219572,Cade Keith,New Mexico,TE,recY,7,0,30.437,38.429,7.992,1.493,0.263,8.063,0.185,-8.724,9.156,1.956,,3,1.0,14.5,,13
+5219572,Cade Keith,New Mexico,TE,recY,7,0,30.437,38.429,7.992,1.493,0.263,8.063,0.185,-8.724,9.156,1.956,,2,1.0,8.0,,13
 5233868,Lanear McCrary Jr.,Georgia State,RB,rushY,5,1,45.572,60.2,14.628,4.55,0.321,24.666,0.184,-43.297,36.447,36.447,,0,nan,nan,,12
 5156183,Brendan Jenkins,South Alabama,WR,recY,6,0,41.569,50.833,9.264,2.765,0.223,15.001,0.184,19.231,-13.7,-13.7,,2,1.0,21.5,,13
 5120669,Akeem Wright,Boise State,WR,pts,6,0,6.288,8.583,2.296,0.715,0.365,3.896,0.184,4.432,-3.002,-3.002,,0,nan,nan,,12
