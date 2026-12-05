@@ -1,4 +1,518 @@
 ts,event,commence,game,home,away,player,stat,book,line,over,under
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Jason Wright,passY,fanduel,156.5,-114,-114
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,John Alan Richter,passY,fanduel,218.5,-114,-114
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Dwayne Early Jr.,recY,fanduel,19.5,-114,-114
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Adjatay Dabbs,recY,fanduel,62.5,-118,-112
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Chance Morrow,recY,fanduel,54.5,-114,-114
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Jaylen Andrews,recY,fanduel,18.5,-114,-114
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Clint Walker,recY,fanduel,17.5,-114,-114
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Clint Walker,rec,fanduel,1.5,-188,140
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Dwayne Early Jr.,rec,fanduel,1.5,-158,118
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Jaylen Andrews,rec,fanduel,1.5,-138,104
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Adjatay Dabbs,rec,fanduel,4.5,-102,-130
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Chance Morrow,rec,fanduel,3.5,-130,-102
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,CJ Miller,rushY,fanduel,74.5,-114,-114
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Connor Walendzak,rushY,fanduel,61.5,-114,-114
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Terrance Shelton Jr.,rushY,fanduel,28.5,-118,-112
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Messiah Burch,rushY,fanduel,106.5,-114,-114
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Jason Wright,rushY,fanduel,7.5,-114,-114
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,John Alan Richter,passY,espnbet,224.5,-115,-115
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Jason Wright,passY,espnbet,159.5,-115,-115
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Adjatay Dabbs,recY,espnbet,64.5,-115,-115
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Chance Morrow,recY,espnbet,54.5,-110,-120
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Dwayne Early Jr.,recY,espnbet,21.5,-115,-115
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Daryl Barnett Jr.,recY,espnbet,39.5,-130,100
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Bryson Hammer,recY,espnbet,44.5,-105,-125
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Clint Walker,recY,espnbet,19.5,-110,-120
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Jaylen Andrews,recY,espnbet,19.5,-105,-125
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Sam Lee,recY,espnbet,14.5,-130,100
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Patrick Clacks III,recY,espnbet,19.5,-120,-110
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Chance Morrow,rec,espnbet,3.5,-130,100
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Adjatay Dabbs,rec,espnbet,4.5,-105,-125
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Jaylen Andrews,rec,espnbet,1.5,-135,105
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Daryl Barnett Jr.,rec,espnbet,3.5,125,-160
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Sam Lee,rec,espnbet,1.5,-140,110
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Bryson Hammer,rec,espnbet,3.5,-105,-125
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Clint Walker,rec,espnbet,1.5,-190,140
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Patrick Clacks III,rec,espnbet,1.5,-135,105
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Dwayne Early Jr.,rec,espnbet,1.5,-155,120
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Messiah Burch,rushY,espnbet,109.5,-115,-115
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Connor Walendzak,rushY,espnbet,64.5,-120,-110
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,CJ Miller,rushY,espnbet,74.5,-120,-110
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Jason Wright,rushY,espnbet,9.5,100,-130
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Jason Wright,passY,williamhill_us,157.5,-114,-115
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,John Alan Richter,passY,williamhill_us,220.5,-115,-114
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Dwayne Early Jr.,recY,williamhill_us,19.5,-118,-112
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Jaylen Andrews,recY,williamhill_us,18.5,-113,-117
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Chance Morrow,recY,williamhill_us,54.5,-110,-122
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Clint Walker,recY,williamhill_us,17.5,-114,-115
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Adjatay Dabbs,recY,williamhill_us,63.5,-114,-115
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Dwayne Early Jr.,rec,williamhill_us,1.5,-148,112
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Clint Walker,rec,williamhill_us,1.5,-179,134
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Adjatay Dabbs,rec,williamhill_us,4.5,-109,-121
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Connor Walendzak,rushY,williamhill_us,62.5,-115,-114
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,CJ Miller,rushY,williamhill_us,74.5,-114,-117
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Terrance Shelton Jr.,rushY,williamhill_us,30.5,-113,-117
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Jason Wright,rushY,williamhill_us,8.5,-110,-120
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Messiah Burch,rushY,williamhill_us,106.5,-111,-122
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Jason Wright,passY,betmgm,153.5,-120,-110
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,John Alan Richter,passY,betmgm,214.5,-125,-105
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Jaylen Andrews,recY,betmgm,19.5,-115,-115
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Clint Walker,recY,betmgm,18.5,-105,-125
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Chance Morrow,recY,betmgm,47.5,-145,105
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Adjatay Dabbs,recY,betmgm,62.5,-115,-115
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Dwayne Early Jr.,recY,betmgm,18.5,-120,-111
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Messiah Burch,rushY,betmgm,104.5,-120,-110
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Connor Walendzak,rushY,betmgm,61.5,-115,-115
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Jason Wright,rushY,betmgm,8.5,-125,-105
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,CJ Miller,rushY,betmgm,73.5,-115,-115
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Terrance Shelton Jr.,rushY,betmgm,26.5,-120,-110
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Jason Wright,passY,betrivers,159.5,-120,
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,John Alan Richter,passY,betrivers,216.5,-121,
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Sam Lee,recY,betrivers,15.5,-113,
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Patrick Clacks III,recY,betrivers,16.5,-130,
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Clint Walker,recY,betrivers,16.5,-130,
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Dwayne Early Jr.,recY,betrivers,19.5,-121,
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Daryl Barnett Jr.,recY,betrivers,38.5,-112,
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Bryson Hammer,recY,betrivers,43.5,-106,
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Chance Morrow,recY,betrivers,50.5,-122,
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Adjatay Dabbs,recY,betrivers,58.5,-152,
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Bryson Hammer,rec,betrivers,3.5,-103,
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Daryl Barnett Jr.,rec,betrivers,3.5,130,
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Patrick Clacks III,rec,betrivers,1.5,-167,
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Chance Morrow,rec,betrivers,3.5,-162,
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Clint Walker,rec,betrivers,1.5,-186,
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Adjatay Dabbs,rec,betrivers,3.5,-245,
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,CJ Miller,rushY,betrivers,78.5,-127,
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Terrance Shelton Jr.,rushY,betrivers,28.5,-121,
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Messiah Burch,rushY,betrivers,110.5,-117,
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Connor Walendzak,rushY,betrivers,75.5,-114,
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Jason Wright,passY,underdog,156.5,-137,-137
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,John Alan Richter,passY,underdog,218.5,-137,-137
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Connor Walendzak,recY,underdog,9.5,-137,
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,CJ Miller,recY,underdog,7.5,-137,
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Dwayne Early Jr.,recY,underdog,19.5,-137,-137
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Chance Morrow,recY,underdog,54.5,-137,-137
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Adjatay Dabbs,recY,underdog,62.5,-137,-137
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Bryson Hammer,recY,underdog,42.5,-137,
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Daryl Barnett Jr.,recY,underdog,41.5,-137,
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Patrick Clacks III,recY,underdog,20.5,-137,
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Clint Walker,recY,underdog,17.5,-137,-137
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Jaylen Andrews,recY,underdog,18.5,-137,-137
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Connor Walendzak,rec,underdog,1.5,-137,
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Bryson Hammer,rec,underdog,3.5,-137,
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Jason Wright,rushY,underdog,7.5,-137,-137
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Messiah Burch,rushY,underdog,106.5,-137,-137
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Connor Walendzak,rushY,underdog,61.5,-137,-137
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,CJ Miller,rushY,underdog,74.5,-137,-137
+2026-12-05T02:51:36+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Terrance Shelton Jr.,rushY,underdog,28.5,-137,-137
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Gio Lopez,passY,fanduel,255.5,-114,-114
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Darian Mensah,passY,fanduel,273.5,-114,-114
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Antonio Meeks,recY,fanduel,33.5,-114,-114
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Jack Foley,recY,fanduel,40.5,-114,-114
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Carlos Hernandez,recY,fanduel,98.5,-112,-118
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Daylyn Upshaw,recY,fanduel,29.5,-114,-114
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Elija Lofton,recY,fanduel,30.5,-114,-114
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Mark Fletcher Jr.,recY,fanduel,10.5,-114,-114
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Deuce Lawrence,recY,fanduel,12.5,-112,-118
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Malachi Toney,recY,fanduel,85.5,-114,-114
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Kam Shanks,recY,fanduel,20.5,-114,-114
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Cooper Barkate,recY,fanduel,59.5,-118,-112
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Daylyn Upshaw,rec,fanduel,3.5,-102,-130
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Malachi Toney,rec,fanduel,7.5,-114,-114
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Antonio Meeks,rec,fanduel,2.5,-130,-102
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Deuce Lawrence,rec,fanduel,1.5,106,-140
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Elija Lofton,rec,fanduel,2.5,-138,104
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Jack Foley,rec,fanduel,2.5,-138,104
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Cooper Barkate,rec,fanduel,4.5,-102,-130
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Mark Fletcher Jr.,rec,fanduel,1.5,-108,-122
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Carlos Hernandez,rec,fanduel,6.5,-148,112
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Malachi Toney,rushY,fanduel,2.5,116,-154
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Mark Fletcher Jr.,rushY,fanduel,62.5,-112,-118
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Gio Lopez,rushY,fanduel,19.5,-114,-114
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Jamar Searcy,rushY,fanduel,17.5,-114,-114
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Deuce Lawrence,rushY,fanduel,60.5,-114,-114
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Javian Mallory,rushY,fanduel,27.5,-114,-114
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Darian Mensah,rushY,fanduel,9.5,-114,-114
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Gio Lopez,passY,williamhill_us,258.5,-114,-115
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Darian Mensah,passY,williamhill_us,274.5,-114,-115
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Daylyn Upshaw,recY,williamhill_us,31.5,-114,-115
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Kam Shanks,recY,williamhill_us,20.5,-115,-115
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Jack Foley,recY,williamhill_us,40.5,-117,-113
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Mark Fletcher Jr.,recY,williamhill_us,10.5,-114,-117
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Carlos Hernandez,recY,williamhill_us,100.5,-112,-120
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Cooper Barkate,recY,williamhill_us,60.5,-114,-115
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Elija Lofton,recY,williamhill_us,30.5,-118,-113
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Malachi Toney,recY,williamhill_us,87.5,-117,-113
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Antonio Meeks,recY,williamhill_us,33.5,-117,-113
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Deuce Lawrence,recY,williamhill_us,11.5,-118,-112
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Elija Lofton,rec,williamhill_us,2.5,-139,105
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Cooper Barkate,rec,williamhill_us,4.5,-110,-120
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Deuce Lawrence,rec,williamhill_us,1.5,101,-134
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Mark Fletcher Jr.,rec,williamhill_us,1.5,-115,-114
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Malachi Toney,rec,williamhill_us,7.5,-118,-112
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Antonio Meeks,rec,williamhill_us,2.5,-124,-106
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Jack Foley,rec,williamhill_us,2.5,-137,104
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Carlos Hernandez,rec,williamhill_us,6.5,-175,118
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Daylyn Upshaw,rec,williamhill_us,3.5,103,-136
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Jamar Searcy,rushY,williamhill_us,17.5,-118,-113
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Deuce Lawrence,rushY,williamhill_us,61.5,-114,-115
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Mark Fletcher Jr.,rushY,williamhill_us,63.5,-114,-117
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Gio Lopez,rushY,williamhill_us,19.5,-115,-114
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Javian Mallory,rushY,williamhill_us,28.5,-111,-122
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Darian Mensah,rushY,williamhill_us,9.5,-118,-112
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Darian Mensah,passY,betmgm,273.5,-115,-115
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Gio Lopez,passY,betmgm,251.5,-135,100
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Elija Lofton,recY,betmgm,31.5,-110,-120
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Cooper Barkate,recY,betmgm,59.5,-115,-115
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Daylyn Upshaw,recY,betmgm,30.5,-110,-120
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Malachi Toney,recY,betmgm,88.5,-110,-120
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Jack Foley,recY,betmgm,40.5,-115,-115
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Mark Fletcher Jr.,recY,betmgm,11.5,-115,-115
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Antonio Meeks,recY,betmgm,30.5,-130,-105
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Deuce Lawrence,recY,betmgm,12.5,-111,-120
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Kam Shanks,recY,betmgm,21.5,-115,-115
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Carlos Hernandez,recY,betmgm,98.5,-115,-115
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Darian Mensah,rushY,betmgm,8.5,-130,-105
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Javian Mallory,rushY,betmgm,27.5,-111,-118
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Mark Fletcher Jr.,rushY,betmgm,64.5,-115,-115
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Deuce Lawrence,rushY,betmgm,59.5,-120,-110
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Jamar Searcy,rushY,betmgm,17.5,-115,-115
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Gio Lopez,rushY,betmgm,18.5,-120,-110
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Darian Mensah,passY,espnbet,274.5,-115,-115
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Gio Lopez,passY,espnbet,264.5,-115,-115
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Malachi Toney,recY,espnbet,89.5,-120,-110
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Carlos Hernandez,recY,espnbet,99.5,-110,-120
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Jack Foley,recY,espnbet,39.5,-125,-105
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Cooper Barkate,recY,espnbet,59.5,-125,-105
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Elija Lofton,recY,espnbet,29.5,-130,100
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Daylyn Upshaw,recY,espnbet,31.5,-120,-110
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Kam Shanks,recY,espnbet,20.5,-110,-120
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Antonio Meeks,recY,espnbet,34.5,-105,-125
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Deuce Lawrence,recY,espnbet,14.5,100,-130
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Mark Fletcher Jr.,recY,espnbet,11.5,-105,-125
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Carlos Hernandez,rec,espnbet,7.5,110,-140
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Malachi Toney,rec,espnbet,7.5,-115,-115
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Cooper Barkate,rec,espnbet,4.5,-105,-125
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Jack Foley,rec,espnbet,2.5,-135,105
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Daylyn Upshaw,rec,espnbet,3.5,100,-130
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Elija Lofton,rec,espnbet,2.5,-135,105
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Antonio Meeks,rec,espnbet,2.5,-130,100
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Deuce Lawrence,rec,espnbet,1.5,105,-135
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Mark Fletcher Jr.,rec,espnbet,1.5,-110,-120
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Deuce Lawrence,rushY,espnbet,64.5,-110,-120
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Mark Fletcher Jr.,rushY,espnbet,64.5,-110,-120
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Javian Mallory,rushY,espnbet,29.5,-130,100
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Gio Lopez,rushY,espnbet,19.5,-120,-110
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Jamar Searcy,rushY,espnbet,19.5,-115,-115
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Darian Mensah,rushY,espnbet,10.5,-105,-125
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Gio Lopez,passY,underdog,255.5,-137,-137
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Darian Mensah,passY,underdog,273.5,-137,-137
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Mark Fletcher Jr.,recY,underdog,10.5,-137,-137
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Malachi Toney,recY,underdog,85.5,-137,-137
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Jack Foley,recY,underdog,40.5,-137,-137
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Kam Shanks,recY,underdog,20.5,-137,-137
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Carlos Hernandez,recY,underdog,98.5,-137,-137
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Antonio Meeks,recY,underdog,33.5,-137,-137
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Cooper Barkate,recY,underdog,59.5,-137,-137
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Daylyn Upshaw,recY,underdog,29.5,-137,-137
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Elija Lofton,recY,underdog,30.5,-137,-137
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Deuce Lawrence,recY,underdog,12.5,-137,-137
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Mark Fletcher Jr.,rec,underdog,1.5,-137,-137
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Malachi Toney,rec,underdog,7.5,-137,-137
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Gio Lopez,rushY,underdog,19.5,-137,-137
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Darian Mensah,rushY,underdog,9.5,-137,-137
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Jamar Searcy,rushY,underdog,17.5,-137,-137
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Mark Fletcher Jr.,rushY,underdog,62.5,-137,-137
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Deuce Lawrence,rushY,underdog,60.5,-137,-137
+2026-12-05T02:51:36+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Javian Mallory,rushY,underdog,27.5,-137,-137
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Arch Manning,passY,fanduel,196.5,-114,-114
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Gunner Stockton,passY,fanduel,220.5,-114,-114
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Cam Coleman,recY,fanduel,33.5,-114,-114
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Ryan Wingo,recY,fanduel,49.5,-114,-114
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Jermaine Bishop Jr.,recY,fanduel,15.5,-114,-114
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,London Humphreys,recY,fanduel,16.5,-114,-114
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Talyn Taylor,recY,fanduel,42.5,-114,-114
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Isiah Canion,recY,fanduel,26.5,-114,-114
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Emmett Mosley V,recY,fanduel,45.5,-114,-114
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Jaden Reddell,recY,fanduel,19.5,-114,-114
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Emaree Winston,recY,fanduel,8.5,-114,-114
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Lawson Luckie,recY,fanduel,14.5,-114,-114
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Craig Dandridge,recY,fanduel,41.5,-114,-114
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Raleek Brown,recY,fanduel,12.5,-114,-114
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Ryan Wingo,rec,fanduel,4.5,-136,102
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Isiah Canion,rec,fanduel,2.5,116,-154
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Jermaine Bishop Jr.,rec,fanduel,1.5,-188,140
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Cam Coleman,rec,fanduel,2.5,-122,-108
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,London Humphreys,rec,fanduel,1.5,-138,104
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Lawson Luckie,rec,fanduel,1.5,116,-154
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Talyn Taylor,rec,fanduel,3.5,104,-138
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Craig Dandridge,rec,fanduel,3.5,106,-140
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Emaree Winston,rec,fanduel,1.5,106,-140
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Jaden Reddell,rec,fanduel,1.5,-114,-114
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Raleek Brown,rec,fanduel,2.5,-102,-130
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Emmett Mosley V,rec,fanduel,3.5,-130,-102
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Michael Terry III,rushY,fanduel,23.5,-112,-118
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Raleek Brown,rushY,fanduel,35.5,-114,-114
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Arch Manning,rushY,fanduel,17.5,-118,-114
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Gunner Stockton,rushY,fanduel,15.5,-114,-114
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Gunner Stockton,passY,williamhill_us,221.5,-115,-114
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Arch Manning,passY,williamhill_us,196.5,-114,-115
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Craig Dandridge,recY,williamhill_us,41.5,-115,-114
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Cam Coleman,recY,williamhill_us,34.5,-114,-115
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Raleek Brown,recY,williamhill_us,12.5,-114,-117
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Lawson Luckie,recY,williamhill_us,15.5,-112,-118
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Jermaine Bishop Jr.,recY,williamhill_us,15.5,-115,-114
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Emaree Winston,recY,williamhill_us,8.5,-114,-115
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Talyn Taylor,recY,williamhill_us,45.5,-115,-115
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,London Humphreys,recY,williamhill_us,16.5,-115,-114
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Jaden Reddell,recY,williamhill_us,19.5,-115,-115
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Ryan Wingo,recY,williamhill_us,49.5,-115,-114
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Isiah Canion,recY,williamhill_us,26.5,-113,-117
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Emmett Mosley V,recY,williamhill_us,44.5,-115,-115
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Cam Coleman,rec,williamhill_us,2.5,-127,-104
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Ryan Wingo,rec,williamhill_us,4.5,-134,102
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Emaree Winston,rec,williamhill_us,1.5,103,-136
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Emmett Mosley V,rec,williamhill_us,3.5,-130,-102
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Raleek Brown,rec,williamhill_us,2.5,103,-136
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Isiah Canion,rec,williamhill_us,2.5,111,-148
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Craig Dandridge,rec,williamhill_us,3.5,110,-145
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Jaden Reddell,rec,williamhill_us,1.5,-115,-114
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Talyn Taylor,rec,williamhill_us,3.5,-103,-129
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Michael Terry III,rushY,williamhill_us,23.5,-113,-118
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Arch Manning,rushY,williamhill_us,17.5,-113,-117
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Gunner Stockton,rushY,williamhill_us,15.5,-118,-112
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Raleek Brown,rushY,williamhill_us,35.5,-113,-117
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Gunner Stockton,passY,espnbet,224.5,-110,-120
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Arch Manning,passY,espnbet,199.5,-120,-110
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Emmett Mosley V,recY,espnbet,45.5,-115,-115
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Cam Coleman,recY,espnbet,34.5,-115,-115
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Talyn Taylor,recY,espnbet,49.5,-105,-125
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Ryan Wingo,recY,espnbet,49.5,-110,-120
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Craig Dandridge,recY,espnbet,44.5,100,-130
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,London Humphreys,recY,espnbet,16.5,-120,-110
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Jaden Reddell,recY,espnbet,19.5,-120,-110
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Isiah Canion,recY,espnbet,29.5,100,-130
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Jermaine Bishop Jr.,recY,espnbet,15.5,-120,-110
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Lawson Luckie,recY,espnbet,15.5,-115,-115
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Raleek Brown,recY,espnbet,12.5,-120,-110
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Emaree Winston,recY,espnbet,9.5,-115,-115
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Ryan Wingo,rec,espnbet,4.5,-135,105
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Emmett Mosley V,rec,espnbet,3.5,-130,100
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Craig Dandridge,rec,espnbet,3.5,105,-135
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Cam Coleman,rec,espnbet,2.5,-125,-105
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Jaden Reddell,rec,espnbet,1.5,-115,-115
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Talyn Taylor,rec,espnbet,3.5,100,-130
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Isiah Canion,rec,espnbet,2.5,115,-150
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Raleek Brown,rec,espnbet,2.5,100,-130
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Emaree Winston,rec,espnbet,1.5,105,-135
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Nate Frazier,rushY,espnbet,44.5,-120,-110
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Raleek Brown,rushY,espnbet,34.5,-125,-105
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Michael Terry III,rushY,espnbet,24.5,100,-130
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Arch Manning,rushY,espnbet,19.5,-105,-125
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Gunner Stockton,rushY,espnbet,19.5,110,-140
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Gunner Stockton,passY,betmgm,220.5,-115,-115
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Arch Manning,passY,betmgm,194.5,-115,-115
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Talyn Taylor,recY,betmgm,45.5,-115,-115
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Isiah Canion,recY,betmgm,27.5,-115,-115
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Jermaine Bishop Jr.,recY,betmgm,14.5,-120,-110
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Cam Coleman,recY,betmgm,34.5,-115,-115
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Raleek Brown,recY,betmgm,12.5,-110,-120
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Lawson Luckie,recY,betmgm,15.5,-120,-111
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Ryan Wingo,recY,betmgm,49.5,-115,-115
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Emmett Mosley V,recY,betmgm,43.5,-115,-115
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Craig Dandridge,recY,betmgm,40.5,-115,-115
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Jaden Reddell,recY,betmgm,18.5,-111,-118
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Emaree Winston,recY,betmgm,8.5,-120,-111
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Gunner Stockton,rushY,betmgm,16.5,-110,-120
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Michael Terry III,rushY,betmgm,21.5,-111,-118
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Raleek Brown,rushY,betmgm,31.5,-115,-115
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Arch Manning,rushY,betmgm,14.5,-111,-118
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Gunner Stockton,passY,underdog,220.5,-137,-137
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Arch Manning,passY,underdog,196.5,-137,-137
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Raleek Brown,recY,underdog,12.5,-137,-137
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Ryan Wingo,recY,underdog,49.5,-137,-137
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Cam Coleman,recY,underdog,33.5,-137,-137
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,London Humphreys,recY,underdog,16.5,-137,-137
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Emmett Mosley V,recY,underdog,45.5,-137,-137
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Isiah Canion,recY,underdog,26.5,-137,-137
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Talyn Taylor,recY,underdog,42.5,-137,-137
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Lawson Luckie,recY,underdog,14.5,-137,-137
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Jaden Reddell,recY,underdog,19.5,-137,-137
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Emaree Winston,recY,underdog,8.5,-137,-137
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Craig Dandridge,recY,underdog,41.5,-137,-137
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Jermaine Bishop Jr.,recY,underdog,15.5,-137,-137
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Cam Coleman,rec,underdog,2.5,-137,-137
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Jaden Reddell,rec,underdog,1.5,-137,-137
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Gunner Stockton,rushY,underdog,15.5,-137,-137
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Arch Manning,rushY,underdog,17.5,-137,-137
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Raleek Brown,rushY,underdog,35.5,-137,-137
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Nate Frazier,rushY,underdog,45.5,-137,
+2026-12-05T02:51:36+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Michael Terry III,rushY,underdog,23.5,-137,-137
+2026-12-05T02:51:36+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Josh Hoover,passY,fanduel,221.5,-114,-114
+2026-12-05T02:51:36+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Ty Dieffenbach,passY,fanduel,159.5,-114,-114
+2026-12-05T02:51:36+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Brock Schott,recY,fanduel,12.5,-122,-110
+2026-12-05T02:51:36+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Aidan Mizell,recY,fanduel,29.5,-114,-114
+2026-12-05T02:51:36+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Shazz Preston,recY,fanduel,17.5,-114,-114
+2026-12-05T02:51:36+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Wayne Knight,recY,fanduel,15.5,-114,-114
+2026-12-05T02:51:36+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Brian Rowe Jr.,recY,fanduel,17.5,-114,-114
+2026-12-05T02:51:36+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Nick Marsh,recY,fanduel,61.5,-114,-114
+2026-12-05T02:51:36+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Semaj Morgan,recY,fanduel,46.5,-114,-114
+2026-12-05T02:51:36+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Tyler Morris,recY,fanduel,10.5,-120,-110
+2026-12-05T02:51:36+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Charlie Becker,recY,fanduel,92.5,-114,-114
+2026-12-05T02:51:36+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Semaj Morgan,rec,fanduel,4.5,110,-146
+2026-12-05T02:51:36+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Aidan Mizell,rec,fanduel,2.5,-108,-122
+2026-12-05T02:51:36+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Nick Marsh,rec,fanduel,4.5,106,-140
+2026-12-05T02:51:36+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Charlie Becker,rec,fanduel,5.5,-130,-102
+2026-12-05T02:51:36+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Brian Rowe Jr.,rec,fanduel,1.5,-130,-102
+2026-12-05T02:51:36+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Wayne Knight,rec,fanduel,2.5,-102,-130
+2026-12-05T02:51:36+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Wayne Knight,rushY,fanduel,39.5,-114,-114
+2026-12-05T02:51:36+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Anthony Woods,rushY,fanduel,18.5,-110,-120
+2026-12-05T02:51:36+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Josh Hoover,rushY,fanduel,6.5,-114,-114
+2026-12-05T02:51:36+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Ty Dieffenbach,passY,williamhill_us,163.5,-114,-115
+2026-12-05T02:51:36+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Josh Hoover,passY,williamhill_us,221.5,-115,-114
+2026-12-05T02:51:36+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Wayne Knight,recY,williamhill_us,15.5,-117,-113
+2026-12-05T02:51:36+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Nick Marsh,recY,williamhill_us,62.5,-110,-122
+2026-12-05T02:51:36+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Tyler Morris,recY,williamhill_us,10.5,-120,-112
+2026-12-05T02:51:36+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Aidan Mizell,recY,williamhill_us,29.5,-115,-115
+2026-12-05T02:51:36+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Brock Schott,recY,williamhill_us,12.5,-115,-115
+2026-12-05T02:51:36+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Brian Rowe Jr.,recY,williamhill_us,17.5,-113,-117
+2026-12-05T02:51:36+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Shazz Preston,recY,williamhill_us,16.5,-118,-112
+2026-12-05T02:51:36+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Semaj Morgan,recY,williamhill_us,47.5,-115,-114
+2026-12-05T02:51:36+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Charlie Becker,recY,williamhill_us,92.5,-115,-114
+2026-12-05T02:51:36+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Brock Schott,rec,williamhill_us,1.5,-154,
+2026-12-05T02:51:36+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Semaj Morgan,rec,williamhill_us,4.5,105,-137
+2026-12-05T02:51:36+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Nick Marsh,rec,williamhill_us,4.5,101,-134
+2026-12-05T02:51:36+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Shazz Preston,rec,williamhill_us,1.5,-139,106
+2026-12-05T02:51:36+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Wayne Knight,rec,williamhill_us,2.5,105,-137
+2026-12-05T02:51:36+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Brian Rowe Jr.,rec,williamhill_us,1.5,-139,105
+2026-12-05T02:51:36+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Aidan Mizell,rec,williamhill_us,2.5,-112,-118
+2026-12-05T02:51:36+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Josh Hoover,rushY,williamhill_us,6.5,-113,-117
+2026-12-05T02:51:36+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Turbo Richard,rushY,williamhill_us,53.5,-114,-115
+2026-12-05T02:51:36+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Wayne Knight,rushY,williamhill_us,40.5,-114,-115
+2026-12-05T02:51:36+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Lee Beebe Jr.,rushY,williamhill_us,55.5,-114,-117
+2026-12-05T02:51:36+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Anthony Woods,rushY,williamhill_us,17.5,-112,-118
+2026-12-05T02:51:36+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Josh Hoover,passY,espnbet,224.5,-115,-115
+2026-12-05T02:51:36+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Ty Dieffenbach,passY,espnbet,165.5,-110,-120
+2026-12-05T02:51:36+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Charlie Becker,recY,espnbet,94.5,-110,-120
+2026-12-05T02:51:36+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Nick Marsh,recY,espnbet,64.5,-105,-125
+2026-12-05T02:51:36+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Semaj Morgan,recY,espnbet,49.5,-105,-125
+2026-12-05T02:51:36+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Shazz Preston,recY,espnbet,19.5,-105,-125
+2026-12-05T02:51:36+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Aidan Mizell,recY,espnbet,29.5,-115,-115
+2026-12-05T02:51:36+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Tyler Morris,recY,espnbet,9.5,-140,110
+2026-12-05T02:51:36+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Brian Rowe Jr.,recY,espnbet,19.5,100,-130
+2026-12-05T02:51:36+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Brock Schott,recY,espnbet,14.5,-105,-125
+2026-12-05T02:51:36+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Wayne Knight,recY,espnbet,15.5,-115,-115
+2026-12-05T02:51:36+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Nick Marsh,rec,espnbet,4.5,105,-135
+2026-12-05T02:51:36+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Semaj Morgan,rec,espnbet,4.5,110,-140
+2026-12-05T02:51:36+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Charlie Becker,rec,espnbet,5.5,-130,100
+2026-12-05T02:51:36+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Wayne Knight,rec,espnbet,2.5,100,-130
+2026-12-05T02:51:36+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Aidan Mizell,rec,espnbet,2.5,-110,-120
+2026-12-05T02:51:36+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Tyler Morris,rec,espnbet,1.5,100,-130
+2026-12-05T02:51:36+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Shazz Preston,rec,espnbet,1.5,-140,110
+2026-12-05T02:51:36+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Brian Rowe Jr.,rec,espnbet,1.5,-130,100
+2026-12-05T02:51:36+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Brock Schott,rec,espnbet,1.5,-150,115
+2026-12-05T02:51:36+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Lee Beebe Jr.,rushY,espnbet,53.5,-120,-110
+2026-12-05T02:51:36+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Turbo Richard,rushY,espnbet,55.5,100,-130
+2026-12-05T02:51:36+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Wayne Knight,rushY,espnbet,39.5,-120,-110
+2026-12-05T02:51:36+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Anthony Woods,rushY,espnbet,16.5,-120,-110
+2026-12-05T02:51:36+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Josh Hoover,rushY,espnbet,7.5,-105,-125
+2026-12-05T02:51:36+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Ty Dieffenbach,passY,underdog,159.5,-137,-137
+2026-12-05T02:51:36+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Josh Hoover,passY,underdog,220.5,-137,-137
+2026-12-05T02:51:36+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Wayne Knight,recY,underdog,15.5,-137,-137
+2026-12-05T02:51:36+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Aidan Mizell,recY,underdog,29.5,-137,-137
+2026-12-05T02:51:36+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Brian Rowe Jr.,recY,underdog,17.5,-137,-137
+2026-12-05T02:51:36+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Charlie Becker,recY,underdog,92.5,-137,-137
+2026-12-05T02:51:36+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Shazz Preston,recY,underdog,17.5,-137,-137
+2026-12-05T02:51:36+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Nick Marsh,recY,underdog,61.5,-137,-137
+2026-12-05T02:51:36+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Tyler Morris,recY,underdog,10.5,-137,-137
+2026-12-05T02:51:36+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Semaj Morgan,recY,underdog,46.5,-137,-137
+2026-12-05T02:51:36+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Landon Ellis,recY,underdog,11.5,-137,
+2026-12-05T02:51:36+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Brock Schott,recY,underdog,12.5,-137,-137
+2026-12-05T02:51:36+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Josh Phifer,recY,underdog,3.5,-137,
+2026-12-05T02:51:36+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Brayden Loftin,recY,underdog,4.5,-137,
+2026-12-05T02:51:36+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Aidan Mizell,rec,underdog,2.5,-137,-137
+2026-12-05T02:51:36+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Josh Hoover,rushY,underdog,6.5,-137,-137
+2026-12-05T02:51:36+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Turbo Richard,rushY,underdog,53.5,-137,
+2026-12-05T02:51:36+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Wayne Knight,rushY,underdog,39.5,-137,-137
+2026-12-05T02:51:36+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Anthony Woods,rushY,underdog,18.5,-137,-137
+2026-12-05T02:51:36+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Jaivian Thomas,rushY,underdog,9.5,-137,
+2026-12-05T02:51:36+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,North Texas @ UTSA,UTSA,North Texas,Tayven Jackson,passY,fanduel,204.5,-114,-114
+2026-12-05T02:51:36+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,North Texas @ UTSA,UTSA,North Texas,Owen McCown,passY,fanduel,216.5,-114,-114
+2026-12-05T02:51:36+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,North Texas @ UTSA,UTSA,North Texas,Brandon Young Jr.,recY,fanduel,22.5,-118,-112
+2026-12-05T02:51:36+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,North Texas @ UTSA,UTSA,North Texas,Baron Tipton,recY,fanduel,13.5,-114,-114
+2026-12-05T02:51:36+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,North Texas @ UTSA,UTSA,North Texas,Justin Stevenson,recY,fanduel,55.5,-114,-114
+2026-12-05T02:51:36+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,North Texas @ UTSA,UTSA,North Texas,Dalton Carnes,recY,fanduel,14.5,-114,-114
+2026-12-05T02:51:36+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,North Texas @ UTSA,UTSA,North Texas,David Amador II,recY,fanduel,46.5,-114,-114
+2026-12-05T02:51:36+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,North Texas @ UTSA,UTSA,North Texas,AJ Wilson,recY,fanduel,29.5,-114,-114
+2026-12-05T02:51:36+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,North Texas @ UTSA,UTSA,North Texas,Mekhi Anderson,recY,fanduel,29.5,-114,-114
+2026-12-05T02:51:36+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,North Texas @ UTSA,UTSA,North Texas,Max Reese,recY,fanduel,25.5,-114,-114
+2026-12-05T02:51:36+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,North Texas @ UTSA,UTSA,North Texas,AJ Wilson,rec,fanduel,2.5,106,-140
+2026-12-05T02:51:36+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,North Texas @ UTSA,UTSA,North Texas,David Amador II,rec,fanduel,5.5,-102,-130
+2026-12-05T02:51:36+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,North Texas @ UTSA,UTSA,North Texas,Mekhi Anderson,rec,fanduel,2.5,-138,104
+2026-12-05T02:51:36+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,North Texas @ UTSA,UTSA,North Texas,Brandon Young Jr.,rec,fanduel,2.5,-102,-130
+2026-12-05T02:51:36+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,North Texas @ UTSA,UTSA,North Texas,Justin Stevenson,rec,fanduel,4.5,116,-154
+2026-12-05T02:51:36+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,North Texas @ UTSA,UTSA,North Texas,Max Reese,rec,fanduel,2.5,-114,-114
+2026-12-05T02:51:36+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,North Texas @ UTSA,UTSA,North Texas,Baron Tipton,rec,fanduel,1.5,116,-154
+2026-12-05T02:51:36+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,North Texas @ UTSA,UTSA,North Texas,Dalton Carnes,rec,fanduel,1.5,106,-140
+2026-12-05T02:51:36+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,North Texas @ UTSA,UTSA,North Texas,Owen McCown,passY,betmgm,215.5,-115,-115
+2026-12-05T02:51:36+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,North Texas @ UTSA,UTSA,North Texas,Brandon Young Jr.,recY,betmgm,23.5,-110,-120
+2026-12-05T02:51:36+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,North Texas @ UTSA,UTSA,North Texas,Mekhi Anderson,recY,betmgm,30.5,-110,-120
+2026-12-05T02:51:36+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,North Texas @ UTSA,UTSA,North Texas,David Amador II,recY,betmgm,49.5,100,-135
+2026-12-05T02:51:36+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,North Texas @ UTSA,UTSA,North Texas,AJ Wilson,recY,betmgm,29.5,-115,-115
+2026-12-05T02:51:36+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,North Texas @ UTSA,UTSA,North Texas,Owen McCown,passY,williamhill_us,216.5,-115,-115
+2026-12-05T02:51:36+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,North Texas @ UTSA,UTSA,North Texas,Tayven Jackson,passY,williamhill_us,200.5,-114,
+2026-12-05T02:51:36+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,North Texas @ UTSA,UTSA,North Texas,Max Reese,recY,williamhill_us,25.5,-117,-114
+2026-12-05T02:51:36+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,North Texas @ UTSA,UTSA,North Texas,Brandon Young Jr.,recY,williamhill_us,23.5,-115,-114
+2026-12-05T02:51:36+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,North Texas @ UTSA,UTSA,North Texas,David Amador II,recY,williamhill_us,46.5,-115,-114
+2026-12-05T02:51:36+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,North Texas @ UTSA,UTSA,North Texas,Justin Stevenson,recY,williamhill_us,56.5,-111,-122
+2026-12-05T02:51:36+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,North Texas @ UTSA,UTSA,North Texas,Dalton Carnes,recY,williamhill_us,14.5,105,
+2026-12-05T02:51:36+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,North Texas @ UTSA,UTSA,North Texas,Mekhi Anderson,recY,williamhill_us,30.5,-115,-114
+2026-12-05T02:51:36+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,North Texas @ UTSA,UTSA,North Texas,AJ Wilson,recY,williamhill_us,30.5,-110,-122
+2026-12-05T02:51:36+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,North Texas @ UTSA,UTSA,North Texas,Max Reese,rec,williamhill_us,2.5,-120,-110
+2026-12-05T02:51:36+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,North Texas @ UTSA,UTSA,North Texas,Dalton Carnes,rec,williamhill_us,1.5,105,
+2026-12-05T02:51:36+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,North Texas @ UTSA,UTSA,North Texas,AJ Wilson,rec,williamhill_us,2.5,106,-139
+2026-12-05T02:51:36+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,North Texas @ UTSA,UTSA,North Texas,Brandon Young Jr.,rec,williamhill_us,2.5,102,-134
+2026-12-05T02:51:36+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,North Texas @ UTSA,UTSA,North Texas,David Amador II,rec,williamhill_us,5.5,110,-150
+2026-12-05T02:51:36+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,North Texas @ UTSA,UTSA,North Texas,Justin Stevenson,rec,williamhill_us,4.5,122,-175
+2026-12-05T02:51:36+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,North Texas @ UTSA,UTSA,North Texas,Mekhi Anderson,rec,williamhill_us,2.5,-141,108
+2026-12-05T02:51:36+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,North Texas @ UTSA,UTSA,North Texas,Owen McCown,passY,betrivers,225.5,-118,
+2026-12-05T02:51:36+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,North Texas @ UTSA,UTSA,North Texas,David Amador II,recY,betrivers,49.5,-118,
+2026-12-05T02:51:36+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,North Texas @ UTSA,UTSA,North Texas,Max Reese,recY,betrivers,25.5,-118,
+2026-12-05T02:51:36+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,North Texas @ UTSA,UTSA,North Texas,Mekhi Anderson,recY,betrivers,30.5,-122,
+2026-12-05T02:51:36+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,North Texas @ UTSA,UTSA,North Texas,Brandon Young Jr.,recY,betrivers,21.5,-124,
+2026-12-05T02:51:36+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,North Texas @ UTSA,UTSA,North Texas,AJ Wilson,recY,betrivers,29.5,-115,
+2026-12-05T02:51:36+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,North Texas @ UTSA,UTSA,North Texas,Dalton Carnes,recY,betrivers,21.5,-125,
+2026-12-05T02:51:36+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,North Texas @ UTSA,UTSA,North Texas,AJ Wilson,rec,betrivers,2.5,100,
+2026-12-05T02:51:36+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,North Texas @ UTSA,UTSA,North Texas,Brandon Young Jr.,rec,betrivers,2.5,-120,
+2026-12-05T02:51:36+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,North Texas @ UTSA,UTSA,North Texas,David Amador II,rec,betrivers,5.5,-125,
+2026-12-05T02:51:36+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,North Texas @ UTSA,UTSA,North Texas,Mekhi Anderson,rec,betrivers,2.5,-117,
+2026-12-05T02:51:36+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,North Texas @ UTSA,UTSA,North Texas,Will Henderson III,rushY,betrivers,87.5,-120,
+2026-12-05T02:51:36+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,North Texas @ UTSA,UTSA,North Texas,Tayven Jackson,passY,espnbet,199.5,-115,-115
+2026-12-05T02:51:36+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,North Texas @ UTSA,UTSA,North Texas,Owen McCown,passY,espnbet,214.5,-115,-115
+2026-12-05T02:51:36+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,North Texas @ UTSA,UTSA,North Texas,Justin Stevenson,recY,espnbet,59.5,-105,-125
+2026-12-05T02:51:36+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,North Texas @ UTSA,UTSA,North Texas,David Amador II,recY,espnbet,49.5,-105,-125
+2026-12-05T02:51:36+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,North Texas @ UTSA,UTSA,North Texas,Max Reese,recY,espnbet,24.5,-105,-125
+2026-12-05T02:51:36+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,North Texas @ UTSA,UTSA,North Texas,AJ Wilson,recY,espnbet,34.5,-105,-125
+2026-12-05T02:51:36+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,North Texas @ UTSA,UTSA,North Texas,Mekhi Anderson,recY,espnbet,34.5,100,-130
+2026-12-05T02:51:36+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,North Texas @ UTSA,UTSA,North Texas,Dalton Carnes,recY,espnbet,14.5,-115,-115
+2026-12-05T02:51:36+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,North Texas @ UTSA,UTSA,North Texas,David Amador II,rec,espnbet,5.5,100,-130
+2026-12-05T02:51:36+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,North Texas @ UTSA,UTSA,North Texas,Justin Stevenson,rec,espnbet,4.5,115,-150
+2026-12-05T02:51:36+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,North Texas @ UTSA,UTSA,North Texas,AJ Wilson,rec,espnbet,2.5,105,-135
+2026-12-05T02:51:36+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,North Texas @ UTSA,UTSA,North Texas,Mekhi Anderson,rec,espnbet,2.5,-135,105
+2026-12-05T02:51:36+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,North Texas @ UTSA,UTSA,North Texas,Will Henderson III,rushY,espnbet,79.5,-125,-105
+2026-12-05T02:51:36+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,North Texas @ UTSA,UTSA,North Texas,Owen McCown,passY,underdog,216.5,-137,-137
+2026-12-05T02:51:36+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,North Texas @ UTSA,UTSA,North Texas,Tayven Jackson,passY,underdog,204.5,-137,-137
+2026-12-05T02:51:36+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,North Texas @ UTSA,UTSA,North Texas,Mekhi Anderson,recY,underdog,29.5,-137,-137
+2026-12-05T02:51:36+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,North Texas @ UTSA,UTSA,North Texas,Dalton Carnes,recY,underdog,14.5,-137,-137
+2026-12-05T02:51:36+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,North Texas @ UTSA,UTSA,North Texas,AJ Wilson,recY,underdog,29.5,-137,-137
+2026-12-05T02:51:36+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,North Texas @ UTSA,UTSA,North Texas,Baron Tipton,recY,underdog,13.5,-137,-137
+2026-12-05T02:51:36+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,North Texas @ UTSA,UTSA,North Texas,David Amador II,recY,underdog,46.5,-137,-137
+2026-12-05T02:51:36+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,North Texas @ UTSA,UTSA,North Texas,Justin Stevenson,recY,underdog,55.5,-137,-137
+2026-12-05T02:51:36+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,North Texas @ UTSA,UTSA,North Texas,Brandon Young Jr.,recY,underdog,22.5,-137,-137
+2026-12-05T02:51:36+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,North Texas @ UTSA,UTSA,North Texas,Max Reese,recY,underdog,25.5,-137,-137
+2026-12-05T02:51:36+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,North Texas @ UTSA,UTSA,North Texas,Max Reese,rec,underdog,2.5,-137,-137
+2026-12-05T02:51:36+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,North Texas @ UTSA,UTSA,North Texas,Mekhi Anderson,rushY,underdog,2.5,-137,
 2026-12-04T18:50:57+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Caden Creel,passY,fanduel,199.5,-114,-114
 2026-12-04T18:50:57+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Deshawn Purdie,passY,fanduel,188.5,-114,-114
 2026-12-04T18:50:57+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Ronnel Johnson,recY,fanduel,19.5,-114,-114
@@ -380,419 +894,43 @@ ts,event,commence,game,home,away,player,stat,book,line,over,under
 2026-12-04T18:50:57+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,Mekhi Collins,rec,espnbet,2.5,125,-160
 2026-12-04T18:50:57+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,Kiefer Sibley,rushY,espnbet,79.5,-105,-125
 2026-12-04T18:50:57+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,DJ Scott,rushY,espnbet,49.5,100,-130
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Jason Wright,passY,fanduel,156.5,-114,-114
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,John Alan Richter,passY,fanduel,210.5,-114,-114
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Dwayne Early Jr.,recY,fanduel,19.5,-114,-114
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Adjatay Dabbs,recY,fanduel,62.5,-118,-112
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Chance Morrow,recY,fanduel,52.5,-112,-118
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Jaylen Andrews,recY,fanduel,18.5,-114,-114
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Clint Walker,recY,fanduel,17.5,-114,-114
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Clint Walker,rec,fanduel,1.5,-188,140
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Dwayne Early Jr.,rec,fanduel,1.5,-158,118
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Jaylen Andrews,rec,fanduel,1.5,-138,104
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Adjatay Dabbs,rec,fanduel,4.5,-102,-130
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Chance Morrow,rec,fanduel,3.5,-130,-102
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,CJ Miller,rushY,fanduel,74.5,-114,-114
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Connor Walendzak,rushY,fanduel,61.5,-114,-114
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Terrance Shelton Jr.,rushY,fanduel,28.5,-118,-112
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Messiah Burch,rushY,fanduel,106.5,-114,-114
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Jason Wright,rushY,fanduel,7.5,-114,-114
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,John Alan Richter,passY,espnbet,219.5,-120,-110
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Jason Wright,passY,espnbet,159.5,-115,-115
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Adjatay Dabbs,recY,espnbet,64.5,-120,-110
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Chance Morrow,recY,espnbet,54.5,100,-130
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Dwayne Early Jr.,recY,espnbet,21.5,-115,-115
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Daryl Barnett Jr.,recY,espnbet,44.5,-105,-125
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Bryson Hammer,recY,espnbet,44.5,-120,-110
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Clint Walker,recY,espnbet,19.5,-110,-120
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Jaylen Andrews,recY,espnbet,19.5,-105,-125
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Sam Lee,recY,espnbet,14.5,-135,105
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Patrick Clacks III,recY,espnbet,19.5,-120,-110
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Chance Morrow,rec,espnbet,3.5,-130,100
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Adjatay Dabbs,rec,espnbet,4.5,-105,-125
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Jaylen Andrews,rec,espnbet,1.5,-135,105
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Daryl Barnett Jr.,rec,espnbet,3.5,110,-140
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Sam Lee,rec,espnbet,1.5,-135,105
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Bryson Hammer,rec,espnbet,3.5,-135,105
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Clint Walker,rec,espnbet,1.5,-190,140
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Patrick Clacks III,rec,espnbet,1.5,-130,100
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Dwayne Early Jr.,rec,espnbet,1.5,-155,120
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Messiah Burch,rushY,espnbet,109.5,-115,-115
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Connor Walendzak,rushY,espnbet,64.5,-125,-105
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,CJ Miller,rushY,espnbet,74.5,-120,-110
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Jason Wright,rushY,espnbet,9.5,100,-130
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Jason Wright,passY,williamhill_us,156.5,-114,-115
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,John Alan Richter,passY,williamhill_us,212.5,-115,-114
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Dwayne Early Jr.,recY,williamhill_us,19.5,-118,-112
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Jaylen Andrews,recY,williamhill_us,18.5,-113,-117
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Chance Morrow,recY,williamhill_us,50.5,-110,-122
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Clint Walker,recY,williamhill_us,17.5,-114,-115
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Adjatay Dabbs,recY,williamhill_us,63.5,-114,-115
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Dwayne Early Jr.,rec,williamhill_us,1.5,-148,112
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Clint Walker,rec,williamhill_us,1.5,-179,134
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Chance Morrow,rec,williamhill_us,3.5,-122,-108
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Patrick Clacks III,rec,williamhill_us,1.5,-125,-105
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Adjatay Dabbs,rec,williamhill_us,4.5,-109,-121
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Daryl Barnett Jr.,rec,williamhill_us,3.5,108,-141
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Connor Walendzak,rushY,williamhill_us,62.5,-115,-114
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,CJ Miller,rushY,williamhill_us,74.5,-114,-117
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Terrance Shelton Jr.,rushY,williamhill_us,29.5,-118,-113
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Jason Wright,rushY,williamhill_us,7.5,-120,-112
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Messiah Burch,rushY,williamhill_us,107.5,-111,-122
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Jason Wright,passY,betmgm,153.5,-115,-115
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,John Alan Richter,passY,betmgm,211.5,-115,-115
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Jaylen Andrews,recY,betmgm,19.5,-115,-115
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Clint Walker,recY,betmgm,18.5,-105,-125
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Dwayne Early Jr.,recY,betmgm,19.5,-111,-120
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Chance Morrow,recY,betmgm,47.5,-115,-115
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Adjatay Dabbs,recY,betmgm,64.5,-110,-120
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,CJ Miller,rushY,betmgm,74.5,-115,-115
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Jason Wright,rushY,betmgm,10.5,100,-135
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Connor Walendzak,rushY,betmgm,62.5,-115,-115
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Messiah Burch,rushY,betmgm,104.5,-120,-110
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Terrance Shelton Jr.,rushY,betmgm,27.5,-111,-120
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Jason Wright,passY,betrivers,156.5,-120,
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,John Alan Richter,passY,betrivers,224.5,-118,
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Patrick Clacks III,recY,betrivers,16.5,-125,
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Clint Walker,recY,betrivers,16.5,-125,
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Adjatay Dabbs,recY,betrivers,61.5,-120,
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Bryson Hammer,recY,betrivers,41.5,-121,
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Chance Morrow,recY,betrivers,49.5,-121,
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Dwayne Early Jr.,recY,betrivers,18.5,-125,
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Sam Lee,recY,betrivers,16.5,-120,
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Daryl Barnett Jr.,recY,betrivers,41.5,-118,
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Bryson Hammer,rec,betrivers,3.5,-114,
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Daryl Barnett Jr.,rec,betrivers,3.5,102,
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Patrick Clacks III,rec,betrivers,1.5,-175,
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Chance Morrow,rec,betrivers,3.5,-157,
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Clint Walker,rec,betrivers,1.5,-186,
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Adjatay Dabbs,rec,betrivers,4.5,100,
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Connor Walendzak,rushY,betrivers,71.5,-120,
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Terrance Shelton Jr.,rushY,betrivers,28.5,-118,
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Messiah Burch,rushY,betrivers,110.5,-118,
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,CJ Miller,rushY,betrivers,74.5,-118,
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,John Alan Richter,passY,underdog,210.5,-137,-137
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Jason Wright,passY,underdog,156.5,-137,-137
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,CJ Miller,recY,underdog,7.5,-137,
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Connor Walendzak,recY,underdog,9.5,-137,
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Dwayne Early Jr.,recY,underdog,19.5,-137,-137
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Chance Morrow,recY,underdog,52.5,-137,-137
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Adjatay Dabbs,recY,underdog,62.5,-137,-137
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Patrick Clacks III,recY,underdog,20.5,-137,
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Daryl Barnett Jr.,recY,underdog,43.5,-137,
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Bryson Hammer,recY,underdog,43.5,-137,
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Clint Walker,recY,underdog,17.5,-137,-137
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Jaylen Andrews,recY,underdog,18.5,-137,-137
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Connor Walendzak,rec,underdog,1.5,-137,
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Jason Wright,rushY,underdog,7.5,-137,-137
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Terrance Shelton Jr.,rushY,underdog,28.5,-137,-137
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Messiah Burch,rushY,underdog,106.5,-137,-137
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,CJ Miller,rushY,underdog,74.5,-137,-137
-2026-12-04T18:50:57+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Connor Walendzak,rushY,underdog,67.5,-137,-137
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Gio Lopez,passY,fanduel,260.5,-114,-114
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Darian Mensah,passY,fanduel,272.5,-114,-114
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Antonio Meeks,recY,fanduel,33.5,-114,-114
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Jack Foley,recY,fanduel,40.5,-114,-114
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Carlos Hernandez,recY,fanduel,98.5,-114,-114
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Daylyn Upshaw,recY,fanduel,29.5,-114,-114
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Elija Lofton,recY,fanduel,30.5,-114,-114
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Mark Fletcher Jr.,recY,fanduel,10.5,-114,-114
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Deuce Lawrence,recY,fanduel,11.5,-110,-120
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Malachi Toney,recY,fanduel,85.5,-114,-114
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Kam Shanks,recY,fanduel,21.5,-114,-114
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Cooper Barkate,recY,fanduel,62.5,-118,-112
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Daylyn Upshaw,rec,fanduel,3.5,-102,-130
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Malachi Toney,rec,fanduel,7.5,-114,-114
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Antonio Meeks,rec,fanduel,2.5,-130,-102
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Deuce Lawrence,rec,fanduel,1.5,106,-140
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Elija Lofton,rec,fanduel,2.5,-138,104
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Jack Foley,rec,fanduel,2.5,-138,104
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Cooper Barkate,rec,fanduel,4.5,-102,-130
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Mark Fletcher Jr.,rec,fanduel,1.5,-108,-122
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Carlos Hernandez,rec,fanduel,6.5,-148,112
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Malachi Toney,rushY,fanduel,2.5,116,-154
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Mark Fletcher Jr.,rushY,fanduel,64.5,-112,-118
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Gio Lopez,rushY,fanduel,19.5,-114,-114
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Jamar Searcy,rushY,fanduel,17.5,-114,-114
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Deuce Lawrence,rushY,fanduel,60.5,-114,-114
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Javian Mallory,rushY,fanduel,31.5,-114,-114
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Darian Mensah,rushY,fanduel,9.5,-114,-114
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Gio Lopez,passY,williamhill_us,260.5,-114,-115
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Darian Mensah,passY,williamhill_us,273.5,-114,-115
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Daylyn Upshaw,recY,williamhill_us,31.5,-114,-115
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Kam Shanks,recY,williamhill_us,20.5,-115,-115
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Jack Foley,recY,williamhill_us,41.5,-117,-113
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Mark Fletcher Jr.,recY,williamhill_us,10.5,-120,-110
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Carlos Hernandez,recY,williamhill_us,100.5,-112,-120
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Cooper Barkate,recY,williamhill_us,61.5,-114,-115
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Elija Lofton,recY,williamhill_us,30.5,-118,-113
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Malachi Toney,recY,williamhill_us,88.5,-117,-113
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Antonio Meeks,recY,williamhill_us,34.5,-117,-113
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Deuce Lawrence,recY,williamhill_us,10.5,-118,-112
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Elija Lofton,rec,williamhill_us,2.5,-139,105
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Cooper Barkate,rec,williamhill_us,4.5,-110,-120
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Deuce Lawrence,rec,williamhill_us,1.5,101,-134
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Mark Fletcher Jr.,rec,williamhill_us,1.5,-115,-114
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Malachi Toney,rec,williamhill_us,7.5,-118,-112
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Antonio Meeks,rec,williamhill_us,2.5,-124,-106
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Jack Foley,rec,williamhill_us,2.5,-137,104
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Carlos Hernandez,rec,williamhill_us,6.5,-175,118
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Daylyn Upshaw,rec,williamhill_us,3.5,103,-136
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Jamar Searcy,rushY,williamhill_us,17.5,-118,-113
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Deuce Lawrence,rushY,williamhill_us,60.5,-114,-115
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Mark Fletcher Jr.,rushY,williamhill_us,64.5,-114,-117
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Gio Lopez,rushY,williamhill_us,20.5,-115,-114
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Javian Mallory,rushY,williamhill_us,31.5,-117,-114
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Darian Mensah,rushY,williamhill_us,9.5,-118,-112
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Gio Lopez,passY,betmgm,250.5,-120,-110
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Darian Mensah,passY,betmgm,273.5,-115,-115
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Kam Shanks,recY,betmgm,20.5,-111,-120
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Mark Fletcher Jr.,recY,betmgm,12.5,-110,-120
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Daylyn Upshaw,recY,betmgm,32.5,-115,-115
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Carlos Hernandez,recY,betmgm,87.5,-115,-115
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Elija Lofton,recY,betmgm,31.5,-115,-115
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Jack Foley,recY,betmgm,42.5,-115,-115
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Cooper Barkate,recY,betmgm,59.5,-115,-115
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Malachi Toney,recY,betmgm,94.5,-105,-125
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Gio Lopez,rushY,betmgm,22.5,-105,-125
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Deuce Lawrence,rushY,betmgm,57.5,-115,-115
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Mark Fletcher Jr.,rushY,betmgm,62.5,-115,-115
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Javian Mallory,rushY,betmgm,30.5,-111,-118
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Jamar Searcy,rushY,betmgm,16.5,-120,-110
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Darian Mensah,rushY,betmgm,11.5,-105,-125
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Darian Mensah,passY,espnbet,269.5,-125,-105
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Gio Lopez,passY,espnbet,264.5,-120,-110
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Malachi Toney,recY,espnbet,89.5,-115,-115
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Carlos Hernandez,recY,espnbet,99.5,-120,-110
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Jack Foley,recY,espnbet,39.5,-130,100
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Cooper Barkate,recY,espnbet,59.5,-130,100
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Elija Lofton,recY,espnbet,29.5,-130,100
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Daylyn Upshaw,recY,espnbet,31.5,-115,-115
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Kam Shanks,recY,espnbet,20.5,-110,-120
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Antonio Meeks,recY,espnbet,34.5,-110,-120
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Deuce Lawrence,recY,espnbet,14.5,115,-150
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Mark Fletcher Jr.,recY,espnbet,11.5,-105,-125
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Carlos Hernandez,rec,espnbet,7.5,115,-150
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Malachi Toney,rec,espnbet,7.5,-115,-115
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Cooper Barkate,rec,espnbet,4.5,-105,-125
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Jack Foley,rec,espnbet,2.5,-135,105
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Daylyn Upshaw,rec,espnbet,3.5,100,-130
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Elija Lofton,rec,espnbet,2.5,-135,105
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Antonio Meeks,rec,espnbet,2.5,-130,100
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Deuce Lawrence,rec,espnbet,1.5,105,-135
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Mark Fletcher Jr.,rec,espnbet,1.5,-110,-120
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Deuce Lawrence,rushY,espnbet,64.5,-105,-125
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Mark Fletcher Jr.,rushY,espnbet,64.5,-115,-115
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Javian Mallory,rushY,espnbet,34.5,100,-130
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Gio Lopez,rushY,espnbet,19.5,-125,-105
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Jamar Searcy,rushY,espnbet,19.5,-110,-120
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Darian Mensah,rushY,espnbet,10.5,-105,-125
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Darian Mensah,passY,underdog,272.5,-137,-137
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Gio Lopez,passY,underdog,260.5,-137,-137
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Mark Fletcher Jr.,recY,underdog,10.5,-137,-137
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Malachi Toney,recY,underdog,85.5,-137,-137
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Kam Shanks,recY,underdog,21.5,-137,-137
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Antonio Meeks,recY,underdog,33.5,-137,-137
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Carlos Hernandez,recY,underdog,98.5,-137,-137
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Daylyn Upshaw,recY,underdog,29.5,-137,-137
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Jack Foley,recY,underdog,40.5,-137,-137
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Cooper Barkate,recY,underdog,62.5,-137,-137
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Elija Lofton,recY,underdog,30.5,-137,-137
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Deuce Lawrence,recY,underdog,11.5,-137,-137
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Mark Fletcher Jr.,rec,underdog,1.5,-137,-137
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Malachi Toney,rec,underdog,7.5,-137,-137
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Darian Mensah,rushY,underdog,9.5,-137,-137
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Gio Lopez,rushY,underdog,19.5,-137,-137
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Mark Fletcher Jr.,rushY,underdog,64.5,-137,-137
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Jamar Searcy,rushY,underdog,17.5,-137,-137
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Javian Mallory,rushY,underdog,31.5,-137,-137
-2026-12-04T18:50:57+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Deuce Lawrence,rushY,underdog,60.5,-137,-137
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Gunner Stockton,passY,fanduel,220.5,-114,-114
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Arch Manning,passY,fanduel,196.5,-114,-114
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Cam Coleman,recY,fanduel,33.5,-114,-114
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Ryan Wingo,recY,fanduel,47.5,-114,-114
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Jermaine Bishop Jr.,recY,fanduel,15.5,-114,-114
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,London Humphreys,recY,fanduel,16.5,-114,-114
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Talyn Taylor,recY,fanduel,44.5,-114,-114
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Isiah Canion,recY,fanduel,26.5,-114,-114
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Emmett Mosley V,recY,fanduel,45.5,-114,-114
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Jaden Reddell,recY,fanduel,19.5,-114,-114
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Emaree Winston,recY,fanduel,8.5,-114,-114
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Lawson Luckie,recY,fanduel,14.5,-114,-114
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Craig Dandridge,recY,fanduel,41.5,-114,-114
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Raleek Brown,recY,fanduel,12.5,-114,-114
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Ryan Wingo,rec,fanduel,4.5,-136,102
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Isiah Canion,rec,fanduel,2.5,116,-154
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Jermaine Bishop Jr.,rec,fanduel,1.5,-188,140
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Cam Coleman,rec,fanduel,2.5,-122,-108
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,London Humphreys,rec,fanduel,1.5,-138,104
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Lawson Luckie,rec,fanduel,1.5,116,-154
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Talyn Taylor,rec,fanduel,3.5,104,-138
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Craig Dandridge,rec,fanduel,3.5,106,-140
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Emaree Winston,rec,fanduel,1.5,106,-140
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Jaden Reddell,rec,fanduel,1.5,-114,-114
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Raleek Brown,rec,fanduel,2.5,-102,-130
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Emmett Mosley V,rec,fanduel,3.5,-130,-102
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Michael Terry III,rushY,fanduel,21.5,-112,-118
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Raleek Brown,rushY,fanduel,35.5,-114,-114
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Arch Manning,rushY,fanduel,18.5,-114,-114
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Gunner Stockton,rushY,fanduel,15.5,-114,-114
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Gunner Stockton,passY,williamhill_us,221.5,-115,-114
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Arch Manning,passY,williamhill_us,197.5,-114,-115
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Craig Dandridge,recY,williamhill_us,42.5,-115,-114
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Cam Coleman,recY,williamhill_us,34.5,-114,-115
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Raleek Brown,recY,williamhill_us,12.5,-114,-117
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Lawson Luckie,recY,williamhill_us,14.5,-118,-113
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Jermaine Bishop Jr.,recY,williamhill_us,15.5,-115,-114
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Emaree Winston,recY,williamhill_us,8.5,-114,-115
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Talyn Taylor,recY,williamhill_us,45.5,-115,-115
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,London Humphreys,recY,williamhill_us,16.5,-115,-114
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Jaden Reddell,recY,williamhill_us,19.5,-115,-115
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Ryan Wingo,recY,williamhill_us,47.5,-115,-114
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Isiah Canion,recY,williamhill_us,26.5,-113,-117
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Emmett Mosley V,recY,williamhill_us,45.5,-115,-115
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Cam Coleman,rec,williamhill_us,2.5,-127,-104
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Ryan Wingo,rec,williamhill_us,4.5,-129,-103
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Emaree Winston,rec,williamhill_us,1.5,103,-136
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Emmett Mosley V,rec,williamhill_us,3.5,-130,-102
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Raleek Brown,rec,williamhill_us,2.5,103,-136
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Isiah Canion,rec,williamhill_us,2.5,111,-148
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Craig Dandridge,rec,williamhill_us,3.5,110,-145
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Jaden Reddell,rec,williamhill_us,1.5,-115,-114
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Talyn Taylor,rec,williamhill_us,3.5,-103,-129
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Michael Terry III,rushY,williamhill_us,21.5,-112,-118
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Arch Manning,rushY,williamhill_us,18.5,-113,-117
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Gunner Stockton,rushY,williamhill_us,15.5,-118,-112
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Raleek Brown,rushY,williamhill_us,36.5,-117,-113
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Gunner Stockton,passY,espnbet,219.5,-120,-110
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Arch Manning,passY,espnbet,199.5,-115,-115
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Emmett Mosley V,recY,espnbet,45.5,-110,-120
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Cam Coleman,recY,espnbet,34.5,-110,-120
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Talyn Taylor,recY,espnbet,49.5,-110,-120
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Ryan Wingo,recY,espnbet,49.5,-105,-125
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Craig Dandridge,recY,espnbet,44.5,100,-130
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,London Humphreys,recY,espnbet,16.5,-120,-110
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Jaden Reddell,recY,espnbet,19.5,-115,-115
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Isiah Canion,recY,espnbet,24.5,-125,-105
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Jermaine Bishop Jr.,recY,espnbet,15.5,-120,-110
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Lawson Luckie,recY,espnbet,15.5,-115,-115
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Raleek Brown,recY,espnbet,12.5,-120,-110
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Emaree Winston,recY,espnbet,9.5,-115,-115
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Ryan Wingo,rec,espnbet,4.5,-135,105
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Emmett Mosley V,rec,espnbet,3.5,-130,100
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Craig Dandridge,rec,espnbet,3.5,105,-135
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Cam Coleman,rec,espnbet,2.5,-125,-105
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Jaden Reddell,rec,espnbet,1.5,-115,-115
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Talyn Taylor,rec,espnbet,3.5,100,-130
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Isiah Canion,rec,espnbet,2.5,115,-150
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Raleek Brown,rec,espnbet,2.5,100,-130
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Emaree Winston,rec,espnbet,1.5,105,-135
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Nate Frazier,rushY,espnbet,57.5,-105,-125
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Raleek Brown,rushY,espnbet,34.5,-125,-105
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Michael Terry III,rushY,espnbet,24.5,105,-135
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Arch Manning,rushY,espnbet,19.5,-105,-125
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Gunner Stockton,rushY,espnbet,19.5,110,-140
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Gunner Stockton,passY,underdog,220.5,-137,-137
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Arch Manning,passY,underdog,196.5,-137,-137
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Raleek Brown,recY,underdog,12.5,-137,-137
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Isiah Canion,recY,underdog,26.5,-137,-137
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Ryan Wingo,recY,underdog,47.5,-137,-137
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Talyn Taylor,recY,underdog,44.5,-137,-137
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,London Humphreys,recY,underdog,16.5,-137,-137
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Cam Coleman,recY,underdog,33.5,-137,-137
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Emmett Mosley V,recY,underdog,45.5,-137,-137
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Lawson Luckie,recY,underdog,14.5,-137,-137
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Emaree Winston,recY,underdog,8.5,-137,-137
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Jaden Reddell,recY,underdog,19.5,-137,-137
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Jermaine Bishop Jr.,recY,underdog,15.5,-137,-137
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Craig Dandridge,recY,underdog,41.5,-137,-137
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Cam Coleman,rec,underdog,2.5,-137,-137
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Jaden Reddell,rec,underdog,1.5,-137,-137
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Gunner Stockton,rushY,underdog,15.5,-137,-137
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Arch Manning,rushY,underdog,18.5,-137,-137
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Raleek Brown,rushY,underdog,35.5,-137,-137
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Nate Frazier,rushY,underdog,55.5,-137,
-2026-12-04T18:50:57+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Michael Terry III,rushY,underdog,21.5,-137,-137
-2026-12-04T18:51:03+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Daylyn Upshaw,recY,prizepicks,29.5,-137,-137
-2026-12-04T18:51:03+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Jamar Searcy,rushY,prizepicks,17.5,-137,-137
-2026-12-04T18:51:03+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Arch Manning,rushY,prizepicks,18.5,-137,-137
 2026-12-04T18:51:03+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Alex Taylor,recY,prizepicks,71.5,-137,-137
-2026-12-04T18:51:03+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Gunner Stockton,rushY,prizepicks,17.5,-137,-137
 2026-12-04T18:51:03+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Akeem Wright,recY,prizepicks,30.5,-137,-137
 2026-12-04T18:51:03+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Nathan Acevedo,recY,prizepicks,34.5,-137,-137
-2026-12-04T18:51:03+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Jack Foley,recY,prizepicks,40.5,-137,-137
 2026-12-04T18:51:03+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Braden Pegan,rec,prizepicks,4.0,-137,-137
 2026-12-04T18:51:03+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Rasean Jones,rec,prizepicks,5.5,-137,-137
 2026-12-04T18:51:03+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Rasean Jones,recY,prizepicks,86.5,-137,-137
 2026-12-04T18:51:03+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Eli Finley,rec,prizepicks,4.5,-137,-137
-2026-12-04T18:51:03+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Raleek Brown,recY,prizepicks,12.5,-137,-137
-2026-12-04T18:51:03+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Jason Wright,passY,prizepicks,156.5,-137,-137
-2026-12-04T18:51:03+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Gio Lopez,passY,prizepicks,258.5,-137,-137
 2026-12-04T18:51:03+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Marcus Calwise Jr.,recY,prizepicks,44.5,-137,-137
 2026-12-04T18:51:03+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Darius Cannon,recY,prizepicks,24.5,-137,-137
-2026-12-04T18:51:03+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Emmett Mosley V,recY,prizepicks,45.5,-137,-137
-2026-12-04T18:51:03+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Craig Dandridge,recY,prizepicks,41.5,-137,-137
 2026-12-04T18:51:03+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Luke Gilbert,recY,prizepicks,39.5,-137,-137
-2026-12-04T18:51:03+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Antonio Meeks,recY,prizepicks,33.5,-137,-137
-2026-12-04T18:51:03+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Clint Walker,recY,prizepicks,19.5,-137,-137
-2026-12-04T18:51:03+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Darian Mensah,rushY,prizepicks,9.5,-137,-137
-2026-12-04T18:51:03+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Ryan Wingo,recY,prizepicks,47.5,-137,-137
 2026-12-04T18:51:03+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Josh Dallas,recY,prizepicks,44.5,-137,-137
-2026-12-04T18:51:03+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Adjatay Dabbs,recY,prizepicks,62.5,-137,-137
 2026-12-04T18:51:03+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Caden Creel,rushY,prizepicks,49.5,-137,-137
 2026-12-04T18:51:03+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Eli Finley,recY,prizepicks,55.5,-137,-137
 2026-12-04T18:51:03+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Jalen Mickens,recY,prizepicks,56.5,-137,-137
-2026-12-04T18:51:03+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Mark Fletcher Jr.,recY,prizepicks,10.5,-137,-137
-2026-12-04T18:51:03+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Deuce Lawrence,rushY,prizepicks,60.5,-137,-137
-2026-12-04T18:51:03+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Malachi Toney,recY,prizepicks,85.5,-137,-137
-2026-12-04T18:51:03+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Malachi Toney,rec,prizepicks,7.5,-137,-137
 2026-12-04T18:51:03+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,Cade Keith,rec,prizepicks,3.0,-137,-137
 2026-12-04T18:51:03+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Sire Gaines,rushY,prizepicks,66.5,-137,-137
-2026-12-04T18:51:03+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,CJ Miller,rushY,prizepicks,74.5,-137,-137
-2026-12-04T18:51:03+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Javian Mallory,rushY,prizepicks,31.5,-137,-137
 2026-12-04T18:51:03+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,David Mbadinga,rushY,prizepicks,28.5,-137,-137
 2026-12-04T18:51:03+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Taeo Todd,rushY,prizepicks,25.5,-137,-137
 2026-12-04T18:51:03+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,J'Koby Williams,rushY,prizepicks,82.5,-137,-137
-2026-12-04T18:51:03+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Raleek Brown,rushY,prizepicks,35.5,-137,-137
 2026-12-04T18:51:03+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Noah Bennee,recY,prizepicks,21.5,-137,-137
 2026-12-04T18:51:03+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Creed Whittemore,recY,prizepicks,32.5,-137,-137
 2026-12-04T18:51:03+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Ricky Johnson,recY,prizepicks,18.5,-137,-137
-2026-12-04T18:51:03+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,London Humphreys,recY,prizepicks,16.5,-137,-137
-2026-12-04T18:51:03+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Lawson Luckie,recY,prizepicks,14.5,-137,-137
 2026-12-04T18:51:03+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Hunter Andrews,recY,prizepicks,8.5,-137,-137
 2026-12-04T18:51:03+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Larry Simmons,recY,prizepicks,32.5,-137,-137
 2026-12-04T18:51:03+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Josh Dallas,rec,prizepicks,4.5,-137,-137
-2026-12-04T18:51:03+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Talyn Taylor,recY,prizepicks,48.5,-137,-137
-2026-12-04T18:51:03+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Gunner Stockton,passY,prizepicks,220.5,-137,-137
-2026-12-04T18:51:03+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Darian Mensah,passY,prizepicks,272.5,-137,-137
-2026-12-04T18:51:03+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,John Alan Richter,passY,prizepicks,210.5,-137,-137
-2026-12-04T18:51:03+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Terrance Shelton Jr.,rushY,prizepicks,28.5,-137,-137
 2026-12-04T18:51:03+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Dylan Riley,rushY,prizepicks,94.5,-137,-137
-2026-12-04T18:51:03+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Jaden Reddell,recY,prizepicks,19.5,-137,-137
-2026-12-04T18:51:03+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Jaden Reddell,rec,prizepicks,1.5,-137,-137
-2026-12-04T18:51:03+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Cam Coleman,recY,prizepicks,33.5,-137,-137
 2026-12-04T18:51:03+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,Jackson Williams,rec,prizepicks,4.5,-137,-137
-2026-12-04T18:51:03+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Elija Lofton,recY,prizepicks,30.5,-137,-137
-2026-12-04T18:51:03+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Cooper Barkate,rec,prizepicks,4.5,-137,-137
-2026-12-04T18:51:03+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Talyn Taylor,rec,prizepicks,3.5,-137,-137
 2026-12-04T18:51:03+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Alex Taylor,rec,prizepicks,5.5,-137,-137
 2026-12-04T18:51:03+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Marcus Calwise Jr.,rec,prizepicks,3.5,-137,-137
 2026-12-04T18:51:03+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Jaylon Hawkins,recY,prizepicks,57.5,-137,-137
-2026-12-04T18:51:03+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Patrick Clacks III,recY,prizepicks,18.5,-137,-137
-2026-12-04T18:51:03+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Emmett Mosley V,rec,prizepicks,4.0,-137,-137
-2026-12-04T18:51:03+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Mark Fletcher Jr.,rec,prizepicks,1.5,-137,-137
 2026-12-04T18:51:03+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Weston Bryan,rushY,prizepicks,14.5,-137,-137
 2026-12-04T18:51:03+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,Jackson Williams,recY,prizepicks,57.5,-137,-137
-2026-12-04T18:51:03+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Connor Walendzak,rushY,prizepicks,63.5,-137,-137
-2026-12-04T18:51:03+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Isiah Canion,recY,prizepicks,26.5,-137,-137
 2026-12-04T18:51:03+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Matt Wagner,recY,prizepicks,32.5,-137,-137
 2026-12-04T18:51:03+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Jalen Mickens,rec,prizepicks,5.0,-137,-137
 2026-12-04T18:51:03+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Maddux Madsen,rushY,prizepicks,12.5,-137,-137
-2026-12-04T18:51:03+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Arch Manning,passY,prizepicks,196.5,-137,-137
 2026-12-04T18:51:03+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Terron Kellman,rushY,prizepicks,32.5,-137,-137
 2026-12-04T18:51:03+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Caden Creel,passY,prizepicks,199.5,-137,-137
-2026-12-04T18:51:03+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Dwayne Early Jr.,recY,prizepicks,19.5,-137,-137
-2026-12-04T18:51:03+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Connor Walendzak,rec,prizepicks,1.5,-137,-137
 2026-12-04T18:51:03+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Maddux Madsen,passY,prizepicks,240.5,-137,-137
 2026-12-04T18:51:03+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Deshawn Purdie,passY,prizepicks,188.5,-137,-137
 2026-12-04T18:51:03+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Wayshawn Parker,recY,prizepicks,14.5,-137,-137
@@ -800,32 +938,18 @@ ts,event,commence,game,home,away,player,stat,book,line,over,under
 2026-12-04T18:51:03+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Andre Greene Jr.,recY,prizepicks,33.5,-137,-137
 2026-12-04T18:51:03+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,Chris Kiel,recY,prizepicks,15.5,-137,-137
 2026-12-04T18:51:03+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,Mekhi Collins,recY,prizepicks,26.5,-137,-137
-2026-12-04T18:51:03+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Adjatay Dabbs,rec,prizepicks,4.5,-137,-137
-2026-12-04T18:51:03+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Jason Wright,rushY,prizepicks,7.5,-137,-137
-2026-12-04T18:51:03+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Messiah Burch,rushY,prizepicks,106.5,-137,-137
-2026-12-04T18:51:03+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Jaylen Andrews,recY,prizepicks,18.5,-137,-137
-2026-12-04T18:51:03+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Kam Shanks,recY,prizepicks,21.5,-137,-137
-2026-12-04T18:51:03+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Chance Morrow,recY,prizepicks,52.5,-137,-137
 2026-12-04T18:51:03+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,Reis Kessel,recY,prizepicks,21.5,-137,-137
 2026-12-04T18:51:03+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Jamill Williams,recY,prizepicks,22.5,-137,-137
 2026-12-04T18:51:03+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Ronnel Johnson,recY,prizepicks,19.5,-137,-137
 2026-12-04T18:51:03+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Lucky Sutton,rushY,prizepicks,68.5,-137,-137
 2026-12-04T18:51:03+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,Luke Moga,passY,prizepicks,198.5,-137,-137
-2026-12-04T18:51:03+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Chance Morrow,rec,prizepicks,3.5,-137,-137
 2026-12-04T18:51:03+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Hunter Andrews,rushY,prizepicks,0.5,-137,-137
-2026-12-04T18:51:03+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Connor Walendzak,recY,prizepicks,9.5,-137,-137
 2026-12-04T18:51:03+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Makai Jackson,recY,prizepicks,70.5,-137,-137
 2026-12-04T18:51:03+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,Bailen George,recY,prizepicks,65.5,-137,-137
-2026-12-04T18:51:03+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Cam Coleman,rec,prizepicks,2.5,-137,-137
 2026-12-04T18:51:03+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Rayshun Hurt,rushY,prizepicks,24.5,-137,-137
 2026-12-04T18:51:03+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Talyn Shettron,recY,prizepicks,21.5,-137,-137
 2026-12-04T18:51:03+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,River Helms,recY,prizepicks,37.5,-137,-137
 2026-12-04T18:51:03+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Blake Baker,rushY,prizepicks,6.5,-137,-137
-2026-12-04T18:51:03+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Daryl Barnett Jr.,recY,prizepicks,42.5,-137,-137
-2026-12-04T18:51:03+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,John Alan Richter,rushY,prizepicks,0.5,-137,-137
-2026-12-04T18:51:03+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Bryson Hammer,rec,prizepicks,3.5,-137,-137
-2026-12-04T18:51:03+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Sam Lee,recY,prizepicks,15.5,-137,-137
-2026-12-04T18:51:03+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Ryan Wingo,rec,prizepicks,4.5,-137,-137
 2026-12-04T18:51:03+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Thomas Castellanos,rushY,prizepicks,54.5,-137,-137
 2026-12-04T18:51:03+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Terrance Carter Jr.,recY,prizepicks,38.5,-137,-137
 2026-12-04T18:51:03+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Thomas Castellanos,passY,prizepicks,231.5,-137,-137
@@ -835,7 +959,6 @@ ts,event,commence,game,home,away,player,stat,book,line,over,under
 2026-12-04T18:51:03+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Malcolm Simmons,recY,prizepicks,25.5,-137,-137
 2026-12-04T18:51:03+00:00,948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Louisiana Tech @ Georgia Southern,Georgia Southern,Louisiana Tech,Blake Baker,passY,prizepicks,182.5,-137,-137
 2026-12-04T18:51:03+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,J'Koby Williams,recY,prizepicks,19.5,-137,-137
-2026-12-04T18:51:03+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Bryson Hammer,recY,prizepicks,43.5,-137,-137
 2026-12-04T18:51:03+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Devon Dampier,rushY,prizepicks,64.5,-137,-137
 2026-12-04T18:51:03+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,Cade Keith,recY,prizepicks,34.5,-137,-137
 2026-12-04T18:51:03+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Stone Saunders,passY,prizepicks,176.5,-137,-137
@@ -846,24 +969,15 @@ ts,event,commence,game,home,away,player,stat,book,line,over,under
 2026-12-04T18:51:03+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Daniel Bray,rushY,prizepicks,30.5,-137,-137
 2026-12-04T18:51:03+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,Kiefer Sibley,rushY,prizepicks,77.5,-137,-137
 2026-12-04T18:51:03+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,Luke Moga,rushY,prizepicks,6.5,-137,-137
-2026-12-04T18:51:03+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Emaree Winston,recY,prizepicks,8.5,-137,-137
-2026-12-04T18:51:03+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Carlos Hernandez,recY,prizepicks,98.5,-137,-137
-2026-12-04T18:51:03+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Nate Frazier,rushY,prizepicks,55.5,-137,-137
 2026-12-04T18:51:03+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Matt Wagner,rec,prizepicks,2.5,-137,-137
 2026-12-04T18:51:03+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Jalen Likely,rushY,prizepicks,19.5,-137,-137
 2026-12-04T18:51:03+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Deondre Johnson,rec,prizepicks,3.5,-137,-137
 2026-12-04T18:51:03+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Kam Davis,rushY,prizepicks,85.5,-137,-137
 2026-12-04T18:51:03+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Darius Copeland,recY,prizepicks,26.5,-137,-137
 2026-12-04T18:51:03+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Micah Hudson,recY,prizepicks,22.5,-137,-137
-2026-12-04T18:51:03+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Cooper Barkate,recY,prizepicks,62.5,-137,-137
 2026-12-04T18:51:03+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Ronnel Johnson,rec,prizepicks,2.5,-137,-137
-2026-12-04T18:51:03+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Carlos Hernandez,rec,prizepicks,7.0,-137,-137
-2026-12-04T18:51:03+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Antonio Meeks,rec,prizepicks,2.5,-137,-137
-2026-12-04T18:51:03+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Gio Lopez,rushY,prizepicks,19.5,-137,-137
 2026-12-04T18:51:03+00:00,30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,North Dakota State @ New Mexico,New Mexico,North Dakota State,Nathan Hayes,rushY,prizepicks,10.5,-137,-137
 2026-12-04T18:51:03+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Wayshawn Parker,rec,prizepicks,2.5,-137,-137
-2026-12-04T18:51:03+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Deuce Lawrence,recY,prizepicks,11.5,-137,-137
-2026-12-04T18:51:03+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Mark Fletcher Jr.,rushY,prizepicks,64.5,-137,-137
 2026-12-04T18:51:03+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Micah Hudson,rec,prizepicks,1.5,-137,-137
 2026-12-04T18:51:03+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Jett Carpenter,recY,prizepicks,0.5,-137,-137
 2026-12-04T18:51:03+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Kenny Johnson,rec,prizepicks,3.5,-137,-137
@@ -872,5 +986,107 @@ ts,event,commence,game,home,away,player,stat,book,line,over,under
 2026-12-04T18:51:03+00:00,f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Texas Tech @ Utah,Utah,Texas Tech,Devon Dampier,passY,prizepicks,243.5,-137,-137
 2026-12-04T18:51:03+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Jamari Person,recY,prizepicks,41.5,-137,-137
 2026-12-04T18:51:03+00:00,b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Jacksonville State @ Liberty,Liberty,Jacksonville State,Deondre Johnson,recY,prizepicks,49.5,-137,-137
-2026-12-04T18:51:03+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Michael Terry III,rushY,prizepicks,21.5,-137,-137
 2026-12-04T18:51:03+00:00,a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,San Diego State @ Boise State,Boise State,San Diego State,Dylan Riley,recY,prizepicks,18.5,-137,-137
+2026-12-05T02:51:42+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Daylyn Upshaw,recY,prizepicks,29.5,-137,-137
+2026-12-05T02:51:42+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Jamar Searcy,rushY,prizepicks,17.5,-137,-137
+2026-12-05T02:51:42+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Arch Manning,rushY,prizepicks,18.5,-137,-137
+2026-12-05T02:51:42+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Gunner Stockton,rushY,prizepicks,17.5,-137,-137
+2026-12-05T02:51:42+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Jack Foley,recY,prizepicks,40.5,-137,-137
+2026-12-05T02:51:42+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Jason Wright,passY,prizepicks,156.5,-137,-137
+2026-12-05T02:51:42+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Gio Lopez,passY,prizepicks,258.5,-137,-137
+2026-12-05T02:51:42+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Wayne Knight,recY,prizepicks,15.5,-137,-137
+2026-12-05T02:51:42+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Craig Dandridge,recY,prizepicks,41.5,-137,-137
+2026-12-05T02:51:42+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Antonio Meeks,recY,prizepicks,33.5,-137,-137
+2026-12-05T02:51:42+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Clint Walker,recY,prizepicks,19.5,-137,-137
+2026-12-05T02:51:42+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Darian Mensah,rushY,prizepicks,9.5,-137,-137
+2026-12-05T02:51:42+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Adjatay Dabbs,recY,prizepicks,62.5,-137,-137
+2026-12-05T02:51:42+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Deuce Lawrence,rushY,prizepicks,60.5,-137,-137
+2026-12-05T02:51:42+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Malachi Toney,recY,prizepicks,85.5,-137,-137
+2026-12-05T02:51:42+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Malachi Toney,rec,prizepicks,7.5,-137,-137
+2026-12-05T02:51:42+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Charlie Becker,rec,prizepicks,5.5,-137,-137
+2026-12-05T02:51:42+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,CJ Miller,rushY,prizepicks,74.5,-137,-137
+2026-12-05T02:51:42+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,North Texas @ UTSA,UTSA,North Texas,AJ Wilson,recY,prizepicks,29.5,-137,-137
+2026-12-05T02:51:42+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,North Texas @ UTSA,UTSA,North Texas,David Amador II,recY,prizepicks,46.5,-137,-137
+2026-12-05T02:51:42+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,North Texas @ UTSA,UTSA,North Texas,Mekhi Anderson,recY,prizepicks,29.5,-137,-137
+2026-12-05T02:51:42+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Charlie Becker,recY,prizepicks,92.5,-137,-137
+2026-12-05T02:51:42+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,London Humphreys,recY,prizepicks,16.5,-137,-137
+2026-12-05T02:51:42+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Lawson Luckie,recY,prizepicks,14.5,-137,-137
+2026-12-05T02:51:42+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Ty Dieffenbach,passY,prizepicks,160.5,-137,-137
+2026-12-05T02:51:42+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Wayne Knight,rushY,prizepicks,39.5,-137,-137
+2026-12-05T02:51:42+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Gunner Stockton,passY,prizepicks,220.5,-137,-137
+2026-12-05T02:51:42+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Shazz Preston,recY,prizepicks,17.5,-137,-137
+2026-12-05T02:51:42+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Terrance Shelton Jr.,rushY,prizepicks,28.5,-137,-137
+2026-12-05T02:51:42+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Jaden Reddell,recY,prizepicks,19.5,-137,-137
+2026-12-05T02:51:42+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Jaden Reddell,rec,prizepicks,1.5,-137,-137
+2026-12-05T02:51:42+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Brock Schott,recY,prizepicks,12.5,-137,-137
+2026-12-05T02:51:42+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Aidan Mizell,recY,prizepicks,29.5,-137,-137
+2026-12-05T02:51:42+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Brian Rowe Jr.,recY,prizepicks,17.5,-137,-137
+2026-12-05T02:51:42+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Elija Lofton,recY,prizepicks,30.5,-137,-137
+2026-12-05T02:51:42+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Talyn Taylor,rec,prizepicks,3.5,-137,-137
+2026-12-05T02:51:42+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Patrick Clacks III,recY,prizepicks,18.5,-137,-137
+2026-12-05T02:51:42+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Josh Hoover,rushY,prizepicks,6.5,-137,-137
+2026-12-05T02:51:42+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Emmett Mosley V,rec,prizepicks,4.0,-137,-137
+2026-12-05T02:51:42+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Mark Fletcher Jr.,rec,prizepicks,1.5,-137,-137
+2026-12-05T02:51:42+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Connor Walendzak,rushY,prizepicks,63.5,-137,-137
+2026-12-05T02:51:42+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Isiah Canion,recY,prizepicks,26.5,-137,-137
+2026-12-05T02:51:42+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Arch Manning,passY,prizepicks,196.5,-137,-137
+2026-12-05T02:51:42+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Dwayne Early Jr.,recY,prizepicks,19.5,-137,-137
+2026-12-05T02:51:42+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Tyler Morris,recY,prizepicks,10.5,-137,-137
+2026-12-05T02:51:42+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Adjatay Dabbs,rec,prizepicks,4.5,-137,-137
+2026-12-05T02:51:42+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Jason Wright,rushY,prizepicks,7.5,-137,-137
+2026-12-05T02:51:42+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Messiah Burch,rushY,prizepicks,106.5,-137,-137
+2026-12-05T02:51:42+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Jaylen Andrews,recY,prizepicks,18.5,-137,-137
+2026-12-05T02:51:42+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Landon Ellis,rec,prizepicks,1.5,-137,-137
+2026-12-05T02:51:42+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Carlos Hernandez,recY,prizepicks,98.5,-137,-137
+2026-12-05T02:51:42+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Carlos Hernandez,rec,prizepicks,7.0,-137,-137
+2026-12-05T02:51:42+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,North Texas @ UTSA,UTSA,North Texas,Tayven Jackson,passY,prizepicks,204.5,-137,-137
+2026-12-05T02:51:42+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Talyn Taylor,recY,prizepicks,44.5,-137,-137
+2026-12-05T02:51:42+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,North Texas @ UTSA,UTSA,North Texas,Baron Tipton,recY,prizepicks,13.5,-137,-137
+2026-12-05T02:51:42+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,North Texas @ UTSA,UTSA,North Texas,Mekhi Anderson,rushY,prizepicks,2.5,-137,-137
+2026-12-05T02:51:42+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,North Texas @ UTSA,UTSA,North Texas,Max Reese,rec,prizepicks,2.5,-137,-137
+2026-12-05T02:51:42+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,North Texas @ UTSA,UTSA,North Texas,Max Reese,recY,prizepicks,25.5,-137,-137
+2026-12-05T02:51:42+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,North Texas @ UTSA,UTSA,North Texas,Justin Stevenson,recY,prizepicks,55.5,-137,-137
+2026-12-05T02:51:42+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Aidan Mizell,rec,prizepicks,2.5,-137,-137
+2026-12-05T02:51:42+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Chance Morrow,recY,prizepicks,54.5,-137,-137
+2026-12-05T02:51:42+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Michael Terry III,rushY,prizepicks,23.5,-137,-137
+2026-12-05T02:51:42+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Cooper Barkate,recY,prizepicks,59.5,-137,-137
+2026-12-05T02:51:42+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,John Alan Richter,passY,prizepicks,218.5,-137,-137
+2026-12-05T02:51:42+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Javian Mallory,rushY,prizepicks,27.5,-137,-137
+2026-12-05T02:51:42+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,John Alan Richter,rushY,prizepicks,0.5,-137,-137
+2026-12-05T02:51:42+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Bryson Hammer,rec,prizepicks,3.5,-137,-137
+2026-12-05T02:51:42+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Connor Walendzak,rec,prizepicks,1.5,-137,-137
+2026-12-05T02:51:42+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Connor Walendzak,recY,prizepicks,9.5,-137,-137
+2026-12-05T02:51:42+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Bryson Hammer,recY,prizepicks,42.5,-137,-137
+2026-12-05T02:51:42+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Daryl Barnett Jr.,recY,prizepicks,40.5,-137,-137
+2026-12-05T02:51:42+00:00,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Toledo @ Buffalo,Buffalo,Toledo,Sam Lee,recY,prizepicks,16.5,-137,-137
+2026-12-05T02:51:42+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,North Texas @ UTSA,UTSA,North Texas,Dalton Carnes,recY,prizepicks,14.5,-137,-137
+2026-12-05T02:51:42+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,North Texas @ UTSA,UTSA,North Texas,Owen McCown,passY,prizepicks,218.5,-137,-137
+2026-12-05T02:51:42+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Emmett Mosley V,recY,prizepicks,46.5,-137,-137
+2026-12-05T02:51:42+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Darian Mensah,passY,prizepicks,273.5,-137,-137
+2026-12-05T02:51:42+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,North Texas @ UTSA,UTSA,North Texas,Brandon Young Jr.,recY,prizepicks,23.5,-137,-137
+2026-12-05T02:51:42+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Cam Coleman,rec,prizepicks,2.5,-137,-137
+2026-12-05T02:51:42+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Raleek Brown,rushY,prizepicks,35.5,-137,-137
+2026-12-05T02:51:42+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,North Texas @ UTSA,UTSA,North Texas,Will Henderson III,rushY,prizepicks,81.5,-137,-137
+2026-12-05T02:51:42+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,North Texas @ UTSA,UTSA,North Texas,AJ Wilson,rec,prizepicks,2.5,-137,-137
+2026-12-05T02:51:42+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Nate Frazier,rushY,prizepicks,46.5,-137,-137
+2026-12-05T02:51:42+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Emaree Winston,recY,prizepicks,8.5,-137,-137
+2026-12-05T02:51:42+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Raleek Brown,recY,prizepicks,12.5,-137,-137
+2026-12-05T02:51:42+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Antonio Meeks,rec,prizepicks,2.5,-137,-137
+2026-12-05T02:51:42+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Mark Fletcher Jr.,recY,prizepicks,10.5,-137,-137
+2026-12-05T02:51:42+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Cooper Barkate,rec,prizepicks,4.5,-137,-137
+2026-12-05T02:51:42+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Cam Coleman,recY,prizepicks,33.5,-137,-137
+2026-12-05T02:51:42+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Gio Lopez,rushY,prizepicks,19.5,-137,-137
+2026-12-05T02:51:42+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Deuce Lawrence,recY,prizepicks,12.5,-137,-137
+2026-12-05T02:51:42+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Kam Shanks,recY,prizepicks,20.5,-137,-137
+2026-12-05T02:51:42+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Texas @ Georgia,Georgia,Texas,Ryan Wingo,recY,prizepicks,49.5,-137,-137
+2026-12-05T02:51:42+00:00,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Wake Forest @ Miami,Miami,Wake Forest,Mark Fletcher Jr.,rushY,prizepicks,62.5,-137,-137
+2026-12-05T02:51:42+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Turbo Richard,rushY,prizepicks,50.5,-137,-137
+2026-12-05T02:51:42+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Brayden Loftin,recY,prizepicks,4.5,-137,-137
+2026-12-05T02:51:42+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Jaivian Thomas,rushY,prizepicks,9.5,-137,-137
+2026-12-05T02:51:42+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Lee Beebe Jr.,rushY,prizepicks,51.5,-137,-137
+2026-12-05T02:51:42+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Josh Phifer,recY,prizepicks,3.5,-137,-137
+2026-12-05T02:51:42+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Landon Ellis,recY,prizepicks,11.5,-137,-137
+2026-12-05T02:51:42+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Semaj Morgan,recY,prizepicks,46.5,-137,-137
+2026-12-05T02:51:42+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Nick Marsh,recY,prizepicks,61.5,-137,-137
+2026-12-05T02:51:42+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Anthony Woods,rushY,prizepicks,18.5,-137,-137
+2026-12-05T02:51:42+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,UCLA @ Indiana,Indiana,UCLA,Josh Hoover,passY,prizepicks,221.5,-137,-137
