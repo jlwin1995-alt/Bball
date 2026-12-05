@@ -1,44 +1,44 @@
 {
  "version": "v1",
- "graded_through": "2026-12-03",
+ "graded_through": "2026-12-04",
  "break_even": 0.544,
  "rules": {
   "R1": {
    "name": "under_solo",
-   "legs": 137,
-   "hit": 0.409,
+   "legs": 141,
+   "hit": 0.404,
    "hit_range90": [
-    0.342,
-    0.479
+    0.339,
+    0.473
    ],
-   "player_days": 49,
-   "hit_player_day": 0.405,
-   "days": 13,
-   "hit_first_sighting": 0.42,
-   "legs_ever_qualified": 193,
-   "clv_mean": -0.047,
-   "clv_positive_share": 0.044,
-   "clv_n": 137,
+   "player_days": 51,
+   "hit_player_day": 0.409,
+   "days": 14,
+   "hit_first_sighting": 0.423,
+   "legs_ever_qualified": 201,
+   "clv_mean": -0.028,
+   "clv_positive_share": 0.057,
+   "clv_n": 141,
    "by_bias": {
     "conflict": {
      "legs": 1,
      "hit": 1.0
     },
     "": {
-     "legs": 136,
-     "hit": 0.404
+     "legs": 140,
+     "hit": 0.4
     }
    },
    "by_move": {
     "harder": {
-     "legs": 53,
-     "hit_first": 0.453,
-     "hit_final": 0.434
+     "legs": 59,
+     "hit_first": 0.458,
+     "hit_final": 0.441
     },
     "flat": {
-     "legs": 126,
-     "hit_first": 0.437,
-     "hit_final": 0.437
+     "legs": 128,
+     "hit_first": 0.438,
+     "hit_final": 0.438
     },
     "easier": {
      "legs": 14,
@@ -47,31 +47,31 @@
     }
    },
    "first_half": 0.402,
-   "second_half": 0.418
+   "second_half": 0.407
   },
   "R2": {
    "name": "over_one",
-   "legs": 412,
-   "hit": 0.532,
+   "legs": 414,
+   "hit": 0.531,
    "hit_range90": [
     0.491,
-    0.572
+    0.571
    ],
-   "player_days": 169,
-   "hit_player_day": 0.542,
-   "days": 16,
+   "player_days": 171,
+   "hit_player_day": 0.541,
+   "days": 17,
    "hit_first_sighting": 0.542,
-   "legs_ever_qualified": 511,
+   "legs_ever_qualified": 513,
    "clv_mean": 0.023,
    "clv_positive_share": 0.058,
-   "clv_n": 412,
+   "clv_n": 414,
    "by_bias": {
     "conflict": {
      "legs": 2,
      "hit": 1.0
     },
     "": {
-     "legs": 410,
+     "legs": 412,
      "hit": 0.529
     }
    },
@@ -82,7 +82,7 @@
      "hit_final": 0.472
     },
     "flat": {
-     "legs": 417,
+     "legs": 419,
      "hit_first": 0.532,
      "hit_final": 0.532
     },
@@ -93,24 +93,24 @@
     }
    },
    "first_half": 0.486,
-   "second_half": 0.556
+   "second_half": 0.555
   },
   "R3": {
    "name": "market_gap",
-   "legs": 354,
-   "hit": 0.523,
+   "legs": 357,
+   "hit": 0.524,
    "hit_range90": [
-    0.479,
-    0.566
+    0.48,
+    0.567
    ],
-   "player_days": 315,
-   "hit_player_day": 0.53,
-   "days": 16,
-   "hit_first_sighting": 0.546,
-   "legs_ever_qualified": 659,
-   "clv_mean": -0.015,
+   "player_days": 317,
+   "hit_player_day": 0.532,
+   "days": 17,
+   "hit_first_sighting": 0.547,
+   "legs_ever_qualified": 667,
+   "clv_mean": -0.014,
    "clv_positive_share": 0.006,
-   "clv_n": 343,
+   "clv_n": 346,
    "by_bias": {
     "conflict": {
      "legs": 1,
@@ -121,20 +121,20 @@
      "hit": 1.0
     },
     "": {
-     "legs": 351,
-     "hit": 0.519
+     "legs": 354,
+     "hit": 0.52
     }
    },
    "by_move": {
     "harder": {
-     "legs": 174,
-     "hit_first": 0.506,
+     "legs": 178,
+     "hit_first": 0.511,
      "hit_final": 0.511
     },
     "flat": {
-     "legs": 467,
+     "legs": 471,
      "hit_first": 0.552,
-     "hit_final": 0.525
+     "hit_final": 0.527
     },
     "easier": {
      "legs": 16,
@@ -143,7 +143,7 @@
     }
    },
    "first_half": 0.54,
-   "second_half": 0.508
+   "second_half": 0.51
   }
  }
 }
