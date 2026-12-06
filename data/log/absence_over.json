@@ -1,7 +1,7 @@
 {
  "forward_from": "2026-12-03",
  "break_even": 0.544,
- "graded_through": "2026-12-04",
+ "graded_through": "2026-12-05",
  "insample": {
   "legs": 657,
   "team_days": 21,
@@ -47,10 +47,51 @@
   }
  },
  "forward": {
-  "legs": 0
+  "legs": 46,
+  "team_days": 1,
+  "over": 0.304,
+  "team_day_mean": 0.304,
+  "range90": [
+   0.304,
+   0.304
+  ],
+  "by_stat": {
+   "ast": [
+    6,
+    0.333
+   ],
+   "fg3m": [
+    6,
+    0.667
+   ],
+   "pa": [
+    6,
+    0.167
+   ],
+   "pr": [
+    6,
+    0.167
+   ],
+   "pra": [
+    6,
+    0.0
+   ],
+   "pts": [
+    6,
+    0.167
+   ],
+   "ra": [
+    4,
+    0.5
+   ],
+   "reb": [
+    6,
+    0.5
+   ]
+  }
  },
  "control_forward": {
-  "legs": 515,
-  "over": 0.48
+  "legs": 663,
+  "over": 0.498
  }
 }
