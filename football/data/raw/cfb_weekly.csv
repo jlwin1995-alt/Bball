@@ -20005,6 +20005,26 @@ week,playerId,player,position,team,conference,opponent,home,carries,rushing_yard
 14,5219572,Cade Keith,TE,New Mexico,Mountain West,North Dakota State,1,0.0,0.0,0.0,5.0,51.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 14,5326947,Bailen George,WR,New Mexico,Mountain West,North Dakota State,1,0.0,0.0,0.0,8.0,52.0,0.0,1.0,1.0,8.0,0.0,0.0,0.0
 14,-6869, Team,,New Mexico,Mountain West,North Dakota State,1,4.0,-9.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+14,4827049,Max Reese,TE,North Texas,American Athletic,UTSA,0,0.0,0.0,0.0,1.0,23.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+14,4911971,Jahiem White,RB,North Texas,American Athletic,UTSA,0,12.0,34.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+14,5103852,Dalton Carnes,WR,North Texas,American Athletic,UTSA,0,1.0,1.0,0.0,4.0,15.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+14,5122082,Justin Stevenson,WR,North Texas,American Athletic,UTSA,0,0.0,0.0,0.0,4.0,75.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+14,5149220,Baron Tipton,WR,North Texas,American Athletic,UTSA,0,0.0,0.0,0.0,1.0,36.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+14,5159360,James Tyre,WR,North Texas,American Athletic,UTSA,0,18.0,109.0,0.0,0.0,0.0,0.0,10.0,17.0,149.0,2.0,0.0,1.0
+14,5238020,Brendon Haygood,RB,North Texas,American Athletic,UTSA,0,7.0,46.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+14,5306635,Keenan Jackson,RB,North Texas,American Athletic,UTSA,0,1.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+14,4683417,Miles Campbell,TE,UTSA,American Athletic,North Texas,1,0.0,0.0,0.0,4.0,34.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+14,4775136,Owen McCown,QB,UTSA,American Athletic,North Texas,1,13.0,-25.0,0.0,2.0,68.0,1.0,22.0,33.0,169.0,3.0,1.0,0.0
+14,4918111,A'Marion Peterson,RB,UTSA,American Athletic,North Texas,1,10.0,43.0,1.0,0.0,0.0,0.0,1.0,1.0,67.0,1.0,0.0,1.0
+14,4923281,Jamel Hardy,WR,UTSA,American Athletic,North Texas,1,0.0,0.0,0.0,2.0,17.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+14,5078422,Brandon High,RB,UTSA,American Athletic,North Texas,1,3.0,11.0,0.0,2.0,20.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+14,5084802,AJ Wilson,WR,UTSA,American Athletic,North Texas,1,0.0,0.0,0.0,3.0,25.0,0.0,1.0,2.0,1.0,0.0,0.0,0.0
+14,5146987,Brandon Young Jr.,TE,UTSA,American Athletic,North Texas,1,0.0,0.0,0.0,4.0,19.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+14,5194309,Mekhi Anderson,WR,UTSA,American Athletic,North Texas,1,0.0,0.0,0.0,1.0,9.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+14,5215185,Isaiah Butler-Tanner,TE,UTSA,American Athletic,North Texas,1,0.0,0.0,0.0,1.0,6.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+14,5223167,Will Henderson III,RB,UTSA,American Athletic,North Texas,1,8.0,25.0,0.0,4.0,38.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+14,5299898,Prince Hall,WR,UTSA,American Athletic,North Texas,1,0.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+14,-103071, Team,,UTSA,American Athletic,North Texas,1,3.0,-2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 14,5069231,Deondre Johnson,WR,Jacksonville State,Conference USA,Liberty,0,0.0,0.0,0.0,3.0,28.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 14,5087930,Jamill Williams,WR,Jacksonville State,Conference USA,Liberty,0,0.0,0.0,0.0,6.0,35.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 14,5122157,Caden Creel,QB,Jacksonville State,Conference USA,Liberty,0,17.0,52.0,1.0,0.0,0.0,0.0,24.0,33.0,192.0,0.0,0.0,1.0
@@ -20024,6 +20044,59 @@ week,playerId,player,position,team,conference,opponent,home,carries,rushing_yard
 14,5162399,Darius Copeland,WR,Liberty,Conference USA,Jacksonville State,1,1.0,5.0,0.0,2.0,59.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 14,5224354,Rashawn Cunningham,WR,Liberty,Conference USA,Jacksonville State,1,0.0,0.0,0.0,1.0,8.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 14,5296294,Jaylon Coleman,RB,Liberty,Conference USA,Jacksonville State,1,0.0,0.0,0.0,1.0,9.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+14,4869442,Brayden Loftin,TE,UCLA,Big Ten,Indiana,0,0.0,0.0,0.0,5.0,30.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+14,4899366,Semaj Morgan,WR,UCLA,Big Ten,Indiana,0,0.0,0.0,0.0,8.0,57.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+14,4912342,Wayne Knight,RB,UCLA,Big Ten,Indiana,0,15.0,116.0,1.0,3.0,8.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+14,4917945,Aidan Mizell,WR,UCLA,Big Ten,Indiana,0,0.0,0.0,0.0,4.0,30.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+14,5083175,Anthony Woods,RB,UCLA,Big Ten,Indiana,0,3.0,8.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+14,5092275,Ty Dieffenbach,QB,UCLA,Big Ten,Indiana,0,2.0,-4.0,0.0,0.0,0.0,0.0,23.0,44.0,169.0,1.0,1.0,1.0
+14,5153994,Landon Ellis,WR,UCLA,Big Ten,Indiana,0,0.0,0.0,0.0,2.0,38.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+14,5209464,Brian Rowe Jr.,WR,UCLA,Big Ten,Indiana,0,0.0,0.0,0.0,1.0,6.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+14,4685401,Josh Hoover,QB,Indiana,Big Ten,UCLA,1,5.0,-28.0,0.0,0.0,0.0,0.0,8.0,13.0,115.0,2.0,0.0,1.0
+14,4685464,Tyler Morris,WR,Indiana,Big Ten,UCLA,1,0.0,0.0,0.0,1.0,43.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+14,4685516,Shazz Preston,WR,Indiana,Big Ten,UCLA,1,0.0,0.0,0.0,2.0,7.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+14,5079600,Nick Marsh,WR,Indiana,Big Ten,UCLA,1,0.0,0.0,0.0,1.0,12.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+14,5091725,Lee Beebe,RB,Indiana,Big Ten,UCLA,1,18.0,88.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+14,5142140,Khobie Martin,RB,Indiana,Big Ten,UCLA,1,8.0,29.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+14,5146724,Turbo Richard,RB,Indiana,Big Ten,UCLA,1,17.0,94.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+14,5146735,Charlie Becker,WR,Indiana,Big Ten,UCLA,1,1.0,5.0,0.0,3.0,47.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+14,5276970,Trevor Gibbs,TE,Indiana,Big Ten,UCLA,1,0.0,0.0,0.0,1.0,6.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+14,4869601,Chance Morrow,WR,Buffalo,Mid-American,Toledo,1,0.0,0.0,0.0,2.0,64.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+14,5084704,Patrick Clacks III,WR,Buffalo,Mid-American,Toledo,1,0.0,0.0,0.0,2.0,56.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+14,5150003,Terrance Shelton Jr.,RB,Buffalo,Mid-American,Toledo,1,3.0,-5.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+14,5151369,Messiah Burch,RB,Buffalo,Mid-American,Toledo,1,11.0,20.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+14,5222591,Jason Wright,QB,Buffalo,Mid-American,Toledo,1,11.0,27.0,0.0,0.0,0.0,0.0,11.0,28.0,187.0,1.0,1.0,0.0
+14,5387611,Jaylen Andrews,WR,Buffalo,Mid-American,Toledo,1,0.0,0.0,0.0,4.0,44.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+14,5387612,Clint Walker,TE,Buffalo,Mid-American,Toledo,1,0.0,0.0,0.0,3.0,23.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+14,5078063,Connor Walendzak,RB,Toledo,Mid-American,Buffalo,0,18.0,74.0,1.0,1.0,-7.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+14,5082330,John Alan Richter,QB,Toledo,Mid-American,Buffalo,0,4.0,-13.0,0.0,0.0,0.0,0.0,26.0,35.0,250.0,0.0,1.0,0.0
+14,5092811,CJ Miller,RB,Toledo,Mid-American,Buffalo,0,10.0,50.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+14,5153399,Adjatay Dabbs,WR,Toledo,Mid-American,Buffalo,0,0.0,0.0,0.0,9.0,97.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+14,5162858,Bryson Hammer,WR,Toledo,Mid-American,Buffalo,0,0.0,0.0,0.0,5.0,44.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+14,5164730,Autavius Ison,RB,Toledo,Mid-American,Buffalo,0,13.0,48.0,0.0,2.0,8.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+14,5230932,Daryl Barnett Jr.,WR,Toledo,Mid-American,Buffalo,0,1.0,-4.0,0.0,9.0,108.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+14,-7650, Team,,Toledo,Mid-American,Buffalo,0,4.0,-8.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+14,4685578,Gunner Stockton,QB,Georgia,SEC,Texas,1,10.0,43.0,1.0,0.0,0.0,0.0,20.0,25.0,255.0,1.0,0.0,0.0
+14,4870874,Lawson Luckie,TE,Georgia,SEC,Texas,1,0.0,0.0,0.0,1.0,4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+14,5078453,London Humphreys,WR,Georgia,SEC,Texas,1,1.0,1.0,0.0,2.0,40.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+14,5079335,Chauncey Bowens,RB,Georgia,SEC,Texas,1,4.0,5.0,0.0,1.0,10.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+14,5079561,Dwight Phillips Jr.,RB,Georgia,SEC,Texas,1,12.0,58.0,1.0,3.0,13.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+14,5105269,Sacovie White,WR,Georgia,SEC,Texas,1,0.0,0.0,0.0,1.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+14,5132253,Isiah Canion,WR,Georgia,SEC,Texas,1,1.0,2.0,0.0,1.0,29.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+14,5141371,Ethan Barbour,TE,Georgia,SEC,Texas,1,0.0,0.0,0.0,4.0,33.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+14,5141671,Talyn Taylor,WR,Georgia,SEC,Texas,1,0.0,0.0,0.0,5.0,68.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+14,5172095,Bo Walker,RB,Georgia,SEC,Texas,1,12.0,29.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+14,5263766,Craig Dandridge,WR,Georgia,SEC,Texas,1,1.0,5.0,0.0,2.0,56.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+14,-6047, Team,,Georgia,SEC,Texas,1,3.0,-1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+14,4685268,Raleek Brown,RB,Texas,SEC,Georgia,0,3.0,6.0,0.0,2.0,16.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0
+14,4870906,Arch Manning,QB,Texas,SEC,Georgia,0,8.0,21.0,1.0,0.0,0.0,0.0,20.0,36.0,194.0,1.0,1.0,1.0
+14,5079376,Cam Coleman,WR,Texas,SEC,Georgia,0,0.0,0.0,0.0,2.0,16.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+14,5079613,Emmett Mosley V,WR,Texas,SEC,Georgia,0,0.0,0.0,0.0,3.0,31.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+14,5141729,Michael Terry III,RB,Texas,SEC,Georgia,0,2.0,6.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+14,5141757,Emaree Winston,TE,Texas,SEC,Georgia,0,0.0,0.0,0.0,2.0,15.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+14,5161011,Jermaine Bishop Jr.,WR,Texas,SEC,Georgia,0,0.0,0.0,0.0,3.0,23.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+14,5203606,Derrek Cooper,RB,Texas,SEC,Georgia,0,14.0,62.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+14,5218633,Ryan Wingo,WR,Texas,SEC,Georgia,0,0.0,0.0,0.0,8.0,93.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
 14,4920227,Giovanni Lopez,QB,Wake Forest,ACC,Miami,0,16.0,82.0,1.0,0.0,0.0,0.0,13.0,19.0,206.0,2.0,1.0,0.0
 14,5086448,Kamrean Johnson,TE,Wake Forest,ACC,Miami,0,0.0,0.0,0.0,1.0,37.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
 14,5121666,Kameran Shanks,WR,Wake Forest,ACC,Miami,0,0.0,0.0,0.0,1.0,18.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
