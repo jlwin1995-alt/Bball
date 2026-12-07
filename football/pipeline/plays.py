@@ -39,6 +39,33 @@ def swapped_teams(P):
     return out
 
 
+def teammates_out(P, H, week, raw="data/raw", overrides="data/log/nfl_status_overrides.csv", min_tgt=5.0):
+    """-> {team: [(name, avg targets over his last 4 games)]}: pass catchers (WR / TE / RB) averaging `min_tgt`+ targets who are Out this week (injury report Out, an Out / IR override, or an
+    Out status on the board). Display tag only (README 2026-12-07: receptions Unders with such a teammate out hit 52% against 63%, n 61 / 281)."""
+    ids = {}
+    try:
+        for x in csv.DictReader(open(f"{raw}/injuries.csv")):
+            if x["season"] == str(C.SEASON) and int(x["week"] or 0) == week and x["report_status"] == "Out" and x["position"] in ("WR", "TE", "RB"):
+                ids[x["gsis_id"]] = (x["team"], x["full_name"])
+    except (FileNotFoundError, AttributeError, KeyError):
+        pass
+    try:
+        for x in csv.DictReader(open(overrides)):
+            if int(x["week"] or 0) == week and x["status"] in ("Out", "IR") and x.get("team"):
+                ids[x["gsis_id"]] = (x["team"], x["name"])
+    except (FileNotFoundError, KeyError):
+        pass
+    for i, p in P.items():
+        if (p.get("status") or "").startswith("Out") and p["pos"] in ("WR", "TE", "RB"):
+            ids[i] = (p["team"], p["name"])
+    out = {}
+    for i, (team, name) in ids.items():
+        t = (H.get(i, {}).get("tgt") or [])[-4:]
+        if t and sum(t) / len(t) >= min_tgt:
+            out.setdefault(team, []).append((name, sum(t) / len(t)))
+    return out
+
+
 def build(data="site/data", asof=None):
     L = json.load(open(f"{data}/lines.json"))
     P = {p["id"]: p for p in json.load(open(f"{data}/projections.json"))}
@@ -46,7 +73,9 @@ def build(data="site/data", asof=None):
     G = {g["game"]: g for g in json.load(open(f"{data}/games.json"))}
     now = asof or datetime.now(timezone.utc).isoformat()
     qb_new = swapped_teams(P)
-    guard = team_guard(int(json.load(open(f"{data}/meta.json")).get("week") or 0))
+    week = int(json.load(open(f"{data}/meta.json")).get("week") or 0)
+    guard = team_guard(week)
+    tm_out = teammates_out(P, H, week) if data == "site/data" else {}          # a replay of an old board has no injury state to look up
     out = []
     for r in L["rows"]:
         p, c, s = P.get(r["id"]), r.get("cons"), r["stat"]
@@ -75,17 +104,19 @@ def build(data="site/data", asof=None):
         if p["pos"] != "QB" and p["team"] in qb_new: why.append("new quarterback")
         g = G.get(p["game"]) or {}
         own = None if g.get("spread") is None else (g["spread"] if p.get("home") else -g["spread"])      # the team's own spread: + = favoured (games.json spread is + when the home team is favoured)
-        out.append(dict(own=own, total=g.get("total"), name=p["name"], team=p["team"], game=r["game"], stat=s, side=side, line=line, proj=round(m, 1), conf=conf, market=mk,
+        tm = [(n, a) for n, a in tm_out.get(p["team"], []) if n != p["name"]] if s in STATS else []
+        out.append(dict(tm=tm, own=own, total=g.get("total"), name=p["name"], team=p["team"], game=r["game"], stat=s, side=side, line=line, proj=round(m, 1), conf=conf, market=mk,
                         blend=blend, cleared=cl, n=len(h), books=c["n_books"], why=why))
     return out
 
 
 def tag(x):
     """display-only script tag: DOG = the player's team is an underdog of 6+ (Unders on big underdogs hit 50% against 59% for the rest, README 2026-11-22, n 56)"""
+    t = "".join(f"  [TEAMMATE OUT: {n} {a:.1f} tgt]" for n, a in x.get("tm") or [])
     o = x.get("own")
     if o is None:
-        return ""
-    return f"  [DOG {-o:.1f}, total {x['total']:.1f}]" if o <= -6 else f"  [FAV {o:.1f}]" if o >= 6 else ""
+        return t
+    return t + f"  [DOG {-o:.1f}, total {x['total']:.1f}]" if o <= -6 else f"  [FAV {o:.1f}]" if o >= 6 else ""
 
 
 def main():
