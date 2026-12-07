@@ -17,7 +17,7 @@ id,season,week,home,away,home_spread,total,n_spread,n_total,open_spread,open_tot
 401866664,2026,7,Maine,Bryant,-1.5,45.5,1,1,-1.5,44.5
 401866663,2026,7,Sacred Heart,Hampton,-14.5,43.5,1,1,-13.5,45.5
 401867830,2026,7,Cornell,Lehigh,11.5,46.5,1,1,11.5,46.5
-401862844,2026,15,Army,Navy,-1.25,37.75,2,2,-1.75,37.75
+401862844,2026,15,Army,Navy,1.25,37.5,2,2,1.75,37.75
 401856731,2026,8,South Carolina,Tennessee,-2.5,50.5,2,2,-1.75,51.0
 401858274,2026,8,Miami,Pittsburgh,-20.5,50.5,2,2,-22.25,52.0
 401858276,2026,8,Clemson,Virginia Tech,-3.0,50.25,2,2,-2.25,49.5
