@@ -307,6 +307,8 @@ def espn_check():
             row("A.J. Brown", "NE", "Out", "2026-11-20T12:00Z", "inactive for Sunday's game"),                                                        # last week's inactive: before the window
             row("Sam Jones", "DAL", "Injured Reserve", "2026-12-06T12:00Z", "Jones is listed as questionable for Monday's game."),                     # IR status but the comment says questionable
             row("Tyler Shough", "NO", "Questionable", "2026-12-06T16:41Z", "inactive"),                                                                # Questionable never applied
+            row("Sam Jones", "DAL", "Out", "2026-12-06T23:47Z", "Jones (ankle) has been ruled out for the remainder of Sunday's game."),                     # in-game exit
+            row("Sam Jones", "NO", "Out", "2026-12-07T12:00Z", "Jones has been ruled out for next Sunday's game."),                                      # next week's news
             row("Nobody Known", "DAL", "Out", "2026-12-06T16:41Z", "inactive")]                                                                       # no matching player
     a = E.auto_statuses(rows, ids, since)
     assert set(a) == {"h", "p"} and a["h"][0] == "Out" and a["p"][0] == "IR", a

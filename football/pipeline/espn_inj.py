@@ -21,6 +21,7 @@ TEAM = {"Arizona Cardinals": "ARI", "Atlanta Falcons": "ATL", "Baltimore Ravens"
         "Tennessee Titans": "TEN", "Washington Commanders": "WAS"}
 OUT_WORDS = re.compile(r"\binactive\b|ruled out|will not play|won't play|will miss|expected to miss|not play (?:on|in|against)|out for (?:sunday|monday|thursday|saturday|friday|the game|this week)", re.I)
 ACTIVE_WORDS = re.compile(r"will be active|is active|expected to play|will play|cleared to play|returns? (?:to|for)", re.I)
+NOT_THIS_WEEK = re.compile(r"remainder of|rest of (?:the|sunday|monday|thursday|saturday)|next (?:sunday|monday|thursday|saturday|week)|left (?:the|sunday)|exited|in the (?:first|second|third|fourth) quarter", re.I)   # in-game exits and next week's news
 NOT_IR_WORDS = re.compile(r"questionable|probable|designated to return|activated|opens? (?:his )?(?:practice|21)|full practice|returned to practice|expected back", re.I)
 
 
@@ -80,7 +81,7 @@ def auto_statuses(rows, players, since):
             when = None
         if st == "Injured Reserve" and not ACTIVE_WORDS.search(c) and not NOT_IR_WORDS.search(c):
             out[i] = ("IR", f"ESPN: on injured reserve ({x['date'][:10]}): {c[:90]}")
-        elif st == "Out" and OUT_WORDS.search(c) and not ACTIVE_WORDS.search(c) and when and when >= since:
+        elif st == "Out" and OUT_WORDS.search(c) and not ACTIVE_WORDS.search(c) and not NOT_THIS_WEEK.search(c) and when and when >= since:
             out[i] = ("Out", f"ESPN: {c[:110]} ({x['date'][:16]}Z)")
     return out
 
