@@ -295,6 +295,25 @@ def usage_trend_check():
     print("usage trend ok")
 
 
+def espn_check():
+    import datetime as dt
+    from . import espn_inj as E
+    since = dt.datetime(2026, 12, 3, tzinfo=dt.timezone.utc)
+    ids = {("tee higgins", "CIN"): "h", ("jadarian price", "SEA"): "p", ("keon coleman", "BUF"): "k", ("a j brown", "NE"): "b", ("sam jones", "DAL"): "s", ("tyler shough", "NO"): "t"}
+    row = lambda n, tm, st, d, c: dict(name=n, team=tm, status=st, date=d, comment=c)
+    rows = [row("Tee Higgins", "CIN", "Out", "2026-12-06T16:37Z", "Higgins (hamstring) is inactive for Sunday's game against the Browns."),
+            row("Jadarian Price", "SEA", "Injured Reserve", "2026-12-05T20:06Z", "Price sustained a torn ACL and will require season-ending surgery."),
+            row("Keon Coleman", "BUF", "Out", "2026-12-07T01:29Z", "Coleman will be active for the team's Week 14 matchup."),            # contradictory row: not applied
+            row("A.J. Brown", "NE", "Out", "2026-11-20T12:00Z", "inactive for Sunday's game"),                                                        # last week's inactive: before the window
+            row("Sam Jones", "DAL", "Injured Reserve", "2026-12-06T12:00Z", "Jones is listed as questionable for Monday's game."),                     # IR status but the comment says questionable
+            row("Tyler Shough", "NO", "Questionable", "2026-12-06T16:41Z", "inactive"),                                                                # Questionable never applied
+            row("Nobody Known", "DAL", "Out", "2026-12-06T16:41Z", "inactive")]                                                                       # no matching player
+    a = E.auto_statuses(rows, ids, since)
+    assert set(a) == {"h", "p"} and a["h"][0] == "Out" and a["p"][0] == "IR", a
+    assert E.norm("Harrison Wallace III") == "harrison wallace" and E.norm("A.J. Brown") == "aj brown" == E.norm("AJ Brown"), (E.norm("A.J. Brown"),)
+    print("espn injuries ok")
+
+
 def fair_ok(x):
     return x == -150
 
@@ -305,3 +324,4 @@ if __name__ == "__main__":
     situation_check()
     td_check()
     usage_trend_check()
+    espn_check()
