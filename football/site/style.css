@@ -73,3 +73,6 @@ details.gsec{position:static;margin:10px 0;border:1px solid var(--line);border-r
 
 .warnv{color:var(--warn)}.warnv b{font-weight:650}
 .pill.bias-up{color:var(--good);border-color:var(--good)}.pill.bias-dn{color:var(--bad);border-color:var(--bad)}
+
+.dcard{max-width:860px;overflow-x:auto}.dc{width:100%;font-size:13px}.dc th{font-weight:650;text-align:right;padding:3px 8px;white-space:normal}.dc th.l,.dc td.l{text-align:left}.dc td{text-align:right;padding:3px 8px;font-variant-numeric:tabular-nums}
+.dc tr.dcsec td{text-align:left;font-weight:650;color:var(--mut);font-size:11px;text-transform:uppercase;letter-spacing:.04em;padding-top:9px;border-top:1px solid var(--line)}.dc td.good,.dc td.bad{font-weight:600}

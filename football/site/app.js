@@ -290,6 +290,18 @@ const pages = {
     const wx = g.src === "indoor" || g.roof === "indoor" ? "indoors" : g.wind != null ? `${num(g.wind, 0)} mph wind${g.temp != null ? `, ${num(g.temp, 0)}°F` : ""} <span class="mut">(${esc(g.src)})</span>` : "weather unknown";
     const sp = g.spread == null ? "" : g.spread > 0 ? `${g.home} -${num(g.spread)}` : g.spread < 0 ? `${g.away} -${num(-g.spread)}` : "pick'em";
     const sect = (id, title, hint, body, open) => `<details class="gsec" data-gs="${id}" ${open ? "open" : ""}><summary><b>${title}</b> <span class="mut">${hint}</span></summary>${body}</details>`;
+    const defSpec = () => { const M = D.matchups; if (!M?.rows?.length) return [];
+      const pct = v => num(v * 100, 1), m = (k, h, tip) => ({h, tip, get: d => d[k], f: v => adj(v)});
+      const al = (p, h) => ({h: `vs ${h}`, tip: `PPR points allowed per game to ${h}s`, get: d => d[p + "_pts"], f: v => num(v, 1), rk: d => d[p + "_rank"]});
+      return [
+        {title: "Rushing", rows: M.rows, lines: [{h: "Y/C allowed", tip: "Yards per carry allowed", get: d => d.ypc, f: v => num(v, 2), lg: M.lg.ypc}, {h: "10+ yd run %", tip: "Share of carries that went 10+ yards (shown, not modelled)", get: d => d.r10, f: v => num(v, 1)},
+          {h: "Carries faced", get: d => d.car, f: v => num(v, 0), rank: false}, m("rush", "Rush Adj", "The rushing multiplier applied to this offence's backs")]},
+        {title: "Receiving", rows: M.rows, lines: [{h: "Catch % allowed", get: d => d.catch_pct, f: pct, lg: M.lg.catch}, {h: "Y/Rec allowed", get: d => d.ypr_a, f: v => num(v, 2), lg: M.lg.ypr}, {h: "Targets faced", get: d => d.tgt, f: v => num(v, 0), rank: false},
+          m("catch", "Catch Adj"), m("ypr", "Y/Rec Adj"), m("pass_", "Y/Tgt Adj", "Yards per target allowed (drives passing yards)"), m("comp", "Comp Adj"),
+          m("catch_wr", "Catch vs WR"), m("catch_te", "Catch vs TE"), m("catch_rb", "Catch vs RB"), m("ypr_wr", "Y/Rec vs WR"), m("ypr_te", "Y/Rec vs TE"), m("ypr_rb", "Y/Rec vs RB")]},
+        {title: "Touchdowns (derived from the yardage matchup)", rows: M.rows, lines: [m("rtd", "RushTD Adj"), m("rectd", "RecTD Adj"), m("ptd", "PassTD Adj")]},
+        ...(M.allowed?.rows?.length ? [{title: "Fantasy points allowed per game (PPR, #1 = most)", rows: M.allowed.rows, lines: [al("qb", "QB"), al("rb", "RB"), al("wr", "WR"), al("te", "TE")]}] : [])];
+    };
     const hasLines = (D.lines?.rows || []).some(r => r.game === g.game);
     // one line per team: points scored and allowed per game with the league rank (green = top 10, red = bottom 10 of 32)
     const teamBrief = t => { const x = D.teams?.teams?.[t]; if (!x) return esc(t);
@@ -301,6 +313,7 @@ const pages = {
         <div><span>Weather</span><b>${wx}</b></div>${g.spread == null ? "" : `<div><span>Line (nflverse)</span><b>${esc(sp)} · O/U ${num(g.total)}${totalPill(g, false)}</b></div>
         <div><span>Implied total</span><b>${esc(g.away)} ${num(g.away_imp)} – ${esc(g.home)} ${num(g.home_imp)}</b></div>`}</div>
       ${D.teams?.teams?.[g.away] ? sect("cmp", "Team comparison", teamBrief(g.away) + " &nbsp;vs&nbsp; " + teamBrief(g.home) + " <span class=\"mut\">(click to open: scored, allowed and tendencies)</span>", compareCard({...D.teams, note: "Net passing yards (minus sack yards); turnovers are giveaways, takeaways are the opponents' giveaways; first downs are passing + rushing. Completed games only. The last four rows are tendencies, not good or bad: pass rate is passes (with sacks) over passes + runs, \"faced\" is how opponents attacked this defence, plays are passes + runs a game (a pace proxy), and the 1st / 2nd down rate is passes over all plays on those downs in quarters 1-3 (a neutral-situation rate)."}, g.away, g.home), F.gcmp === true) : ""}
+      ${defSpec().length ? sect("def", "Defence matchups", "yards per carry, catch rate, yards per reception and fantasy points each defence has allowed, from each offence's side", defenceCard(g, defSpec(), "Each column is what the defence in the heading has allowed to opposing offences this season; <b>#1 = the most generous defence</b>, green = top 10 (an easy matchup), red = bottom 10. Adj rows are the regressed, capped multipliers the model applies (a share of each, see Matchups). Fantasy points are a results table, not a model input."), F.gdef !== false) : ""}
       <h3>Players</h3>
       <div class="stack">${mk(g.away)}${mk(g.home)}</div>
       ${hasLines ? sect("lines", "All lines for this game", "every market: books, PrizePicks / Underdog, model edge and pick", liveLines({game: g.game}), F.glines !== false) : ""}`;
