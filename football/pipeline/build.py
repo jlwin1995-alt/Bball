@@ -2,10 +2,10 @@
 
     python -m pipeline.build [--raw data/raw] [--out site/data] [--no-log] [--no-weather] [--week N]
 """
-import argparse, datetime as dt, json, os, re, sys
+import argparse, csv, datetime as dt, json, os, re, sys
 from . import config as C, analysis, scorecard, weather, results, legacy, teamstats, pff_roles, pff_matchups, hitrates, cal_prob, prob, lines as lines_mod
 from .model import (load_weekly, nfl_core, derive, params, rnd, td_adj, td_base, opp_pos_factor, pos_group, REC_POS, num)
-from . import nfl_noline
+from . import nfl_noline, espn_inj
 from .slate import load_csv, target_week, matchups, kickoffs, statuses, manual_statuses, manual_teams, depth_moves, depth_map, week_games, game_label, history_gaps
 
 
@@ -96,6 +96,48 @@ def mu_of(pffmu, pl):
     return dict(x) if C.PFF_SHOW_DEFENDERS else {k: v for k, v in x.items() if k != "defs"}
 
 
+
+def espn_auto(raw, rows, sched, week, log=False):
+    """Out / IR statuses from the ESPN injury feed saved by `python -m pipeline.espn_inj` (data/raw/espn_inj.csv) -> {gsis_id: (status, note)}; empty if the file is missing."""
+    path = f"{raw}/espn_inj.csv"
+    if not os.path.exists(path):
+        return {}
+    ks = [k for k in kickoffs(sched, week).values() if k]
+    if not ks:
+        return {}
+    since = min(ks) - dt.timedelta(days=3)
+    ids = {}
+    for r in load_csv(f"{raw}/depth.csv") if os.path.exists(f"{raw}/depth.csv") else []:
+        ids[(espn_inj.norm(r["player_name"]), r["team"])] = r["gsis_id"]
+    last = {}
+    for r in rows:
+        if r["player_id"] not in last or r["week"] >= last[r["player_id"]][0]:
+            last[r["player_id"]] = (r["week"], r["player_display_name"], r["team"])
+    for i, (_, n, t) in last.items():
+        ids.setdefault((espn_inj.norm(n), t), i)
+    auto = espn_inj.auto_statuses(load_csv(path), ids, since)
+    if auto:
+        print(f"ESPN injuries: {len(auto)} automatic statuses ({sum(1 for s, _ in auto.values() if s == 'IR')} IR, {sum(1 for s, _ in auto.values() if s == 'Out')} Out); "
+              + ", ".join(f"{(ids_name(ids, i))}" for i in list(auto)[:12]))
+    if auto and log:                                            # one line per (week, player, status), the first time it is seen: the audit trail for automatic statuses
+        path = "data/log/espn_status_log.csv"
+        seen = set()
+        if os.path.exists(path):
+            seen = {(r["week"], r["gsis_id"], r["status"]) for r in load_csv(path)}
+        new = [(week, i, ids_name(ids, i), s, n.replace(",", ";"), dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")) for i, (s, n) in auto.items() if (str(week), i, s) not in seen]
+        if new:
+            fresh = not os.path.exists(path)
+            with open(path, "a", newline="") as f:
+                w = csv.writer(f)
+                if fresh:
+                    w.writerow(["week", "gsis_id", "name", "status", "note", "first_seen"])
+                w.writerows(new)
+    return auto
+
+
+def ids_name(ids, i):
+    return next((n for (n, t), v in ids.items() if v == i), i)
+
 def main(raw="data/raw", out="site/data", log=True, fetch_wx=True, force_week=None):
     os.makedirs(out, exist_ok=True)
     P = params()
@@ -122,6 +164,8 @@ def main(raw="data/raw", out="site/data", log=True, fetch_wx=True, force_week=No
     by_team_wx, wx_rows = weather.week_weather(sched, week, P, weather.load_overrides(), fetch=fetch_wx)
     status = statuses(inj, week)
     manual = manual_statuses(week)                       # late news the injury feed has not caught yet (data/log/nfl_status_overrides.csv)
+    auto = espn_auto(raw, rows, sched, week, log)            # game-day inactives and IR from ESPN's injury feed (pipeline/espn_inj.py); a manual row below still wins
+    status.update({i: s for i, (s, _) in auto.items() if i not in manual})
     status.update(manual)
     starter_ids = {i for i, st in manual.items() if st.lower() == "starter"}
     backup_ids = {i for i, st in manual.items() if st.lower() == "backup"}      # a quarterback named by hand as no longer the starter: his attempts and carries drop to the backup sliver

@@ -10,6 +10,11 @@ on:
     - cron: "17 18 * * 2"     # Tuesday afternoon: nflverse's player stats for Monday night often land after the morning runs
     - cron: "47 15 * * 0"     # Sunday late morning: final inactives/injury designations and a fresh kickoff-weather forecast
     - cron: "47 22 * * 3"     # Wednesday evening: first full injury report
+    - cron: "57 16 * * 0"     # game-day inactives post ~90 minutes before kickoff (ESPN injuries feed): 1:00 ET games
+    - cron: "27 20 * * 0"     # ... the 4:05 / 4:25 ET games
+    - cron: "57 23 * * 0"     # ... Sunday night
+    - cron: "57 23 * * 1"     # ... Monday night
+    - cron: "57 23 * * 4"     # ... Thursday night
   workflow_dispatch: {}
 
 permissions:
@@ -39,6 +44,8 @@ jobs:
       - run: pip install -r pipeline/requirements.txt
       - name: Fetch box scores, schedule, snap counts, injuries
         run: python -m pipeline.fetch
+      - name: ESPN injuries feed (game-day inactives and injured reserve become automatic Out / IR statuses; soft-fail, an unavailable feed leaves the file as it was)
+        run: python -m pipeline.espn_inj || echo "::warning::ESPN injuries not refreshed"
       - name: College data (CollegeFootballData; skips without CFBD_API_KEY, and spends 1 call when nothing new has finished)
         run: python -m pipeline.cfb_data || echo "::warning::college data could not be updated"
       - name: College game lines and earlier seasons' scores for the spread model (1 call each refresh; 4 more once)
