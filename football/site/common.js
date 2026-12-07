@@ -63,6 +63,29 @@ function compareCard(T, away, home) {
     <p class="mut cmpnote">${T.note || ""}</p></div>`;
 }
 
+// Game page: what each of the two DEFENCES has allowed, laid out from the offence's side (the away offence meets the home defence, and the other way round). `sections` = [{title, rows: the
+// defence rows the ranks are taken over, lines: [{h, tip, get(d), f(v), rk?(d) (a rank the data already carries), rank: false, lg?}]}]. #1 = the most generous defence; green = top 10 most generous
+// (an easy matchup for the offence), red = bottom 10 (a tough one). Reference only: the model's own use of these numbers is the matchup multipliers on the Matchups tab.
+function defenceCard(g, sections, note) {
+  const find = (rows, t) => rows.find(r => r.team === t);
+  const head = (a, b) => `<tr><th class="l"></th><th>${esc(a)} offence vs ${esc(b)} D</th><th>${esc(b)} offence vs ${esc(a)} D</th><th>League</th></tr>`;
+  const body = sections.map(s => {
+    const dh = find(s.rows, g.home), da = find(s.rows, g.away);          // the home defence faces the away offence
+    if (!dh || !da) return "";
+    const n = s.rows.length;
+    const cell = (l, d) => {
+      const v = l.get(d);
+      if (v == null || Number.isNaN(v)) return `<td></td>`;
+      const rk = l.rank === false ? null : l.rk ? l.rk(d) : 1 + s.rows.filter(r => l.get(r) != null && l.get(r) > v).length;
+      const cls = rk == null ? "" : rk <= 10 ? "good" : rk > n - 10 ? "bad" : "";
+      return `<td class="${cls}"><b>${l.f(v)}</b>${rk != null ? ` <small class="mut">#${rk}</small>` : ""}</td>`;
+    };
+    return `<tr class="dcsec"><td colspan="4">${esc(s.title)}</td></tr>` + s.lines.map(l => `<tr><td class="l" ${l.tip ? `title="${esc(l.tip)}"` : ""}>${esc(l.h)}</td>${cell(l, dh)}${cell(l, da)}<td class="mut">${l.lg == null ? "" : l.f(l.lg)}</td></tr>`).join("");
+  }).join("");
+  if (!body) return "";
+  return `<div class="cmpcard dcard"><table class="dc">${head(g.away, g.home)}${body}</table><p class="mut cmpnote">${note || ""}</p></div>`;
+}
+
 // Depth-chart role: {slot: "WR2", rank, st: 1 if a starter, share?}. NFL = the ESPN depth chart (via nflverse); college = inferred from the last three games' usage.
 const depthTip = (inferred, ts) => inferred ? "Inferred from who has actually been used in the team's last three games (college has no depth-chart feed). Share = fraction of the group's recent volume." : `ESPN depth chart as of ${ts ? new Date(ts).toLocaleString(undefined, {month: "short", day: "numeric", hour: "numeric", minute: "2-digit"}) : "the last update"}. Starter = QB/RB/TE rank 1, WR ranks 1-3. Teams can change it before kickoff: check the inactive list 90 minutes out.`;
 const outFlag = s => /^(out|ir)/i.test(s || "") ? "OUT" : /doubt/i.test(s || "") ? "DOUBTFUL" : "";
