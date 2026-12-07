@@ -116,7 +116,7 @@ def tag(x):
     o = x.get("own")
     if o is None:
         return t
-    return t + f"  [DOG {-o:.1f}, total {x['total']:.1f}]" if o <= -6 else f"  [FAV {o:.1f}]" if o >= 6 else ""
+    return t + (f"  [DOG {-o:.1f}, total {x['total']:.1f}]" if o <= -6 else f"  [FAV {o:.1f}]" if o >= 6 else "")
 
 
 def main():
