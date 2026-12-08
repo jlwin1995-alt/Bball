@@ -1501,3 +1501,71 @@ date,pid,name,team,stat,rule,first_side,first_line,last_side,last_line,last_pw,l
 2026-12-06,4066648,Rui Hachimura,LAC,pra,R3,O,20.5,O,20.5,0.6316,0,31.4,True,agree,9.0,False,0.0,0.0,0.0,0.0
 2026-12-06,3138196,Cameron Johnson,DEN,pr,R3,U,17.5,U,17.5,0.5171,0,30.6,True,,6.0,False,1.0,1.0,0.0,-0.0
 2026-12-06,5142620,Darius Acuff Jr.,SAC,pr,R3,U,29.5,U,29.5,0.6159,1,36.0,True,,25.0,False,1.0,1.0,0.0,-0.0
+2026-12-07,4395712,Andrew Nembhard,IND,ra,R2,O,9.0,O,9.0,0.605,1,32.5,True,,8.0,False,0.0,0.0,0.0,0.0
+2026-12-07,4066261,Bam Adebayo,MIA,pa,R3,U,24.5,U,24.5,0.5778,0,34.7,False,,21.0,False,1.0,1.0,0.0,-0.0
+2026-12-07,4278053,Davion Mitchell,MIA,pa,R1,U,23.5,U,23.5,0.7018,0,34.0,True,conflict,19.0,False,1.0,1.0,0.0,-0.0
+2026-12-07,4278053,Davion Mitchell,MIA,pr,R1,U,17.5,U,17.0,0.633,0,34.0,False,conflict,13.0,False,1.0,1.0,0.5,0.5
+2026-12-07,4278053,Davion Mitchell,MIA,pr,R3,U,17.5,U,17.0,0.633,0,34.0,False,conflict,13.0,False,1.0,1.0,0.5,0.5
+2026-12-07,4278053,Davion Mitchell,MIA,pra,R1,U,26.5,U,26.5,0.7067,0,34.0,True,conflict,21.0,False,1.0,1.0,0.0,-0.0
+2026-12-07,4278053,Davion Mitchell,MIA,pts,R1,U,14.5,U,14.5,0.6773,0,34.0,True,conflict,11.0,False,1.0,1.0,0.0,-0.0
+2026-12-07,4017837,Ivica Zubac,IND,pra,R3,U,25.5,O,24.5,0.5876,1,28.6,False,,32.0,False,1.0,0.0,,1.0
+2026-12-07,3133603,Kelly Oubre Jr.,IND,pa,R2,O,12.5,O,13.5,0.5909,1,29.3,False,,17.0,False,1.0,1.0,1.0,1.0
+2026-12-07,3133603,Kelly Oubre Jr.,IND,pr,R2,O,15.5,O,16.5,0.5886,1,29.3,False,,21.0,False,1.0,1.0,1.0,1.0
+2026-12-07,3133603,Kelly Oubre Jr.,IND,pra,R2,O,16.5,O,17.5,0.5995,1,29.3,False,,22.0,False,1.0,1.0,1.0,1.0
+2026-12-07,3133603,Kelly Oubre Jr.,IND,pts,R2,O,11.5,O,11.5,0.6345,1,29.3,True,,16.0,False,1.0,1.0,0.0,0.0
+2026-12-07,4278355,Obi Toppin,IND,pr,R2,O,12.5,O,13.5,0.593,1,19.8,False,,19.0,False,1.0,1.0,1.0,1.0
+2026-12-07,4278355,Obi Toppin,IND,pra,R2,O,14.5,O,14.5,0.6215,1,19.8,True,,20.0,False,1.0,1.0,0.0,0.0
+2026-12-07,4278355,Obi Toppin,IND,pts,R2,O,9.5,O,9.5,0.6048,1,19.8,True,,13.0,False,1.0,1.0,0.0,0.0
+2026-12-07,4396993,Tyrese Haliburton,IND,ast,R2,O,7.0,O,7.0,0.7137,1,31.7,True,,4.0,False,0.0,0.0,0.0,0.0
+2026-12-07,4396993,Tyrese Haliburton,IND,pa,R2,O,21.5,O,20.5,0.8251,1,31.7,True,,37.0,False,1.0,1.0,-1.0,-1.0
+2026-12-07,4396993,Tyrese Haliburton,IND,pr,R2,O,17.5,O,15.5,0.8091,1,31.7,True,,36.0,False,1.0,1.0,-2.0,-2.0
+2026-12-07,4396993,Tyrese Haliburton,IND,pra,R2,O,25.5,O,23.5,0.8273,1,31.7,True,,40.0,False,1.0,1.0,-2.0,-2.0
+2026-12-07,4396993,Tyrese Haliburton,IND,pts,R2,O,14.5,O,13.5,0.7713,1,31.7,True,,33.0,False,1.0,1.0,-1.0,-1.0
+2026-12-07,4396993,Tyrese Haliburton,IND,ra,R2,O,10.5,O,9.5,0.8027,1,31.7,True,,7.0,False,0.0,0.0,-1.0,-1.0
+2026-12-07,4395724,Immanuel Quickley,TOR,pa,R3,O,22.5,O,23.5,0.5578,2,33.9,False,,18.0,False,0.0,0.0,1.0,1.0
+2026-12-07,4395724,Immanuel Quickley,TOR,pr,R3,O,19.5,O,20.5,0.5185,2,33.9,False,,12.0,False,0.0,0.0,1.0,1.0
+2026-12-07,4684272,Ja'Kobe Walter,TOR,pts,R3,U,11.5,U,10.5,0.551,2,27.9,False,,5.0,False,1.0,1.0,1.0,1.0
+2026-12-07,4433249,Moussa Diabate,CHA,pra,R3,U,20.5,U,20.0,0.5727,1,28.4,False,conflict,32.0,False,0.0,0.0,0.5,0.5
+2026-12-07,4433249,Moussa Diabate,CHA,ra,R3,U,12.5,U,11.5,0.6068,1,28.4,False,,13.0,False,0.0,0.0,1.0,1.0
+2026-12-07,4576060,Ryan Kalkbrenner,CHA,reb,R2,O,3.5,O,3.5,0.6286,1,17.3,True,,2.0,False,0.0,0.0,0.0,0.0
+2026-12-07,4709138,Brandin Podziemski,GS,ast,R2,O,3.5,O,3.5,0.6179,1,32.9,True,,1.0,False,0.0,0.0,0.0,0.0
+2026-12-07,4709138,Brandin Podziemski,GS,pa,R3,O,18.5,O,19.5,0.5244,1,32.9,False,,13.0,False,0.0,0.0,1.0,1.0
+2026-12-07,4397886,Charles Bassey,GS,pra,R3,O,19.5,O,19.5,0.5548,1,19.9,True,,26.0,False,1.0,1.0,0.0,0.0
+2026-12-07,5107173,Danny Wolf,BKN,pts,R3,U,9.5,O,8.5,0.5067,1,22.9,False,,22.0,False,1.0,0.0,,1.0
+2026-12-07,4432194,Day'Ron Sharpe,BKN,pr,R3,U,20.5,U,20.5,0.5918,1,24.2,False,,13.0,False,1.0,1.0,0.0,-0.0
+2026-12-07,4066436,De'Anthony Melton,GS,fg3m,R2,O,1.5,O,1.5,0.6924,1,25.2,True,,0.0,False,0.0,0.0,0.0,0.0
+2026-12-07,4066436,De'Anthony Melton,GS,pa,R2,O,12.5,O,12.5,0.6793,1,25.6,True,,9.0,False,0.0,0.0,0.0,0.0
+2026-12-07,4066436,De'Anthony Melton,GS,pr,R2,O,12.5,O,12.5,0.6698,1,25.6,True,,11.0,False,0.0,0.0,0.0,0.0
+2026-12-07,4066436,De'Anthony Melton,GS,pra,R2,O,15.5,O,15.5,0.6903,1,25.6,True,,14.0,False,0.0,0.0,0.0,0.0
+2026-12-07,4066436,De'Anthony Melton,GS,pra,R3,O,15.5,O,15.5,0.6903,1,25.6,False,,14.0,False,0.0,0.0,0.0,0.0
+2026-12-07,4066436,De'Anthony Melton,GS,pts,R2,O,9.5,O,9.5,0.6532,1,25.6,True,,6.0,False,0.0,0.0,0.0,0.0
+2026-12-07,5175643,Egor Demin,BKN,ast,R2,O,2.5,O,2.5,0.6705,1,22.6,True,,3.0,False,1.0,1.0,0.0,0.0
+2026-12-07,4997536,Gui Santos,GS,pts,R3,U,9.5,U,9.0,0.5061,1,20.0,False,,13.0,False,0.0,0.0,0.5,0.5
+2026-12-07,5144091,Jeremiah Fears,NO,pa,R1,U,23.5,U,22.5,0.603,0,31.0,False,,17.0,False,1.0,1.0,1.0,1.0
+2026-12-07,5144091,Jeremiah Fears,NO,pra,R1,U,27.5,U,27.5,0.6291,0,31.0,False,,21.0,False,1.0,1.0,0.0,-0.0
+2026-12-07,5144091,Jeremiah Fears,NO,pts,R1,U,17.5,U,16.5,0.5714,0,31.0,False,,14.0,False,1.0,1.0,1.0,1.0
+2026-12-07,3064514,Julius Randle,BKN,ra,R2,O,10.5,O,10.5,0.6522,1,34.7,True,,12.0,False,1.0,1.0,0.0,0.0
+2026-12-07,4278104,Michael Porter Jr.,BKN,pa,R2,O,23.5,O,24.0,0.5548,1,35.1,False,,22.0,False,0.0,0.0,0.5,0.5
+2026-12-07,4712896,Noah Clowney,BKN,fg3m,R2,O,1.5,O,1.5,0.6045,1,24.7,True,,0.0,False,0.0,0.0,0.0,0.0
+2026-12-07,4397688,Trey Murphy III,NO,pa,R3,U,20.5,O,20.5,0.5944,0,33.7,False,,14.0,False,0.0,1.0,,-0.0
+2026-12-07,5175737,Yaxel Lendeborg,GS,fg3m,R2,O,1.5,O,1.5,0.6382,1,33.5,True,,0.0,False,0.0,0.0,0.0,0.0
+2026-12-07,4395712,Andrew Nembhard,IND,pra,R3,U,24.5,U,24.5,0.513,1,32.5,True,,13.0,False,1.0,1.0,0.0,-0.0
+2026-12-07,6475,Klay Thompson,MIA,pra,R3,U,20.5,U,20.5,0.6269,0,25.9,True,,11.0,False,1.0,1.0,0.0,-0.0
+2026-12-07,3149673,Pascal Siakam,IND,pra,R3,U,33.5,U,33.5,0.5201,1,32.5,True,,27.0,False,1.0,1.0,0.0,-0.0
+2026-12-07,4396993,Tyrese Haliburton,IND,pra,R3,U,23.5,U,23.5,0.8273,1,31.7,True,,40.0,False,0.0,0.0,0.0,-0.0
+2026-12-07,4396993,Tyrese Haliburton,IND,pts,R3,U,13.5,U,13.5,0.7713,1,31.7,True,,33.0,False,0.0,0.0,0.0,-0.0
+2026-12-07,3134908,Jakob Poeltl,TOR,pr,R3,U,17.5,U,17.5,0.6059,2,29.0,True,,28.0,False,0.0,0.0,0.0,-0.0
+2026-12-07,4433249,Moussa Diabate,CHA,pr,R3,U,18.5,U,18.5,0.614,1,28.4,True,,30.0,False,0.0,0.0,0.0,-0.0
+2026-12-07,4396971,Naz Reid,CHA,pa,R3,U,18.5,U,18.5,0.6122,1,30.6,True,,25.0,False,0.0,0.0,0.0,-0.0
+2026-12-07,4396971,Naz Reid,CHA,pr,R3,U,23.5,U,23.5,0.62,1,30.6,True,,38.0,False,0.0,0.0,0.0,-0.0
+2026-12-07,4066436,De'Anthony Melton,GS,ra,R2,O,6.5,O,6.5,0.6198,1,25.6,True,,8.0,False,1.0,1.0,0.0,0.0
+2026-12-07,6589,Draymond Green,GS,pr,R2,O,9.5,O,9.5,0.6292,1,27.4,True,conflict,15.0,False,1.0,1.0,0.0,0.0
+2026-12-07,6589,Draymond Green,GS,pts,R2,O,4.5,O,4.5,0.6472,1,27.4,True,conflict,5.0,False,1.0,1.0,0.0,0.0
+2026-12-07,6589,Draymond Green,GS,reb,R2,O,4.5,O,4.5,0.6086,1,27.4,True,,10.0,False,1.0,1.0,0.0,0.0
+2026-12-07,5175643,Egor Demin,BKN,pra,R3,O,14.5,O,14.5,0.5767,1,22.6,True,,12.0,False,0.0,0.0,0.0,0.0
+2026-12-07,4997536,Gui Santos,GS,pra,R3,U,14.5,U,14.5,0.5078,1,20.0,True,,22.0,False,0.0,0.0,0.0,-0.0
+2026-12-07,4711294,Matas Buzelis,CHI,pa,R3,U,21.5,U,21.5,0.6702,2,29.4,True,,11.0,False,1.0,1.0,0.0,-0.0
+2026-12-07,4711294,Matas Buzelis,CHI,pts,R3,U,19.5,U,19.5,0.6559,2,29.4,True,,8.0,False,1.0,1.0,0.0,-0.0
+2026-12-07,4712896,Noah Clowney,BKN,pr,R2,O,12.5,O,12.5,0.6213,1,24.6,True,,13.0,False,1.0,1.0,0.0,0.0
+2026-12-07,4712896,Noah Clowney,BKN,pts,R2,O,8.5,O,8.5,0.6383,1,24.6,True,,9.0,False,1.0,1.0,0.0,0.0
+2026-12-07,4395626,Tre Jones,CHI,pr,R3,O,14.5,O,14.5,0.5656,2,24.2,True,,15.0,False,1.0,1.0,0.0,0.0
