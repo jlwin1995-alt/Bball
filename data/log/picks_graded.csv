@@ -1569,3 +1569,17 @@ date,pid,name,team,stat,rule,first_side,first_line,last_side,last_line,last_pw,l
 2026-12-07,4712896,Noah Clowney,BKN,pr,R2,O,12.5,O,12.5,0.6213,1,24.6,True,,13.0,False,1.0,1.0,0.0,0.0
 2026-12-07,4712896,Noah Clowney,BKN,pts,R2,O,8.5,O,8.5,0.6383,1,24.6,True,,9.0,False,1.0,1.0,0.0,0.0
 2026-12-07,4395626,Tre Jones,CHI,pr,R3,O,14.5,O,14.5,0.5656,2,24.2,True,,15.0,False,1.0,1.0,0.0,0.0
+2026-12-08,4280151,Corey Kispert,ATL,pa,R3,O,9.5,O,9.5,0.5808,2,19.8,False,,11.0,False,1.0,1.0,0.0,0.0
+2026-12-08,4065648,Jayson Tatum,BOS,pa,R1,U,33.5,U,32.5,0.6113,0,35.1,False,,36.0,False,0.0,0.0,1.0,1.0
+2026-12-08,4397424,Neemias Queta,BOS,pr,R3,U,16.5,U,17.5,0.5702,0,23.0,False,,14.0,False,1.0,1.0,-1.0,-1.0
+2026-12-08,4278039,Nickeil Alexander-Walker,ATL,pra,R3,U,26.5,U,25.5,0.5734,2,32.2,False,,30.0,False,0.0,0.0,1.0,1.0
+2026-12-08,4395630,Devin Vassell,SA,pa,R3,U,14.5,O,13.5,0.6132,0,31.7,False,,21.0,False,1.0,0.0,,1.0
+2026-12-08,4395630,Devin Vassell,SA,pr,R3,U,15.5,O,15.0,0.5534,0,31.7,False,,19.0,False,1.0,0.0,,0.5
+2026-12-08,5037871,Dylan Harper,SA,pr,R1,U,23.5,U,23.5,0.6258,0,28.5,False,conflict,6.0,True,,,0.0,-0.0
+2026-12-08,4397183,Aaron Wiggins,ATL,pts,R3,U,14.5,U,14.5,0.6561,2,24.8,True,conflict,16.0,False,0.0,0.0,0.0,-0.0
+2026-12-08,4280151,Corey Kispert,ATL,pra,R3,U,12.5,U,12.5,0.5516,2,19.8,True,,19.0,False,0.0,0.0,0.0,-0.0
+2026-12-08,4701230,Jalen Johnson,ATL,pa,R3,U,27.5,U,27.5,0.5482,2,36.1,True,,18.0,False,1.0,1.0,0.0,-0.0
+2026-12-08,4397424,Neemias Queta,BOS,pts,R3,U,10.5,U,10.5,0.6186,0,23.0,True,,8.0,False,1.0,1.0,0.0,-0.0
+2026-12-08,4066259,De'Aaron Fox,SA,pa,R3,U,19.5,U,19.5,0.6657,0,32.1,True,agree,20.0,False,0.0,0.0,0.0,-0.0
+2026-12-08,5104157,Victor Wembanyama,SA,pts,R3,U,30.5,U,30.5,0.5248,0,33.0,True,,35.0,False,0.0,0.0,0.0,-0.0
+2026-12-08,4600663,Zach Edey,MEM,pr,R3,U,16.5,U,16.5,0.6005,3,22.3,True,,16.0,False,1.0,1.0,0.0,-0.0
