@@ -62,6 +62,9 @@ jobs:
       - name: Grade the gained-absence overs idea forward (research only)
         # data/log/absence_over.json: after a team gains a rotation absence between a line's first and last pre-tip sighting, how often the OVER wins (legs and team-days, 90% range); in-sample before 2026-12-03, forward from then. Soft-fail.
         run: python -m pipeline.line_moves --gain || echo "::warning::gained-absence overs could not be graded"
+      - name: Grade the two under ideas forward (research only)
+        # data/log/under_ideas.json: unders on back-to-back starters and unders on lines that moved up with no new absence, graded by team-day (in-sample before 2026-12-03, forward from then). Soft-fail.
+        run: python -m pipeline.line_moves --ideas || echo "::warning::under ideas could not be graded"
       - name: Log DARKO's projections beside ours (research only)
         # DARKO's public MCP endpoint needs no key; this only writes data/log/darko_proj.csv on the first run after the pre-tip slate log. Soft-fail.
         run: python -m pipeline.darko_log || echo "::warning::DARKO projections could not be logged"
