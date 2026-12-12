@@ -1750,3 +1750,11 @@ date,pid,name,team,stat,rule,first_side,first_line,last_side,last_line,last_pw,l
 2026-12-10,5175737,Yaxel Lendeborg,GS,pr,R3,U,26.5,U,26.5,0.586,0,31.7,True,,34.0,False,0.0,0.0,0.0,-0.0
 2026-12-10,2991230,Fred VanVleet,HOU,pa,R3,U,17.5,U,17.5,0.5682,0,30.1,True,,14.0,False,1.0,1.0,0.0,-0.0
 2026-12-10,2991139,Kris Dunn,LAC,pra,R3,O,10.5,O,10.5,0.5182,0,24.3,True,,7.0,False,0.0,0.0,0.0,0.0
+2026-12-11,4593841,Baylor Scheierman,BOS,pts,R3,O,3.5,O,4.5,0.5151,0,17.6,False,,14.0,False,1.0,1.0,1.0,1.0
+2026-12-11,4066259,De'Aaron Fox,SA,pa,R2,O,19.5,O,18.5,0.6919,1,33.4,True,conflict,8.0,False,0.0,0.0,-1.0,-1.0
+2026-12-11,4066259,De'Aaron Fox,SA,pr,R2,O,17.0,O,16.5,0.6773,1,33.4,True,,8.0,False,0.0,0.0,-0.5,-0.5
+2026-12-11,4066259,De'Aaron Fox,SA,pra,R2,O,23.0,O,22.5,0.6658,1,33.4,True,,13.0,False,0.0,0.0,-0.5,-0.5
+2026-12-11,4066259,De'Aaron Fox,SA,pts,R2,O,13.5,O,13.5,0.6581,1,33.4,True,conflict,3.0,False,0.0,0.0,0.0,0.0
+2026-12-11,4066259,De'Aaron Fox,SA,pa,R3,O,18.5,O,18.5,0.6919,1,33.4,True,conflict,8.0,False,0.0,0.0,0.0,0.0
+2026-12-11,4066259,De'Aaron Fox,SA,pts,R3,U,13.5,U,13.5,0.6581,1,33.4,True,agree,3.0,False,1.0,1.0,0.0,-0.0
+2026-12-11,5104157,Victor Wembanyama,SA,pra,R3,O,45.5,O,45.5,0.7374,1,30.8,True,,45.0,False,0.0,0.0,0.0,0.0

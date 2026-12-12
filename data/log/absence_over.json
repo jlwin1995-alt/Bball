@@ -1,7 +1,7 @@
 {
  "forward_from": "2026-12-03",
  "break_even": 0.544,
- "graded_through": "2026-12-10",
+ "graded_through": "2026-12-11",
  "insample": {
   "legs": 657,
   "team_days": 21,
@@ -91,7 +91,7 @@
   }
  },
  "control_forward": {
-  "legs": 3044,
-  "over": 0.488
+  "legs": 3136,
+  "over": 0.486
  }
 }
