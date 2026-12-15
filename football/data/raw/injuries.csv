@@ -79,7 +79,7 @@ season,season_type,game_type,team,week,gsis_id,position,full_name,first_name,las
 2026,REG,REG,IND,1,00-0039164,QB,Anthony Richardson,Anthony,Richardson,,,,Illness,,Full Participation in Practice
 2026,REG,REG,IND,1,00-0039178,LB,Austin Ajiake,Austin,Ajiake,Hamstring,,Out,Hamstring,,Did Not Participate In Practice
 2026,REG,REG,IND,1,00-0039876,C,Sedrick Van Pran-Granger,Sedrick,Van Pran-Granger,,,,Illness,,Full Participation in Practice
-2026,REG,REG,IND,1,00-0041043,S,A.J. Haulcy,Adari,Haulcy,,,,Ankle,,Full Participation in Practice
+2026,REG,REG,IND,1,00-0041043,S,AJ Haulcy,Adari,Haulcy,,,,Ankle,,Full Participation in Practice
 2026,REG,REG,JAX,1,00-0034960,WR,Jakobi Meyers,Jakobi,Meyers,,,,Thumb,,Limited Participation in Practice
 2026,REG,REG,JAX,1,00-0036655,T,Cole Van Lanen,Cole,Van Lanen,,,,Knee,,Limited Participation in Practice
 2026,REG,REG,JAX,1,00-0038934,T,Anton Harrison,Anton,Harrison,,,,Foot,,Did Not Participate In Practice
@@ -2621,7 +2621,7 @@ season,season_type,game_type,team,week,gsis_id,position,full_name,first_name,las
 2026,REG,REG,IND,9,00-0039816,WR,Anthony Gould,Anthony,Gould,,,,Concussion,,Full Participation in Practice
 2026,REG,REG,IND,9,00-0040139,CB,Justin Walley,Justin,Walley,Knee,,Out,Knee,,Did Not Participate In Practice
 2026,REG,REG,IND,9,00-0040163,T,Jalen Travis,Jalen,Travis,Thumb,Hamstring,Questionable,Thumb,Hamstring,Full Participation in Practice
-2026,REG,REG,IND,9,00-0041043,S,A.J. Haulcy,Adari,Haulcy,Ankle,,Out,Ankle,,Limited Participation in Practice
+2026,REG,REG,IND,9,00-0041043,S,AJ Haulcy,Adari,Haulcy,Ankle,,Out,Ankle,,Limited Participation in Practice
 2026,REG,REG,IND,9,00-0041518,LB,Bryce Boettcher,Bryce,Boettcher,,,,Groin,,Full Participation in Practice
 2026,REG,REG,JAX,9,00-0033038,S,Eric Murray,Eric,Murray,,,,Elbow,,Did Not Participate In Practice
 2026,REG,REG,JAX,9,00-0034960,WR,Jakobi Meyers,Jakobi,Meyers,,,,Hamstring,Ankle,Limited Participation in Practice
@@ -2977,7 +2977,7 @@ season,season_type,game_type,team,week,gsis_id,position,full_name,first_name,las
 2026,REG,REG,IND,10,00-0040139,CB,Justin Walley,Justin,Walley,,,,Knee,,Full Participation in Practice
 2026,REG,REG,IND,10,00-0040163,T,Jalen Travis,Jalen,Travis,Knee,,Out,Knee,,Did Not Participate In Practice
 2026,REG,REG,IND,10,00-0041039,LB,CJ Allen,Christian,Allen,,,,Back,,Full Participation in Practice
-2026,REG,REG,IND,10,00-0041043,S,A.J. Haulcy,Adari,Haulcy,,,,Ankle,,Full Participation in Practice
+2026,REG,REG,IND,10,00-0041043,S,AJ Haulcy,Adari,Haulcy,,,,Ankle,,Full Participation in Practice
 2026,REG,REG,JAX,10,00-0034675,S,Jessie Bates,Jessie,Bates,Not injury related - resting player,,Out,Not injury related - resting player,,Limited Participation in Practice
 2026,REG,REG,JAX,10,00-0034960,WR,Jakobi Meyers,Jakobi,Meyers,,,,Ankle,,Limited Participation in Practice
 2026,REG,REG,JAX,10,00-0036327,G,Ezra Cleveland,Ezra,Cleveland,,,,Knee,Ankle,Full Participation in Practice
