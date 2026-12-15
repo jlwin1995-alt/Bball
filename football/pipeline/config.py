@@ -257,6 +257,8 @@ TEAM_ABBR = {
 # --- college football (CollegeFootballData.com; needs CFBD_API_KEY, free tier = 1,000 calls/month) ---------------------------------
 CFBD = "https://api.collegefootballdata.com"
 CFB_SEASON_TYPE = "regular"
+CFB_POSTSEASON = True      # bowl games and the playoff (README 2026-12-15): CFBD seasonType=postseason, grouped into Tuesday-Monday data weeks after the last regular week
+CFB_BOWL_WEEK0 = 15
 CFB_CONFERENCE = ""                # limit projections to one conference (e.g. "SEC"); blank = all FBS
 CFB_MIN_OPPS = 8                   # season carries + receptions + attempts a player needs to be projected
 CFB_QB_MIN_ATT = 5                 # season pass attempts before a player counts as a QB
