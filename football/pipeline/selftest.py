@@ -56,6 +56,7 @@ def main():
         later = dt.datetime(2026, 10, 11, 18, 0, tzinfo=dt.timezone.utc)
         assert lines.snapshot_pregame(res, log=log, now=later) == 0                                                # started: frozen, not rewritten
     cfb_checks()
+    bowl_checks()
     cfb_lines_checks()
     print("selftest ok:", len(rows), "rows,", len(res["rows"]), "lines")
 
@@ -85,6 +86,35 @@ def cfb_checks():
     assert (q["carries"], q["rushing_yards"]) == (4, -3) and q["position"] == "QB" and q["opponent"] == "Michigan" and q["home"] is True
     assert by["2"]["fumbles_lost"] == 1 and by["3"]["receiving_yards"] == 121 and by["7"]["opponent"] == "Ohio State" and by["7"]["home"] is False
     print("college parser ok")
+
+
+def bowl_checks():
+    """Bowl support: postseason games are grouped into Tue-Mon data weeks after the last regular week, and box scores are fetched once per CFBD postseason week whose finished count changed."""
+    from . import cfb_data
+    g = lambda i, d, done, cw: dict(id=i, week=cw, startDate=d, completed=done, homeTeam="Ohio State", awayTeam="Michigan", homeConference="Big Ten", awayConference="Big Ten", homePoints=1 if done else None, awayPoints=0 if done else None)
+    raw = [g(11, "2026-12-15T22:30:00.000Z", True, 1), g(12, "2026-12-16T02:00:00.000Z", False, 1), g(13, "2026-12-19T17:00:00.000Z", False, 1), g(14, "2027-01-01T18:00:00.000Z", False, 2)]
+    assert cfb_data.post_weeks(raw, 16) == {"11": 16, "12": 16, "13": 16, "14": 18}, cfb_data.post_weeks(raw, 16)      # 02:00Z Dec 16 is still Tuesday evening Eastern
+    calls_seen = []
+    def getter(path, key, **kw):
+        calls_seen.append(path)
+        if path == "/games":
+            return raw
+        if path == "/player/usage":
+            return [dict(id=1, position="QB")]
+        stub = cfb_stub()
+        stub[0]["id"] = 11
+        return stub
+    reg = [dict(id=1, week=15, startDate="2026-12-12T20:00:00Z", completed=True, homeTeam="Army", awayTeam="Navy", homeConference="", awayConference="", homePoints=1, awayPoints=0)]
+    meta = dict(fetched={})
+    total, done = {15: 1}, {15: 1}
+    calls, rows = cfb_data.postseason(2026, "k", reg, [], meta, total, done, 0, None, "x", "", getter=getter)
+    assert sorted({str(x["week"]) for x in reg}) == ["15", "16", "18"] and total[16] == 3 and done[16] == 1, (total, done)
+    assert {int(float(r["week"])) for r in rows} == {16} and len(rows) == 4 and meta["post"] == {"1": 1}, (rows, meta)
+    assert calls_seen.count("/games/players") == 1 and meta["fetched"].get("16") == 1
+    n = len(calls_seen)
+    cfb_data.postseason(2026, "k", reg, rows, meta, {15: 1}, {15: 1}, 0, {}, "x", "", getter=getter)
+    assert len(calls_seen) == n + 1, "nothing new -> only the schedule call"
+    print("bowl support ok")
 
 
 def cfb_lines_checks():

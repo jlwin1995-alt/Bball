@@ -8,7 +8,7 @@ home_spread is as books print it: NEGATIVE = the home team is favoured. The cons
 """
 import argparse, os, statistics
 from . import config as C
-from .cfb_data import get, norm_game, write_csv, read_csv, GAME_COLS
+from .cfb_data import get, norm_game, write_csv, read_csv, post_weeks, GAME_COLS
 
 LINE_COLS = ["id", "season", "week", "home", "away", "home_spread", "total", "n_spread", "n_total", "open_spread", "open_total"]
 
@@ -59,7 +59,16 @@ def main(raw="data/raw", key=None):
     cur = C.SEASON
     items = get("/lines", key, year=cur, seasonType=C.CFB_SEASON_TYPE)
     calls += 1
-    write_csv(f"{raw}/cfb_game_lines.csv", LINE_COLS, parse_lines(items, cur))
+    rows = parse_lines(items, cur)
+    if C.CFB_POSTSEASON:                      # bowl lines: closing lines for finished bowls too; weeks as cfb_data.postseason groups them
+        try:
+            post = get("/lines", key, year=cur, seasonType="postseason")
+            calls += 1
+            wk = post_weeks([dict(id=g.get("id"), startDate=g.get("startDate") or g.get("start_date")) for g in post], C.CFB_BOWL_WEEK0 + 1)
+            rows += [dict(r, week=wk.get(str(r["id"]), r["week"])) for r in parse_lines(post, cur)]
+        except RuntimeError as e:
+            print(f"::warning::bowl lines unavailable ({e})")
+    write_csv(f"{raw}/cfb_game_lines.csv", LINE_COLS, rows)
     for y in (cur - 1, cur - 2):
         gp, lp = f"{raw}/cfb_hist/cfb_games_{y}.csv", f"{raw}/cfb_hist/cfb_game_lines_{y}.csv"
         if not os.path.exists(gp):

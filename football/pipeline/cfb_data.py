@@ -108,6 +108,25 @@ def norm_game(g):
                 awayPoints=pick("awayPoints", "away_points"))
 
 
+def post_weeks(games, base):
+    """Bowl season -> data weeks. CFBD numbers every bowl "week 1" and the playoff rounds after it, which would put a month of bowls into one week: the projection and its frozen pre-kick log are
+    per week, so bowls are grouped into Tuesday-to-Monday blocks of kickoff dates (US Eastern), counted from the block of the first bowl and numbered from `base` (the week after the last
+    regular-season week). The same grouping the regular season has. games: dicts with startDate; -> {game id: data week}."""
+    import datetime as dt
+    days = {}
+    for g in games:
+        try:
+            t = dt.datetime.fromisoformat(str(g["startDate"]).replace("Z", "+00:00"))
+        except ValueError:
+            continue
+        days[str(g["id"])] = (t - dt.timedelta(hours=5)).date()          # Eastern date (the evening games that end after midnight UTC belong to their own day)
+    if not days:
+        return {}
+    first = min(days.values())
+    anchor = first - dt.timedelta(days=(first.weekday() - 1) % 7)         # the Tuesday on or before the first bowl
+    return {i: base + (d - anchor).days // 7 for i, d in days.items()}
+
+
 def read_csv(path):
     if not os.path.exists(path):
         return []
@@ -121,6 +140,68 @@ def write_csv(path, cols, rows):
         w = csv.DictWriter(f, fieldnames=cols)
         w.writeheader()
         w.writerows(rows)
+
+
+def postseason(season, key, games, rows, meta, total, done, calls, positions, d, sfx, getter=None):
+    """Bowl games (CFBD seasonType=postseason): add them to `games` (in place; weeks from post_weeks) and fetch their box scores into `rows`. One /games call, then one /games/players call per CFBD
+    postseason week whose number of finished games has changed since the last run (meta["post"]); a refresh with nothing new costs the one schedule call. A failure never stops the regular
+    season: it prints one line and leaves the bowl data as it was. -> (calls, rows)"""
+    getter = getter or get
+    try:
+        raw_games = getter("/games", key, year=season, seasonType="postseason", classification="fbs")
+    except RuntimeError as e:
+        print(f"::warning::bowl games unavailable ({e})")
+        return calls, rows
+    calls += 1
+    reg = [float(g["week"]) for g in games if g["week"] != ""]
+    base = int(max([C.CFB_BOWL_WEEK0, *reg])) + 1                       # 16: the week after the last regular-season week (the FCS-only week 15 counts)
+    posts = [norm_game(g) for g in raw_games]
+    wk = post_weeks(posts, base)
+    cw = {str(g["id"]): (g2.get("week") or 1) for g, g2 in zip(posts, raw_games)}              # CFBD's own postseason week, for the box-score call
+    games[:] = [g for g in games if str(g["id"]) not in wk] + [dict(g, week=wk[str(g["id"])]) for g in posts if str(g["id"]) in wk]
+    games.sort(key=lambda g: (g["week"] if g["week"] != "" else 99))
+    for g in games:
+        if str(g["id"]) in wk:
+            total[g["week"]] = total.get(g["week"], 0) + 1
+            if g["completed"]:
+                done[g["week"]] = done.get(g["week"], 0) + 1
+    meta.setdefault("post", {})
+    by_cw = {}
+    for g in games:
+        if str(g["id"]) in wk:
+            by_cw.setdefault(str(cw[str(g["id"])]), []).append(g)
+    for c, gs in sorted(by_cw.items(), key=lambda kv: int(kv[0])):
+        n_done = sum(1 for g in gs if g["completed"])
+        if n_done == 0 or meta["post"].get(c) == n_done or int(c) > C.CFB_MAX_WEEK:
+            continue
+        if positions is None:
+            try:
+                positions = {str(u["id"]): u.get("position") or "" for u in getter("/player/usage", key, year=season) if u.get("id")}
+            except RuntimeError as e:
+                print(f"::warning::positions unavailable ({e})")
+                positions = {}
+            calls += 1
+        try:
+            pl = getter("/games/players", key, year=season, week=int(c), seasonType="postseason", classification="fbs")
+        except RuntimeError as e:
+            print(f"::warning::bowl box scores for postseason week {c} unavailable ({e})")
+            continue
+        calls += 1
+        ids = {str(g["id"]): g["week"] for g in gs}
+        teams_by_week = {}
+        for g in gs:
+            teams_by_week.setdefault(g["week"], set()).update({g["homeTeam"], g["awayTeam"]})
+        rows = [r for r in rows if not (int(float(r["week"])) in teams_by_week and r["team"] in teams_by_week[int(float(r["week"]))])]
+        for w in sorted(set(ids.values())):
+            sub = [g for g in pl if str(g.get("id")) in ids and ids[str(g.get("id"))] == w]
+            rows += [{k: (int(v) if k == "home" else v) for k, v in p.items()} for p in flatten_week(sub, w, positions)]
+        meta["post"][c] = n_done
+        print(f"bowls (postseason week {c}): {n_done}/{len(gs)} games final, fetched")
+    for w in {g["week"] for g in games if str(g["id"]) in wk}:                                 # a data week is "fetched" once every CFBD week feeding it is up to date
+        if all(meta["post"].get(c) == sum(1 for x in gs if x["completed"]) for c, gs in by_cw.items() if any(x["week"] == w and x["completed"] for x in gs)):
+            meta["fetched"][str(w)] = done.get(w, 0)
+    print(f"bowls: {len(wk)} games in weeks {sorted(set(wk.values()))}")
+    return calls, rows
 
 
 def main(season=None, raw="data/raw", key=None, max_seconds=None, hist="history"):
@@ -166,6 +247,9 @@ def main(season=None, raw="data/raw", key=None, max_seconds=None, hist="history"
         rows += [{k: (int(v) if k == "home" else v) for k, v in p.items()} for p in flatten_week(wk, w, positions)]
         meta["fetched"][str(w)] = done[w]
         print(f"week {w}: {done[w]}/{total[w]} games final, fetched")
+    if C.CFB_POSTSEASON and cur:
+        calls, rows = postseason(season, key, games, rows, meta, total, done, calls, positions, d, sfx)
+        write_csv(f"{d}/cfb_games{sfx}.csv", GAME_COLS, games)
     rows.sort(key=lambda r: float(r["week"]))
     write_csv(f"{d}/cfb_weekly{sfx}.csv", WEEK_COLS, rows)
     meta["totals"] = {str(k): v for k, v in total.items()}
