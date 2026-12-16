@@ -1,228 +1,58 @@
 ts,event,commence,game,home,away,player,stat,book,line,over,under
-2026-12-15T21:57:02+00:00,2b9c57781640f89a366cb84deb8ca152,2026-12-15T22:30:00Z,Kennesaw State @ Tulsa,Tulsa,Kennesaw State,Dexter Williams II,passY,fanduel,190.5,-112,-112
-2026-12-15T21:57:02+00:00,2b9c57781640f89a366cb84deb8ca152,2026-12-15T22:30:00Z,Kennesaw State @ Tulsa,Tulsa,Kennesaw State,Landon Varnes,passY,fanduel,234.5,-112,-112
-2026-12-15T21:57:02+00:00,2b9c57781640f89a366cb84deb8ca152,2026-12-15T22:30:00Z,Kennesaw State @ Tulsa,Tulsa,Kennesaw State,Navelle Dean,recY,fanduel,19.5,-116,-110
-2026-12-15T21:57:02+00:00,2b9c57781640f89a366cb84deb8ca152,2026-12-15T22:30:00Z,Kennesaw State @ Tulsa,Tulsa,Kennesaw State,Oran Singleton Jr.,recY,fanduel,73.5,-112,-112
-2026-12-15T21:57:02+00:00,2b9c57781640f89a366cb84deb8ca152,2026-12-15T22:30:00Z,Kennesaw State @ Tulsa,Tulsa,Kennesaw State,Davis Bryson,recY,fanduel,36.5,-112,-112
-2026-12-15T21:57:02+00:00,2b9c57781640f89a366cb84deb8ca152,2026-12-15T22:30:00Z,Kennesaw State @ Tulsa,Tulsa,Kennesaw State,Brayden Munroe,recY,fanduel,38.5,-116,-110
-2026-12-15T21:57:02+00:00,2b9c57781640f89a366cb84deb8ca152,2026-12-15T22:30:00Z,Kennesaw State @ Tulsa,Tulsa,Kennesaw State,Jimmy Calloway,recY,fanduel,35.5,-112,-112
-2026-12-15T21:57:02+00:00,2b9c57781640f89a366cb84deb8ca152,2026-12-15T22:30:00Z,Kennesaw State @ Tulsa,Tulsa,Kennesaw State,Dylan Gary,recY,fanduel,58.5,-112,-112
-2026-12-15T21:57:02+00:00,2b9c57781640f89a366cb84deb8ca152,2026-12-15T22:30:00Z,Kennesaw State @ Tulsa,Tulsa,Kennesaw State,Javon Ross,recY,fanduel,42.5,-112,-112
-2026-12-15T21:57:02+00:00,2b9c57781640f89a366cb84deb8ca152,2026-12-15T22:30:00Z,Kennesaw State @ Tulsa,Tulsa,Kennesaw State,Boogie Woods III,recY,fanduel,18.5,-116,-110
-2026-12-15T21:57:02+00:00,2b9c57781640f89a366cb84deb8ca152,2026-12-15T22:30:00Z,Kennesaw State @ Tulsa,Tulsa,Kennesaw State,Brayden Munroe,rec,fanduel,3.5,116,-148
-2026-12-15T21:57:02+00:00,2b9c57781640f89a366cb84deb8ca152,2026-12-15T22:30:00Z,Kennesaw State @ Tulsa,Tulsa,Kennesaw State,Oran Singleton Jr.,rec,fanduel,6.5,130,-166
-2026-12-15T21:57:02+00:00,2b9c57781640f89a366cb84deb8ca152,2026-12-15T22:30:00Z,Kennesaw State @ Tulsa,Tulsa,Kennesaw State,Navelle Dean,rec,fanduel,1.5,-126,-102
-2026-12-15T21:57:02+00:00,2b9c57781640f89a366cb84deb8ca152,2026-12-15T22:30:00Z,Kennesaw State @ Tulsa,Tulsa,Kennesaw State,Davis Bryson,rec,fanduel,3.5,-102,-124
-2026-12-15T21:57:02+00:00,2b9c57781640f89a366cb84deb8ca152,2026-12-15T22:30:00Z,Kennesaw State @ Tulsa,Tulsa,Kennesaw State,Dylan Gary,rec,fanduel,4.5,-126,-102
-2026-12-15T21:57:02+00:00,2b9c57781640f89a366cb84deb8ca152,2026-12-15T22:30:00Z,Kennesaw State @ Tulsa,Tulsa,Kennesaw State,Javon Ross,rec,fanduel,3.5,-102,-124
-2026-12-15T21:57:02+00:00,2b9c57781640f89a366cb84deb8ca152,2026-12-15T22:30:00Z,Kennesaw State @ Tulsa,Tulsa,Kennesaw State,Jimmy Calloway,rec,fanduel,3.5,-106,-122
-2026-12-15T21:57:02+00:00,2b9c57781640f89a366cb84deb8ca152,2026-12-15T22:30:00Z,Kennesaw State @ Tulsa,Tulsa,Kennesaw State,Boogie Woods III,rec,fanduel,2.5,-146,114
-2026-12-15T21:57:02+00:00,2b9c57781640f89a366cb84deb8ca152,2026-12-15T22:30:00Z,Kennesaw State @ Tulsa,Tulsa,Kennesaw State,Dexter Williams II,rushY,fanduel,15.5,-112,-112
-2026-12-15T21:57:02+00:00,2b9c57781640f89a366cb84deb8ca152,2026-12-15T22:30:00Z,Kennesaw State @ Tulsa,Tulsa,Kennesaw State,Boogie Woods III,rushY,fanduel,60.5,-110,-116
-2026-12-15T21:57:02+00:00,2b9c57781640f89a366cb84deb8ca152,2026-12-15T22:30:00Z,Kennesaw State @ Tulsa,Tulsa,Kennesaw State,Trequan Jones,rushY,fanduel,47.5,-112,-112
-2026-12-15T21:57:02+00:00,2b9c57781640f89a366cb84deb8ca152,2026-12-15T22:30:00Z,Kennesaw State @ Tulsa,Tulsa,Kennesaw State,Damari Alston,rushY,fanduel,68.5,-112,-112
-2026-12-15T21:57:02+00:00,2b9c57781640f89a366cb84deb8ca152,2026-12-15T22:30:00Z,Kennesaw State @ Tulsa,Tulsa,Kennesaw State,Latrelle Murrell,rushY,fanduel,28.5,-112,-112
-2026-12-15T21:57:02+00:00,2b9c57781640f89a366cb84deb8ca152,2026-12-15T22:30:00Z,Kennesaw State @ Tulsa,Tulsa,Kennesaw State,Dexter Williams II,passY,williamhill_us,195.5,-115,-114
-2026-12-15T21:57:02+00:00,2b9c57781640f89a366cb84deb8ca152,2026-12-15T22:30:00Z,Kennesaw State @ Tulsa,Tulsa,Kennesaw State,Navelle Dean,recY,williamhill_us,19.5,-114,-115
-2026-12-15T21:57:02+00:00,2b9c57781640f89a366cb84deb8ca152,2026-12-15T22:30:00Z,Kennesaw State @ Tulsa,Tulsa,Kennesaw State,Dylan Gary,recY,williamhill_us,59.5,-114,-115
-2026-12-15T21:57:02+00:00,2b9c57781640f89a366cb84deb8ca152,2026-12-15T22:30:00Z,Kennesaw State @ Tulsa,Tulsa,Kennesaw State,Jimmy Calloway,recY,williamhill_us,36.5,-115,-114
-2026-12-15T21:57:02+00:00,2b9c57781640f89a366cb84deb8ca152,2026-12-15T22:30:00Z,Kennesaw State @ Tulsa,Tulsa,Kennesaw State,Brayden Munroe,recY,williamhill_us,39.5,-115,-115
-2026-12-15T21:57:02+00:00,2b9c57781640f89a366cb84deb8ca152,2026-12-15T22:30:00Z,Kennesaw State @ Tulsa,Tulsa,Kennesaw State,Davis Bryson,recY,williamhill_us,36.5,-115,-114
-2026-12-15T21:57:02+00:00,2b9c57781640f89a366cb84deb8ca152,2026-12-15T22:30:00Z,Kennesaw State @ Tulsa,Tulsa,Kennesaw State,Javon Ross,recY,williamhill_us,43.5,-115,-114
-2026-12-15T21:57:02+00:00,2b9c57781640f89a366cb84deb8ca152,2026-12-15T22:30:00Z,Kennesaw State @ Tulsa,Tulsa,Kennesaw State,Oran Singleton Jr.,recY,williamhill_us,74.5,-115,-114
-2026-12-15T21:57:02+00:00,2b9c57781640f89a366cb84deb8ca152,2026-12-15T22:30:00Z,Kennesaw State @ Tulsa,Tulsa,Kennesaw State,Brayden Munroe,rec,williamhill_us,3.5,116,-152
-2026-12-15T21:57:02+00:00,2b9c57781640f89a366cb84deb8ca152,2026-12-15T22:30:00Z,Kennesaw State @ Tulsa,Tulsa,Kennesaw State,Dylan Gary,rec,williamhill_us,4.5,-127,-105
-2026-12-15T21:57:02+00:00,2b9c57781640f89a366cb84deb8ca152,2026-12-15T22:30:00Z,Kennesaw State @ Tulsa,Tulsa,Kennesaw State,Davis Bryson,rec,williamhill_us,3.5,-102,-130
-2026-12-15T21:57:02+00:00,2b9c57781640f89a366cb84deb8ca152,2026-12-15T22:30:00Z,Kennesaw State @ Tulsa,Tulsa,Kennesaw State,Navelle Dean,rec,williamhill_us,1.5,-129,-103
-2026-12-15T21:57:02+00:00,2b9c57781640f89a366cb84deb8ca152,2026-12-15T22:30:00Z,Kennesaw State @ Tulsa,Tulsa,Kennesaw State,Javon Ross,rec,williamhill_us,3.5,-105,-127
-2026-12-15T21:57:02+00:00,2b9c57781640f89a366cb84deb8ca152,2026-12-15T22:30:00Z,Kennesaw State @ Tulsa,Tulsa,Kennesaw State,Oran Singleton Jr.,rec,williamhill_us,6.5,114,-150
-2026-12-15T21:57:02+00:00,2b9c57781640f89a366cb84deb8ca152,2026-12-15T22:30:00Z,Kennesaw State @ Tulsa,Tulsa,Kennesaw State,Dexter Williams II,rushY,williamhill_us,14.5,-125,-108
-2026-12-15T21:57:02+00:00,2b9c57781640f89a366cb84deb8ca152,2026-12-15T22:30:00Z,Kennesaw State @ Tulsa,Tulsa,Kennesaw State,Latrelle Murrell,rushY,williamhill_us,29.5,-110,-122
-2026-12-15T21:57:02+00:00,2b9c57781640f89a366cb84deb8ca152,2026-12-15T22:30:00Z,Kennesaw State @ Tulsa,Tulsa,Kennesaw State,Trequan Jones,rushY,williamhill_us,50.5,-105,-128
-2026-12-15T21:57:02+00:00,2b9c57781640f89a366cb84deb8ca152,2026-12-15T22:30:00Z,Kennesaw State @ Tulsa,Tulsa,Kennesaw State,Damari Alston,rushY,williamhill_us,69.5,-110,-122
-2026-12-15T21:57:02+00:00,2b9c57781640f89a366cb84deb8ca152,2026-12-15T22:30:00Z,Kennesaw State @ Tulsa,Tulsa,Kennesaw State,Dexter Williams II,passY,espnbet,194.5,-120,-110
-2026-12-15T21:57:02+00:00,2b9c57781640f89a366cb84deb8ca152,2026-12-15T22:30:00Z,Kennesaw State @ Tulsa,Tulsa,Kennesaw State,Javon Ross,recY,espnbet,44.5,-110,-120
-2026-12-15T21:57:02+00:00,2b9c57781640f89a366cb84deb8ca152,2026-12-15T22:30:00Z,Kennesaw State @ Tulsa,Tulsa,Kennesaw State,Brayden Munroe,recY,espnbet,39.5,-120,-110
-2026-12-15T21:57:02+00:00,2b9c57781640f89a366cb84deb8ca152,2026-12-15T22:30:00Z,Kennesaw State @ Tulsa,Tulsa,Kennesaw State,Oran Singleton Jr.,recY,espnbet,79.5,-110,-120
-2026-12-15T21:57:02+00:00,2b9c57781640f89a366cb84deb8ca152,2026-12-15T22:30:00Z,Kennesaw State @ Tulsa,Tulsa,Kennesaw State,Dylan Gary,recY,espnbet,64.5,-105,-125
-2026-12-15T21:57:02+00:00,2b9c57781640f89a366cb84deb8ca152,2026-12-15T22:30:00Z,Kennesaw State @ Tulsa,Tulsa,Kennesaw State,Jimmy Calloway,recY,espnbet,39.5,-110,-120
-2026-12-15T21:57:02+00:00,2b9c57781640f89a366cb84deb8ca152,2026-12-15T22:30:00Z,Kennesaw State @ Tulsa,Tulsa,Kennesaw State,Oran Singleton Jr.,rec,espnbet,5.5,-150,115
-2026-12-15T21:57:02+00:00,2b9c57781640f89a366cb84deb8ca152,2026-12-15T22:30:00Z,Kennesaw State @ Tulsa,Tulsa,Kennesaw State,Dylan Gary,rec,espnbet,4.5,-130,100
-2026-12-15T21:57:02+00:00,2b9c57781640f89a366cb84deb8ca152,2026-12-15T22:30:00Z,Kennesaw State @ Tulsa,Tulsa,Kennesaw State,Brayden Munroe,rec,espnbet,3.5,115,-150
-2026-12-15T21:57:02+00:00,2b9c57781640f89a366cb84deb8ca152,2026-12-15T22:30:00Z,Kennesaw State @ Tulsa,Tulsa,Kennesaw State,Javon Ross,rec,espnbet,3.5,100,-130
-2026-12-15T21:57:02+00:00,2b9c57781640f89a366cb84deb8ca152,2026-12-15T22:30:00Z,Kennesaw State @ Tulsa,Tulsa,Kennesaw State,Jimmy Calloway,rec,espnbet,3.5,-105,-125
-2026-12-15T21:57:02+00:00,2b9c57781640f89a366cb84deb8ca152,2026-12-15T22:30:00Z,Kennesaw State @ Tulsa,Tulsa,Kennesaw State,Dexter Williams II,passY,underdog,191.5,-137,-137
-2026-12-15T21:57:02+00:00,2b9c57781640f89a366cb84deb8ca152,2026-12-15T22:30:00Z,Kennesaw State @ Tulsa,Tulsa,Kennesaw State,Landon Varnes,passY,underdog,234.5,-137,-137
-2026-12-15T21:57:02+00:00,2b9c57781640f89a366cb84deb8ca152,2026-12-15T22:30:00Z,Kennesaw State @ Tulsa,Tulsa,Kennesaw State,Damari Alston,recY,underdog,6.5,-137,
-2026-12-15T21:57:02+00:00,2b9c57781640f89a366cb84deb8ca152,2026-12-15T22:30:00Z,Kennesaw State @ Tulsa,Tulsa,Kennesaw State,Boogie Woods III,recY,underdog,18.5,-137,-137
-2026-12-15T21:57:02+00:00,2b9c57781640f89a366cb84deb8ca152,2026-12-15T22:30:00Z,Kennesaw State @ Tulsa,Tulsa,Kennesaw State,Navelle Dean,recY,underdog,19.5,-137,-137
-2026-12-15T21:57:02+00:00,2b9c57781640f89a366cb84deb8ca152,2026-12-15T22:30:00Z,Kennesaw State @ Tulsa,Tulsa,Kennesaw State,Davis Bryson,recY,underdog,36.5,-137,-137
-2026-12-15T21:57:02+00:00,2b9c57781640f89a366cb84deb8ca152,2026-12-15T22:30:00Z,Kennesaw State @ Tulsa,Tulsa,Kennesaw State,Jimmy Calloway,recY,underdog,35.5,-137,-137
-2026-12-15T21:57:02+00:00,2b9c57781640f89a366cb84deb8ca152,2026-12-15T22:30:00Z,Kennesaw State @ Tulsa,Tulsa,Kennesaw State,Javon Ross,recY,underdog,42.5,-137,-137
-2026-12-15T21:57:02+00:00,2b9c57781640f89a366cb84deb8ca152,2026-12-15T22:30:00Z,Kennesaw State @ Tulsa,Tulsa,Kennesaw State,Dylan Gary,recY,underdog,58.5,-137,-137
-2026-12-15T21:57:02+00:00,2b9c57781640f89a366cb84deb8ca152,2026-12-15T22:30:00Z,Kennesaw State @ Tulsa,Tulsa,Kennesaw State,Oran Singleton Jr.,recY,underdog,73.5,-137,-137
-2026-12-15T21:57:02+00:00,2b9c57781640f89a366cb84deb8ca152,2026-12-15T22:30:00Z,Kennesaw State @ Tulsa,Tulsa,Kennesaw State,Brayden Munroe,recY,underdog,38.5,-137,-137
-2026-12-15T21:57:02+00:00,2b9c57781640f89a366cb84deb8ca152,2026-12-15T22:30:00Z,Kennesaw State @ Tulsa,Tulsa,Kennesaw State,Jimmy Calloway,rec,underdog,3.5,-137,-137
-2026-12-15T21:57:02+00:00,2b9c57781640f89a366cb84deb8ca152,2026-12-15T22:30:00Z,Kennesaw State @ Tulsa,Tulsa,Kennesaw State,Dexter Williams II,rushY,underdog,15.5,-137,-137
-2026-12-15T21:57:02+00:00,2b9c57781640f89a366cb84deb8ca152,2026-12-15T22:30:00Z,Kennesaw State @ Tulsa,Tulsa,Kennesaw State,Damari Alston,rushY,underdog,68.5,-137,-137
-2026-12-15T21:57:02+00:00,2b9c57781640f89a366cb84deb8ca152,2026-12-15T22:30:00Z,Kennesaw State @ Tulsa,Tulsa,Kennesaw State,Latrelle Murrell,rushY,underdog,28.5,-137,-137
-2026-12-15T21:57:02+00:00,2b9c57781640f89a366cb84deb8ca152,2026-12-15T22:30:00Z,Kennesaw State @ Tulsa,Tulsa,Kennesaw State,Boogie Woods III,rushY,underdog,60.5,-137,-137
-2026-12-15T21:57:02+00:00,2b9c57781640f89a366cb84deb8ca152,2026-12-15T22:30:00Z,Kennesaw State @ Tulsa,Tulsa,Kennesaw State,Trequan Jones,rushY,underdog,47.5,-137,-137
-2026-12-15T21:57:02+00:00,8530fca72fafd8feddc42d15f3300f63,2026-12-16T02:00:00Z,Buffalo @ North Texas,North Texas,Buffalo,Jason Wright,passY,fanduel,187.5,-114,-114
-2026-12-15T21:57:02+00:00,8530fca72fafd8feddc42d15f3300f63,2026-12-16T02:00:00Z,Buffalo @ North Texas,North Texas,Buffalo,Jahiem White,recY,fanduel,13.5,-114,-114
-2026-12-15T21:57:02+00:00,8530fca72fafd8feddc42d15f3300f63,2026-12-16T02:00:00Z,Buffalo @ North Texas,North Texas,Buffalo,Clint Walker,recY,fanduel,26.5,-114,-114
-2026-12-15T21:57:02+00:00,8530fca72fafd8feddc42d15f3300f63,2026-12-16T02:00:00Z,Buffalo @ North Texas,North Texas,Buffalo,Chance Morrow,recY,fanduel,57.5,-118,-114
-2026-12-15T21:57:02+00:00,8530fca72fafd8feddc42d15f3300f63,2026-12-16T02:00:00Z,Buffalo @ North Texas,North Texas,Buffalo,Dalton Carnes,recY,fanduel,18.5,-112,-118
-2026-12-15T21:57:02+00:00,8530fca72fafd8feddc42d15f3300f63,2026-12-16T02:00:00Z,Buffalo @ North Texas,North Texas,Buffalo,Max Reese,recY,fanduel,27.5,-114,-114
-2026-12-15T21:57:02+00:00,8530fca72fafd8feddc42d15f3300f63,2026-12-16T02:00:00Z,Buffalo @ North Texas,North Texas,Buffalo,Dwayne Early Jr.,recY,fanduel,21.5,-114,-114
-2026-12-15T21:57:02+00:00,8530fca72fafd8feddc42d15f3300f63,2026-12-16T02:00:00Z,Buffalo @ North Texas,North Texas,Buffalo,Jaylen Andrews,recY,fanduel,24.5,-114,-114
-2026-12-15T21:57:02+00:00,8530fca72fafd8feddc42d15f3300f63,2026-12-16T02:00:00Z,Buffalo @ North Texas,North Texas,Buffalo,Justin Stevenson,recY,fanduel,65.5,-114,-114
-2026-12-15T21:57:02+00:00,8530fca72fafd8feddc42d15f3300f63,2026-12-16T02:00:00Z,Buffalo @ North Texas,North Texas,Buffalo,Chance Morrow,rec,fanduel,3.5,-114,-114
-2026-12-15T21:57:02+00:00,8530fca72fafd8feddc42d15f3300f63,2026-12-16T02:00:00Z,Buffalo @ North Texas,North Texas,Buffalo,Jaylen Andrews,rec,fanduel,2.5,124,-166
-2026-12-15T21:57:02+00:00,8530fca72fafd8feddc42d15f3300f63,2026-12-16T02:00:00Z,Buffalo @ North Texas,North Texas,Buffalo,Dwayne Early Jr.,rec,fanduel,1.5,-158,118
-2026-12-15T21:57:02+00:00,8530fca72fafd8feddc42d15f3300f63,2026-12-16T02:00:00Z,Buffalo @ North Texas,North Texas,Buffalo,Max Reese,rec,fanduel,2.5,-102,-130
-2026-12-15T21:57:02+00:00,8530fca72fafd8feddc42d15f3300f63,2026-12-16T02:00:00Z,Buffalo @ North Texas,North Texas,Buffalo,Jahiem White,rec,fanduel,1.5,-172,128
-2026-12-15T21:57:02+00:00,8530fca72fafd8feddc42d15f3300f63,2026-12-16T02:00:00Z,Buffalo @ North Texas,North Texas,Buffalo,Dalton Carnes,rec,fanduel,1.5,-114,-114
-2026-12-15T21:57:02+00:00,8530fca72fafd8feddc42d15f3300f63,2026-12-16T02:00:00Z,Buffalo @ North Texas,North Texas,Buffalo,Clint Walker,rec,fanduel,2.5,106,-140
-2026-12-15T21:57:02+00:00,8530fca72fafd8feddc42d15f3300f63,2026-12-16T02:00:00Z,Buffalo @ North Texas,North Texas,Buffalo,Justin Stevenson,rec,fanduel,4.5,-114,-114
-2026-12-15T21:57:02+00:00,8530fca72fafd8feddc42d15f3300f63,2026-12-16T02:00:00Z,Buffalo @ North Texas,North Texas,Buffalo,Jahiem White,rushY,fanduel,97.5,-114,-114
-2026-12-15T21:57:02+00:00,8530fca72fafd8feddc42d15f3300f63,2026-12-16T02:00:00Z,Buffalo @ North Texas,North Texas,Buffalo,Jason Wright,rushY,fanduel,15.5,-114,-114
-2026-12-15T21:57:02+00:00,8530fca72fafd8feddc42d15f3300f63,2026-12-16T02:00:00Z,Buffalo @ North Texas,North Texas,Buffalo,Brendon Haygood,rushY,fanduel,49.5,-114,-114
-2026-12-15T21:57:02+00:00,8530fca72fafd8feddc42d15f3300f63,2026-12-16T02:00:00Z,Buffalo @ North Texas,North Texas,Buffalo,Jason Wright,passY,williamhill_us,188.5,-113,-118
-2026-12-15T21:57:02+00:00,8530fca72fafd8feddc42d15f3300f63,2026-12-16T02:00:00Z,Buffalo @ North Texas,North Texas,Buffalo,Max Reese,recY,williamhill_us,30.5,-117,-114
-2026-12-15T21:57:02+00:00,8530fca72fafd8feddc42d15f3300f63,2026-12-16T02:00:00Z,Buffalo @ North Texas,North Texas,Buffalo,Dalton Carnes,recY,williamhill_us,18.5,-115,-115
-2026-12-15T21:57:02+00:00,8530fca72fafd8feddc42d15f3300f63,2026-12-16T02:00:00Z,Buffalo @ North Texas,North Texas,Buffalo,Justin Stevenson,recY,williamhill_us,68.5,-115,-114
-2026-12-15T21:57:02+00:00,8530fca72fafd8feddc42d15f3300f63,2026-12-16T02:00:00Z,Buffalo @ North Texas,North Texas,Buffalo,Jaylen Andrews,recY,williamhill_us,25.5,-117,-113
-2026-12-15T21:57:02+00:00,8530fca72fafd8feddc42d15f3300f63,2026-12-16T02:00:00Z,Buffalo @ North Texas,North Texas,Buffalo,Jahiem White,recY,williamhill_us,14.5,-115,-115
-2026-12-15T21:57:02+00:00,8530fca72fafd8feddc42d15f3300f63,2026-12-16T02:00:00Z,Buffalo @ North Texas,North Texas,Buffalo,Chance Morrow,recY,williamhill_us,58.5,-115,-115
-2026-12-15T21:57:02+00:00,8530fca72fafd8feddc42d15f3300f63,2026-12-16T02:00:00Z,Buffalo @ North Texas,North Texas,Buffalo,Clint Walker,recY,williamhill_us,26.5,-115,-114
-2026-12-15T21:57:02+00:00,8530fca72fafd8feddc42d15f3300f63,2026-12-16T02:00:00Z,Buffalo @ North Texas,North Texas,Buffalo,Chance Morrow,rec,williamhill_us,3.5,-115,-115
-2026-12-15T21:57:02+00:00,8530fca72fafd8feddc42d15f3300f63,2026-12-16T02:00:00Z,Buffalo @ North Texas,North Texas,Buffalo,Jahiem White,rec,williamhill_us,1.5,-164,124
-2026-12-15T21:57:02+00:00,8530fca72fafd8feddc42d15f3300f63,2026-12-16T02:00:00Z,Buffalo @ North Texas,North Texas,Buffalo,Max Reese,rec,williamhill_us,2.5,-105,-125
-2026-12-15T21:57:02+00:00,8530fca72fafd8feddc42d15f3300f63,2026-12-16T02:00:00Z,Buffalo @ North Texas,North Texas,Buffalo,Justin Stevenson,rec,williamhill_us,4.5,-113,-118
-2026-12-15T21:57:02+00:00,8530fca72fafd8feddc42d15f3300f63,2026-12-16T02:00:00Z,Buffalo @ North Texas,North Texas,Buffalo,Clint Walker,rec,williamhill_us,2.5,105,-139
-2026-12-15T21:57:02+00:00,8530fca72fafd8feddc42d15f3300f63,2026-12-16T02:00:00Z,Buffalo @ North Texas,North Texas,Buffalo,Dalton Carnes,rec,williamhill_us,1.5,-114,-115
-2026-12-15T21:57:02+00:00,8530fca72fafd8feddc42d15f3300f63,2026-12-16T02:00:00Z,Buffalo @ North Texas,North Texas,Buffalo,Jaylen Andrews,rec,williamhill_us,2.5,124,-164
-2026-12-15T21:57:02+00:00,8530fca72fafd8feddc42d15f3300f63,2026-12-16T02:00:00Z,Buffalo @ North Texas,North Texas,Buffalo,Jahiem White,rushY,williamhill_us,97.5,-115,-115
-2026-12-15T21:57:02+00:00,8530fca72fafd8feddc42d15f3300f63,2026-12-16T02:00:00Z,Buffalo @ North Texas,North Texas,Buffalo,Jason Wright,rushY,williamhill_us,15.5,-113,-117
-2026-12-15T21:57:02+00:00,8530fca72fafd8feddc42d15f3300f63,2026-12-16T02:00:00Z,Buffalo @ North Texas,North Texas,Buffalo,Brendon Haygood,rushY,williamhill_us,50.5,-110,-122
-2026-12-15T21:57:02+00:00,8530fca72fafd8feddc42d15f3300f63,2026-12-16T02:00:00Z,Buffalo @ North Texas,North Texas,Buffalo,Messiah Burch,rushY,williamhill_us,89.5,-108,
-2026-12-15T21:57:02+00:00,8530fca72fafd8feddc42d15f3300f63,2026-12-16T02:00:00Z,Buffalo @ North Texas,North Texas,Buffalo,Jason Wright,passY,espnbet,189.5,-110,-120
-2026-12-15T21:57:02+00:00,8530fca72fafd8feddc42d15f3300f63,2026-12-16T02:00:00Z,Buffalo @ North Texas,North Texas,Buffalo,Justin Stevenson,recY,espnbet,69.5,-110,-120
-2026-12-15T21:57:02+00:00,8530fca72fafd8feddc42d15f3300f63,2026-12-16T02:00:00Z,Buffalo @ North Texas,North Texas,Buffalo,Chance Morrow,recY,espnbet,59.5,-115,-115
-2026-12-15T21:57:02+00:00,8530fca72fafd8feddc42d15f3300f63,2026-12-16T02:00:00Z,Buffalo @ North Texas,North Texas,Buffalo,Max Reese,recY,espnbet,29.5,-125,-105
-2026-12-15T21:57:02+00:00,8530fca72fafd8feddc42d15f3300f63,2026-12-16T02:00:00Z,Buffalo @ North Texas,North Texas,Buffalo,Clint Walker,recY,espnbet,26.5,-115,-115
-2026-12-15T21:57:02+00:00,8530fca72fafd8feddc42d15f3300f63,2026-12-16T02:00:00Z,Buffalo @ North Texas,North Texas,Buffalo,Jaylen Andrews,recY,espnbet,24.5,-125,-105
-2026-12-15T21:57:02+00:00,8530fca72fafd8feddc42d15f3300f63,2026-12-16T02:00:00Z,Buffalo @ North Texas,North Texas,Buffalo,Jahiem White,recY,espnbet,14.5,-115,-115
-2026-12-15T21:57:02+00:00,8530fca72fafd8feddc42d15f3300f63,2026-12-16T02:00:00Z,Buffalo @ North Texas,North Texas,Buffalo,Dalton Carnes,recY,espnbet,19.5,-120,-110
-2026-12-15T21:57:02+00:00,8530fca72fafd8feddc42d15f3300f63,2026-12-16T02:00:00Z,Buffalo @ North Texas,North Texas,Buffalo,Justin Stevenson,rec,espnbet,4.5,-115,-115
-2026-12-15T21:57:02+00:00,8530fca72fafd8feddc42d15f3300f63,2026-12-16T02:00:00Z,Buffalo @ North Texas,North Texas,Buffalo,Chance Morrow,rec,espnbet,3.5,-115,-115
-2026-12-15T21:57:02+00:00,8530fca72fafd8feddc42d15f3300f63,2026-12-16T02:00:00Z,Buffalo @ North Texas,North Texas,Buffalo,Max Reese,rec,espnbet,2.5,100,-130
-2026-12-15T21:57:02+00:00,8530fca72fafd8feddc42d15f3300f63,2026-12-16T02:00:00Z,Buffalo @ North Texas,North Texas,Buffalo,Jaylen Andrews,rec,espnbet,2.5,125,-160
-2026-12-15T21:57:02+00:00,8530fca72fafd8feddc42d15f3300f63,2026-12-16T02:00:00Z,Buffalo @ North Texas,North Texas,Buffalo,Jahiem White,rec,espnbet,1.5,-150,115
-2026-12-15T21:57:02+00:00,8530fca72fafd8feddc42d15f3300f63,2026-12-16T02:00:00Z,Buffalo @ North Texas,North Texas,Buffalo,Clint Walker,rec,espnbet,2.5,105,-135
-2026-12-15T21:57:02+00:00,8530fca72fafd8feddc42d15f3300f63,2026-12-16T02:00:00Z,Buffalo @ North Texas,North Texas,Buffalo,Dalton Carnes,rec,espnbet,1.5,-115,-115
-2026-12-15T21:57:02+00:00,8530fca72fafd8feddc42d15f3300f63,2026-12-16T02:00:00Z,Buffalo @ North Texas,North Texas,Buffalo,Jahiem White,rushY,espnbet,99.5,-120,-110
-2026-12-15T21:57:02+00:00,8530fca72fafd8feddc42d15f3300f63,2026-12-16T02:00:00Z,Buffalo @ North Texas,North Texas,Buffalo,Jason Wright,rushY,espnbet,14.5,-105,-125
-2026-12-15T21:57:02+00:00,8530fca72fafd8feddc42d15f3300f63,2026-12-16T02:00:00Z,Buffalo @ North Texas,North Texas,Buffalo,Jason Wright,passY,underdog,187.5,-137,-137
-2026-12-15T21:57:02+00:00,8530fca72fafd8feddc42d15f3300f63,2026-12-16T02:00:00Z,Buffalo @ North Texas,North Texas,Buffalo,Jahiem White,recY,underdog,13.5,-137,-137
-2026-12-15T21:57:02+00:00,8530fca72fafd8feddc42d15f3300f63,2026-12-16T02:00:00Z,Buffalo @ North Texas,North Texas,Buffalo,Dwayne Early Jr.,recY,underdog,21.5,-137,-137
-2026-12-15T21:57:02+00:00,8530fca72fafd8feddc42d15f3300f63,2026-12-16T02:00:00Z,Buffalo @ North Texas,North Texas,Buffalo,Chance Morrow,recY,underdog,57.5,-137,-137
-2026-12-15T21:57:02+00:00,8530fca72fafd8feddc42d15f3300f63,2026-12-16T02:00:00Z,Buffalo @ North Texas,North Texas,Buffalo,Dalton Carnes,recY,underdog,18.5,-137,-137
-2026-12-15T21:57:02+00:00,8530fca72fafd8feddc42d15f3300f63,2026-12-16T02:00:00Z,Buffalo @ North Texas,North Texas,Buffalo,Justin Stevenson,recY,underdog,65.5,-137,-137
-2026-12-15T21:57:02+00:00,8530fca72fafd8feddc42d15f3300f63,2026-12-16T02:00:00Z,Buffalo @ North Texas,North Texas,Buffalo,Patrick Clacks III,recY,underdog,23.5,-137,
-2026-12-15T21:57:02+00:00,8530fca72fafd8feddc42d15f3300f63,2026-12-16T02:00:00Z,Buffalo @ North Texas,North Texas,Buffalo,Max Reese,recY,underdog,27.5,-137,-137
-2026-12-15T21:57:02+00:00,8530fca72fafd8feddc42d15f3300f63,2026-12-16T02:00:00Z,Buffalo @ North Texas,North Texas,Buffalo,Jaylen Andrews,recY,underdog,24.5,-137,-137
-2026-12-15T21:57:02+00:00,8530fca72fafd8feddc42d15f3300f63,2026-12-16T02:00:00Z,Buffalo @ North Texas,North Texas,Buffalo,Clint Walker,recY,underdog,26.5,-137,-137
-2026-12-15T21:57:02+00:00,8530fca72fafd8feddc42d15f3300f63,2026-12-16T02:00:00Z,Buffalo @ North Texas,North Texas,Buffalo,Chance Morrow,rec,underdog,3.5,-137,-137
-2026-12-15T21:57:02+00:00,8530fca72fafd8feddc42d15f3300f63,2026-12-16T02:00:00Z,Buffalo @ North Texas,North Texas,Buffalo,Dalton Carnes,rec,underdog,1.5,-137,-137
-2026-12-15T21:57:02+00:00,8530fca72fafd8feddc42d15f3300f63,2026-12-16T02:00:00Z,Buffalo @ North Texas,North Texas,Buffalo,Justin Stevenson,rec,underdog,4.5,-137,-137
-2026-12-15T21:57:02+00:00,8530fca72fafd8feddc42d15f3300f63,2026-12-16T02:00:00Z,Buffalo @ North Texas,North Texas,Buffalo,Jason Wright,rushY,underdog,15.5,-137,-137
-2026-12-15T21:57:02+00:00,8530fca72fafd8feddc42d15f3300f63,2026-12-16T02:00:00Z,Buffalo @ North Texas,North Texas,Buffalo,Jahiem White,rushY,underdog,97.5,-137,-137
-2026-12-15T21:57:02+00:00,8530fca72fafd8feddc42d15f3300f63,2026-12-16T02:00:00Z,Buffalo @ North Texas,North Texas,Buffalo,Brendon Haygood,rushY,underdog,49.5,-137,-137
-2026-12-15T21:57:02+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Bishop Davenport,passY,fanduel,193.5,-114,-114
-2026-12-15T21:57:02+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Jake Appleget,recY,fanduel,27.5,-114,-114
-2026-12-15T21:57:02+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Rayshon Luke,recY,fanduel,15.5,-114,-114
-2026-12-15T21:57:02+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Anthony Eager,recY,fanduel,47.5,-114,-114
-2026-12-15T21:57:02+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Brendan Jenkins,recY,fanduel,48.5,-114,-114
-2026-12-15T21:57:02+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Brendan Jenkins,rec,fanduel,3.5,-138,104
-2026-12-15T21:57:02+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Anthony Eager,rec,fanduel,3.5,-158,118
-2026-12-15T21:57:02+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Keenan Phillips,rushY,fanduel,41.5,-114,-114
-2026-12-15T21:57:02+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Rayshon Luke,rushY,fanduel,47.5,-114,-114
-2026-12-15T21:57:02+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,PJ Martin,rushY,fanduel,53.5,-114,-114
-2026-12-15T21:57:02+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Bryson Donelson,rushY,fanduel,64.5,-114,-114
-2026-12-15T21:57:02+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Bishop Davenport,rushY,fanduel,34.5,-114,-114
-2026-12-15T21:57:02+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Bishop Davenport,passY,williamhill_us,195.5,-115,-115
-2026-12-15T21:57:02+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Brendan Jenkins,recY,williamhill_us,50.5,-115,-115
-2026-12-15T21:57:02+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Anthony Eager,recY,williamhill_us,51.5,-114,-115
-2026-12-15T21:57:02+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Jake Appleget,recY,williamhill_us,28.5,-113,-117
-2026-12-15T21:57:02+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Brendan Jenkins,rec,williamhill_us,3.5,-143,109
-2026-12-15T21:57:02+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Anthony Eager,rec,williamhill_us,3.5,-162,122
-2026-12-15T21:57:02+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Bishop Davenport,rushY,williamhill_us,36.5,-118,-113
-2026-12-15T21:57:02+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Rayshon Luke,rushY,williamhill_us,47.5,-114,-115
-2026-12-15T21:57:02+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Bryson Donelson,rushY,williamhill_us,65.5,-117,-113
-2026-12-15T21:57:02+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Bishop Davenport,passY,espnbet,197.5,-110,-120
-2026-12-15T21:57:02+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Brendan Jenkins,recY,espnbet,53.5,-105,-125
-2026-12-15T21:57:02+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Anthony Eager,recY,espnbet,53.5,-105,-125
-2026-12-15T21:57:02+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Jake Appleget,recY,espnbet,29.5,-110,-120
-2026-12-15T21:57:02+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Anthony Eager,rec,espnbet,4.5,115,-150
-2026-12-15T21:57:02+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Brendan Jenkins,rec,espnbet,3.5,-135,105
-2026-12-15T21:57:02+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Jake Appleget,rec,espnbet,2.5,-125,-105
-2026-12-15T21:57:02+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Bryson Donelson,rushY,espnbet,66.5,-110,-120
-2026-12-15T21:57:02+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,PJ Martin,rushY,espnbet,64.5,-120,-110
-2026-12-15T21:57:02+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Rayshon Luke,rushY,espnbet,44.5,-125,-105
-2026-12-15T21:57:04+00:00,8530fca72fafd8feddc42d15f3300f63,2026-12-16T02:00:00Z,Buffalo @ North Texas,North Texas,Buffalo,Clint Walker,recY,prizepicks,26.5,-137,-137
-2026-12-15T21:57:04+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Anthony Eager,rec,prizepicks,4.0,-137,-137
-2026-12-15T21:57:04+00:00,8530fca72fafd8feddc42d15f3300f63,2026-12-16T02:00:00Z,Buffalo @ North Texas,North Texas,Buffalo,Justin Stevenson,recY,prizepicks,65.5,-137,-137
-2026-12-15T21:57:04+00:00,8530fca72fafd8feddc42d15f3300f63,2026-12-16T02:00:00Z,Buffalo @ North Texas,North Texas,Buffalo,Jaylen Andrews,recY,prizepicks,24.5,-137,-137
-2026-12-15T21:57:04+00:00,8530fca72fafd8feddc42d15f3300f63,2026-12-16T02:00:00Z,Buffalo @ North Texas,North Texas,Buffalo,Jason Wright,rushY,prizepicks,15.5,-137,-137
-2026-12-15T21:57:04+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,PJ Martin,recY,prizepicks,3.5,-137,-137
-2026-12-15T21:57:04+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Anthony Eager,recY,prizepicks,47.5,-137,-137
-2026-12-15T21:57:04+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Brendan Jenkins,recY,prizepicks,48.5,-137,-137
-2026-12-15T21:57:04+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Bishop Davenport,passY,prizepicks,193.5,-137,-137
-2026-12-15T21:57:04+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Jake Appleget,recY,prizepicks,27.5,-137,-137
-2026-12-15T21:57:04+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Rayshon Luke,recY,prizepicks,15.5,-137,-137
-2026-12-15T21:57:04+00:00,8530fca72fafd8feddc42d15f3300f63,2026-12-16T02:00:00Z,Buffalo @ North Texas,North Texas,Buffalo,Jason Wright,passY,prizepicks,187.5,-137,-137
-2026-12-15T21:57:04+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Bishop Davenport,rushY,prizepicks,34.5,-137,-137
-2026-12-15T21:57:04+00:00,8530fca72fafd8feddc42d15f3300f63,2026-12-16T02:00:00Z,Buffalo @ North Texas,North Texas,Buffalo,Dalton Carnes,rec,prizepicks,1.5,-137,-137
-2026-12-15T21:57:04+00:00,8530fca72fafd8feddc42d15f3300f63,2026-12-16T02:00:00Z,Buffalo @ North Texas,North Texas,Buffalo,Chance Morrow,rec,prizepicks,3.5,-137,-137
-2026-12-15T21:57:04+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Trae'von Dunbar,rushY,prizepicks,36.5,-137,-137
-2026-12-15T21:57:04+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Keenan Phillips,rushY,prizepicks,41.5,-137,-137
-2026-12-15T21:57:04+00:00,2b9c57781640f89a366cb84deb8ca152,2026-12-15T22:30:00Z,Kennesaw State @ Tulsa,Tulsa,Kennesaw State,Dexter Williams II,rushY,prizepicks,15.5,-137,-137
-2026-12-15T21:57:04+00:00,8530fca72fafd8feddc42d15f3300f63,2026-12-16T02:00:00Z,Buffalo @ North Texas,North Texas,Buffalo,Max Reese,rec,prizepicks,2.5,-137,-137
-2026-12-15T21:57:04+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Jake Appleget,rec,prizepicks,2.5,-137,-137
-2026-12-15T21:57:04+00:00,8530fca72fafd8feddc42d15f3300f63,2026-12-16T02:00:00Z,Buffalo @ North Texas,North Texas,Buffalo,Patrick Clacks III,recY,prizepicks,20.5,-137,-137
-2026-12-15T21:57:04+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Rayshon Luke,rushY,prizepicks,47.5,-137,-137
-2026-12-15T21:57:04+00:00,2b9c57781640f89a366cb84deb8ca152,2026-12-15T22:30:00Z,Kennesaw State @ Tulsa,Tulsa,Kennesaw State,Davis Bryson,recY,prizepicks,36.5,-137,-137
-2026-12-15T21:57:04+00:00,2b9c57781640f89a366cb84deb8ca152,2026-12-15T22:30:00Z,Kennesaw State @ Tulsa,Tulsa,Kennesaw State,Oran Singleton Jr.,rec,prizepicks,6.0,-137,-137
-2026-12-15T21:57:04+00:00,8530fca72fafd8feddc42d15f3300f63,2026-12-16T02:00:00Z,Buffalo @ North Texas,North Texas,Buffalo,Messiah Burch,rushY,prizepicks,91.5,-137,-137
-2026-12-15T21:57:04+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Bryson Donelson,rushY,prizepicks,64.5,-137,-137
-2026-12-15T21:57:04+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,PJ Martin,rushY,prizepicks,53.5,-137,-137
-2026-12-15T21:57:04+00:00,8530fca72fafd8feddc42d15f3300f63,2026-12-16T02:00:00Z,Buffalo @ North Texas,North Texas,Buffalo,Jahiem White,recY,prizepicks,13.5,-137,-137
-2026-12-15T21:57:04+00:00,8530fca72fafd8feddc42d15f3300f63,2026-12-16T02:00:00Z,Buffalo @ North Texas,North Texas,Buffalo,Brendon Haygood,rushY,prizepicks,49.5,-137,-137
-2026-12-15T21:57:04+00:00,2b9c57781640f89a366cb84deb8ca152,2026-12-15T22:30:00Z,Kennesaw State @ Tulsa,Tulsa,Kennesaw State,Javon Ross,recY,prizepicks,42.5,-137,-137
-2026-12-15T21:57:04+00:00,2b9c57781640f89a366cb84deb8ca152,2026-12-15T22:30:00Z,Kennesaw State @ Tulsa,Tulsa,Kennesaw State,Jimmy Calloway,recY,prizepicks,35.5,-137,-137
-2026-12-15T21:57:04+00:00,2b9c57781640f89a366cb84deb8ca152,2026-12-15T22:30:00Z,Kennesaw State @ Tulsa,Tulsa,Kennesaw State,Boogie Woods III,recY,prizepicks,18.5,-137,-137
-2026-12-15T21:57:04+00:00,8530fca72fafd8feddc42d15f3300f63,2026-12-16T02:00:00Z,Buffalo @ North Texas,North Texas,Buffalo,Max Reese,recY,prizepicks,27.5,-137,-137
-2026-12-15T21:57:04+00:00,8530fca72fafd8feddc42d15f3300f63,2026-12-16T02:00:00Z,Buffalo @ North Texas,North Texas,Buffalo,Dwayne Early Jr.,recY,prizepicks,21.5,-137,-137
-2026-12-15T21:57:04+00:00,2b9c57781640f89a366cb84deb8ca152,2026-12-15T22:30:00Z,Kennesaw State @ Tulsa,Tulsa,Kennesaw State,Dylan Gary,recY,prizepicks,58.5,-137,-137
-2026-12-15T21:57:04+00:00,8530fca72fafd8feddc42d15f3300f63,2026-12-16T02:00:00Z,Buffalo @ North Texas,North Texas,Buffalo,Justin Stevenson,rec,prizepicks,4.5,-137,-137
-2026-12-15T21:57:04+00:00,2b9c57781640f89a366cb84deb8ca152,2026-12-15T22:30:00Z,Kennesaw State @ Tulsa,Tulsa,Kennesaw State,Landon Varnes,passY,prizepicks,234.5,-137,-137
-2026-12-15T21:57:04+00:00,2b9c57781640f89a366cb84deb8ca152,2026-12-15T22:30:00Z,Kennesaw State @ Tulsa,Tulsa,Kennesaw State,Jimmy Calloway,rec,prizepicks,3.5,-137,-137
-2026-12-15T21:57:04+00:00,2b9c57781640f89a366cb84deb8ca152,2026-12-15T22:30:00Z,Kennesaw State @ Tulsa,Tulsa,Kennesaw State,Boogie Woods III,rushY,prizepicks,60.5,-137,-137
-2026-12-15T21:57:04+00:00,2b9c57781640f89a366cb84deb8ca152,2026-12-15T22:30:00Z,Kennesaw State @ Tulsa,Tulsa,Kennesaw State,Trequan Jones,rushY,prizepicks,47.5,-137,-137
-2026-12-15T21:57:04+00:00,2b9c57781640f89a366cb84deb8ca152,2026-12-15T22:30:00Z,Kennesaw State @ Tulsa,Tulsa,Kennesaw State,Dylan Gary,rec,prizepicks,4.5,-137,-137
-2026-12-15T21:57:04+00:00,2b9c57781640f89a366cb84deb8ca152,2026-12-15T22:30:00Z,Kennesaw State @ Tulsa,Tulsa,Kennesaw State,Davis Bryson,rec,prizepicks,3.5,-137,-137
-2026-12-15T21:57:04+00:00,2b9c57781640f89a366cb84deb8ca152,2026-12-15T22:30:00Z,Kennesaw State @ Tulsa,Tulsa,Kennesaw State,Navelle Dean,rec,prizepicks,1.5,-137,-137
-2026-12-15T21:57:04+00:00,2b9c57781640f89a366cb84deb8ca152,2026-12-15T22:30:00Z,Kennesaw State @ Tulsa,Tulsa,Kennesaw State,Javon Ross,rec,prizepicks,3.5,-137,-137
-2026-12-15T21:57:04+00:00,2b9c57781640f89a366cb84deb8ca152,2026-12-15T22:30:00Z,Kennesaw State @ Tulsa,Tulsa,Kennesaw State,Damari Alston,recY,prizepicks,6.5,-137,-137
-2026-12-15T21:57:04+00:00,2b9c57781640f89a366cb84deb8ca152,2026-12-15T22:30:00Z,Kennesaw State @ Tulsa,Tulsa,Kennesaw State,Navelle Dean,recY,prizepicks,19.5,-137,-137
-2026-12-15T21:57:04+00:00,2b9c57781640f89a366cb84deb8ca152,2026-12-15T22:30:00Z,Kennesaw State @ Tulsa,Tulsa,Kennesaw State,Latrelle Murrell,rushY,prizepicks,28.5,-137,-137
-2026-12-15T21:57:04+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Josiah Freeman,recY,prizepicks,95.5,-137,-137
-2026-12-15T21:57:04+00:00,2b9c57781640f89a366cb84deb8ca152,2026-12-15T22:30:00Z,Kennesaw State @ Tulsa,Tulsa,Kennesaw State,Brayden Munroe,recY,prizepicks,38.5,-137,-137
-2026-12-15T21:57:04+00:00,2b9c57781640f89a366cb84deb8ca152,2026-12-15T22:30:00Z,Kennesaw State @ Tulsa,Tulsa,Kennesaw State,Oran Singleton Jr.,recY,prizepicks,73.5,-137,-137
-2026-12-15T21:57:04+00:00,8530fca72fafd8feddc42d15f3300f63,2026-12-16T02:00:00Z,Buffalo @ North Texas,North Texas,Buffalo,Chance Morrow,recY,prizepicks,57.5,-137,-137
-2026-12-15T21:57:04+00:00,8530fca72fafd8feddc42d15f3300f63,2026-12-16T02:00:00Z,Buffalo @ North Texas,North Texas,Buffalo,Jahiem White,rushY,prizepicks,97.5,-137,-137
-2026-12-15T21:57:04+00:00,8530fca72fafd8feddc42d15f3300f63,2026-12-16T02:00:00Z,Buffalo @ North Texas,North Texas,Buffalo,Dalton Carnes,recY,prizepicks,18.5,-137,-137
-2026-12-15T21:57:04+00:00,2b9c57781640f89a366cb84deb8ca152,2026-12-15T22:30:00Z,Kennesaw State @ Tulsa,Tulsa,Kennesaw State,Damari Alston,rushY,prizepicks,69.5,-137,-137
-2026-12-15T21:57:04+00:00,2b9c57781640f89a366cb84deb8ca152,2026-12-15T22:30:00Z,Kennesaw State @ Tulsa,Tulsa,Kennesaw State,Dexter Williams II,passY,prizepicks,187.5,-137,-137
+2026-12-16T09:46:41+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Bishop Davenport,passY,fanduel,193.5,-114,-114
+2026-12-16T09:46:41+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Jake Appleget,recY,fanduel,27.5,-114,-114
+2026-12-16T09:46:41+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Rayshon Luke,recY,fanduel,15.5,-114,-114
+2026-12-16T09:46:41+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Anthony Eager,recY,fanduel,47.5,-114,-114
+2026-12-16T09:46:41+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Brendan Jenkins,recY,fanduel,48.5,-114,-114
+2026-12-16T09:46:41+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Brendan Jenkins,rec,fanduel,3.5,-138,104
+2026-12-16T09:46:41+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Anthony Eager,rec,fanduel,3.5,-158,118
+2026-12-16T09:46:41+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Keenan Phillips,rushY,fanduel,41.5,-114,-114
+2026-12-16T09:46:41+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Rayshon Luke,rushY,fanduel,47.5,-114,-114
+2026-12-16T09:46:41+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,PJ Martin,rushY,fanduel,53.5,-114,-114
+2026-12-16T09:46:41+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Bryson Donelson,rushY,fanduel,64.5,-114,-114
+2026-12-16T09:46:41+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Bishop Davenport,rushY,fanduel,34.5,-114,-114
+2026-12-16T09:46:41+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Bishop Davenport,passY,williamhill_us,195.5,-115,-115
+2026-12-16T09:46:41+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Jayden Mandal,passY,williamhill_us,213.5,-115,
+2026-12-16T09:46:41+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Josiah Freeman,recY,williamhill_us,100.5,-114,
+2026-12-16T09:46:41+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Brendan Jenkins,recY,williamhill_us,50.5,-115,-115
+2026-12-16T09:46:41+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Anthony Eager,recY,williamhill_us,48.5,-114,-115
+2026-12-16T09:46:41+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Jake Appleget,recY,williamhill_us,28.5,-113,-117
+2026-12-16T09:46:41+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Brendan Jenkins,rec,williamhill_us,3.5,-143,109
+2026-12-16T09:46:41+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Anthony Eager,rec,williamhill_us,3.5,-162,122
+2026-12-16T09:46:41+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,PJ Martin,rushY,williamhill_us,54.5,-115,-114
+2026-12-16T09:46:41+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Jayden Mandal,rushY,williamhill_us,10.5,-118,
+2026-12-16T09:46:41+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Bishop Davenport,rushY,williamhill_us,35.5,-113,-117
+2026-12-16T09:46:41+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Rayshon Luke,rushY,williamhill_us,47.5,-114,-115
+2026-12-16T09:46:41+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Keenan Phillips,rushY,williamhill_us,42.5,-114,-115
+2026-12-16T09:46:41+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Bryson Donelson,rushY,williamhill_us,64.5,-117,-113
+2026-12-16T09:46:41+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Jayden Mandal,passY,espnbet,214.5,-110,-120
+2026-12-16T09:46:41+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Bishop Davenport,passY,espnbet,197.5,-115,-115
+2026-12-16T09:46:41+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Josiah Freeman,recY,espnbet,104.5,-110,-120
+2026-12-16T09:46:41+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Brendan Jenkins,recY,espnbet,49.5,-130,100
+2026-12-16T09:46:41+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Anthony Eager,recY,espnbet,49.5,-120,-110
+2026-12-16T09:46:41+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Rayshon Luke,recY,espnbet,15.5,-120,-110
+2026-12-16T09:46:41+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Jake Appleget,recY,espnbet,29.5,-110,-120
+2026-12-16T09:46:41+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Anthony Eager,rec,espnbet,4.5,115,-150
+2026-12-16T09:46:41+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Brendan Jenkins,rec,espnbet,3.5,-135,105
+2026-12-16T09:46:41+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Jake Appleget,rec,espnbet,2.5,-130,100
+2026-12-16T09:46:41+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Bryson Donelson,rushY,espnbet,66.5,-105,-125
+2026-12-16T09:46:41+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,PJ Martin,rushY,espnbet,64.5,-115,-115
+2026-12-16T09:46:41+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Rayshon Luke,rushY,espnbet,44.5,-125,-105
+2026-12-16T09:46:41+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Keenan Phillips,rushY,espnbet,42.5,-115,-115
+2026-12-16T09:46:41+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Bishop Davenport,rushY,espnbet,39.5,-110,-120
+2026-12-16T09:46:41+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Jayden Mandal,rushY,espnbet,12.5,-110,-120
+2026-12-16T09:46:42+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Anthony Eager,rec,prizepicks,4.0,-137,-137
+2026-12-16T09:46:42+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Anthony Eager,recY,prizepicks,47.5,-137,-137
+2026-12-16T09:46:42+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Brendan Jenkins,recY,prizepicks,48.5,-137,-137
+2026-12-16T09:46:42+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Bishop Davenport,passY,prizepicks,193.5,-137,-137
+2026-12-16T09:46:42+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Jake Appleget,recY,prizepicks,27.5,-137,-137
+2026-12-16T09:46:42+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Rayshon Luke,recY,prizepicks,15.5,-137,-137
+2026-12-16T09:46:42+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Bishop Davenport,rushY,prizepicks,34.5,-137,-137
+2026-12-16T09:46:42+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Trae'von Dunbar,rushY,prizepicks,36.5,-137,-137
+2026-12-16T09:46:42+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Keenan Phillips,rushY,prizepicks,41.5,-137,-137
+2026-12-16T09:46:42+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Rayshon Luke,rushY,prizepicks,47.5,-137,-137
+2026-12-16T09:46:42+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,PJ Martin,rushY,prizepicks,53.5,-137,-137
+2026-12-16T09:46:42+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Josiah Freeman,recY,prizepicks,95.5,-137,-137
+2026-12-16T09:46:42+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Jake Appleget,rec,prizepicks,2.5,-137,-137
+2026-12-16T09:46:42+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,PJ Martin,recY,prizepicks,3.5,-137,-137
+2026-12-16T09:46:42+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Bryson Donelson,rushY,prizepicks,64.5,-137,-137
