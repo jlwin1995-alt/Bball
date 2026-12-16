@@ -1992,3 +1992,13 @@ date,pid,name,team,stat,rule,first_side,first_line,last_side,last_line,last_pw,l
 2026-12-14,4278580,Sandro Mamukelashvili,LAL,pra,R3,O,14.5,O,14.5,0.6321,1,20.9,True,,13.0,False,0.0,0.0,0.0,0.0
 2026-12-14,4433136,Walker Kessler,LAL,pra,R3,O,27.5,O,27.5,0.5402,1,33.5,True,,22.0,False,0.0,0.0,0.0,0.0
 2026-12-14,4433137,Ziaire Williams,LAL,fg3m,R2,O,1.5,O,1.5,0.6102,1,23.4,True,,0.0,False,0.0,0.0,0.0,0.0
+2026-12-15,4395630,Devin Vassell,SA,pts,R3,U,12.5,O,12.5,0.6304,2,33.4,False,,16.0,False,1.0,0.0,,-0.0
+2026-12-15,5104157,Victor Wembanyama,SA,pr,R3,U,45.5,O,45.5,0.5274,2,34.9,False,,51.0,False,1.0,0.0,,-0.0
+2026-12-15,4683021,Deni Avdija,POR,pr,R3,U,33.5,O,33.5,0.5341,2,35.0,False,,28.0,False,0.0,1.0,,-0.0
+2026-12-15,3936299,Jamal Murray,DEN,pa,R3,U,30.5,U,30.5,0.5731,0,34.5,False,,22.0,False,1.0,1.0,0.0,-0.0
+2026-12-15,4395630,Devin Vassell,SA,pa,R3,U,16.5,U,16.5,0.5751,2,33.4,True,,16.0,False,1.0,1.0,0.0,-0.0
+2026-12-15,4432158,Evan Mobley,CLE,pa,R3,U,18.5,U,18.5,0.5997,0,28.0,True,,16.0,False,1.0,1.0,0.0,-0.0
+2026-12-15,4592479,Julian Champagnie,SA,pra,R3,U,18.5,U,18.5,0.5603,2,28.3,True,,12.0,False,1.0,1.0,0.0,-0.0
+2026-12-15,6440,Tobias Harris,SA,pr,R3,U,12.5,U,12.5,0.7638,2,26.5,True,,17.0,False,0.0,0.0,0.0,-0.0
+2026-12-15,5104157,Victor Wembanyama,SA,pa,R3,U,36.5,U,36.5,0.5225,2,34.9,True,,40.0,False,0.0,0.0,0.0,-0.0
+2026-12-15,5081727,Sidy Cissoko,POR,pra,R3,O,13.5,O,13.5,0.5519,2,24.2,True,,14.0,False,1.0,1.0,0.0,0.0
