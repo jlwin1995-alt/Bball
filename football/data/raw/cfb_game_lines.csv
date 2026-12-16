@@ -1573,8 +1573,8 @@ id,season,week,home,away,home_spread,total,n_spread,n_total,open_spread,open_tot
 401934109,2026,14,Stephen F. Austin,Lehigh,-17.5,50.5,1,1,-16.5,51.5
 401872642,2026,14,Prairie View A&M,Alabama A&M,-1.5,50.5,1,1,-1.5,50.5
 401874404,2026,17,North Texas,Buffalo,-13.5,56.5,2,2,-11.5,58.5
-401874406,2026,17,Alabama,Cincinnati,-14.75,54.5,2,2,-11.25,54.5
-401874295,2026,17,BYU,Indiana,1.25,44.0,2,2,1.75,43.25
+401874406,2026,17,Alabama,Cincinnati,-15.25,54.5,2,2,-11.25,54.5
+401874295,2026,17,BYU,Indiana,1.25,43.5,2,2,1.75,43.25
 401874296,2026,17,Tennessee,Iowa,-4.5,36.5,2,2,-5.5,37.0
 401874297,2026,17,Texas,Boise State,-18.75,51.25,2,2,-20.25,50.75
 401874298,2026,17,Miami,Texas Tech,-7.5,62.25,2,2,-6.75,64.0
@@ -1603,7 +1603,7 @@ id,season,week,home,away,home_spread,total,n_spread,n_total,open_spread,open_tot
 401874405,2026,17,Florida Atlantic,UConn,2.25,67.5,2,2,3.5,65.5
 401874408,2026,17,Texas State,Western Michigan,-13.5,56.0,2,2,-7.25,55.5
 401874420,2026,18,Central Michigan,Marshall,3.25,48.75,2,2,2.25,49.75
-401923399,2026,19,North Dakota State,Ohio,-10.25,44.5,2,2,-10.0,44.5
+401923399,2026,19,North Dakota State,Ohio,-10.5,44.5,2,2,-10.0,44.5
 401932016,2026,17,Fresno State,South Alabama,-3.25,55.5,2,2,-6.0,55.5
 401915245,2026,18,Oregon State,Stanford,-2.25,65.5,2,2,-1.5,65.75
 401915453,2026,18,Arizona,Duke,-4.5,51.25,2,2,-5.5,51.25
