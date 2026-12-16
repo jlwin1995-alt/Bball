@@ -4523,6 +4523,7 @@ season,season_type,game_type,team,week,gsis_id,position,full_name,first_name,las
 2026,REG,REG,LAC,15,00-0033885,TE,David Njoku,Chief,Njoku,,,,Shoulder,,Limited Participation in Practice
 2026,REG,REG,LAC,15,00-0034790,S,Derwin James,Derwin,James,,,,Hamstring,,Limited Participation in Practice
 2026,REG,REG,LAC,15,00-0038553,LB,Daiyan Henley,Daiyan,Henley,,,,Knee,,Did Not Participate In Practice
+2026,REG,REG,LAC,15,00-0038614,FB,Scott Matlock,Scott,Matlock,,,,Illness,,Did Not Participate In Practice
 2026,REG,REG,LAC,15,00-0039391,RB,Kimani Vidal,Kimani,Vidal,,,,Knee,,Did Not Participate In Practice
 2026,REG,REG,LAC,15,00-0040727,WR,Tre Harris,Cleveland,Harris,,,,Back,,Limited Participation in Practice
 2026,REG,REG,LAC,15,00-0041058,T,Travis Burke,Travis,Burke,,,,Shoulder,,Limited Participation in Practice
@@ -4543,7 +4544,19 @@ season,season_type,game_type,team,week,gsis_id,position,full_name,first_name,las
 2026,REG,REG,PHI,15,00-0040024,WR,Darius Cooper,Darius,Cooper,,,,Knee,,Did Not Participate In Practice
 2026,REG,REG,PHI,15,00-0040587,C,Drew Kendall,Andrew,Kendall,,,,Knee,Heel,Did Not Participate In Practice
 2026,REG,REG,PHI,15,00-0040708,LB,Jihaad Campbell,Jihaad,Campbell,,,,Knee,Hip,Limited Participation in Practice
-2026,REG,REG,SF,15,00-0031408,WR,Mike Evans,Michael,Evans,,,,Achilles,,Did Not Participate In Practice
+2026,REG,REG,SEA,15,00-0031411,LB,DeMarcus Lawrence,DeMarcus,Lawrence,,,,Shoulder,,Did Not Participate In Practice
+2026,REG,REG,SEA,15,00-0032387,DT,Jarran Reed,Jarran,Reed,,,,Toe,,Limited Participation in Practice
+2026,REG,REG,SEA,15,00-0034342,G,Quenton Nelson,Quenton,Nelson,,,,Knee,,Did Not Participate In Practice
+2026,REG,REG,SEA,15,00-0036994,LB,Ernest Jones,Ernest,Jones,,,,Not injury related - resting player,,Limited Participation in Practice
+2026,REG,REG,SEA,15,00-0037156,WR,Irvin Charles,Irvin,Charles,,,,Concussion,,Limited Participation in Practice
+2026,REG,REG,SEA,15,00-0037545,WR,Rashid Shaheed,Rashid,Shaheed,,,,Ankle,,Did Not Participate In Practice
+2026,REG,REG,SEA,15,00-0037812,T,Abraham Lucas,Abraham,Lucas,,,,Ankle,,Limited Participation in Practice
+2026,REG,REG,SEA,15,00-0038543,WR,Jaxon Smith-Njigba,Jaxon,Smith-Njigba,,,,Not injury related - resting player,,Did Not Participate In Practice
+2026,REG,REG,SEA,15,00-0038764,LB,Patrick O'Connell,Patrick,O'Connell,,,,Toe,,Full Participation in Practice
+2026,REG,REG,SEA,15,00-0038765,S,Ty Okada,Tyler,Okada,,,,Knee,,Did Not Participate In Practice
+2026,REG,REG,SEA,15,00-0039165,RB,Zach Charbonnet,Zachariah,Charbonnet,,,,Not injury related - resting player,,Did Not Participate In Practice
+2026,REG,REG,SEA,15,00-0039795,CB,Nehemiah Pritchett,Nehemiah,Pritchett,,,,Hamstring,,Did Not Participate In Practice
+2026,REG,REG,SF,15,00-0031408,WR,Mike Evans,Michael,Evans,,,,Achilles,,Limited Participation in Practice
 2026,REG,REG,SF,15,00-0034391,S,Siran Neal,Siran,Neal,,,,Knee,Foot,Limited Participation in Practice
 2026,REG,REG,SF,15,00-0034982,LB,Dre Greenlaw,Keaundre,Greenlaw,,,,Neck,,Limited Participation in Practice
 2026,REG,REG,SF,15,00-0035413,LB,Luke Gifford,Luke,Gifford,,,,Neck,,Limited Participation in Practice
