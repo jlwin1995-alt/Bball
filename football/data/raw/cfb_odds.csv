@@ -1,73 +1,169 @@
 ts,event,commence,game,home,away,player,stat,book,line,over,under
-2026-12-16T18:00:40+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Bishop Davenport,passY,fanduel,182.5,-114,-114
-2026-12-16T18:00:40+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Jake Appleget,recY,fanduel,27.5,-114,-114
-2026-12-16T18:00:40+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Rayshon Luke,recY,fanduel,15.5,-114,-114
-2026-12-16T18:00:40+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Anthony Eager,recY,fanduel,47.5,-114,-114
-2026-12-16T18:00:40+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Brendan Jenkins,recY,fanduel,48.5,-114,-114
-2026-12-16T18:00:40+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Brendan Jenkins,rec,fanduel,3.5,-138,104
-2026-12-16T18:00:40+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Anthony Eager,rec,fanduel,3.5,-158,118
-2026-12-16T18:00:40+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Keenan Phillips,rushY,fanduel,43.5,-114,-114
-2026-12-16T18:00:40+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Rayshon Luke,rushY,fanduel,47.5,-114,-114
-2026-12-16T18:00:40+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,PJ Martin,rushY,fanduel,57.5,-114,-114
-2026-12-16T18:00:40+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Bryson Donelson,rushY,fanduel,64.5,-114,-114
-2026-12-16T18:00:40+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Bishop Davenport,rushY,fanduel,36.5,-114,-114
-2026-12-16T18:00:40+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Bishop Davenport,passY,williamhill_us,184.5,-115,-115
-2026-12-16T18:00:40+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Jayden Mandal,passY,williamhill_us,216.5,-115,
-2026-12-16T18:00:40+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Brendan Jenkins,recY,williamhill_us,49.5,-115,-115
-2026-12-16T18:00:40+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Anthony Eager,recY,williamhill_us,50.5,-114,-115
-2026-12-16T18:00:40+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Jake Appleget,recY,williamhill_us,28.5,-113,-117
-2026-12-16T18:00:40+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Brendan Jenkins,rec,williamhill_us,3.5,-143,109
-2026-12-16T18:00:40+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Anthony Eager,rec,williamhill_us,3.5,-162,122
-2026-12-16T18:00:40+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,PJ Martin,rushY,williamhill_us,58.5,-115,-114
-2026-12-16T18:00:40+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Jayden Mandal,rushY,williamhill_us,13.5,-120,
-2026-12-16T18:00:40+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Bishop Davenport,rushY,williamhill_us,36.5,-118,-113
-2026-12-16T18:00:40+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Rayshon Luke,rushY,williamhill_us,47.5,-114,-115
-2026-12-16T18:00:40+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Keenan Phillips,rushY,williamhill_us,43.5,-114,-115
-2026-12-16T18:00:40+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Bryson Donelson,rushY,williamhill_us,64.5,-117,-113
-2026-12-16T18:00:40+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Jayden Mandal,passY,espnbet,219.5,-120,-110
-2026-12-16T18:00:40+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Bishop Davenport,passY,espnbet,184.5,-115,-115
-2026-12-16T18:00:40+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Josiah Freeman,recY,espnbet,104.5,-115,-115
-2026-12-16T18:00:40+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Brendan Jenkins,recY,espnbet,49.5,-125,-105
-2026-12-16T18:00:40+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Anthony Eager,recY,espnbet,54.5,100,-130
-2026-12-16T18:00:40+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Rayshon Luke,recY,espnbet,15.5,-120,-110
-2026-12-16T18:00:40+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Jake Appleget,recY,espnbet,29.5,-110,-120
-2026-12-16T18:00:40+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Anthony Eager,rec,espnbet,4.5,115,-150
-2026-12-16T18:00:40+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Brendan Jenkins,rec,espnbet,3.5,-135,105
-2026-12-16T18:00:40+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Jake Appleget,rec,espnbet,2.5,-115,-115
-2026-12-16T18:00:40+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Bryson Donelson,rushY,espnbet,66.5,-110,-120
-2026-12-16T18:00:40+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,PJ Martin,rushY,espnbet,59.5,-120,-110
-2026-12-16T18:00:40+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Rayshon Luke,rushY,espnbet,49.5,-105,-125
-2026-12-16T18:00:40+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Keenan Phillips,rushY,espnbet,44.5,-105,-125
-2026-12-16T18:00:40+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Bishop Davenport,rushY,espnbet,39.5,-105,-125
-2026-12-16T18:00:40+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Jayden Mandal,rushY,espnbet,17.5,105,-135
-2026-12-16T18:00:40+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Jayden Mandal,passY,betrivers,221.5,-130,
-2026-12-16T18:00:40+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Bishop Davenport,passY,betrivers,185.5,-129,
-2026-12-16T18:00:40+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Josiah Freeman,recY,betrivers,103.5,-127,
-2026-12-16T18:00:40+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Brendan Jenkins,recY,betrivers,48.5,-127,
-2026-12-16T18:00:40+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Anthony Eager,recY,betrivers,48.5,-121,
-2026-12-16T18:00:40+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Jake Appleget,recY,betrivers,26.5,-120,
-2026-12-16T18:00:40+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Rayshon Luke,recY,betrivers,15.5,-127,
-2026-12-16T18:00:40+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Jake Appleget,rec,betrivers,2.5,100,
-2026-12-16T18:00:40+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Brendan Jenkins,rec,betrivers,3.5,-143,
-2026-12-16T18:00:40+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Anthony Eager,rec,betrivers,3.5,-141,
-2026-12-16T18:00:40+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,PJ Martin,rushY,betrivers,58.5,-118,
-2026-12-16T18:00:40+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Keenan Phillips,rushY,betrivers,44.5,-120,
-2026-12-16T18:00:40+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Bishop Davenport,rushY,betrivers,35.5,-125,
-2026-12-16T18:00:40+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Rayshon Luke,rushY,betrivers,47.5,-121,
-2026-12-16T18:00:40+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Bryson Donelson,rushY,betrivers,65.5,-118,
-2026-12-16T18:00:40+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Jayden Mandal,rushY,betrivers,15.5,-124,
-2026-12-16T18:00:41+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Anthony Eager,rec,prizepicks,4.0,-137,-137
-2026-12-16T18:00:41+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Anthony Eager,recY,prizepicks,47.5,-137,-137
-2026-12-16T18:00:41+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Brendan Jenkins,recY,prizepicks,48.5,-137,-137
-2026-12-16T18:00:41+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Jake Appleget,recY,prizepicks,27.5,-137,-137
-2026-12-16T18:00:41+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Rayshon Luke,recY,prizepicks,15.5,-137,-137
-2026-12-16T18:00:41+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Rayshon Luke,rushY,prizepicks,47.5,-137,-137
-2026-12-16T18:00:41+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Bryson Donelson,rushY,prizepicks,64.5,-137,-137
-2026-12-16T18:00:41+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Keenan Phillips,rushY,prizepicks,43.5,-137,-137
-2026-12-16T18:00:41+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Bishop Davenport,passY,prizepicks,182.5,-137,-137
-2026-12-16T18:00:41+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,PJ Martin,rushY,prizepicks,57.5,-137,-137
-2026-12-16T18:00:41+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Bishop Davenport,rushY,prizepicks,36.5,-137,-137
-2026-12-16T18:00:41+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Trae'von Dunbar,rushY,prizepicks,43.5,-137,-137
-2026-12-16T18:00:41+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,PJ Martin,recY,prizepicks,2.5,-137,-137
-2026-12-16T18:00:41+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Jake Appleget,rec,prizepicks,2.5,-137,-137
-2026-12-16T18:00:41+00:00,9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State @ South Alabama,South Alabama,Fresno State,Josiah Freeman,recY,prizepicks,85.5,-137,-137
+2026-12-17T18:56:31+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Kalieb Osborne,passY,fanduel,244.5,-114,-114
+2026-12-17T18:56:31+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Caden Veltkamp,passY,fanduel,323.5,-114,-114
+2026-12-17T18:56:31+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Ryder Treadway,recY,fanduel,44.5,-114,-114
+2026-12-17T18:56:31+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Shamar Porter,recY,fanduel,37.5,-114,-114
+2026-12-17T18:56:31+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Shamar Porter,rec,fanduel,2.5,-114,-114
+2026-12-17T18:56:31+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Ryder Treadway,rec,fanduel,3.5,124,-166
+2026-12-17T18:56:31+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Cyncir Bowers,rushY,fanduel,95.5,-114,-114
+2026-12-17T18:56:31+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Kenji Christian,rushY,fanduel,39.5,-114,-114
+2026-12-17T18:56:31+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Ethan Ervin,rushY,fanduel,39.5,-114,-114
+2026-12-17T18:56:31+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Kalieb Osborne,rushY,fanduel,45.5,-114,-114
+2026-12-17T18:56:31+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Caden Veltkamp,passY,espnbet,329.5,-110,-120
+2026-12-17T18:56:31+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Kalieb Osborne,passY,espnbet,249.5,-110,-120
+2026-12-17T18:56:31+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Easton Messer,recY,espnbet,119.5,-125,-105
+2026-12-17T18:56:31+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,JD Willoughby,recY,espnbet,24.5,100,-130
+2026-12-17T18:56:31+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Ryder Treadway,recY,espnbet,44.5,-120,-110
+2026-12-17T18:56:31+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Shamar Porter,recY,espnbet,39.5,-115,-115
+2026-12-17T18:56:31+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,AJ Johnson,recY,espnbet,14.5,-130,100
+2026-12-17T18:56:31+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Easton Messer,rec,espnbet,9.5,105,-135
+2026-12-17T18:56:31+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Ryder Treadway,rec,espnbet,3.5,125,-160
+2026-12-17T18:56:31+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,JD Willoughby,rec,espnbet,1.5,-150,115
+2026-12-17T18:56:31+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,AJ Johnson,rec,espnbet,1.5,-125,-105
+2026-12-17T18:56:31+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Shamar Porter,rec,espnbet,2.5,-115,-115
+2026-12-17T18:56:31+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Julian Allen,rec,espnbet,2.5,140,-190
+2026-12-17T18:56:31+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Cyncir Bowers,rushY,espnbet,94.5,-115,-115
+2026-12-17T18:56:31+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Kalieb Osborne,rushY,espnbet,44.5,-120,-110
+2026-12-17T18:56:31+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Kenji Christian,rushY,espnbet,39.5,-115,-115
+2026-12-17T18:56:31+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Caden Veltkamp,passY,williamhill_us,325.5,-115,-114
+2026-12-17T18:56:31+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Kalieb Osborne,passY,williamhill_us,246.5,-114,-115
+2026-12-17T18:56:31+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Shamar Porter,recY,williamhill_us,38.5,-117,-113
+2026-12-17T18:56:31+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Ryder Treadway,recY,williamhill_us,45.5,-117,-113
+2026-12-17T18:56:31+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Ryder Treadway,rec,williamhill_us,3.5,125,-164
+2026-12-17T18:56:31+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Shamar Porter,rec,williamhill_us,2.5,-114,-115
+2026-12-17T18:56:31+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Kenji Christian,rushY,williamhill_us,39.5,-117,-113
+2026-12-17T18:56:31+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Ethan Ervin,rushY,williamhill_us,40.5,-117,-114
+2026-12-17T18:56:31+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Kalieb Osborne,rushY,williamhill_us,46.5,-117,-113
+2026-12-17T18:56:31+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Cyncir Bowers,rushY,williamhill_us,94.5,-115,-115
+2026-12-17T18:56:31+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Kalieb Osborne,passY,betrivers,276.5,-104,
+2026-12-17T18:56:31+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Caden Veltkamp,passY,betrivers,344.5,-114,
+2026-12-17T18:56:31+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Shamar Porter,recY,betrivers,44.5,-112,
+2026-12-17T18:56:31+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Julian Allen,recY,betrivers,29.5,-115,
+2026-12-17T18:56:31+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Easton Messer,recY,betrivers,129.5,-121,
+2026-12-17T18:56:31+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Julian Allen,rec,betrivers,2.5,115,
+2026-12-17T18:56:31+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Shamar Porter,rec,betrivers,3.5,120,
+2026-12-17T18:56:31+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Easton Messer,rec,betrivers,9.5,-152,
+2026-12-17T18:56:31+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Ethan Ervin,rushY,betrivers,37.5,-118,
+2026-12-17T18:56:31+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Caden Veltkamp,rushY,betrivers,13.5,-122,
+2026-12-17T18:56:31+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Kenji Christian,rushY,betrivers,38.5,-136,
+2026-12-17T18:56:31+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Cyncir Bowers,rushY,betrivers,96.5,-127,
+2026-12-17T18:56:31+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Kalieb Osborne,rushY,betrivers,43.5,-134,
+2026-12-17T18:56:31+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,JC French IV,passY,fanduel,196.5,-114,-114
+2026-12-17T18:56:31+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Keelon Russell,passY,fanduel,249.5,-114,-114
+2026-12-17T18:56:31+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Cole Tabb,recY,fanduel,25.5,-114,-114
+2026-12-17T18:56:31+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Marshall Pritchett,recY,fanduel,20.5,-114,-114
+2026-12-17T18:56:31+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Larenzo Fenner,recY,fanduel,22.5,-114,-114
+2026-12-17T18:56:31+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Rico Scott,recY,fanduel,57.5,-114,-114
+2026-12-17T18:56:31+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Daniel Hill,recY,fanduel,9.5,-114,-114
+2026-12-17T18:56:31+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,JV Gibson,recY,fanduel,44.5,-114,-114
+2026-12-17T18:56:31+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Kaleb Edwards,recY,fanduel,26.5,-114,-114
+2026-12-17T18:56:31+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Lotzeir Brooks,recY,fanduel,61.5,-114,-114
+2026-12-17T18:56:31+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Cole Tabb,rec,fanduel,3.5,-114,-114
+2026-12-17T18:56:31+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Marshall Pritchett,rec,fanduel,2.5,144,-194
+2026-12-17T18:56:31+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Lotzeir Brooks,rec,fanduel,4.5,116,-154
+2026-12-17T18:56:31+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Kaleb Edwards,rec,fanduel,2.5,116,-154
+2026-12-17T18:56:31+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Rico Scott,rec,fanduel,4.5,-114,-114
+2026-12-17T18:56:31+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,JV Gibson,rec,fanduel,3.5,-130,-102
+2026-12-17T18:56:31+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Cole Tabb,rushY,fanduel,69.5,-114,-114
+2026-12-17T18:56:31+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Trae'shawn Brown,rushY,fanduel,51.5,-114,-114
+2026-12-17T18:56:31+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Keelon Russell,rushY,fanduel,19.5,-114,-114
+2026-12-17T18:56:31+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Daniel Hill,rushY,fanduel,63.5,-114,-114
+2026-12-17T18:56:31+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,JC French IV,rushY,fanduel,22.5,-114,-114
+2026-12-17T18:56:31+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,JC French IV,passY,williamhill_us,196.5,-115,-114
+2026-12-17T18:56:31+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Keelon Russell,passY,williamhill_us,251.5,-115,-114
+2026-12-17T18:56:31+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Lotzeir Brooks,recY,williamhill_us,61.5,-115,-114
+2026-12-17T18:56:31+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Marshall Pritchett,recY,williamhill_us,21.5,-112,-118
+2026-12-17T18:56:31+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,JV Gibson,recY,williamhill_us,45.5,-115,-114
+2026-12-17T18:56:31+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Larenzo Fenner,recY,williamhill_us,23.5,-115,-114
+2026-12-17T18:56:31+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Kaleb Edwards,recY,williamhill_us,26.5,-115,-114
+2026-12-17T18:56:31+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Rico Scott,recY,williamhill_us,57.5,-115,-115
+2026-12-17T18:56:31+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Cole Tabb,recY,williamhill_us,26.5,-117,-113
+2026-12-17T18:56:31+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Marshall Pritchett,rec,williamhill_us,2.5,143,-193
+2026-12-17T18:56:31+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Kaleb Edwards,rec,williamhill_us,2.5,115,-152
+2026-12-17T18:56:31+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Cole Tabb,rec,williamhill_us,3.5,-115,-114
+2026-12-17T18:56:31+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,JV Gibson,rec,williamhill_us,3.5,-130,-102
+2026-12-17T18:56:31+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Lotzeir Brooks,rec,williamhill_us,4.5,126,-170
+2026-12-17T18:56:31+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Keelon Russell,rushY,williamhill_us,19.5,-110,-121
+2026-12-17T18:56:31+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,JC French IV,rushY,williamhill_us,22.5,-112,-118
+2026-12-17T18:56:31+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Daniel Hill,rushY,williamhill_us,63.5,-115,-114
+2026-12-17T18:56:31+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Trae'shawn Brown,rushY,williamhill_us,52.5,-122,-108
+2026-12-17T18:56:31+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Cole Tabb,rushY,williamhill_us,70.5,-115,-114
+2026-12-17T18:56:31+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Keelon Russell,passY,espnbet,254.5,-110,-120
+2026-12-17T18:56:31+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,JC French IV,passY,espnbet,194.5,-120,-110
+2026-12-17T18:56:31+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,JV Gibson,recY,espnbet,49.5,-105,-125
+2026-12-17T18:56:31+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Rico Scott,recY,espnbet,54.5,-125,-105
+2026-12-17T18:56:31+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Lotzeir Brooks,recY,espnbet,64.5,-105,-125
+2026-12-17T18:56:31+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Cole Tabb,recY,espnbet,25.5,-125,-105
+2026-12-17T18:56:31+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Kaleb Edwards,recY,espnbet,24.5,-125,-105
+2026-12-17T18:56:31+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Larenzo Fenner,recY,espnbet,22.5,-125,-105
+2026-12-17T18:56:31+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Gavin Grover,recY,espnbet,19.5,-105,-125
+2026-12-17T18:56:31+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Marshall Pritchett,recY,espnbet,22.5,-110,-120
+2026-12-17T18:56:31+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,JV Gibson,rec,espnbet,3.5,-130,100
+2026-12-17T18:56:31+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Rico Scott,rec,espnbet,4.5,-115,-115
+2026-12-17T18:56:31+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Cole Tabb,rec,espnbet,3.5,-115,-115
+2026-12-17T18:56:31+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Lotzeir Brooks,rec,espnbet,3.5,-155,120
+2026-12-17T18:56:31+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Marshall Pritchett,rec,espnbet,2.5,140,-190
+2026-12-17T18:56:31+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Kaleb Edwards,rec,espnbet,2.5,115,-150
+2026-12-17T18:56:31+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Daniel Hill,rushY,espnbet,64.5,-110,-120
+2026-12-17T18:56:31+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Cole Tabb,rushY,espnbet,69.5,-125,-105
+2026-12-17T18:56:31+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Trae'shawn Brown,rushY,espnbet,54.5,-105,-125
+2026-12-17T18:56:31+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,JC French IV,rushY,espnbet,24.5,-105,-125
+2026-12-17T18:56:31+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Keelon Russell,rushY,espnbet,19.5,100,-130
+2026-12-17T18:56:31+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,JC French IV,passY,underdog,196.5,-137,-137
+2026-12-17T18:56:31+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Keelon Russell,passY,underdog,249.5,-137,-137
+2026-12-17T18:56:31+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Daniel Hill,recY,underdog,9.5,-137,-137
+2026-12-17T18:56:31+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Cole Tabb,recY,underdog,25.5,-137,-137
+2026-12-17T18:56:31+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Lotzeir Brooks,recY,underdog,61.5,-137,-137
+2026-12-17T18:56:31+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,JV Gibson,recY,underdog,44.5,-137,-137
+2026-12-17T18:56:31+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Larenzo Fenner,recY,underdog,22.5,-137,-137
+2026-12-17T18:56:31+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Rico Scott,recY,underdog,57.5,-137,-137
+2026-12-17T18:56:31+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Elijah Jones,recY,underdog,22.5,-137,
+2026-12-17T18:56:31+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Marshall Pritchett,recY,underdog,20.5,-137,-137
+2026-12-17T18:56:31+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Kaleb Edwards,recY,underdog,26.5,-137,-137
+2026-12-17T18:56:31+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Gavin Grover,recY,underdog,18.5,-137,
+2026-12-17T18:56:31+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Cole Tabb,rec,underdog,3.5,-137,-137
+2026-12-17T18:56:31+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Rico Scott,rec,underdog,4.5,-137,-137
+2026-12-17T18:56:31+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,JC French IV,rushY,underdog,22.5,-137,-137
+2026-12-17T18:56:31+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Keelon Russell,rushY,underdog,19.5,-137,-137
+2026-12-17T18:56:31+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Daniel Hill,rushY,underdog,63.5,-137,-137
+2026-12-17T18:56:31+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Cole Tabb,rushY,underdog,69.5,-137,-137
+2026-12-17T18:56:31+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Trae'shawn Brown,rushY,underdog,51.5,-137,-137
+2026-12-17T18:56:36+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,JC French IV,passY,prizepicks,196.5,-137,-137
+2026-12-17T18:56:36+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,JV Gibson,recY,prizepicks,44.5,-137,-137
+2026-12-17T18:56:36+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Marshall Pritchett,recY,prizepicks,20.5,-137,-137
+2026-12-17T18:56:36+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Larenzo Fenner,recY,prizepicks,22.5,-137,-137
+2026-12-17T18:56:36+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Cole Tabb,rushY,prizepicks,69.5,-137,-137
+2026-12-17T18:56:36+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Cole Tabb,recY,prizepicks,25.5,-137,-137
+2026-12-17T18:56:36+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Kalieb Osborne,passY,prizepicks,244.5,-137,-137
+2026-12-17T18:56:36+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Shamar Porter,recY,prizepicks,37.5,-137,-137
+2026-12-17T18:56:36+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Ryder Treadway,recY,prizepicks,44.5,-137,-137
+2026-12-17T18:56:36+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Shamar Porter,rec,prizepicks,2.5,-137,-137
+2026-12-17T18:56:36+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,JC French IV,rushY,prizepicks,22.5,-137,-137
+2026-12-17T18:56:36+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Keelon Russell,rushY,prizepicks,19.5,-137,-137
+2026-12-17T18:56:36+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Ethan Ervin,rushY,prizepicks,39.5,-137,-137
+2026-12-17T18:56:36+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Kenji Christian,rushY,prizepicks,39.5,-137,-137
+2026-12-17T18:56:36+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Ryder Treadway,rec,prizepicks,3.0,-137,-137
+2026-12-17T18:56:36+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Cole Tabb,rec,prizepicks,3.5,-137,-137
+2026-12-17T18:56:36+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Rico Scott,recY,prizepicks,57.5,-137,-137
+2026-12-17T18:56:36+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Kalieb Osborne,rushY,prizepicks,45.5,-137,-137
+2026-12-17T18:56:36+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Kaleb Edwards,recY,prizepicks,26.5,-137,-137
+2026-12-17T18:56:36+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Keelon Russell,passY,prizepicks,249.5,-137,-137
+2026-12-17T18:56:36+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Julian Allen,recY,prizepicks,25.5,-137,-137
+2026-12-17T18:56:36+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Cyncir Bowers,recY,prizepicks,3.5,-137,-137
+2026-12-17T18:56:36+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Caden Veltkamp,rushY,prizepicks,14.5,-137,-137
+2026-12-17T18:56:36+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Kenji Christian,recY,prizepicks,2.5,-137,-137
+2026-12-17T18:56:36+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Ethan Ervin,recY,prizepicks,3.5,-137,-137
+2026-12-17T18:56:36+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Owen Pollock,recY,prizepicks,7.5,-137,-137
+2026-12-17T18:56:36+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Easton Messer,recY,prizepicks,119.5,-137,-137
+2026-12-17T18:56:36+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Jediyah Willoughby Willoughby,recY,prizepicks,22.5,-137,-137
+2026-12-17T18:56:36+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Lotzeir Brooks,recY,prizepicks,61.5,-137,-137
+2026-12-17T18:56:36+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,JV Gibson,rec,prizepicks,3.5,-137,-137
+2026-12-17T18:56:36+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Rico Scott,rec,prizepicks,4.5,-137,-137
+2026-12-17T18:56:36+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Lotzeir Brooks,rec,prizepicks,4.0,-137,-137
+2026-12-17T18:56:36+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Daniel Hill,rushY,prizepicks,63.5,-137,-137
+2026-12-17T18:56:36+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Caden Veltkamp,passY,prizepicks,323.5,-137,-137
+2026-12-17T18:56:36+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Cyncir Bowers,rushY,prizepicks,91.5,-137,-137
+2026-12-17T18:56:36+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Daniel Hill,recY,prizepicks,9.5,-137,-137
+2026-12-17T18:56:36+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Trae'shawn Brown,rushY,prizepicks,51.5,-137,-137
+2026-12-17T18:56:36+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Elijah Jones,recY,prizepicks,22.5,-137,-137
+2026-12-17T18:56:36+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Gavin Grover,recY,prizepicks,18.5,-137,-137

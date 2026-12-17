@@ -5425,3 +5425,41 @@ commence,game,player_id,name,team,stat,cons_line,cons_p_over,n_books,pp_line,ud_
 2026-12-17T00:30:00Z,Fresno State @ South Alabama,4685445,Rayshon Luke,Fresno State,recY,15.5,0.5051,2,15.5,,2026-12-16T18:00:41+00:00,16
 2026-12-17T00:30:00Z,Fresno State @ South Alabama,4685445,Rayshon Luke,Fresno State,rushY,47.5,0.4995,2,47.5,,2026-12-16T18:00:41+00:00,16
 2026-12-17T00:30:00Z,Fresno State @ South Alabama,5079412,Trae'von Dunbar,South Alabama,rushY,,,,43.5,,2026-12-16T18:00:41+00:00,16
+2026-12-18T16:00:00Z,UConn @ Florida Atlantic,4869991,Caden Veltkamp,Florida Atlantic,passY,325.5,0.501,1,323.5,,2026-12-17T18:56:36+00:00,16
+2026-12-18T16:00:00Z,UConn @ Florida Atlantic,4869991,Caden Veltkamp,Florida Atlantic,rushY,,,,14.5,,2026-12-17T18:56:36+00:00,16
+2026-12-18T16:00:00Z,UConn @ Florida Atlantic,5296247,Cyncir Bowers,UConn,recY,,,,3.5,,2026-12-17T18:56:36+00:00,16
+2026-12-18T16:00:00Z,UConn @ Florida Atlantic,5296247,Cyncir Bowers,UConn,rushY,94.5,0.5,2,91.5,,2026-12-17T18:56:36+00:00,16
+2026-12-18T16:00:00Z,UConn @ Florida Atlantic,4914830,Easton Messer,Florida Atlantic,rec,9.5,0.4592,1,,,2026-12-17T18:56:36+00:00,16
+2026-12-18T16:00:00Z,UConn @ Florida Atlantic,4914830,Easton Messer,Florida Atlantic,recY,119.5,0.5203,1,119.5,,2026-12-17T18:56:36+00:00,16
+2026-12-18T16:00:00Z,UConn @ Florida Atlantic,5215500,Ethan Ervin,Florida Atlantic,recY,,,,3.5,,2026-12-17T18:56:36+00:00,16
+2026-12-18T16:00:00Z,UConn @ Florida Atlantic,5215500,Ethan Ervin,Florida Atlantic,rushY,39.5,0.5,1,39.5,,2026-12-17T18:56:36+00:00,16
+2026-12-18T16:00:00Z,UConn @ Florida Atlantic,5151689,Julian Allen,UConn,rec,2.5,0.3887,1,,,2026-12-17T18:56:36+00:00,16
+2026-12-18T16:00:00Z,UConn @ Florida Atlantic,5151689,Julian Allen,UConn,recY,,,,25.5,,2026-12-17T18:56:36+00:00,16
+2026-12-18T16:00:00Z,UConn @ Florida Atlantic,5079619,Kalieb Osborne,UConn,passY,246.5,0.499,1,244.5,,2026-12-17T18:56:36+00:00,16
+2026-12-18T16:00:00Z,UConn @ Florida Atlantic,5079619,Kalieb Osborne,UConn,rushY,45.5,0.5,1,45.5,,2026-12-17T18:56:36+00:00,16
+2026-12-18T16:00:00Z,UConn @ Florida Atlantic,4689529,Kenji Christian,UConn,recY,,,,2.5,,2026-12-17T18:56:36+00:00,16
+2026-12-18T16:00:00Z,UConn @ Florida Atlantic,4689529,Kenji Christian,UConn,rushY,39.5,0.5013,3,39.5,,2026-12-17T18:56:36+00:00,16
+2026-12-18T16:00:00Z,UConn @ Florida Atlantic,5228882,Ryder Treadway,UConn,rec,3.5,0.4178,3,3.0,,2026-12-17T18:56:36+00:00,16
+2026-12-18T16:00:00Z,UConn @ Florida Atlantic,5228882,Ryder Treadway,UConn,recY,44.5,0.5051,2,44.5,,2026-12-17T18:56:36+00:00,16
+2026-12-18T16:00:00Z,UConn @ Florida Atlantic,4870959,Shamar Porter,UConn,rec,2.5,0.4997,3,2.5,,2026-12-17T18:56:36+00:00,16
+2026-12-18T16:00:00Z,UConn @ Florida Atlantic,4870959,Shamar Porter,UConn,recY,38.5,0.504,1,37.5,,2026-12-17T18:56:36+00:00,16
+2026-12-18T19:30:00Z,Cincinnati @ Alabama,5107875,Cole Tabb,Cincinnati,rec,3.5,0.5003,3,3.5,3.5,2026-12-17T18:56:36+00:00,16
+2026-12-18T19:30:00Z,Cincinnati @ Alabama,5107875,Cole Tabb,Cincinnati,recY,25.5,0.5102,2,25.5,25.5,2026-12-17T18:56:36+00:00,16
+2026-12-18T19:30:00Z,Cincinnati @ Alabama,5107875,Cole Tabb,Cincinnati,rushY,69.5,0.5102,2,69.5,69.5,2026-12-17T18:56:36+00:00,16
+2026-12-18T19:30:00Z,Cincinnati @ Alabama,5079506,Daniel Hill,Alabama,recY,9.5,0.5,1,9.5,9.5,2026-12-17T18:56:36+00:00,16
+2026-12-18T19:30:00Z,Cincinnati @ Alabama,5079506,Daniel Hill,Alabama,rushY,63.5,0.5005,2,63.5,63.5,2026-12-17T18:56:36+00:00,16
+2026-12-18T19:30:00Z,Cincinnati @ Alabama,5079429,Gavin Grover,Cincinnati,recY,19.5,0.4797,1,18.5,18.5,2026-12-17T18:56:36+00:00,16
+2026-12-18T19:30:00Z,Cincinnati @ Alabama,4685345,JC French,Cincinnati,passY,196.5,0.5005,2,196.5,196.5,2026-12-17T18:56:36+00:00,16
+2026-12-18T19:30:00Z,Cincinnati @ Alabama,4685345,JC French,Cincinnati,rushY,22.5,0.497,2,22.5,22.5,2026-12-17T18:56:36+00:00,16
+2026-12-18T19:30:00Z,Cincinnati @ Alabama,5142591,Kaleb Edwards,Alabama,rec,2.5,0.435,3,,,2026-12-17T18:56:36+00:00,16
+2026-12-18T19:30:00Z,Cincinnati @ Alabama,5142591,Kaleb Edwards,Alabama,recY,26.5,0.5005,2,26.5,26.5,2026-12-17T18:56:36+00:00,16
+2026-12-18T19:30:00Z,Cincinnati @ Alabama,5141629,Keelon Russell,Alabama,passY,251.5,0.501,1,249.5,249.5,2026-12-17T18:56:36+00:00,16
+2026-12-18T19:30:00Z,Cincinnati @ Alabama,5141629,Keelon Russell,Alabama,rushY,19.5,0.4861,3,19.5,19.5,2026-12-17T18:56:36+00:00,16
+2026-12-18T19:30:00Z,Cincinnati @ Alabama,5155062,Larenzo Fenner,Cincinnati,recY,22.5,0.5102,2,22.5,22.5,2026-12-17T18:56:36+00:00,16
+2026-12-18T19:30:00Z,Cincinnati @ Alabama,5141394,Lotzeir Brooks,Alabama,rec,4.5,0.4228,2,4.0,,2026-12-17T18:56:36+00:00,16
+2026-12-18T19:30:00Z,Cincinnati @ Alabama,5141394,Lotzeir Brooks,Alabama,recY,61.5,0.5005,2,61.5,61.5,2026-12-17T18:56:36+00:00,16
+2026-12-18T19:30:00Z,Cincinnati @ Alabama,5164343,Marshall Pritchett,Alabama,rec,2.5,0.3855,3,,,2026-12-17T18:56:36+00:00,16
+2026-12-18T19:30:00Z,Cincinnati @ Alabama,5164343,Marshall Pritchett,Alabama,recY,21.5,0.4939,1,20.5,20.5,2026-12-17T18:56:36+00:00,16
+2026-12-18T19:30:00Z,Cincinnati @ Alabama,5079714,Rico Scott,Alabama,rec,4.5,0.5,2,4.5,4.5,2026-12-17T18:56:36+00:00,16
+2026-12-18T19:30:00Z,Cincinnati @ Alabama,5079714,Rico Scott,Alabama,recY,57.5,0.5,2,57.5,57.5,2026-12-17T18:56:36+00:00,16
+2026-12-18T19:30:00Z,Cincinnati @ Alabama,5327659,Trae'shawn Brown,Alabama,rushY,52.5,0.5142,1,51.5,51.5,2026-12-17T18:56:36+00:00,16
