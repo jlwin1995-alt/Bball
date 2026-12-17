@@ -1,149 +1,149 @@
 {
  "version": "v1",
- "graded_through": "2026-12-15",
+ "graded_through": "2026-12-16",
  "break_even": 0.544,
  "rules": {
   "R1": {
    "name": "under_solo",
-   "legs": 163,
-   "hit": 0.429,
+   "legs": 176,
+   "hit": 0.432,
    "hit_range90": [
-    0.367,
+    0.372,
     0.494
    ],
-   "player_days": 59,
-   "hit_player_day": 0.455,
-   "days": 19,
-   "hit_first_sighting": 0.432,
-   "legs_ever_qualified": 259,
-   "clv_mean": 0.009,
-   "clv_positive_share": 0.086,
-   "clv_n": 163,
+   "player_days": 66,
+   "hit_player_day": 0.452,
+   "days": 20,
+   "hit_first_sighting": 0.443,
+   "legs_ever_qualified": 296,
+   "clv_mean": 0.026,
+   "clv_positive_share": 0.097,
+   "clv_n": 176,
    "by_bias": {
     "conflict": {
-     "legs": 15,
-     "hit": 0.733
+     "legs": 19,
+     "hit": 0.684
     },
     "": {
-     "legs": 148,
-     "hit": 0.399
+     "legs": 157,
+     "hit": 0.401
     }
    },
    "by_move": {
     "harder": {
-     "legs": 83,
-     "hit_first": 0.494,
-     "hit_final": 0.47
+     "legs": 99,
+     "hit_first": 0.465,
+     "hit_final": 0.444
     },
     "flat": {
-     "legs": 158,
-     "hit_first": 0.43,
-     "hit_final": 0.43
+     "legs": 177,
+     "hit_first": 0.452,
+     "hit_final": 0.452
     },
     "easier": {
-     "legs": 18,
-     "hit_first": 0.167,
-     "hit_final": 0.222
+     "legs": 19,
+     "hit_first": 0.211,
+     "hit_final": 0.263
     }
    },
-   "first_half": 0.384,
-   "second_half": 0.579
+   "first_half": 0.409,
+   "second_half": 0.5
   },
   "R2": {
    "name": "over_one",
-   "legs": 625,
-   "hit": 0.51,
+   "legs": 691,
+   "hit": 0.491,
    "hit_range90": [
-    0.478,
-    0.543
+    0.459,
+    0.522
    ],
-   "player_days": 246,
-   "hit_player_day": 0.533,
-   "days": 25,
-   "hit_first_sighting": 0.527,
-   "legs_ever_qualified": 750,
-   "clv_mean": 0.018,
-   "clv_positive_share": 0.062,
-   "clv_n": 625,
+   "player_days": 270,
+   "hit_player_day": 0.515,
+   "days": 26,
+   "hit_first_sighting": 0.51,
+   "legs_ever_qualified": 826,
+   "clv_mean": 0.046,
+   "clv_positive_share": 0.078,
+   "clv_n": 691,
    "by_bias": {
     "conflict": {
-     "legs": 16,
-     "hit": 0.375
+     "legs": 17,
+     "hit": 0.353
     },
     "": {
-     "legs": 609,
-     "hit": 0.514
+     "legs": 674,
+     "hit": 0.494
     }
    },
    "by_move": {
     "harder": {
-     "legs": 112,
-     "hit_first": 0.625,
-     "hit_final": 0.473
+     "legs": 136,
+     "hit_first": 0.566,
+     "hit_final": 0.449
     },
     "flat": {
-     "legs": 604,
-     "hit_first": 0.51,
-     "hit_final": 0.51
+     "legs": 654,
+     "hit_first": 0.498,
+     "hit_final": 0.498
     },
     "easier": {
-     "legs": 33,
-     "hit_first": 0.485,
-     "hit_final": 0.545
+     "legs": 34,
+     "hit_first": 0.471,
+     "hit_final": 0.529
     }
    },
-   "first_half": 0.56,
-   "second_half": 0.462
+   "first_half": 0.552,
+   "second_half": 0.432
   },
   "R3": {
    "name": "market_gap",
-   "legs": 519,
-   "hit": 0.539,
+   "legs": 551,
+   "hit": 0.541,
    "hit_range90": [
-    0.503,
+    0.506,
     0.575
    ],
-   "player_days": 457,
+   "player_days": 485,
    "hit_player_day": 0.54,
-   "days": 27,
-   "hit_first_sighting": 0.54,
-   "legs_ever_qualified": 969,
+   "days": 28,
+   "hit_first_sighting": 0.536,
+   "legs_ever_qualified": 1025,
    "clv_mean": -0.006,
    "clv_positive_share": 0.006,
-   "clv_n": 505,
+   "clv_n": 537,
    "by_bias": {
     "conflict": {
-     "legs": 8,
-     "hit": 0.25
+     "legs": 9,
+     "hit": 0.333
     },
     "agree": {
      "legs": 7,
      "hit": 0.714
     },
     "": {
-     "legs": 504,
+     "legs": 535,
      "hit": 0.542
     }
    },
    "by_move": {
     "harder": {
-     "legs": 249,
-     "hit_first": 0.51,
-     "hit_final": 0.498
+     "legs": 262,
+     "hit_first": 0.5,
+     "hit_final": 0.496
     },
     "flat": {
-     "legs": 698,
-     "hit_first": 0.543,
-     "hit_final": 0.526
+     "legs": 740,
+     "hit_first": 0.541,
+     "hit_final": 0.53
     },
     "easier": {
-     "legs": 20,
-     "hit_first": 0.75,
-     "hit_final": 0.45
+     "legs": 21,
+     "hit_first": 0.762,
+     "hit_final": 0.429
     }
    },
-   "first_half": 0.532,
-   "second_half": 0.549
+   "first_half": 0.517,
+   "second_half": 0.572
   }
  }
 }
