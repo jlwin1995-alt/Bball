@@ -128,42 +128,46 @@ ts,event,commence,game,home,away,player,stat,book,line,over,under
 2026-12-17T18:56:31+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Daniel Hill,rushY,underdog,63.5,-137,-137
 2026-12-17T18:56:31+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Cole Tabb,rushY,underdog,69.5,-137,-137
 2026-12-17T18:56:31+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Trae'shawn Brown,rushY,underdog,51.5,-137,-137
-2026-12-17T18:56:36+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,JC French IV,passY,prizepicks,196.5,-137,-137
-2026-12-17T18:56:36+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,JV Gibson,recY,prizepicks,44.5,-137,-137
-2026-12-17T18:56:36+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Marshall Pritchett,recY,prizepicks,20.5,-137,-137
-2026-12-17T18:56:36+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Larenzo Fenner,recY,prizepicks,22.5,-137,-137
-2026-12-17T18:56:36+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Cole Tabb,rushY,prizepicks,69.5,-137,-137
-2026-12-17T18:56:36+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Cole Tabb,recY,prizepicks,25.5,-137,-137
-2026-12-17T18:56:36+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Kalieb Osborne,passY,prizepicks,244.5,-137,-137
-2026-12-17T18:56:36+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Shamar Porter,recY,prizepicks,37.5,-137,-137
-2026-12-17T18:56:36+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Ryder Treadway,recY,prizepicks,44.5,-137,-137
-2026-12-17T18:56:36+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Shamar Porter,rec,prizepicks,2.5,-137,-137
-2026-12-17T18:56:36+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,JC French IV,rushY,prizepicks,22.5,-137,-137
-2026-12-17T18:56:36+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Keelon Russell,rushY,prizepicks,19.5,-137,-137
-2026-12-17T18:56:36+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Ethan Ervin,rushY,prizepicks,39.5,-137,-137
-2026-12-17T18:56:36+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Kenji Christian,rushY,prizepicks,39.5,-137,-137
-2026-12-17T18:56:36+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Ryder Treadway,rec,prizepicks,3.0,-137,-137
-2026-12-17T18:56:36+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Cole Tabb,rec,prizepicks,3.5,-137,-137
-2026-12-17T18:56:36+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Rico Scott,recY,prizepicks,57.5,-137,-137
-2026-12-17T18:56:36+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Kalieb Osborne,rushY,prizepicks,45.5,-137,-137
-2026-12-17T18:56:36+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Kaleb Edwards,recY,prizepicks,26.5,-137,-137
-2026-12-17T18:56:36+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Keelon Russell,passY,prizepicks,249.5,-137,-137
-2026-12-17T18:56:36+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Julian Allen,recY,prizepicks,25.5,-137,-137
-2026-12-17T18:56:36+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Cyncir Bowers,recY,prizepicks,3.5,-137,-137
-2026-12-17T18:56:36+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Caden Veltkamp,rushY,prizepicks,14.5,-137,-137
-2026-12-17T18:56:36+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Kenji Christian,recY,prizepicks,2.5,-137,-137
-2026-12-17T18:56:36+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Ethan Ervin,recY,prizepicks,3.5,-137,-137
-2026-12-17T18:56:36+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Owen Pollock,recY,prizepicks,7.5,-137,-137
-2026-12-17T18:56:36+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Easton Messer,recY,prizepicks,119.5,-137,-137
-2026-12-17T18:56:36+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Jediyah Willoughby Willoughby,recY,prizepicks,22.5,-137,-137
-2026-12-17T18:56:36+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Lotzeir Brooks,recY,prizepicks,61.5,-137,-137
-2026-12-17T18:56:36+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,JV Gibson,rec,prizepicks,3.5,-137,-137
-2026-12-17T18:56:36+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Rico Scott,rec,prizepicks,4.5,-137,-137
-2026-12-17T18:56:36+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Lotzeir Brooks,rec,prizepicks,4.0,-137,-137
-2026-12-17T18:56:36+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Daniel Hill,rushY,prizepicks,63.5,-137,-137
-2026-12-17T18:56:36+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Caden Veltkamp,passY,prizepicks,323.5,-137,-137
-2026-12-17T18:56:36+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Cyncir Bowers,rushY,prizepicks,91.5,-137,-137
-2026-12-17T18:56:36+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Daniel Hill,recY,prizepicks,9.5,-137,-137
-2026-12-17T18:56:36+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Trae'shawn Brown,rushY,prizepicks,51.5,-137,-137
-2026-12-17T18:56:36+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Elijah Jones,recY,prizepicks,22.5,-137,-137
-2026-12-17T18:56:36+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Gavin Grover,recY,prizepicks,18.5,-137,-137
+2026-12-17T19:17:40+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,JC French IV,passY,prizepicks,196.5,-137,-137
+2026-12-17T19:17:40+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,JV Gibson,recY,prizepicks,44.5,-137,-137
+2026-12-17T19:17:40+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Marshall Pritchett,recY,prizepicks,20.5,-137,-137
+2026-12-17T19:17:40+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Larenzo Fenner,recY,prizepicks,22.5,-137,-137
+2026-12-17T19:17:40+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Cole Tabb,rushY,prizepicks,69.5,-137,-137
+2026-12-17T19:17:40+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Cole Tabb,recY,prizepicks,25.5,-137,-137
+2026-12-17T19:17:40+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Kalieb Osborne,passY,prizepicks,244.5,-137,-137
+2026-12-17T19:17:40+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Shamar Porter,recY,prizepicks,37.5,-137,-137
+2026-12-17T19:17:40+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Ryder Treadway,recY,prizepicks,44.5,-137,-137
+2026-12-17T19:17:40+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Shamar Porter,rec,prizepicks,2.5,-137,-137
+2026-12-17T19:17:40+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,JC French IV,rushY,prizepicks,22.5,-137,-137
+2026-12-17T19:17:40+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Keelon Russell,rushY,prizepicks,19.5,-137,-137
+2026-12-17T19:17:40+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Ethan Ervin,rushY,prizepicks,39.5,-137,-137
+2026-12-17T19:17:40+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Kenji Christian,rushY,prizepicks,39.5,-137,-137
+2026-12-17T19:17:40+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Ryder Treadway,rec,prizepicks,3.0,-137,-137
+2026-12-17T19:17:40+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Cole Tabb,rec,prizepicks,3.5,-137,-137
+2026-12-17T19:17:40+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Rico Scott,recY,prizepicks,57.5,-137,-137
+2026-12-17T19:17:40+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Kalieb Osborne,rushY,prizepicks,45.5,-137,-137
+2026-12-17T19:17:40+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Kaleb Edwards,recY,prizepicks,26.5,-137,-137
+2026-12-17T19:17:40+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Keelon Russell,passY,prizepicks,249.5,-137,-137
+2026-12-17T19:17:40+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Julian Allen,recY,prizepicks,25.5,-137,-137
+2026-12-17T19:17:40+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Cyncir Bowers,recY,prizepicks,3.5,-137,-137
+2026-12-17T19:17:40+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Caden Veltkamp,rushY,prizepicks,14.5,-137,-137
+2026-12-17T19:17:40+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Kenji Christian,recY,prizepicks,2.5,-137,-137
+2026-12-17T19:17:40+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Ethan Ervin,recY,prizepicks,3.5,-137,-137
+2026-12-17T19:17:40+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Owen Pollock,recY,prizepicks,7.5,-137,-137
+2026-12-17T19:17:40+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Easton Messer,recY,prizepicks,119.5,-137,-137
+2026-12-17T19:17:40+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Jediyah Willoughby Willoughby,recY,prizepicks,22.5,-137,-137
+2026-12-17T19:17:40+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Lotzeir Brooks,recY,prizepicks,61.5,-137,-137
+2026-12-17T19:17:40+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,JV Gibson,rec,prizepicks,3.5,-137,-137
+2026-12-17T19:17:40+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Lotzeir Brooks,rec,prizepicks,4.0,-137,-137
+2026-12-17T19:17:40+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Daniel Hill,rushY,prizepicks,63.5,-137,-137
+2026-12-17T19:17:40+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Caden Veltkamp,passY,prizepicks,323.5,-137,-137
+2026-12-17T19:17:40+00:00,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,UConn @ Florida Atlantic,Florida Atlantic,UConn,Cyncir Bowers,rushY,prizepicks,91.5,-137,-137
+2026-12-17T19:17:40+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Daniel Hill,recY,prizepicks,9.5,-137,-137
+2026-12-17T19:17:40+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Trae'shawn Brown,rushY,prizepicks,51.5,-137,-137
+2026-12-17T19:17:40+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Elijah Jones,recY,prizepicks,22.5,-137,-137
+2026-12-17T19:17:40+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Isaiah Johnson,recY,prizepicks,19.5,-137,-137
+2026-12-17T19:17:40+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Zion Johnson,rushY,prizepicks,16.5,-137,-137
+2026-12-17T19:17:40+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Isaiah Johnson,rec,prizepicks,2.5,-137,-137
+2026-12-17T19:17:40+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Larenzo Fenner,rec,prizepicks,2.5,-137,-137
+2026-12-17T19:17:40+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Gavin Grover,recY,prizepicks,18.5,-137,-137
+2026-12-17T19:17:40+00:00,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Cincinnati @ Alabama,Alabama,Cincinnati,Rico Scott,rec,prizepicks,4.5,-137,-137
