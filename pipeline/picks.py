@@ -27,6 +27,7 @@ from . import highlights as H
 LOG, GRADED, SUMMARY = "data/log/picks_log.csv", "data/log/picks_graded.csv", "data/log/picks_summary.json"
 RULES_VERSION = "v1"
 RULES = {"R1": "under_solo", "R2": "over_one", "R3": "market_gap"}
+RETIRED = {"R2": "2026-12-08"}              # rule -> first slate day it is no longer logged (record up to then stays; R2 forward 52.5% over 469 legs, 47.6% over its last week, below the 54.4% break-even)
 R1_PW, R1_MIN, R2_PW, R3_GAP = 0.65, 20.0, 0.60, 1.0
 COLS = ["date", "pid", "name", "team", "game", "stat", "rule", "version", "commence",
         "first_ts", "first_side", "first_line", "first_pw", "first_out", "first_cons",
@@ -74,8 +75,11 @@ def log_picks(out="site/data", raw="data/raw", path=LOG):
     old = pd.read_csv(path, dtype={"pid": str}) if os.path.exists(path) else pd.DataFrame(columns=COLS)
     idx = {(r.date, r.pid, r.stat, r.rule): i for i, r in enumerate(old.itertuples())}
     rows = old.to_dict("records"); new = upd = 0
+    rows = [r for r in rows if not (r["rule"] in RETIRED and str(r["date"]) >= RETIRED[r["rule"]])]      # a retired rule leaves nothing open from its retirement day on
+    idx = {(r["date"], r["pid"], r["stat"], r["rule"]): i for i, r in enumerate(rows)}
     for leg in legs:
         for rule in RULES:
+            if rule in RETIRED and leg["date"] >= RETIRED[rule]: continue
             side, q = qualify(rule, leg); key = (leg["date"], leg["pid"], leg["stat"], rule)
             cur = dict(last_ts=ts, last_side=side, last_line=leg["line"], last_pw=round(leg["pw"], 4), last_out=leg["out"], last_cons=leg["cons"], last_proj=round(leg["proj"], 2),
                        last_min=round(leg["minutes"], 1), last_gap=leg["gap"], qualifies_last=q, last_bias=PB.guard(gt, leg["pid"], leg["stat"], side))
@@ -137,7 +141,7 @@ INSAMPLE = {"R1": {"legs": 335, "hit": 0.684, "range": [0.64, 0.724], "player_da
             "R2": {"legs": 572, "hit": 0.580, "range": [0.546, 0.614], "player_days": 226, "hit_pd": 0.561, "per_day": 21.2},
             "R3": {"legs": 725, "hit": 0.559, "range": [0.528, 0.589], "player_days": 636, "hit_pd": 0.552, "per_day": 26.9}}
 RULE_TEXT = {"R1": "Under, no rotation player out for the team, model P(win) 65%+, projected 20+ minutes",
-             "R2": "Over, exactly one rotation player out for the team, model P(win) 60%+",
+             "R2": "RETIRED Dec 8 (no new legs; record kept): Over, exactly one rotation player out for the team, model P(win) 60%+",
              "R3": "The side a PrizePicks line 1.0+ off the sportsbook consensus points to (model ignored); tracked only"}
 
 
