@@ -2172,3 +2172,16 @@ date,pid,name,team,stat,rule,first_side,first_line,last_side,last_line,last_pw,l
 2026-12-16,4066457,Austin Reaves,LAL,pts,R3,U,25.5,U,25.5,0.6712,0,36.2,True,,35.0,False,0.0,0.0,0.0,-0.0
 2026-12-16,4397002,Ayo Dosunmu,MIN,pra,R3,O,24.5,O,24.5,0.5016,2,33.3,True,,41.0,False,1.0,1.0,0.0,0.0
 2026-12-16,3136196,Trey Lyles,MIN,pr,R3,O,13.5,O,13.5,0.5337,2,23.7,True,,28.0,False,1.0,1.0,0.0,0.0
+2026-12-17,4396909,Aaron Nesmith,IND,pts,R3,O,13.5,O,13.5,0.5211,2,29.0,False,,22.0,False,1.0,1.0,0.0,0.0
+2026-12-17,3059318,Joel Embiid,PHI,pa,R3,U,24.5,O,24.5,0.6147,2,32.4,False,,31.0,False,1.0,0.0,,-0.0
+2026-12-17,4432582,Max Christie,DAL,pts,R2,O,5.5,O,6.5,0.6386,2,21.2,False,,3.0,False,0.0,0.0,1.0,1.0
+2026-12-17,4593125,Santi Aldama,DAL,pra,R2,O,12.5,O,12.5,0.7794,2,22.5,False,,37.0,False,1.0,1.0,0.0,0.0
+2026-12-17,4593125,Santi Aldama,DAL,pts,R2,O,7.5,O,6.5,0.767,2,22.5,False,,23.0,False,1.0,1.0,-1.0,-1.0
+2026-12-17,4593125,Santi Aldama,DAL,reb,R2,O,3.5,O,3.5,0.7087,1,20.9,True,,9.0,False,1.0,1.0,0.0,0.0
+2026-12-17,4431736,Toumani Camara,POR,pa,R3,O,15.5,O,16.5,0.5028,2,34.7,False,,18.0,False,1.0,1.0,1.0,1.0
+2026-12-17,4431736,Toumani Camara,POR,pra,R3,O,20.5,O,20.5,0.5734,2,34.7,False,,24.0,False,1.0,1.0,0.0,0.0
+2026-12-17,4279888,Ja Morant,POR,pa,R3,U,27.5,U,27.5,0.576,2,32.0,True,agree,34.0,False,0.0,0.0,0.0,-0.0
+2026-12-17,4066211,Robert Williams III,POR,pr,R3,U,11.5,U,11.5,0.6483,2,17.8,True,,17.0,False,0.0,0.0,0.0,-0.0
+2026-12-17,3978,DeMar DeRozan,DEN,reb,R3,U,2.5,U,2.5,0.5303,0,25.9,True,,4.0,False,0.0,0.0,0.0,-0.0
+2026-12-17,3936299,Jamal Murray,DEN,pa,R3,U,29.5,U,29.5,0.6055,0,35.4,True,,43.0,False,0.0,0.0,0.0,-0.0
+2026-12-17,3112335,Nikola Jokic,DEN,pra,R3,O,46.5,O,46.5,0.6369,0,35.5,True,,49.0,False,1.0,1.0,0.0,0.0
