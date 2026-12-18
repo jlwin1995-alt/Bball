@@ -20156,6 +20156,32 @@ week,playerId,player,position,team,conference,opponent,home,carries,rushing_yard
 16,5223768,Harold Duvall,WR,Fresno State,Pac-12,South Alabama,1,0.0,0.0,0.0,2.0,46.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
 16,5291743,Dallas Gaius-Anyaegbu,TE,Fresno State,Pac-12,South Alabama,1,0.0,0.0,0.0,1.0,4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 16,-6007, Team,,Fresno State,Pac-12,South Alabama,1,4.0,-4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+16,4840118,Tucker Holloway,WR,Florida Atlantic,American Athletic,UConn,1,0.0,0.0,0.0,7.0,98.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+16,4869991,Caden Veltkamp,QB,Florida Atlantic,American Athletic,UConn,1,5.0,-3.0,0.0,0.0,0.0,0.0,24.0,36.0,288.0,1.0,1.0,0.0
+16,4878788,Antonio Johnson,TE,Florida Atlantic,American Athletic,UConn,1,0.0,0.0,0.0,3.0,19.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+16,5122155,Brady Tillman,RB,Florida Atlantic,American Athletic,UConn,1,9.0,51.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+16,5127038,Gavench Marcelin,,Florida Atlantic,American Athletic,UConn,1,1.0,7.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+16,5144084,Jahmari Powell-Wonson,WR,Florida Atlantic,American Athletic,UConn,1,0.0,0.0,0.0,2.0,19.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+16,5151193,Marcus Vinson,TE,Florida Atlantic,American Athletic,UConn,1,0.0,0.0,0.0,2.0,21.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+16,5215248,Jordan Magwood,QB,Florida Atlantic,American Athletic,UConn,1,1.0,-7.0,0.0,0.0,0.0,0.0,10.0,12.0,98.0,1.0,0.0,0.0
+16,5215467,Branden Hoch,WR,Florida Atlantic,American Athletic,UConn,1,0.0,0.0,0.0,5.0,48.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+16,5215500,Ethan Ervin,RB,Florida Atlantic,American Athletic,UConn,1,4.0,4.0,0.0,1.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+16,5304948,Aqil Meredith-Smith,,Florida Atlantic,American Athletic,UConn,1,1.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+16,5390417,Antojuan Woody,WR,Florida Atlantic,American Athletic,UConn,1,0.0,0.0,0.0,9.0,136.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+16,5390418,Leonard Farrow,RB,Florida Atlantic,American Athletic,UConn,1,9.0,21.0,0.0,5.0,43.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+16,4689529,Kenji Christian,RB,UConn,FBS Independents,Florida Atlantic,0,11.0,80.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+16,4870959,Shamar Porter,WR,UConn,FBS Independents,Florida Atlantic,0,0.0,0.0,0.0,3.0,57.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+16,4900905,Jalil Martin,,UConn,FBS Independents,Florida Atlantic,0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+16,5075952,Trey Cornist,RB,UConn,FBS Independents,Florida Atlantic,0,5.0,14.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+16,5079531,Jake Merklinger,QB,UConn,FBS Independents,Florida Atlantic,0,1.0,-3.0,0.0,0.0,0.0,0.0,1.0,2.0,13.0,0.0,0.0,0.0
+16,5079619,Kalieb Osborne,QB,UConn,FBS Independents,Florida Atlantic,0,13.0,58.0,2.0,0.0,0.0,0.0,14.0,28.0,190.0,3.0,1.0,0.0
+16,5125750,Jediyah Willoughby,WR,UConn,FBS Independents,Florida Atlantic,0,0.0,0.0,0.0,3.0,37.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+16,5151689,Julian Allen,WR,UConn,FBS Independents,Florida Atlantic,0,0.0,0.0,0.0,4.0,68.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0
+16,5228882,Ryder Treadway,WR,UConn,FBS Independents,Florida Atlantic,0,0.0,0.0,0.0,1.0,23.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+16,5278798,Cam Abshire,WR,UConn,FBS Independents,Florida Atlantic,0,0.0,0.0,0.0,1.0,13.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+16,5296247,Cyncir Bowers,RB,UConn,FBS Independents,Florida Atlantic,0,12.0,26.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+16,5300740,Ky Wilson,WR,UConn,FBS Independents,Florida Atlantic,0,0.0,0.0,0.0,2.0,5.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+16,-7723, Team,,UConn,FBS Independents,Florida Atlantic,0,1.0,-3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 16,4710843,Jasaiah Gathings,WR,Buffalo,Mid-American,North Texas,0,0.0,0.0,0.0,2.0,52.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
 16,4869601,Chance Morrow,WR,Buffalo,Mid-American,North Texas,0,0.0,0.0,0.0,2.0,4.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
 16,5150003,Terrance Shelton Jr.,RB,Buffalo,Mid-American,North Texas,0,22.0,92.0,0.0,4.0,28.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
