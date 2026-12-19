@@ -5524,59 +5524,70 @@ commence,game,player_id,name,team,stat,cons_line,cons_p_over,n_books,pp_line,ud_
 2026-12-19T17:00:00Z,Iowa @ Tennessee,5300856,Tony Diaz,Iowa,recY,39.5,0.5072,3,39.5,39.5,2026-12-19T00:52:10+00:00,16
 2026-12-19T17:00:00Z,Iowa @ Tennessee,5300856,Tony Diaz,Iowa,rushY,,,,3.5,,2026-12-19T00:52:10+00:00,16
 2026-12-19T17:00:00Z,Iowa @ Tennessee,5142226,Xavier Williams,Iowa,rushY,20.5,0.5,2,20.5,20.5,2026-12-19T00:52:10+00:00,16
-2026-12-19T20:30:00Z,Boise State @ Texas,5120669,Akeem Wright,Boise State,rec,2.5,0.3991,3,,,2026-12-19T00:52:10+00:00,16
-2026-12-19T20:30:00Z,Boise State @ Texas,5120669,Akeem Wright,Boise State,recY,23.5,0.5,4,23.5,23.5,2026-12-19T00:52:10+00:00,16
-2026-12-19T20:30:00Z,Boise State @ Texas,4870906,Arch Manning,Texas,passY,249.5,0.4899,1,248.5,248.5,2026-12-19T00:52:10+00:00,16
-2026-12-19T20:30:00Z,Boise State @ Texas,4870906,Arch Manning,Texas,rushY,24.5,0.4943,3,23.5,23.5,2026-12-19T00:52:10+00:00,16
-2026-12-19T20:30:00Z,Boise State @ Texas,5079376,Cam Coleman,Texas,rec,2.5,0.5899,2,3.0,,2026-12-19T00:52:10+00:00,16
-2026-12-19T20:30:00Z,Boise State @ Texas,5079376,Cam Coleman,Texas,recY,44.5,0.4949,2,43.5,43.5,2026-12-19T00:52:10+00:00,16
-2026-12-19T20:30:00Z,Boise State @ Texas,5203606,Derrek Cooper,Texas,rushY,39.5,0.5051,2,39.5,39.5,2026-12-19T00:52:10+00:00,16
-2026-12-19T20:30:00Z,Boise State @ Texas,5146712,Dylan Riley,Boise State,rec,1.5,0.6193,2,2.0,,2026-12-19T00:52:10+00:00,16
-2026-12-19T20:30:00Z,Boise State @ Texas,5146712,Dylan Riley,Boise State,recY,13.5,0.4985,2,13.5,13.5,2026-12-19T00:52:10+00:00,16
-2026-12-19T20:30:00Z,Boise State @ Texas,5146712,Dylan Riley,Boise State,rushY,50.5,0.497,3,50.5,50.5,2026-12-19T00:52:10+00:00,16
-2026-12-19T20:30:00Z,Boise State @ Texas,5079613,Emmett Mosley V,Texas,rec,3.5,0.5091,3,3.5,3.5,2026-12-19T00:52:10+00:00,16
-2026-12-19T20:30:00Z,Boise State @ Texas,5079613,Emmett Mosley V,Texas,recY,52.5,0.501,1,51.5,51.5,2026-12-19T00:52:10+00:00,16
-2026-12-19T20:30:00Z,Boise State @ Texas,5161011,Jermaine Bishop Jr.,Texas,rec,1.5,0.5664,3,,,2026-12-19T00:52:10+00:00,16
-2026-12-19T20:30:00Z,Boise State @ Texas,5161011,Jermaine Bishop Jr.,Texas,recY,19.5,0.5152,2,20.5,20.5,2026-12-19T00:52:10+00:00,16
-2026-12-19T20:30:00Z,Boise State @ Texas,4870513,Maddux Madsen,Boise State,passY,193.5,0.5,1,193.5,193.5,2026-12-19T00:52:10+00:00,16
-2026-12-19T20:30:00Z,Boise State @ Texas,4870513,Maddux Madsen,Boise State,rushY,5.5,0.4944,3,5.5,5.5,2026-12-19T00:52:10+00:00,16
-2026-12-19T20:30:00Z,Boise State @ Texas,5080888,Matt Wagner,Boise State,rec,2.5,0.4832,3,,,2026-12-19T00:52:10+00:00,16
-2026-12-19T20:30:00Z,Boise State @ Texas,5080888,Matt Wagner,Boise State,recY,24.5,0.4975,2,24.5,24.5,2026-12-19T00:52:10+00:00,16
-2026-12-19T20:30:00Z,Boise State @ Texas,4685268,Raleek Brown,Texas,rec,2.5,0.4731,3,2.5,,2026-12-19T00:52:10+00:00,16
-2026-12-19T20:30:00Z,Boise State @ Texas,4685268,Raleek Brown,Texas,recY,16.5,0.5,2,15.5,15.5,2026-12-19T00:52:10+00:00,16
-2026-12-19T20:30:00Z,Boise State @ Texas,4685268,Raleek Brown,Texas,rushY,44.5,0.4797,1,42.5,41.5,2026-12-19T00:52:10+00:00,16
-2026-12-19T20:30:00Z,Boise State @ Texas,5290573,Rasean Jones,Boise State,rec,4.5,0.4736,3,4.5,,2026-12-19T00:52:10+00:00,16
-2026-12-19T20:30:00Z,Boise State @ Texas,5290573,Rasean Jones,Boise State,recY,63.5,0.5005,2,63.5,63.5,2026-12-19T00:52:10+00:00,16
-2026-12-19T20:30:00Z,Boise State @ Texas,5218633,Ryan Wingo,Texas,rec,5.5,0.4561,3,5.0,,2026-12-19T00:52:10+00:00,16
-2026-12-19T20:30:00Z,Boise State @ Texas,5218633,Ryan Wingo,Texas,recY,66.5,0.5,1,65.5,65.5,2026-12-19T00:52:10+00:00,16
-2026-12-19T20:30:00Z,Boise State @ Texas,5147379,Sire Gaines,Boise State,rushY,39.5,0.5203,1,40.5,40.5,2026-12-19T00:52:10+00:00,16
-2026-12-20T00:30:00Z,Texas Tech @ Miami,5193580,Cameron Dickey,Texas Tech,rushY,24.5,0.4906,3,24.5,24.5,2026-12-19T00:52:10+00:00,16
-2026-12-20T00:30:00Z,Texas Tech @ Miami,4804878,Cooper Barkate,Miami,rec,4.5,0.4551,3,4.0,,2026-12-19T00:52:10+00:00,16
-2026-12-20T00:30:00Z,Texas Tech @ Miami,4804878,Cooper Barkate,Miami,recY,52.5,0.4771,1,51.5,51.5,2026-12-19T00:52:10+00:00,16
-2026-12-20T00:30:00Z,Texas Tech @ Miami,4916941,Coy Eakin,Texas Tech,rec,1.5,0.5985,3,,,2026-12-19T00:52:10+00:00,16
-2026-12-20T00:30:00Z,Texas Tech @ Miami,4916941,Coy Eakin,Texas Tech,recY,23.5,0.4995,2,23.5,23.5,2026-12-19T00:52:10+00:00,16
-2026-12-20T00:30:00Z,Texas Tech @ Miami,5121169,Darian Mensah,Miami,passY,289.5,0.4944,2,287.5,287.5,2026-12-19T00:52:10+00:00,16
-2026-12-20T00:30:00Z,Texas Tech @ Miami,5121169,Darian Mensah,Miami,rushY,14.5,0.5153,2,14.5,14.5,2026-12-19T00:52:10+00:00,16
-2026-12-20T00:30:00Z,Texas Tech @ Miami,5164365,Daylyn Upshaw,Miami,rec,3.5,0.4118,2,,,2026-12-19T00:52:10+00:00,16
-2026-12-20T00:30:00Z,Texas Tech @ Miami,5164365,Daylyn Upshaw,Miami,recY,33.5,0.4831,1,32.5,32.5,2026-12-19T00:52:10+00:00,16
-2026-12-20T00:30:00Z,Texas Tech @ Miami,5079503,Elija Lofton,Miami,rec,2.5,0.5148,3,2.5,,2026-12-19T00:52:10+00:00,16
-2026-12-20T00:30:00Z,Texas Tech @ Miami,5079503,Elija Lofton,Miami,recY,27.5,0.5,1,26.5,26.5,2026-12-19T00:52:10+00:00,16
-2026-12-20T00:30:00Z,Texas Tech @ Miami,5086393,J'Koby Williams,Texas Tech,rec,2.5,0.4723,3,2.5,,2026-12-19T00:52:10+00:00,16
-2026-12-20T00:30:00Z,Texas Tech @ Miami,5086393,J'Koby Williams,Texas Tech,recY,24.5,0.501,3,24.5,24.5,2026-12-19T00:52:10+00:00,16
-2026-12-20T00:30:00Z,Texas Tech @ Miami,5086393,J'Koby Williams,Texas Tech,rushY,67.5,0.4931,1,68.5,68.5,2026-12-19T00:52:10+00:00,16
-2026-12-20T00:30:00Z,Texas Tech @ Miami,5160496,Javian Mallory,Miami,rushY,31.5,0.499,1,30.5,30.5,2026-12-19T00:52:10+00:00,16
-2026-12-20T00:30:00Z,Texas Tech @ Miami,4923295,Kenny Johnson,Texas Tech,rec,4.5,0.4031,3,4.0,,2026-12-19T00:52:10+00:00,16
-2026-12-20T00:30:00Z,Texas Tech @ Miami,4923295,Kenny Johnson,Texas Tech,recY,64.5,0.5102,2,64.5,64.5,2026-12-19T00:52:10+00:00,16
-2026-12-20T00:30:00Z,Texas Tech @ Miami,5159175,Malachi Toney,Miami,rec,9.5,0.5074,3,9.5,9.5,2026-12-19T00:52:10+00:00,16
-2026-12-20T00:30:00Z,Texas Tech @ Miami,5159175,Malachi Toney,Miami,recY,117.5,0.5005,2,117.5,117.5,2026-12-19T00:52:10+00:00,16
-2026-12-20T00:30:00Z,Texas Tech @ Miami,5159175,Malachi Toney,Miami,rushY,0.5,0.4348,2,,,2026-12-19T00:52:10+00:00,16
-2026-12-20T00:30:00Z,Texas Tech @ Miami,5079691,Malcolm Simmons,Texas Tech,recY,,,,27.5,,2026-12-19T00:52:10+00:00,16
-2026-12-20T00:30:00Z,Texas Tech @ Miami,4870736,Mark Fletcher Jr.,Miami,rec,1.5,0.5587,3,,,2026-12-19T00:52:10+00:00,16
-2026-12-20T00:30:00Z,Texas Tech @ Miami,4870736,Mark Fletcher Jr.,Miami,recY,11.5,0.503,3,11.5,11.5,2026-12-19T00:52:10+00:00,16
-2026-12-20T00:30:00Z,Texas Tech @ Miami,4870736,Mark Fletcher Jr.,Miami,rushY,79.5,0.4929,2,80.5,80.5,2026-12-19T00:52:10+00:00,16
-2026-12-20T00:30:00Z,Texas Tech @ Miami,5079492,Micah Hudson,Texas Tech,rec,1.5,0.5683,3,,,2026-12-19T00:52:10+00:00,16
-2026-12-20T00:30:00Z,Texas Tech @ Miami,5079492,Micah Hudson,Texas Tech,recY,23.5,0.5005,2,23.5,23.5,2026-12-19T00:52:10+00:00,16
-2026-12-20T00:30:00Z,Texas Tech @ Miami,4867887,Terrance Carter,Texas Tech,rec,2.5,0.5609,2,,,2026-12-19T00:52:10+00:00,16
-2026-12-20T00:30:00Z,Texas Tech @ Miami,4867887,Terrance Carter,Texas Tech,recY,31.5,0.492,1,30.5,30.5,2026-12-19T00:52:10+00:00,16
-2026-12-20T00:30:00Z,Texas Tech @ Miami,4773919,Thomas Castellanos,Texas Tech,passY,242.5,0.5051,2,242.5,242.5,2026-12-19T00:52:10+00:00,16
-2026-12-20T00:30:00Z,Texas Tech @ Miami,4773919,Thomas Castellanos,Texas Tech,rushY,62.5,0.5015,2,62.5,62.5,2026-12-19T00:52:10+00:00,16
+2026-12-19T20:30:00Z,Boise State @ Texas,5120669,Akeem Wright,Boise State,rec,2.5,0.4005,3,,,2026-12-19T18:11:57+00:00,16
+2026-12-19T20:30:00Z,Boise State @ Texas,5120669,Akeem Wright,Boise State,recY,23.5,0.5,4,23.5,23.5,2026-12-19T18:11:57+00:00,16
+2026-12-19T20:30:00Z,Boise State @ Texas,4870906,Arch Manning,Texas,passY,250.5,0.5,1,250.5,250.5,2026-12-19T18:11:57+00:00,16
+2026-12-19T20:30:00Z,Boise State @ Texas,4870906,Arch Manning,Texas,rushY,24.5,0.4983,3,23.5,23.5,2026-12-19T18:11:57+00:00,16
+2026-12-19T20:30:00Z,Boise State @ Texas,4714341,Ben Ford,Boise State,rec,1.5,0.477,1,1.5,,2026-12-19T18:11:57+00:00,16
+2026-12-19T20:30:00Z,Boise State @ Texas,4714341,Ben Ford,Boise State,recY,11.5,0.4964,3,11.5,11.5,2026-12-19T18:11:57+00:00,16
+2026-12-19T20:30:00Z,Boise State @ Texas,5079376,Cam Coleman,Texas,rec,2.5,0.589,3,3.0,,2026-12-19T18:11:57+00:00,16
+2026-12-19T20:30:00Z,Boise State @ Texas,5079376,Cam Coleman,Texas,recY,44.5,0.4949,2,43.5,43.5,2026-12-19T18:11:57+00:00,16
+2026-12-19T20:30:00Z,Boise State @ Texas,5203606,Derrek Cooper,Texas,rushY,41.5,0.5,1,41.5,41.5,2026-12-19T18:11:57+00:00,16
+2026-12-19T20:30:00Z,Boise State @ Texas,5146712,Dylan Riley,Boise State,rec,1.5,0.6173,2,2.0,,2026-12-19T18:11:57+00:00,16
+2026-12-19T20:30:00Z,Boise State @ Texas,5146712,Dylan Riley,Boise State,recY,13.5,0.4985,2,13.5,13.5,2026-12-19T18:11:57+00:00,16
+2026-12-19T20:30:00Z,Boise State @ Texas,5146712,Dylan Riley,Boise State,rushY,50.5,0.5044,3,50.5,50.5,2026-12-19T18:11:57+00:00,16
+2026-12-19T20:30:00Z,Boise State @ Texas,5141757,Emaree Winston,Texas,rec,1.5,0.4369,1,,,2026-12-19T18:11:57+00:00,16
+2026-12-19T20:30:00Z,Boise State @ Texas,5141757,Emaree Winston,Texas,recY,9.5,0.5,1,9.5,9.5,2026-12-19T18:11:57+00:00,16
+2026-12-19T20:30:00Z,Boise State @ Texas,5079613,Emmett Mosley V,Texas,rec,3.5,0.5057,3,3.5,3.5,2026-12-19T18:11:57+00:00,16
+2026-12-19T20:30:00Z,Boise State @ Texas,5079613,Emmett Mosley V,Texas,recY,52.5,0.501,1,51.5,51.5,2026-12-19T18:11:57+00:00,16
+2026-12-19T20:30:00Z,Boise State @ Texas,5161011,Jermaine Bishop Jr.,Texas,rec,1.5,0.5688,3,,,2026-12-19T18:11:57+00:00,16
+2026-12-19T20:30:00Z,Boise State @ Texas,5161011,Jermaine Bishop Jr.,Texas,recY,19.5,0.5204,2,20.5,20.5,2026-12-19T18:11:57+00:00,16
+2026-12-19T20:30:00Z,Boise State @ Texas,4870513,Maddux Madsen,Boise State,passY,194.5,0.5101,1,195.5,195.5,2026-12-19T18:11:57+00:00,16
+2026-12-19T20:30:00Z,Boise State @ Texas,4870513,Maddux Madsen,Boise State,rushY,5.5,0.4924,3,5.5,5.5,2026-12-19T18:11:57+00:00,16
+2026-12-19T20:30:00Z,Boise State @ Texas,5080888,Matt Wagner,Boise State,rec,2.5,0.4863,3,2.5,,2026-12-19T18:11:57+00:00,16
+2026-12-19T20:30:00Z,Boise State @ Texas,5080888,Matt Wagner,Boise State,recY,24.5,0.4974,2,24.5,24.5,2026-12-19T18:11:57+00:00,16
+2026-12-19T20:30:00Z,Boise State @ Texas,5141729,Michael Terry III,Texas,rushY,30.5,0.5,1,30.5,30.5,2026-12-19T18:11:57+00:00,16
+2026-12-19T20:30:00Z,Boise State @ Texas,4685268,Raleek Brown,Texas,rec,2.5,0.4714,3,2.5,,2026-12-19T18:11:57+00:00,16
+2026-12-19T20:30:00Z,Boise State @ Texas,4685268,Raleek Brown,Texas,recY,16.5,0.5,3,16.5,16.5,2026-12-19T18:11:57+00:00,16
+2026-12-19T20:30:00Z,Boise State @ Texas,4685268,Raleek Brown,Texas,rushY,41.5,0.5062,1,42.5,41.5,2026-12-19T18:11:57+00:00,16
+2026-12-19T20:30:00Z,Boise State @ Texas,5290573,Rasean Jones,Boise State,rec,4.5,0.5444,3,5.0,,2026-12-19T18:11:57+00:00,16
+2026-12-19T20:30:00Z,Boise State @ Texas,5290573,Rasean Jones,Boise State,recY,63.5,0.5,1,63.5,63.5,2026-12-19T18:11:57+00:00,16
+2026-12-19T20:30:00Z,Boise State @ Texas,5290573,Rasean Jones,Boise State,rushY,1.5,0.5,1,1.5,1.5,2026-12-19T18:11:57+00:00,16
+2026-12-19T20:30:00Z,Boise State @ Texas,5218633,Ryan Wingo,Texas,rec,5.5,0.4582,3,5.0,,2026-12-19T18:11:57+00:00,16
+2026-12-19T20:30:00Z,Boise State @ Texas,5218633,Ryan Wingo,Texas,recY,69.5,0.5203,1,70.5,70.5,2026-12-19T18:11:57+00:00,16
+2026-12-19T20:30:00Z,Boise State @ Texas,5147379,Sire Gaines,Boise State,rec,1.5,0.3933,1,,,2026-12-19T18:11:57+00:00,16
+2026-12-19T20:30:00Z,Boise State @ Texas,5147379,Sire Gaines,Boise State,recY,3.5,0.5,1,3.5,3.5,2026-12-19T18:11:57+00:00,16
+2026-12-19T20:30:00Z,Boise State @ Texas,5147379,Sire Gaines,Boise State,rushY,39.5,0.5203,1,40.5,40.5,2026-12-19T18:11:57+00:00,16
+2026-12-20T00:30:00Z,Texas Tech @ Miami,5193580,Cameron Dickey,Texas Tech,rushY,24.5,0.4906,3,24.5,24.5,2026-12-19T18:11:57+00:00,16
+2026-12-20T00:30:00Z,Texas Tech @ Miami,4804878,Cooper Barkate,Miami,rec,4.5,0.4509,3,4.0,,2026-12-19T18:11:57+00:00,16
+2026-12-20T00:30:00Z,Texas Tech @ Miami,4804878,Cooper Barkate,Miami,recY,52.5,0.4771,1,51.5,51.5,2026-12-19T18:11:57+00:00,16
+2026-12-20T00:30:00Z,Texas Tech @ Miami,4916941,Coy Eakin,Texas Tech,rec,1.5,0.5985,3,,,2026-12-19T18:11:57+00:00,16
+2026-12-20T00:30:00Z,Texas Tech @ Miami,4916941,Coy Eakin,Texas Tech,recY,24.5,0.4944,2,23.5,23.5,2026-12-19T18:11:57+00:00,16
+2026-12-20T00:30:00Z,Texas Tech @ Miami,5121169,Darian Mensah,Miami,passY,289.5,0.4944,2,287.5,287.5,2026-12-19T18:11:57+00:00,16
+2026-12-20T00:30:00Z,Texas Tech @ Miami,5121169,Darian Mensah,Miami,rushY,14.5,0.5153,2,14.5,14.5,2026-12-19T18:11:57+00:00,16
+2026-12-20T00:30:00Z,Texas Tech @ Miami,5164365,Daylyn Upshaw,Miami,rec,3.5,0.4118,2,,,2026-12-19T18:11:57+00:00,16
+2026-12-20T00:30:00Z,Texas Tech @ Miami,5164365,Daylyn Upshaw,Miami,recY,34.5,0.5025,2,32.5,33.5,2026-12-19T18:11:57+00:00,16
+2026-12-20T00:30:00Z,Texas Tech @ Miami,5079503,Elija Lofton,Miami,rec,2.5,0.5185,3,2.5,,2026-12-19T18:11:57+00:00,16
+2026-12-20T00:30:00Z,Texas Tech @ Miami,5079503,Elija Lofton,Miami,recY,26.5,0.5,2,26.5,26.5,2026-12-19T18:11:57+00:00,16
+2026-12-20T00:30:00Z,Texas Tech @ Miami,5086393,J'Koby Williams,Texas Tech,rec,2.5,0.4763,3,2.5,2.5,2026-12-19T18:11:57+00:00,16
+2026-12-20T00:30:00Z,Texas Tech @ Miami,5086393,J'Koby Williams,Texas Tech,recY,24.5,0.5044,3,24.5,24.5,2026-12-19T18:11:57+00:00,16
+2026-12-20T00:30:00Z,Texas Tech @ Miami,5086393,J'Koby Williams,Texas Tech,rushY,68.5,0.4965,2,68.5,68.5,2026-12-19T18:11:57+00:00,16
+2026-12-20T00:30:00Z,Texas Tech @ Miami,5160496,Javian Mallory,Miami,recY,,,,4.5,4.5,2026-12-19T18:11:57+00:00,16
+2026-12-20T00:30:00Z,Texas Tech @ Miami,5160496,Javian Mallory,Miami,rushY,30.5,0.5,1,30.5,30.5,2026-12-19T18:11:57+00:00,16
+2026-12-20T00:30:00Z,Texas Tech @ Miami,5079591,Jordan Lyle,Miami,rushY,20.5,0.506,2,20.5,20.5,2026-12-19T18:11:57+00:00,16
+2026-12-20T00:30:00Z,Texas Tech @ Miami,4923295,Kenny Johnson,Texas Tech,rec,4.5,0.4031,3,4.0,,2026-12-19T18:11:57+00:00,16
+2026-12-20T00:30:00Z,Texas Tech @ Miami,4923295,Kenny Johnson,Texas Tech,recY,64.5,0.5051,2,64.5,64.5,2026-12-19T18:11:57+00:00,16
+2026-12-20T00:30:00Z,Texas Tech @ Miami,5159175,Malachi Toney,Miami,rec,9.5,0.5461,2,10.0,,2026-12-19T18:11:57+00:00,16
+2026-12-20T00:30:00Z,Texas Tech @ Miami,5159175,Malachi Toney,Miami,recY,122.5,0.5005,2,122.5,122.5,2026-12-19T18:11:57+00:00,16
+2026-12-20T00:30:00Z,Texas Tech @ Miami,5159175,Malachi Toney,Miami,rushY,0.5,0.4348,2,,,2026-12-19T18:11:57+00:00,16
+2026-12-20T00:30:00Z,Texas Tech @ Miami,5079691,Malcolm Simmons,Texas Tech,rec,1.5,0.6113,1,,,2026-12-19T18:11:57+00:00,16
+2026-12-20T00:30:00Z,Texas Tech @ Miami,5079691,Malcolm Simmons,Texas Tech,recY,29.5,0.4899,1,28.5,,2026-12-19T18:11:57+00:00,16
+2026-12-20T00:30:00Z,Texas Tech @ Miami,4870736,Mark Fletcher Jr.,Miami,rec,1.5,0.5587,3,,,2026-12-19T18:11:57+00:00,16
+2026-12-20T00:30:00Z,Texas Tech @ Miami,4870736,Mark Fletcher Jr.,Miami,recY,11.5,0.503,3,11.5,11.5,2026-12-19T18:11:57+00:00,16
+2026-12-20T00:30:00Z,Texas Tech @ Miami,4870736,Mark Fletcher Jr.,Miami,rushY,74.5,0.5,1,74.5,74.5,2026-12-19T18:11:57+00:00,16
+2026-12-20T00:30:00Z,Texas Tech @ Miami,5079492,Micah Hudson,Texas Tech,rec,1.5,0.5683,3,,,2026-12-19T18:11:57+00:00,16
+2026-12-20T00:30:00Z,Texas Tech @ Miami,5079492,Micah Hudson,Texas Tech,recY,23.5,0.5005,2,23.5,23.5,2026-12-19T18:11:57+00:00,16
+2026-12-20T00:30:00Z,Texas Tech @ Miami,4867887,Terrance Carter,Texas Tech,rec,2.5,0.5587,3,,,2026-12-19T18:11:57+00:00,16
+2026-12-20T00:30:00Z,Texas Tech @ Miami,4867887,Terrance Carter,Texas Tech,recY,31.5,0.492,1,30.5,30.5,2026-12-19T18:11:57+00:00,16
+2026-12-20T00:30:00Z,Texas Tech @ Miami,4773919,Thomas Castellanos,Texas Tech,passY,242.5,0.5051,2,242.5,242.5,2026-12-19T18:11:57+00:00,16
+2026-12-20T00:30:00Z,Texas Tech @ Miami,4773919,Thomas Castellanos,Texas Tech,rushY,62.5,0.5015,2,62.5,62.5,2026-12-19T18:11:57+00:00,16
