@@ -20182,6 +20182,48 @@ week,playerId,player,position,team,conference,opponent,home,carries,rushing_yard
 16,5296247,Cyncir Bowers,RB,UConn,FBS Independents,Florida Atlantic,0,12.0,26.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 16,5300740,Ky Wilson,WR,UConn,FBS Independents,Florida Atlantic,0,0.0,0.0,0.0,2.0,5.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 16,-7723, Team,,UConn,FBS Independents,Florida Atlantic,0,1.0,-3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+16,4685401,Josh Hoover,QB,Indiana,Big Ten,BYU,0,1.0,-10.0,0.0,0.0,0.0,0.0,16.0,24.0,224.0,2.0,2.0,0.0
+16,4685464,Tyler Morris,WR,Indiana,Big Ten,BYU,0,0.0,0.0,0.0,3.0,68.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+16,4685516,Shazz Preston,WR,Indiana,Big Ten,BYU,0,0.0,0.0,0.0,1.0,12.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+16,5079600,Nick Marsh,WR,Indiana,Big Ten,BYU,0,0.0,0.0,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+16,5091725,Lee Beebe,RB,Indiana,Big Ten,BYU,0,17.0,81.0,1.0,1.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+16,5142140,Khobie Martin,RB,Indiana,Big Ten,BYU,0,9.0,41.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+16,5142604,Brock Schott,TE,Indiana,Big Ten,BYU,0,0.0,0.0,0.0,2.0,15.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+16,5146724,Turbo Richard,RB,Indiana,Big Ten,BYU,0,4.0,17.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+16,5146735,Charlie Becker,WR,Indiana,Big Ten,BYU,0,0.0,0.0,0.0,6.0,116.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+16,5276970,Trevor Gibbs,TE,Indiana,Big Ten,BYU,0,0.0,0.0,0.0,2.0,8.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+16,4870876,Kyler Kasper,WR,BYU,Big 12,Indiana,1,0.0,0.0,0.0,3.0,71.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+16,4918126,LJ Martin,RB,BYU,Big 12,Indiana,1,17.0,43.0,0.0,2.0,20.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+16,5092200,Preston Rex,RB,BYU,Big 12,Indiana,1,3.0,8.0,0.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+16,5141367,Bear Bachmeier,QB,BYU,Big 12,Indiana,1,21.0,73.0,0.0,0.0,0.0,0.0,15.0,20.0,169.0,3.0,1.0,0.0
+16,5160955,Jojo Phillips,WR,BYU,Big 12,Indiana,1,0.0,0.0,0.0,2.0,24.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+16,5219659,Noah Moeaki,TE,BYU,Big 12,Indiana,1,0.0,0.0,0.0,1.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+16,5221043,Walker Lyons,TE,BYU,Big 12,Indiana,1,0.0,0.0,0.0,4.0,46.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+16,5279329,Legend Glasker,WR,BYU,Big 12,Indiana,1,2.0,41.0,0.0,2.0,6.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+16,-5439, Team,,BYU,Big 12,Indiana,1,2.0,-2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+16,4870929,Noah Rogers,WR,Alabama,SEC,Cincinnati,1,0.0,0.0,0.0,1.0,12.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+16,4888707,Danny Lewis Jr.,TE,Alabama,SEC,Cincinnati,1,0.0,0.0,0.0,1.0,2.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+16,5079506,Daniel Hill,RB,Alabama,SEC,Cincinnati,1,5.0,19.0,0.0,2.0,18.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+16,5079714,Rico Scott,WR,Alabama,SEC,Cincinnati,1,2.0,12.0,0.0,8.0,142.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+16,5141629,Keelon Russell,QB,Alabama,SEC,Cincinnati,1,8.0,26.0,0.0,0.0,0.0,0.0,23.0,33.0,263.0,4.0,0.0,0.0
+16,5142591,Kaleb Edwards,TE,Alabama,SEC,Cincinnati,1,0.0,0.0,0.0,3.0,8.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+16,5143923,Derek Meadows,WR,Alabama,SEC,Cincinnati,1,0.0,0.0,0.0,2.0,11.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+16,5164343,Marshall Pritchett,TE,Alabama,SEC,Cincinnati,1,0.0,0.0,0.0,2.0,22.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+16,5209924,Cederian Morgan,WR,Alabama,SEC,Cincinnati,1,1.0,6.0,0.0,2.0,28.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+16,5327659,Trae'shawn Brown,RB,Alabama,SEC,Cincinnati,1,21.0,112.0,0.0,2.0,20.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+16,-5154, Team,,Alabama,SEC,Cincinnati,1,3.0,-3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+16,4685345,JC French,QB,Cincinnati,Big 12,Alabama,0,1.0,1.0,0.0,0.0,0.0,0.0,19.0,30.0,166.0,0.0,0.0,0.0
+16,4917310,Zylan Perry,RB,Cincinnati,Big 12,Alabama,0,4.0,58.0,1.0,2.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+16,5079429,Gavin Grover,TE,Cincinnati,Big 12,Alabama,0,0.0,0.0,0.0,4.0,34.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+16,5079474,Elijah Jones,WR,Cincinnati,Big 12,Alabama,0,1.0,1.0,0.0,2.0,13.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+16,5107875,Cole Tabb,RB,Cincinnati,Big 12,Alabama,0,20.0,146.0,1.0,3.0,18.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+16,5141488,Zion Johnson,RB,Cincinnati,Big 12,Alabama,0,1.0,64.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+16,5155062,Larenzo Fenner,WR,Cincinnati,Big 12,Alabama,0,0.0,0.0,0.0,3.0,45.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+16,5225509,Isaiah Johnson,WR,Cincinnati,Big 12,Alabama,0,0.0,0.0,0.0,2.0,9.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+16,5229489,JaVonnie Gibson,WR,Cincinnati,Big 12,Alabama,0,0.0,0.0,0.0,1.0,20.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+16,5280829,Jalen Williams,WR,Cincinnati,Big 12,Alabama,0,0.0,0.0,0.0,1.0,18.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+16,5293036,Joshua Smith,WR,Cincinnati,Big 12,Alabama,0,0.0,0.0,0.0,1.0,8.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0
+16,-5625, Team,,Cincinnati,Big 12,Alabama,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0
 16,4710843,Jasaiah Gathings,WR,Buffalo,Mid-American,North Texas,0,0.0,0.0,0.0,2.0,52.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
 16,4869601,Chance Morrow,WR,Buffalo,Mid-American,North Texas,0,0.0,0.0,0.0,2.0,4.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
 16,5150003,Terrance Shelton Jr.,RB,Buffalo,Mid-American,North Texas,0,22.0,92.0,0.0,4.0,28.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
