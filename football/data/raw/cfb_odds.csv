@@ -1,4 +1,139 @@
 ts,event,commence,game,home,away,player,stat,book,line,over,under
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Thomas Castellanos,passY,fanduel,239.5,-112,-112
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Darian Mensah,passY,fanduel,287.5,-112,-112
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Mark Fletcher Jr.,recY,fanduel,11.5,-112,-112
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Malachi Toney,recY,fanduel,123.5,-112,-112
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Micah Hudson,recY,fanduel,23.5,-112,-112
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Vandrevius Jacobs,recY,fanduel,12.5,-116,-110
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Cooper Barkate,recY,fanduel,51.5,-116,-110
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Coy Eakin,recY,fanduel,23.5,-112,-112
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Malcolm Simmons,recY,fanduel,25.5,-112,-112
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Kenny Johnson,recY,fanduel,60.5,-112,-112
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,J'Koby Williams,recY,fanduel,27.5,-110,-116
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Daylyn Upshaw,recY,fanduel,33.5,-116,-110
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Terrance Carter Jr.,recY,fanduel,30.5,-112,-112
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Elija Lofton,recY,fanduel,26.5,-112,-112
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Micah Hudson,rec,fanduel,1.5,-152,120
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Vandrevius Jacobs,rec,fanduel,1.5,158,-205
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Malcolm Simmons,rec,fanduel,1.5,-176,138
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Daylyn Upshaw,rec,fanduel,3.5,126,-160
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Mark Fletcher Jr.,rec,fanduel,1.5,-142,112
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Coy Eakin,rec,fanduel,1.5,-172,134
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,J'Koby Williams,rec,fanduel,2.5,-108,-118
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Malachi Toney,rec,fanduel,9.5,-134,106
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Terrance Carter Jr.,rec,fanduel,2.5,-142,112
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Kenny Johnson,rec,fanduel,4.5,134,-172
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Cooper Barkate,rec,fanduel,4.5,108,-136
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Elija Lofton,rec,fanduel,2.5,-126,-102
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Javian Mallory,rushY,fanduel,30.5,-112,-112
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Darian Mensah,rushY,fanduel,14.5,-112,-112
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Thomas Castellanos,rushY,fanduel,61.5,-112,-112
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Mark Fletcher Jr.,rushY,fanduel,76.5,-112,-112
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Jordan Lyle,rushY,fanduel,17.5,-112,-112
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,J'Koby Williams,rushY,fanduel,68.5,-112,-112
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Cameron Dickey,rushY,fanduel,24.5,-112,-112
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Malachi Toney,rushY,fanduel,0.5,116,-148
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Darian Mensah,passY,williamhill_us,289.5,-114,-115
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Thomas Castellanos,passY,williamhill_us,240.5,-115,-115
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Daylyn Upshaw,recY,williamhill_us,34.5,-118,-113
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Vandrevius Jacobs,recY,williamhill_us,11.5,-128,-107
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Kenny Johnson,recY,williamhill_us,62.5,-117,-113
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Elija Lofton,recY,williamhill_us,26.5,-115,-115
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Malcolm Simmons,recY,williamhill_us,26.5,-115,-114
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Mark Fletcher Jr.,recY,williamhill_us,11.5,-114,-115
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Coy Eakin,recY,williamhill_us,24.5,-114,-115
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Cooper Barkate,recY,williamhill_us,53.5,-105,-128
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Micah Hudson,recY,williamhill_us,23.5,-115,-114
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,J'Koby Williams,recY,williamhill_us,27.5,-114,-115
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Terrance Carter Jr.,recY,williamhill_us,31.5,-112,-120
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Malachi Toney,recY,williamhill_us,123.5,-115,-114
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Mark Fletcher Jr.,rec,williamhill_us,1.5,-145,110
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Kenny Johnson,rec,williamhill_us,3.5,-141,107
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Malachi Toney,rec,williamhill_us,9.5,-143,108
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Elija Lofton,rec,williamhill_us,2.5,-120,-112
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Malcolm Simmons,rec,williamhill_us,1.5,-176,131
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Cooper Barkate,rec,williamhill_us,4.5,110,-155
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,J'Koby Williams,rec,williamhill_us,2.5,-113,-115
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Terrance Carter Jr.,rec,williamhill_us,2.5,-139,105
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Coy Eakin,rec,williamhill_us,1.5,-173,130
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Daylyn Upshaw,rec,williamhill_us,3.5,127,-180
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Micah Hudson,rec,williamhill_us,1.5,-150,113
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Darian Mensah,rushY,williamhill_us,15.5,-108,-125
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Thomas Castellanos,rushY,williamhill_us,61.5,-117,-114
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,J'Koby Williams,rushY,williamhill_us,67.5,-113,-120
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Jordan Lyle,rushY,williamhill_us,17.5,-122,-110
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Javian Mallory,rushY,williamhill_us,31.5,-114,-115
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Mark Fletcher Jr.,rushY,williamhill_us,77.5,-120,-112
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Cameron Dickey,rushY,williamhill_us,24.5,-112,-120
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Darian Mensah,passY,betmgm,291.5,-115,-115
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Thomas Castellanos,passY,betmgm,226.5,-115,-115
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Coy Eakin,recY,betmgm,26.5,-115,-115
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Kenny Johnson,recY,betmgm,64.5,-115,-115
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Micah Hudson,recY,betmgm,23.5,-115,-115
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Cooper Barkate,recY,betmgm,55.5,-115,-115
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Elija Lofton,recY,betmgm,25.5,-111,-120
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Malachi Toney,recY,betmgm,124.5,-115,-115
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Javian Mallory,rushY,betmgm,32.5,-115,-115
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Darian Mensah,rushY,betmgm,17.5,-115,-115
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Mark Fletcher Jr.,rushY,betmgm,82.5,-115,-115
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Thomas Castellanos,rushY,betmgm,60.5,-115,-115
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,J'Koby Williams,rushY,betmgm,65.5,-115,-115
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Darian Mensah,passY,espnbet,289.5,-105,-125
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Thomas Castellanos,passY,espnbet,242.5,-110,-120
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Cooper Barkate,recY,espnbet,54.5,-105,-125
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Kenny Johnson,recY,espnbet,64.5,-110,-120
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Malachi Toney,recY,espnbet,124.5,-110,-120
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Terrance Carter Jr.,recY,espnbet,29.5,-130,100
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Daylyn Upshaw,recY,espnbet,34.5,-120,-110
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Elija Lofton,recY,espnbet,29.5,100,-130
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Micah Hudson,recY,espnbet,25.5,100,-130
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,J'Koby Williams,recY,espnbet,24.5,-125,-105
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Coy Eakin,recY,espnbet,24.5,-105,-125
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Mark Fletcher Jr.,recY,espnbet,11.5,-115,-115
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Malcolm Simmons,recY,espnbet,29.5,-105,-125
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Vandrevius Jacobs,recY,espnbet,14.5,-105,-125
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Malachi Toney,rec,espnbet,10.5,100,-130
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Kenny Johnson,rec,espnbet,3.5,-160,125
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Cooper Barkate,rec,espnbet,4.5,110,-140
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Terrance Carter Jr.,rec,espnbet,2.5,-135,105
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Elija Lofton,rec,espnbet,2.5,-115,-115
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Daylyn Upshaw,rec,espnbet,2.5,-180,135
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,J'Koby Williams,rec,espnbet,2.5,105,-135
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Mark Fletcher Jr.,rec,espnbet,1.5,-140,110
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Coy Eakin,rec,espnbet,1.5,-180,135
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Micah Hudson,rec,espnbet,1.5,-150,115
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Vandrevius Jacobs,rec,espnbet,1.5,160,-220
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Malcolm Simmons,rec,espnbet,1.5,-180,135
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Mark Fletcher Jr.,rushY,espnbet,74.5,-115,-115
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Thomas Castellanos,rushY,espnbet,59.5,-120,-110
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,J'Koby Williams,rushY,espnbet,64.5,-110,-120
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Cameron Dickey,rushY,espnbet,24.5,-110,-120
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Javian Mallory,rushY,espnbet,29.5,-130,100
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Darian Mensah,rushY,espnbet,14.5,-120,-110
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Malachi Toney,rushY,espnbet,0.5,115,-150
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Darian Mensah,passY,underdog,287.5,-137,-137
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Thomas Castellanos,passY,underdog,239.5,-137,-137
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,J'Koby Williams,recY,underdog,27.5,-137,-137
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Mark Fletcher Jr.,recY,underdog,11.5,-137,-137
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Malachi Toney,recY,underdog,123.5,-137,-137
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Daylyn Upshaw,recY,underdog,33.5,-137,-137
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Malcolm Simmons,recY,underdog,25.5,-137,-137
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Cooper Barkate,recY,underdog,51.5,-137,-137
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Kenny Johnson,recY,underdog,60.5,-137,-137
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Micah Hudson,recY,underdog,23.5,-137,-137
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Coy Eakin,recY,underdog,23.5,-137,-137
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Vandrevius Jacobs,recY,underdog,12.5,-137,-137
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Elija Lofton,recY,underdog,26.5,-137,-137
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Terrance Carter Jr.,recY,underdog,30.5,-137,-137
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Javian Mallory,recY,underdog,5.5,-137,
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,J'Koby Williams,rec,underdog,2.5,-137,-137
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Darian Mensah,rushY,underdog,14.5,-137,-137
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Thomas Castellanos,rushY,underdog,61.5,-137,-137
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,J'Koby Williams,rushY,underdog,68.5,-137,-137
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Jordan Lyle,rushY,underdog,17.5,-137,-137
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Mark Fletcher Jr.,rushY,underdog,76.5,-137,-137
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Cameron Dickey,rushY,underdog,24.5,-137,-137
+2026-12-19T23:50:11+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Javian Mallory,rushY,underdog,30.5,-137,-137
 2026-12-19T18:11:49+00:00,72454370ae4133ce910736bd79a3035c,2026-12-19T20:30:00Z,Boise State @ Texas,Texas,Boise State,Arch Manning,passY,fanduel,250.5,-112,-112
 2026-12-19T18:11:49+00:00,72454370ae4133ce910736bd79a3035c,2026-12-19T20:30:00Z,Boise State @ Texas,Texas,Boise State,Maddux Madsen,passY,fanduel,195.5,-112,-112
 2026-12-19T18:11:49+00:00,72454370ae4133ce910736bd79a3035c,2026-12-19T20:30:00Z,Boise State @ Texas,Texas,Boise State,Ben Ford,recY,fanduel,11.5,-112,-112
@@ -129,244 +264,6 @@ ts,event,commence,game,home,away,player,stat,book,line,over,under
 2026-12-19T18:11:49+00:00,72454370ae4133ce910736bd79a3035c,2026-12-19T20:30:00Z,Boise State @ Texas,Texas,Boise State,Michael Terry III,rushY,underdog,30.5,-137,-137
 2026-12-19T18:11:49+00:00,72454370ae4133ce910736bd79a3035c,2026-12-19T20:30:00Z,Boise State @ Texas,Texas,Boise State,Derrek Cooper,rushY,underdog,41.5,-137,-137
 2026-12-19T18:11:49+00:00,72454370ae4133ce910736bd79a3035c,2026-12-19T20:30:00Z,Boise State @ Texas,Texas,Boise State,Rasean Jones,rushY,underdog,1.5,-137,-137
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Thomas Castellanos,passY,fanduel,242.5,-114,-114
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Darian Mensah,passY,fanduel,287.5,-114,-114
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Mark Fletcher Jr.,recY,fanduel,11.5,-114,-114
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Malachi Toney,recY,fanduel,122.5,-114,-114
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Micah Hudson,recY,fanduel,23.5,-114,-114
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Vandrevius Jacobs,recY,fanduel,12.5,-118,-112
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Cooper Barkate,recY,fanduel,51.5,-118,-112
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Coy Eakin,recY,fanduel,23.5,-114,-114
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Kenny Johnson,recY,fanduel,64.5,-114,-114
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,J'Koby Williams,recY,fanduel,24.5,-112,-118
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Daylyn Upshaw,recY,fanduel,33.5,-118,-112
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Terrance Carter Jr.,recY,fanduel,30.5,-114,-114
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Elija Lofton,recY,fanduel,26.5,-114,-114
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Micah Hudson,rec,fanduel,1.5,-158,118
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Vandrevius Jacobs,rec,fanduel,1.5,158,-215
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Daylyn Upshaw,rec,fanduel,3.5,124,-166
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Mark Fletcher Jr.,rec,fanduel,1.5,-148,112
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Coy Eakin,rec,fanduel,1.5,-180,134
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,J'Koby Williams,rec,fanduel,2.5,-102,-130
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Malachi Toney,rec,fanduel,9.5,-138,104
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Terrance Carter Jr.,rec,fanduel,2.5,-148,112
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Kenny Johnson,rec,fanduel,4.5,134,-180
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Cooper Barkate,rec,fanduel,4.5,106,-140
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Elija Lofton,rec,fanduel,2.5,-130,-102
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Javian Mallory,rushY,fanduel,30.5,-114,-114
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Darian Mensah,rushY,fanduel,14.5,-114,-114
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Thomas Castellanos,rushY,fanduel,62.5,-114,-114
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Mark Fletcher Jr.,rushY,fanduel,74.5,-114,-114
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Jordan Lyle,rushY,fanduel,20.5,-114,-114
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,J'Koby Williams,rushY,fanduel,68.5,-114,-114
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Cameron Dickey,rushY,fanduel,24.5,-114,-114
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Malachi Toney,rushY,fanduel,0.5,116,-154
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Darian Mensah,passY,williamhill_us,289.5,-114,-115
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Thomas Castellanos,passY,williamhill_us,243.5,-115,-115
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Daylyn Upshaw,recY,williamhill_us,34.5,-113,-118
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Vandrevius Jacobs,recY,williamhill_us,12.5,-128,-107
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Kenny Johnson,recY,williamhill_us,65.5,-117,-113
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Elija Lofton,recY,williamhill_us,26.5,-115,-115
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Malcolm Simmons,recY,williamhill_us,26.5,-115,
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Mark Fletcher Jr.,recY,williamhill_us,11.5,-114,-115
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Coy Eakin,recY,williamhill_us,24.5,-114,-115
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Cooper Barkate,recY,williamhill_us,52.5,-105,-128
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Micah Hudson,recY,williamhill_us,23.5,-115,-114
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,J'Koby Williams,recY,williamhill_us,24.5,-114,-115
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Terrance Carter Jr.,recY,williamhill_us,31.5,-112,-120
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Malachi Toney,recY,williamhill_us,122.5,-115,-114
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Mark Fletcher Jr.,rec,williamhill_us,1.5,-145,110
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Kenny Johnson,rec,williamhill_us,4.5,138,-190
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Malachi Toney,rec,williamhill_us,9.5,-143,108
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Elija Lofton,rec,williamhill_us,2.5,-124,-107
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Cooper Barkate,rec,williamhill_us,4.5,110,-155
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,J'Koby Williams,rec,williamhill_us,2.5,-113,-115
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Terrance Carter Jr.,rec,williamhill_us,2.5,-145,110
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Coy Eakin,rec,williamhill_us,1.5,-173,130
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Daylyn Upshaw,rec,williamhill_us,3.5,127,-180
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Micah Hudson,rec,williamhill_us,1.5,-150,113
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Darian Mensah,rushY,williamhill_us,15.5,-108,-125
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Thomas Castellanos,rushY,williamhill_us,62.5,-117,-114
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,J'Koby Williams,rushY,williamhill_us,68.5,-113,-120
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Jordan Lyle,rushY,williamhill_us,20.5,-122,-110
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Javian Mallory,rushY,williamhill_us,31.5,-114,-115
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Mark Fletcher Jr.,rushY,williamhill_us,75.5,-113,-117
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Cameron Dickey,rushY,williamhill_us,24.5,-112,-120
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Darian Mensah,passY,espnbet,289.5,-110,-120
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Thomas Castellanos,passY,espnbet,242.5,-120,-110
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Cooper Barkate,recY,espnbet,54.5,-105,-125
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Kenny Johnson,recY,espnbet,64.5,-120,-110
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Malachi Toney,recY,espnbet,124.5,-105,-125
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Terrance Carter Jr.,recY,espnbet,33.5,-105,-125
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Daylyn Upshaw,recY,espnbet,34.5,-120,-110
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Elija Lofton,recY,espnbet,29.5,100,-130
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Micah Hudson,recY,espnbet,25.5,-105,-125
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,J'Koby Williams,recY,espnbet,24.5,-125,-105
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Coy Eakin,recY,espnbet,24.5,-110,-120
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Mark Fletcher Jr.,recY,espnbet,11.5,-120,-110
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Malcolm Simmons,recY,espnbet,29.5,-110,-120
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Vandrevius Jacobs,recY,espnbet,14.5,-105,-125
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Malachi Toney,rec,espnbet,10.5,100,-130
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Kenny Johnson,rec,espnbet,4.5,125,-160
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Cooper Barkate,rec,espnbet,4.5,105,-135
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Terrance Carter Jr.,rec,espnbet,2.5,-150,115
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Elija Lofton,rec,espnbet,2.5,-120,-110
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Daylyn Upshaw,rec,espnbet,2.5,-180,135
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,J'Koby Williams,rec,espnbet,2.5,105,-135
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Mark Fletcher Jr.,rec,espnbet,1.5,-150,115
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Coy Eakin,rec,espnbet,1.5,-180,135
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Micah Hudson,rec,espnbet,1.5,-155,120
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Vandrevius Jacobs,rec,espnbet,1.5,160,-220
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Malcolm Simmons,rec,espnbet,1.5,-190,140
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Mark Fletcher Jr.,rushY,espnbet,69.5,-125,-105
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Thomas Castellanos,rushY,espnbet,59.5,-125,-105
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,J'Koby Williams,rushY,espnbet,64.5,-120,-110
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Cameron Dickey,rushY,espnbet,24.5,-105,-125
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Javian Mallory,rushY,espnbet,29.5,-130,100
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Darian Mensah,rushY,espnbet,14.5,-130,100
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Malachi Toney,rushY,espnbet,0.5,115,-150
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Thomas Castellanos,passY,underdog,242.5,-137,-137
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Darian Mensah,passY,underdog,287.5,-137,-137
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Mark Fletcher Jr.,recY,underdog,11.5,-137,-137
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,J'Koby Williams,recY,underdog,24.5,-137,-137
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Malachi Toney,recY,underdog,122.5,-137,-137
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Coy Eakin,recY,underdog,23.5,-137,-137
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Kenny Johnson,recY,underdog,64.5,-137,-137
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Vandrevius Jacobs,recY,underdog,12.5,-137,-137
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Daylyn Upshaw,recY,underdog,33.5,-137,-137
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Cooper Barkate,recY,underdog,51.5,-137,-137
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Micah Hudson,recY,underdog,23.5,-137,-137
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Terrance Carter Jr.,recY,underdog,30.5,-137,-137
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Elija Lofton,recY,underdog,26.5,-137,-137
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Javian Mallory,recY,underdog,4.5,-137,
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,J'Koby Williams,rec,underdog,2.5,-137,-137
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Thomas Castellanos,rushY,underdog,62.5,-137,-137
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Darian Mensah,rushY,underdog,14.5,-137,-137
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Mark Fletcher Jr.,rushY,underdog,74.5,-137,-137
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Jordan Lyle,rushY,underdog,20.5,-137,-137
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,J'Koby Williams,rushY,underdog,68.5,-137,-137
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Cameron Dickey,rushY,underdog,24.5,-137,-137
-2026-12-19T18:11:49+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Javian Mallory,rushY,underdog,30.5,-137,-137
-2026-12-18T21:51:23+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,George MacIntyre,passY,fanduel,141.5,-114,-114
-2026-12-18T21:51:23+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,Hank Brown,passY,fanduel,151.5,-114,-114
-2026-12-18T21:51:23+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,Dasaahn Brame,recY,fanduel,24.5,-112,-118
-2026-12-18T21:51:23+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,Reece Vander Zee,recY,fanduel,31.5,-114,-114
-2026-12-18T21:51:23+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,Radarious Jackson,recY,fanduel,23.5,-112,-118
-2026-12-18T21:51:23+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,DJ Vonnahme,recY,fanduel,29.5,-118,-112
-2026-12-18T21:51:23+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,Braylon Staley,recY,fanduel,38.5,-118,-114
-2026-12-18T21:51:23+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,L.J. Phillips Jr.,recY,fanduel,5.5,-110,-120
-2026-12-18T21:51:23+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,DeSean Bishop,recY,fanduel,8.5,-114,-114
-2026-12-18T21:51:23+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,Tony Diaz,recY,fanduel,39.5,-114,-114
-2026-12-18T21:51:23+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,DJ Vonnahme,rec,fanduel,2.5,-158,118
-2026-12-18T21:51:23+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,Radarious Jackson,rec,fanduel,1.5,-158,118
-2026-12-18T21:51:23+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,L.J. Phillips Jr.,rec,fanduel,1.5,134,-180
-2026-12-18T21:51:23+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,DeSean Bishop,rec,fanduel,1.5,-114,-114
-2026-12-18T21:51:23+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,Tony Diaz,rec,fanduel,3.5,116,-154
-2026-12-18T21:51:23+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,Dasaahn Brame,rec,fanduel,2.5,-130,-102
-2026-12-18T21:51:23+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,Braylon Staley,rec,fanduel,4.5,116,-154
-2026-12-18T21:51:23+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,Reece Vander Zee,rec,fanduel,2.5,-148,112
-2026-12-18T21:51:23+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,DeSean Bishop,rushY,fanduel,95.5,-114,-114
-2026-12-18T21:51:23+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,L.J. Phillips Jr.,rushY,fanduel,65.5,-114,-114
-2026-12-18T21:51:23+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,Hank Brown,rushY,fanduel,14.5,-114,-114
-2026-12-18T21:51:23+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,Xavier Williams,rushY,fanduel,20.5,-114,-114
-2026-12-18T21:51:23+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,Javin Gordon,rushY,fanduel,38.5,-112,-118
-2026-12-18T21:51:23+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,George MacIntyre,passY,williamhill_us,144.5,-108,-125
-2026-12-18T21:51:23+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,Hank Brown,passY,williamhill_us,153.5,-114,-115
-2026-12-18T21:51:23+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,Tony Diaz,recY,williamhill_us,40.5,-114,-115
-2026-12-18T21:51:23+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,DeSean Bishop,recY,williamhill_us,8.5,-112,-118
-2026-12-18T21:51:23+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,Radarious Jackson,recY,williamhill_us,22.5,-117,-114
-2026-12-18T21:51:23+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,DJ Vonnahme,recY,williamhill_us,30.5,-112,-118
-2026-12-18T21:51:23+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,Dasaahn Brame,recY,williamhill_us,25.5,-112,-120
-2026-12-18T21:51:23+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,Braylon Staley,recY,williamhill_us,41.5,-115,-114
-2026-12-18T21:51:23+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,Reece Vander Zee,recY,williamhill_us,31.5,-115,-115
-2026-12-18T21:51:23+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,Tony Diaz,rec,williamhill_us,3.5,114,-150
-2026-12-18T21:51:23+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,DJ Vonnahme,rec,williamhill_us,2.5,-170,121
-2026-12-18T21:51:23+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,Radarious Jackson,rec,williamhill_us,1.5,-159,121
-2026-12-18T21:51:23+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,Braylon Staley,rec,williamhill_us,4.5,112,-148
-2026-12-18T21:51:23+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,DeSean Bishop,rec,williamhill_us,1.5,-120,-110
-2026-12-18T21:51:23+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,Reece Vander Zee,rec,williamhill_us,2.5,-136,103
-2026-12-18T21:51:23+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,Dasaahn Brame,rec,williamhill_us,2.5,-137,105
-2026-12-18T21:51:23+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,Javin Gordon,rushY,williamhill_us,39.5,-117,-113
-2026-12-18T21:51:23+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,Hank Brown,rushY,williamhill_us,14.5,-112,-120
-2026-12-18T21:51:23+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,L.J. Phillips Jr.,rushY,williamhill_us,65.5,-115,-115
-2026-12-18T21:51:23+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,DeSean Bishop,rushY,williamhill_us,95.5,-117,-114
-2026-12-18T21:51:23+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,Xavier Williams,rushY,williamhill_us,21.5,-114,-115
-2026-12-18T21:51:23+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,George MacIntyre,passY,betmgm,151.5,-115,-115
-2026-12-18T21:51:23+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,Hank Brown,passY,betmgm,151.5,-115,-115
-2026-12-18T21:51:23+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,Radarious Jackson,recY,betmgm,21.5,-115,-115
-2026-12-18T21:51:23+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,Tony Diaz,recY,betmgm,39.5,-111,-120
-2026-12-18T21:51:23+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,Braylon Staley,recY,betmgm,41.5,-115,-115
-2026-12-18T21:51:23+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,DJ Vonnahme,recY,betmgm,30.5,-115,-115
-2026-12-18T21:51:23+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,Dasaahn Brame,recY,betmgm,23.5,-115,-115
-2026-12-18T21:51:23+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,Reece Vander Zee,recY,betmgm,30.5,-115,-115
-2026-12-18T21:51:23+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,L.J. Phillips Jr.,rushY,betmgm,63.5,-115,-115
-2026-12-18T21:51:23+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,Xavier Williams,rushY,betmgm,20.5,-115,-115
-2026-12-18T21:51:23+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,Javin Gordon,rushY,betmgm,38.5,-111,-118
-2026-12-18T21:51:23+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,Hank Brown,rushY,betmgm,12.5,-120,-111
-2026-12-18T21:51:23+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,DeSean Bishop,rushY,betmgm,94.5,-115,-115
-2026-12-18T21:51:23+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,Hank Brown,passY,espnbet,154.5,-110,-120
-2026-12-18T21:51:23+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,George MacIntyre,passY,espnbet,134.5,-125,-105
-2026-12-18T21:51:23+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,Braylon Staley,recY,espnbet,44.5,100,-130
-2026-12-18T21:51:23+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,Tony Diaz,recY,espnbet,39.5,-130,100
-2026-12-18T21:51:23+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,Reece Vander Zee,recY,espnbet,29.5,-135,105
-2026-12-18T21:51:23+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,DJ Vonnahme,recY,espnbet,29.5,-130,100
-2026-12-18T21:51:23+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,L.J. Phillips Jr.,recY,espnbet,6.5,100,-130
-2026-12-18T21:51:23+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,DeSean Bishop,recY,espnbet,9.5,-110,-120
-2026-12-18T21:51:23+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,Braylon Staley,rec,espnbet,4.5,115,-150
-2026-12-18T21:51:23+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,DJ Vonnahme,rec,espnbet,2.5,-160,125
-2026-12-18T21:51:23+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,Reece Vander Zee,rec,espnbet,2.5,-140,110
-2026-12-18T21:51:23+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,Tony Diaz,rec,espnbet,3.5,115,-150
-2026-12-18T21:51:23+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,L.J. Phillips Jr.,rec,espnbet,1.5,135,-180
-2026-12-18T21:51:23+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,DeSean Bishop,rec,espnbet,1.5,-115,-115
-2026-12-18T21:51:23+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,Radarious Jackson,rec,espnbet,1.5,-155,120
-2026-12-18T21:51:23+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,DeSean Bishop,rushY,espnbet,94.5,-125,-105
-2026-12-18T21:51:23+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,L.J. Phillips Jr.,rushY,espnbet,64.5,-120,-110
-2026-12-18T21:51:23+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,Xavier Williams,rushY,espnbet,24.5,105,-135
-2026-12-18T21:51:23+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,Hank Brown,rushY,espnbet,14.5,-120,-110
-2026-12-18T21:51:23+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,George MacIntyre,passY,underdog,141.5,-137,-137
-2026-12-18T21:51:23+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,Hank Brown,passY,underdog,151.5,-137,-137
-2026-12-18T21:51:23+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,DeSean Bishop,recY,underdog,8.5,-137,-137
-2026-12-18T21:51:23+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,L.J. Phillips Jr.,recY,underdog,5.5,-137,-137
-2026-12-18T21:51:23+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,Braeden Jackson,recY,underdog,9.5,-137,
-2026-12-18T21:51:23+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,Tony Diaz,recY,underdog,39.5,-137,-137
-2026-12-18T21:51:23+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,Reece Vander Zee,recY,underdog,31.5,-137,-137
-2026-12-18T21:51:23+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,Radarious Jackson,recY,underdog,23.5,-137,-137
-2026-12-18T21:51:23+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,Braylon Staley,recY,underdog,38.5,-137,-137
-2026-12-18T21:51:23+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,Dasaahn Brame,recY,underdog,24.5,-137,-137
-2026-12-18T21:51:23+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,DJ Vonnahme,recY,underdog,29.5,-137,-137
-2026-12-18T21:51:23+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,Addison Ostrenga,recY,underdog,2.5,-137,
-2026-12-18T21:51:23+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,DeSean Bishop,rec,underdog,1.5,-137,-137
-2026-12-18T21:51:23+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,Braeden Jackson,rec,underdog,1.5,-137,
-2026-12-18T21:51:23+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,Hank Brown,rushY,underdog,14.5,-137,-137
-2026-12-18T21:51:23+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,DeSean Bishop,rushY,underdog,95.5,-137,-137
-2026-12-18T21:51:23+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,Xavier Williams,rushY,underdog,20.5,-137,-137
-2026-12-18T21:51:23+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,Javin Gordon,rushY,underdog,38.5,-137,-137
-2026-12-18T21:51:23+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,L.J. Phillips Jr.,rushY,underdog,65.5,-137,-137
-2026-12-18T21:51:23+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,Braeden Jackson,rushY,underdog,6.5,-137,
-2026-12-19T00:52:10+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,George MacIntyre,passY,prizepicks,141.5,-137,-137
-2026-12-19T00:52:10+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,Addison Ostrenga,recY,prizepicks,2.5,-137,-137
-2026-12-19T00:52:10+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,Tony Diaz,rec,prizepicks,3.0,-137,-137
-2026-12-19T00:52:10+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,Hank Brown,passY,prizepicks,151.5,-137,-137
-2026-12-19T00:52:10+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,George MacIntyre,rushY,prizepicks,0.5,-137,-137
-2026-12-19T00:52:10+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,L.J. Phillips Jr.,rushY,prizepicks,65.5,-137,-137
-2026-12-19T00:52:10+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,Xavier Williams,rushY,prizepicks,20.5,-137,-137
-2026-12-19T00:52:10+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,Braylon Staley,rec,prizepicks,4.0,-137,-137
-2026-12-19T00:52:10+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,Braylon Staley,recY,prizepicks,38.5,-137,-137
-2026-12-19T00:52:10+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,Reece Vander Zee,recY,prizepicks,31.5,-137,-137
-2026-12-19T00:52:10+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,DJ Vonnahme,recY,prizepicks,29.5,-137,-137
-2026-12-19T00:52:10+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,DeSean Bishop,rec,prizepicks,1.5,-137,-137
-2026-12-19T00:52:10+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,Tony Diaz,recY,prizepicks,39.5,-137,-137
-2026-12-19T00:52:10+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,Tony Diaz,rushY,prizepicks,3.5,-137,-137
-2026-12-19T00:52:10+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,Braeden Jackson,rec,prizepicks,1.5,-137,-137
-2026-12-19T00:52:10+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,Radarious Jackson,recY,prizepicks,23.5,-137,-137
-2026-12-19T00:52:10+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,Javin Gordon,rushY,prizepicks,38.5,-137,-137
-2026-12-19T00:52:10+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,DeSean Bishop,recY,prizepicks,8.5,-137,-137
-2026-12-19T00:52:10+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,L.J. Phillips Jr.,recY,prizepicks,5.5,-137,-137
-2026-12-19T00:52:10+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,DeSean Bishop,rushY,prizepicks,95.5,-137,-137
-2026-12-19T00:52:10+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,Hank Brown,rushY,prizepicks,14.5,-137,-137
-2026-12-19T00:52:10+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,Dasaahn Brame,recY,prizepicks,24.5,-137,-137
-2026-12-19T00:52:10+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,Braeden Jackson,recY,prizepicks,9.5,-137,-137
-2026-12-19T00:52:10+00:00,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Iowa @ Tennessee,Tennessee,Iowa,Braeden Jackson,rushY,prizepicks,6.5,-137,-137
 2026-12-19T18:11:57+00:00,72454370ae4133ce910736bd79a3035c,2026-12-19T20:30:00Z,Boise State @ Texas,Texas,Boise State,Arch Manning,rushY,prizepicks,23.5,-137,-137
 2026-12-19T18:11:57+00:00,72454370ae4133ce910736bd79a3035c,2026-12-19T20:30:00Z,Boise State @ Texas,Texas,Boise State,Emmett Mosley V,recY,prizepicks,51.5,-137,-137
 2026-12-19T18:11:57+00:00,72454370ae4133ce910736bd79a3035c,2026-12-19T20:30:00Z,Boise State @ Texas,Texas,Boise State,Akeem Wright,recY,prizepicks,23.5,-137,-137
@@ -376,52 +273,52 @@ ts,event,commence,game,home,away,player,stat,book,line,over,under
 2026-12-19T18:11:57+00:00,72454370ae4133ce910736bd79a3035c,2026-12-19T20:30:00Z,Boise State @ Texas,Texas,Boise State,Dylan Riley,rushY,prizepicks,50.5,-137,-137
 2026-12-19T18:11:57+00:00,72454370ae4133ce910736bd79a3035c,2026-12-19T20:30:00Z,Boise State @ Texas,Texas,Boise State,Maddux Madsen,rushY,prizepicks,5.5,-137,-137
 2026-12-19T18:11:57+00:00,72454370ae4133ce910736bd79a3035c,2026-12-19T20:30:00Z,Boise State @ Texas,Texas,Boise State,Jermaine Bishop Jr.,recY,prizepicks,20.5,-137,-137
-2026-12-19T18:11:57+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Micah Hudson,recY,prizepicks,23.5,-137,-137
-2026-12-19T18:11:57+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Terrance Carter Jr.,recY,prizepicks,30.5,-137,-137
-2026-12-19T18:11:57+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Kenny Johnson,rec,prizepicks,4.0,-137,-137
-2026-12-19T18:11:57+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Kenny Johnson,recY,prizepicks,64.5,-137,-137
-2026-12-19T18:11:57+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Cameron Dickey,rushY,prizepicks,24.5,-137,-137
 2026-12-19T18:11:57+00:00,72454370ae4133ce910736bd79a3035c,2026-12-19T20:30:00Z,Boise State @ Texas,Texas,Boise State,Dylan Riley,recY,prizepicks,13.5,-137,-137
-2026-12-19T18:11:57+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Cooper Barkate,rec,prizepicks,4.0,-137,-137
 2026-12-19T18:11:57+00:00,72454370ae4133ce910736bd79a3035c,2026-12-19T20:30:00Z,Boise State @ Texas,Texas,Boise State,Cam Coleman,recY,prizepicks,43.5,-137,-137
-2026-12-19T18:11:57+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Elija Lofton,recY,prizepicks,26.5,-137,-137
-2026-12-19T18:11:57+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Darian Mensah,passY,prizepicks,287.5,-137,-137
 2026-12-19T18:11:57+00:00,72454370ae4133ce910736bd79a3035c,2026-12-19T20:30:00Z,Boise State @ Texas,Texas,Boise State,Dylan Riley,rec,prizepicks,2.0,-137,-137
 2026-12-19T18:11:57+00:00,72454370ae4133ce910736bd79a3035c,2026-12-19T20:30:00Z,Boise State @ Texas,Texas,Boise State,Rasean Jones,recY,prizepicks,63.5,-137,-137
-2026-12-19T18:11:57+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Javian Mallory,rushY,prizepicks,30.5,-137,-137
-2026-12-19T18:11:57+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Darian Mensah,rushY,prizepicks,14.5,-137,-137
-2026-12-19T18:11:57+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Thomas Castellanos,passY,prizepicks,242.5,-137,-137
-2026-12-19T18:11:57+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Thomas Castellanos,rushY,prizepicks,62.5,-137,-137
-2026-12-19T18:11:57+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Daylyn Upshaw,recY,prizepicks,32.5,-137,-137
 2026-12-19T18:11:57+00:00,72454370ae4133ce910736bd79a3035c,2026-12-19T20:30:00Z,Boise State @ Texas,Texas,Boise State,Emmett Mosley V,rec,prizepicks,3.5,-137,-137
-2026-12-19T18:11:57+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Coy Eakin,recY,prizepicks,23.5,-137,-137
-2026-12-19T18:11:57+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,J'Koby Williams,rushY,prizepicks,68.5,-137,-137
-2026-12-19T18:11:57+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,J'Koby Williams,recY,prizepicks,24.5,-137,-137
-2026-12-19T18:11:57+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Vandrevius Jacobs,recY,prizepicks,12.5,-137,-137
 2026-12-19T18:11:57+00:00,72454370ae4133ce910736bd79a3035c,2026-12-19T20:30:00Z,Boise State @ Texas,Texas,Boise State,Derrek Cooper,rushY,prizepicks,41.5,-137,-137
-2026-12-19T18:11:57+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Malachi Toney,recY,prizepicks,122.5,-137,-137
-2026-12-19T18:11:57+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Cooper Barkate,recY,prizepicks,51.5,-137,-137
 2026-12-19T18:11:57+00:00,72454370ae4133ce910736bd79a3035c,2026-12-19T20:30:00Z,Boise State @ Texas,Texas,Boise State,Raleek Brown,recY,prizepicks,16.5,-137,-137
 2026-12-19T18:11:57+00:00,72454370ae4133ce910736bd79a3035c,2026-12-19T20:30:00Z,Boise State @ Texas,Texas,Boise State,Matt Wagner,rec,prizepicks,2.5,-137,-137
-2026-12-19T18:11:57+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Malachi Toney,rec,prizepicks,10.0,-137,-137
 2026-12-19T18:11:57+00:00,72454370ae4133ce910736bd79a3035c,2026-12-19T20:30:00Z,Boise State @ Texas,Texas,Boise State,Sire Gaines,recY,prizepicks,3.5,-137,-137
 2026-12-19T18:11:57+00:00,72454370ae4133ce910736bd79a3035c,2026-12-19T20:30:00Z,Boise State @ Texas,Texas,Boise State,Emaree Winston,recY,prizepicks,9.5,-137,-137
 2026-12-19T18:11:57+00:00,72454370ae4133ce910736bd79a3035c,2026-12-19T20:30:00Z,Boise State @ Texas,Texas,Boise State,Michael Terry III,rushY,prizepicks,30.5,-137,-137
 2026-12-19T18:11:57+00:00,72454370ae4133ce910736bd79a3035c,2026-12-19T20:30:00Z,Boise State @ Texas,Texas,Boise State,Rasean Jones,rushY,prizepicks,1.5,-137,-137
 2026-12-19T18:11:57+00:00,72454370ae4133ce910736bd79a3035c,2026-12-19T20:30:00Z,Boise State @ Texas,Texas,Boise State,Matt Wagner,recY,prizepicks,24.5,-137,-137
-2026-12-19T18:11:57+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Elija Lofton,rec,prizepicks,2.5,-137,-137
 2026-12-19T18:11:57+00:00,72454370ae4133ce910736bd79a3035c,2026-12-19T20:30:00Z,Boise State @ Texas,Texas,Boise State,Sire Gaines,rushY,prizepicks,40.5,-137,-137
 2026-12-19T18:11:57+00:00,72454370ae4133ce910736bd79a3035c,2026-12-19T20:30:00Z,Boise State @ Texas,Texas,Boise State,Rasean Jones,rec,prizepicks,5.0,-137,-137
 2026-12-19T18:11:57+00:00,72454370ae4133ce910736bd79a3035c,2026-12-19T20:30:00Z,Boise State @ Texas,Texas,Boise State,Ryan Wingo,recY,prizepicks,70.5,-137,-137
-2026-12-19T18:11:57+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Jordan Lyle,rushY,prizepicks,20.5,-137,-137
-2026-12-19T18:11:57+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Mark Fletcher Jr.,rushY,prizepicks,74.5,-137,-137
-2026-12-19T18:11:57+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Mark Fletcher Jr.,recY,prizepicks,11.5,-137,-137
-2026-12-19T18:11:57+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Javian Mallory,recY,prizepicks,4.5,-137,-137
-2026-12-19T18:11:57+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Malcolm Simmons,recY,prizepicks,28.5,-137,-137
 2026-12-19T18:11:57+00:00,72454370ae4133ce910736bd79a3035c,2026-12-19T20:30:00Z,Boise State @ Texas,Texas,Boise State,Maddux Madsen,passY,prizepicks,195.5,-137,-137
 2026-12-19T18:11:57+00:00,72454370ae4133ce910736bd79a3035c,2026-12-19T20:30:00Z,Boise State @ Texas,Texas,Boise State,Qumonte Williams Jr.,recY,prizepicks,6.5,-137,-137
-2026-12-19T18:11:57+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,J'Koby Williams,rec,prizepicks,2.5,-137,-137
 2026-12-19T18:11:57+00:00,72454370ae4133ce910736bd79a3035c,2026-12-19T20:30:00Z,Boise State @ Texas,Texas,Boise State,Raleek Brown,rec,prizepicks,2.5,-137,-137
 2026-12-19T18:11:57+00:00,72454370ae4133ce910736bd79a3035c,2026-12-19T20:30:00Z,Boise State @ Texas,Texas,Boise State,Ben Ford,rec,prizepicks,1.5,-137,-137
 2026-12-19T18:11:57+00:00,72454370ae4133ce910736bd79a3035c,2026-12-19T20:30:00Z,Boise State @ Texas,Texas,Boise State,Ben Ford,recY,prizepicks,11.5,-137,-137
 2026-12-19T18:11:57+00:00,72454370ae4133ce910736bd79a3035c,2026-12-19T20:30:00Z,Boise State @ Texas,Texas,Boise State,Arch Manning,passY,prizepicks,250.5,-137,-137
+2026-12-19T23:50:16+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Micah Hudson,recY,prizepicks,23.5,-137,-137
+2026-12-19T23:50:16+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Terrance Carter Jr.,recY,prizepicks,30.5,-137,-137
+2026-12-19T23:50:16+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Kenny Johnson,rec,prizepicks,4.0,-137,-137
+2026-12-19T23:50:16+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Cameron Dickey,rushY,prizepicks,24.5,-137,-137
+2026-12-19T23:50:16+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Cooper Barkate,rec,prizepicks,4.0,-137,-137
+2026-12-19T23:50:16+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Elija Lofton,recY,prizepicks,26.5,-137,-137
+2026-12-19T23:50:16+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Darian Mensah,passY,prizepicks,287.5,-137,-137
+2026-12-19T23:50:16+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Darian Mensah,rushY,prizepicks,14.5,-137,-137
+2026-12-19T23:50:16+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Daylyn Upshaw,recY,prizepicks,32.5,-137,-137
+2026-12-19T23:50:16+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Coy Eakin,recY,prizepicks,23.5,-137,-137
+2026-12-19T23:50:16+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,J'Koby Williams,rushY,prizepicks,68.5,-137,-137
+2026-12-19T23:50:16+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Vandrevius Jacobs,recY,prizepicks,12.5,-137,-137
+2026-12-19T23:50:16+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Cooper Barkate,recY,prizepicks,51.5,-137,-137
+2026-12-19T23:50:16+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Malachi Toney,rec,prizepicks,10.0,-137,-137
+2026-12-19T23:50:16+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Mark Fletcher Jr.,recY,prizepicks,11.5,-137,-137
+2026-12-19T23:50:16+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Javian Mallory,rushY,prizepicks,30.5,-137,-137
+2026-12-19T23:50:16+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Thomas Castellanos,passY,prizepicks,239.5,-137,-137
+2026-12-19T23:50:16+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Thomas Castellanos,rushY,prizepicks,61.5,-137,-137
+2026-12-19T23:50:16+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Kenny Johnson,recY,prizepicks,60.5,-137,-137
+2026-12-19T23:50:16+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Mark Fletcher Jr.,rushY,prizepicks,76.5,-137,-137
+2026-12-19T23:50:16+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Malachi Toney,recY,prizepicks,123.5,-137,-137
+2026-12-19T23:50:16+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Malcolm Simmons,recY,prizepicks,25.5,-137,-137
+2026-12-19T23:50:16+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Javian Mallory,recY,prizepicks,3.5,-137,-137
+2026-12-19T23:50:16+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,J'Koby Williams,rec,prizepicks,2.5,-137,-137
+2026-12-19T23:50:16+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Elija Lofton,rec,prizepicks,2.5,-137,-137
+2026-12-19T23:50:16+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,J'Koby Williams,recY,prizepicks,27.5,-137,-137
+2026-12-19T23:50:16+00:00,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Texas Tech @ Miami,Miami,Texas Tech,Jordan Lyle,rushY,prizepicks,17.5,-137,-137
