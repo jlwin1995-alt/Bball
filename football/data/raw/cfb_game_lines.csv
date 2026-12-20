@@ -1590,7 +1590,7 @@ id,season,week,home,away,home_spread,total,n_spread,n_total,open_spread,open_tot
 401874418,2026,18,Pittsburgh,James Madison,5.25,51.5,2,2,2.5,53.75
 401874419,2026,18,North Carolina,Illinois,-6.5,47.75,2,2,-3.75,48.5
 401874422,2026,18,UCF,Minnesota,-3.0,41.5,2,2,-3.5,41.5
-401874423,2026,18,Virginia Tech,Army,-2.5,49.5,2,2,-3.5,50.5
+401874423,2026,18,Virginia Tech,Army,-2.25,49.5,2,2,-3.5,50.5
 401874424,2026,19,South Carolina,East Carolina,-14.5,46.75,2,2,-12.0,45.5
 401874425,2026,19,Clemson,Oklahoma State,-2.5,51.5,2,2,-1.75,51.75
 401874426,2026,19,Oregon,Houston,-3.25,56.5,2,2,-4.0,55.75
@@ -1617,3 +1617,4 @@ id,season,week,home,away,home_spread,total,n_spread,n_total,open_spread,open_tot
 401874342,2026,19,Georgia,BYU,-17.25,49.5,2,2,-17.25,48.5
 401874298,2026,17,Miami,Texas Tech,-8.5,61.5,2,2,-6.75,64.0
 401874320,2026,19,Notre Dame,Iowa,-10.0,43.25,2,2,-9.75,43.25
+401934117,2026,20,Montana State,South Dakota State,-1.5,50.5,1,1,-1.5,50.5
