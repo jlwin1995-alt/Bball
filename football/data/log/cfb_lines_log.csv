@@ -5591,24 +5591,42 @@ commence,game,player_id,name,team,stat,cons_line,cons_p_over,n_books,pp_line,ud_
 2026-12-20T00:30:00Z,Texas Tech @ Miami,4867887,Terrance Carter,Texas Tech,recY,30.5,0.5,1,30.5,30.5,2026-12-19T23:58:38+00:00,16
 2026-12-20T00:30:00Z,Texas Tech @ Miami,4773919,Thomas Castellanos,Texas Tech,passY,239.5,0.5,1,239.5,239.5,2026-12-19T23:58:38+00:00,16
 2026-12-20T00:30:00Z,Texas Tech @ Miami,4773919,Thomas Castellanos,Texas Tech,rushY,60.5,0.5,1,61.5,61.5,2026-12-19T23:58:38+00:00,16
-2026-12-21T19:30:00Z,Western Michigan @ Texas State,5164351,Aveion Chenault,Western Michigan,rec,,,,3.5,3.5,2026-12-20T20:30:13+00:00,16
-2026-12-21T19:30:00Z,Western Michigan @ Texas State,5164351,Aveion Chenault,Western Michigan,recY,,,,45.5,41.5,2026-12-20T20:30:13+00:00,16
-2026-12-21T19:30:00Z,Western Michigan @ Texas State,5075962,Baylin Brooks,Western Michigan,rec,,,,2.5,2.5,2026-12-20T20:30:13+00:00,16
-2026-12-21T19:30:00Z,Western Michigan @ Texas State,5075962,Baylin Brooks,Western Michigan,recY,,,,22.5,25.5,2026-12-20T20:30:13+00:00,16
-2026-12-21T19:30:00Z,Western Michigan @ Texas State,5152414,Beau Sparks,Texas State,rec,,,,5.5,,2026-12-20T20:30:13+00:00,16
-2026-12-21T19:30:00Z,Western Michigan @ Texas State,5152414,Beau Sparks,Texas State,recY,,,,71.5,82.5,2026-12-20T20:30:13+00:00,16
-2026-12-21T19:30:00Z,Western Michigan @ Texas State,5148803,Brad Jackson,Texas State,passY,,,,214.5,,2026-12-20T20:30:13+00:00,16
-2026-12-21T19:30:00Z,Western Michigan @ Texas State,5148803,Brad Jackson,Texas State,rushY,,,,52.5,49.5,2026-12-20T20:30:13+00:00,16
-2026-12-21T19:30:00Z,Western Michigan @ Texas State,5074245,Broc Lowry,Western Michigan,passY,,,,151.5,149.5,2026-12-20T20:30:13+00:00,16
-2026-12-21T19:30:00Z,Western Michigan @ Texas State,5074245,Broc Lowry,Western Michigan,rushY,,,,32.5,33.5,2026-12-20T20:30:13+00:00,16
-2026-12-21T19:30:00Z,Western Michigan @ Texas State,4917858,Cole Cabana,Western Michigan,rushY,,,,36.5,,2026-12-20T20:30:13+00:00,16
-2026-12-21T19:30:00Z,Western Michigan @ Texas State,5216509,Davian Jackson,Texas State,rushY,,,,41.5,,2026-12-20T20:30:13+00:00,16
-2026-12-21T19:30:00Z,Western Michigan @ Texas State,5155273,Egypt Nelson,Western Michigan,recY,,,,22.5,,2026-12-20T20:30:13+00:00,16
-2026-12-21T19:30:00Z,Western Michigan @ Texas State,5085006,Jalen Buckley,Western Michigan,recY,,,,7.5,4.5,2026-12-20T20:30:13+00:00,16
-2026-12-21T19:30:00Z,Western Michigan @ Texas State,5085006,Jalen Buckley,Western Michigan,rushY,,,,92.5,97.5,2026-12-20T20:30:13+00:00,16
-2026-12-21T19:30:00Z,Western Michigan @ Texas State,5088888,Torrance Burgess Jr.,Texas State,recY,,,,17.5,15.5,2026-12-20T20:30:13+00:00,16
-2026-12-21T19:30:00Z,Western Michigan @ Texas State,5088888,Torrance Burgess Jr.,Texas State,rushY,,,,101.5,103.5,2026-12-20T20:30:13+00:00,16
-2026-12-21T19:30:00Z,Western Michigan @ Texas State,5236321,Tucker Cusano,Texas State,recY,,,,27.5,,2026-12-20T20:30:13+00:00,16
-2026-12-21T19:30:00Z,Western Michigan @ Texas State,5085497,Ty Stamey,Texas State,recY,,,,15.5,12.5,2026-12-20T20:30:13+00:00,16
-2026-12-21T19:30:00Z,Western Michigan @ Texas State,5138042,Zechariah Sample,Texas State,rec,,,,3.5,3.5,2026-12-20T20:30:13+00:00,16
-2026-12-21T19:30:00Z,Western Michigan @ Texas State,5138042,Zechariah Sample,Texas State,recY,,,,52.5,53.5,2026-12-20T20:30:13+00:00,16
+2026-12-21T16:00:00Z,App State @ Middle Tennessee,4685436,Antonio Martin,Middle Tennessee,rushY,72.5,0.5,1,72.5,,2026-12-20T23:21:01+00:00,16
+2026-12-21T16:00:00Z,App State @ Middle Tennessee,5091830,Cam'Ron Lacy,Middle Tennessee,rec,5.5,0.4415,1,,,2026-12-20T23:21:01+00:00,16
+2026-12-21T16:00:00Z,App State @ Middle Tennessee,5091830,Cam'Ron Lacy,Middle Tennessee,recY,58.5,0.5,1,58.5,,2026-12-20T23:21:01+00:00,16
+2026-12-21T16:00:00Z,App State @ Middle Tennessee,5092352,Chris Lofton,App State,rec,4.5,0.433,1,,,2026-12-20T23:21:01+00:00,16
+2026-12-21T16:00:00Z,App State @ Middle Tennessee,5092352,Chris Lofton,App State,recY,49.5,0.5,1,49.5,,2026-12-20T23:21:01+00:00,16
+2026-12-21T16:00:00Z,App State @ Middle Tennessee,4885469,Darrin Fugitt,App State,rec,3.5,0.4718,1,3.5,,2026-12-20T23:21:01+00:00,16
+2026-12-21T16:00:00Z,App State @ Middle Tennessee,4885469,Darrin Fugitt,App State,recY,29.5,0.5,1,29.5,,2026-12-20T23:21:01+00:00,16
+2026-12-21T16:00:00Z,App State @ Middle Tennessee,5156152,Jaquari Lewis,App State,rushY,92.5,0.5,1,92.5,,2026-12-20T23:21:01+00:00,16
+2026-12-21T16:00:00Z,App State @ Middle Tennessee,4870999,Malachi Singleton,App State,passY,229.5,0.5,1,229.5,,2026-12-20T23:21:01+00:00,16
+2026-12-21T16:00:00Z,App State @ Middle Tennessee,5224355,Nate Branch,App State,rec,4.5,0.5717,1,,,2026-12-20T23:21:01+00:00,16
+2026-12-21T16:00:00Z,App State @ Middle Tennessee,5224355,Nate Branch,App State,recY,54.5,0.5,1,54.5,,2026-12-20T23:21:01+00:00,16
+2026-12-21T16:00:00Z,App State @ Middle Tennessee,5217200,Neo Clifton,Middle Tennessee,rec,2.5,0.5282,1,2.5,,2026-12-20T23:21:01+00:00,16
+2026-12-21T16:00:00Z,App State @ Middle Tennessee,5217200,Neo Clifton,Middle Tennessee,recY,27.5,0.5,1,27.5,,2026-12-20T23:21:01+00:00,16
+2026-12-21T19:30:00Z,Western Michigan @ Texas State,5164351,Aveion Chenault,Western Michigan,rec,3.5,0.4788,2,3.5,,2026-12-20T23:21:01+00:00,16
+2026-12-21T19:30:00Z,Western Michigan @ Texas State,5164351,Aveion Chenault,Western Michigan,recY,45.5,0.5,1,45.5,45.5,2026-12-20T23:21:01+00:00,16
+2026-12-21T19:30:00Z,Western Michigan @ Texas State,5075962,Baylin Brooks,Western Michigan,rec,2.5,0.498,2,2.5,2.5,2026-12-20T23:21:01+00:00,16
+2026-12-21T19:30:00Z,Western Michigan @ Texas State,5075962,Baylin Brooks,Western Michigan,recY,22.5,0.5,1,22.5,22.5,2026-12-20T23:21:01+00:00,16
+2026-12-21T19:30:00Z,Western Michigan @ Texas State,5152414,Beau Sparks,Texas State,rec,5.5,0.4763,2,5.5,,2026-12-20T23:21:01+00:00,16
+2026-12-21T19:30:00Z,Western Michigan @ Texas State,5152414,Beau Sparks,Texas State,recY,74.5,0.5,1,74.5,74.5,2026-12-20T23:21:01+00:00,16
+2026-12-21T19:30:00Z,Western Michigan @ Texas State,5148803,Brad Jackson,Texas State,passY,215.5,0.5,1,214.5,214.5,2026-12-20T23:21:01+00:00,16
+2026-12-21T19:30:00Z,Western Michigan @ Texas State,5148803,Brad Jackson,Texas State,rushY,52.5,0.5,1,52.5,52.5,2026-12-20T23:21:01+00:00,16
+2026-12-21T19:30:00Z,Western Michigan @ Texas State,5074245,Broc Lowry,Western Michigan,passY,151.5,0.5,1,151.5,151.5,2026-12-20T23:21:01+00:00,16
+2026-12-21T19:30:00Z,Western Michigan @ Texas State,5074245,Broc Lowry,Western Michigan,rushY,32.5,0.5,1,32.5,32.5,2026-12-20T23:21:01+00:00,16
+2026-12-21T19:30:00Z,Western Michigan @ Texas State,4917858,Cole Cabana,Western Michigan,rushY,36.5,0.5,1,36.5,,2026-12-20T23:21:01+00:00,16
+2026-12-21T19:30:00Z,Western Michigan @ Texas State,5216509,Davian Jackson,Texas State,rushY,41.5,0.4939,1,41.5,41.5,2026-12-20T23:21:01+00:00,16
+2026-12-21T19:30:00Z,Western Michigan @ Texas State,5155273,Egypt Nelson,Western Michigan,rec,2.5,0.5419,1,,,2026-12-20T23:21:01+00:00,16
+2026-12-21T19:30:00Z,Western Michigan @ Texas State,5155273,Egypt Nelson,Western Michigan,recY,22.5,0.5,1,22.5,,2026-12-20T23:21:01+00:00,16
+2026-12-21T19:30:00Z,Western Michigan @ Texas State,5085006,Jalen Buckley,Western Michigan,rec,1.5,0.3439,1,,,2026-12-20T23:21:01+00:00,16
+2026-12-21T19:30:00Z,Western Michigan @ Texas State,5085006,Jalen Buckley,Western Michigan,recY,7.5,0.5061,1,7.5,7.5,2026-12-20T23:21:01+00:00,16
+2026-12-21T19:30:00Z,Western Michigan @ Texas State,5085006,Jalen Buckley,Western Michigan,rushY,92.5,0.5,1,92.5,92.5,2026-12-20T23:21:01+00:00,16
+2026-12-21T19:30:00Z,Western Michigan @ Texas State,5088888,Torrance Burgess Jr.,Texas State,rec,2.5,0.4621,1,,,2026-12-20T23:21:01+00:00,16
+2026-12-21T19:30:00Z,Western Michigan @ Texas State,5088888,Torrance Burgess Jr.,Texas State,recY,17.5,0.5,1,17.5,17.5,2026-12-20T23:21:01+00:00,16
+2026-12-21T19:30:00Z,Western Michigan @ Texas State,5088888,Torrance Burgess Jr.,Texas State,rushY,101.5,0.5,1,101.5,101.5,2026-12-20T23:21:01+00:00,16
+2026-12-21T19:30:00Z,Western Michigan @ Texas State,5236321,Tucker Cusano,Texas State,rec,2.5,0.417,1,,,2026-12-20T23:21:01+00:00,16
+2026-12-21T19:30:00Z,Western Michigan @ Texas State,5236321,Tucker Cusano,Texas State,recY,27.5,0.5,1,27.5,27.5,2026-12-20T23:21:01+00:00,16
+2026-12-21T19:30:00Z,Western Michigan @ Texas State,5085497,Ty Stamey,Texas State,rec,1.5,0.4452,1,1.5,,2026-12-20T23:21:01+00:00,16
+2026-12-21T19:30:00Z,Western Michigan @ Texas State,5085497,Ty Stamey,Texas State,recY,15.5,0.498,2,15.5,15.5,2026-12-20T23:21:01+00:00,16
+2026-12-21T19:30:00Z,Western Michigan @ Texas State,5138042,Zechariah Sample,Texas State,rec,3.5,0.5295,2,3.5,,2026-12-20T23:21:01+00:00,16
+2026-12-21T19:30:00Z,Western Michigan @ Texas State,5138042,Zechariah Sample,Texas State,recY,52.5,0.5,1,52.5,52.5,2026-12-20T23:21:01+00:00,16
