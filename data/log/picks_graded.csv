@@ -2443,6 +2443,25 @@ date,pid,name,team,stat,rule,first_side,first_line,last_side,last_line,last_pw,l
 2026-12-20,3975,Stephen Curry,GS,pa,R3,O,30.5,U,30.5,0.5791,0,27.6,False,,37.0,False,0.0,1.0,,0.0
 2026-12-20,5175737,Yaxel Lendeborg,GS,pr,R1,U,27.5,U,27.5,0.6674,0,31.8,True,,32.0,False,0.0,0.0,0.0,-0.0
 2026-12-20,5175737,Yaxel Lendeborg,GS,pra,R1,U,32.5,U,32.5,0.6751,0,31.8,True,,36.0,False,0.0,0.0,0.0,-0.0
+2026-12-20,3913176,Brandon Ingram,LAC,pa,R3,U,24.5,U,24.5,0.6059,0,29.9,False,,24.0,False,1.0,1.0,0.0,-0.0
+2026-12-20,3913176,Brandon Ingram,LAC,pra,R3,U,30.5,U,29.5,0.5939,0,29.9,False,,27.0,False,1.0,1.0,1.0,1.0
+2026-12-20,3448,Brook Lopez,LAC,ra,R1,U,7.5,U,7.5,0.6787,0,25.6,True,,9.0,False,0.0,0.0,0.0,-0.0
+2026-12-20,4396907,Darius Garland,LAC,pr,R3,O,22.5,O,22.5,0.5262,0,32.8,False,,21.0,False,0.0,0.0,0.0,0.0
+2026-12-20,4702352,Kobe Sanders,LAC,pa,R1,U,14.5,U,14.5,0.7944,0,22.4,True,,11.0,False,1.0,1.0,0.0,-0.0
+2026-12-20,4702352,Kobe Sanders,LAC,pa,R3,U,14.5,U,14.5,0.7944,0,22.4,True,,11.0,False,1.0,1.0,0.0,-0.0
+2026-12-20,4702352,Kobe Sanders,LAC,pr,R1,U,14.5,U,14.5,0.7351,0,22.4,True,,9.0,False,1.0,1.0,0.0,-0.0
+2026-12-20,4702352,Kobe Sanders,LAC,pra,R1,U,17.5,U,17.5,0.7724,0,22.4,True,,11.0,False,1.0,1.0,0.0,-0.0
+2026-12-20,4702352,Kobe Sanders,LAC,pts,R1,U,11.5,U,11.5,0.7517,0,22.4,True,,9.0,False,1.0,1.0,0.0,-0.0
+2026-12-20,4702352,Kobe Sanders,LAC,ra,R1,U,6.5,U,6.5,0.78,0,22.4,True,,2.0,False,1.0,1.0,0.0,-0.0
+2026-12-20,4702352,Kobe Sanders,LAC,reb,R1,U,3.5,U,3.5,0.6798,0,22.4,True,,0.0,False,1.0,1.0,0.0,-0.0
+2026-12-20,4065778,Max Strus,LAC,pa,R1,U,14.0,U,14.0,0.6671,0,25.3,True,,27.0,False,0.0,0.0,0.0,-0.0
+2026-12-20,4065778,Max Strus,LAC,pr,R1,U,16.5,U,15.5,0.6662,0,25.3,True,,30.0,False,0.0,0.0,1.0,1.0
+2026-12-20,4065778,Max Strus,LAC,pr,R3,U,16.5,U,15.5,0.6662,0,25.3,False,,30.0,False,0.0,0.0,1.0,1.0
+2026-12-20,4065778,Max Strus,LAC,pra,R1,U,19.5,U,18.5,0.6661,0,25.3,True,,32.0,False,0.0,0.0,1.0,1.0
+2026-12-20,4065778,Max Strus,LAC,pts,R1,U,10.5,U,10.5,0.6671,0,25.3,True,,25.0,False,0.0,0.0,0.0,-0.0
+2026-12-20,4065778,Max Strus,LAC,ra,R1,U,8.5,U,8.5,0.658,0,25.3,True,,7.0,False,1.0,1.0,0.0,-0.0
+2026-12-20,4065778,Max Strus,LAC,reb,R1,U,5.5,U,5.5,0.671,0,25.3,True,,5.0,False,1.0,1.0,0.0,-0.0
+2026-12-20,3149673,Pascal Siakam,IND,pr,R3,U,28.5,U,27.5,0.591,2,30.7,False,,29.0,False,0.0,0.0,1.0,1.0
 2026-12-20,3064514,Julius Randle,BKN,pts,R3,U,23.5,U,23.5,0.5573,1,34.1,True,,15.0,False,1.0,1.0,0.0,-0.0
 2026-12-20,5174563,Kyshawn George,WSH,pra,R3,U,25.5,U,25.5,0.6934,1,30.8,True,conflict,22.0,False,1.0,1.0,0.0,-0.0
 2026-12-20,4277905,Trae Young,WSH,ast,R2,O,8.5,O,8.5,0.6149,1,32.8,True,,9.0,False,1.0,1.0,0.0,0.0
@@ -2467,3 +2486,7 @@ date,pid,name,team,stat,rule,first_side,first_line,last_side,last_line,last_pw,l
 2026-12-20,4251,Paul George,BOS,pra,R1,U,26.5,U,26.5,0.6536,0,30.1,True,,36.0,False,0.0,0.0,0.0,-0.0
 2026-12-20,4251,Paul George,BOS,pra,R3,U,26.5,U,26.5,0.6536,0,30.1,True,,36.0,False,0.0,0.0,0.0,-0.0
 2026-12-20,3975,Stephen Curry,GS,pts,R3,U,26.5,U,26.5,0.6083,0,27.6,True,,31.0,False,0.0,0.0,0.0,-0.0
+2026-12-20,4396907,Darius Garland,LAC,pra,R3,U,30.5,U,30.5,0.5064,0,32.8,True,,34.0,False,0.0,0.0,0.0,-0.0
+2026-12-20,3133603,Kelly Oubre Jr.,IND,pra,R3,O,18.5,O,18.5,0.5159,2,30.4,True,,15.0,False,0.0,0.0,0.0,0.0
+2026-12-20,4702352,Kobe Sanders,LAC,ast,R1,U,2.5,U,2.5,0.6935,0,22.4,True,,2.0,False,1.0,1.0,0.0,-0.0
+2026-12-20,4278355,Obi Toppin,IND,pra,R3,U,17.5,U,17.5,0.5553,2,20.7,True,,25.0,False,0.0,0.0,0.0,-0.0

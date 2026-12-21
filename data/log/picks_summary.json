@@ -5,40 +5,40 @@
  "rules": {
   "R1": {
    "name": "under_solo",
-   "legs": 188,
-   "hit": 0.431,
+   "legs": 202,
+   "hit": 0.446,
    "hit_range90": [
-    0.373,
-    0.491
+    0.389,
+    0.503
    ],
-   "player_days": 72,
+   "player_days": 75,
    "hit_player_day": 0.442,
    "days": 22,
-   "hit_first_sighting": 0.457,
-   "legs_ever_qualified": 322,
-   "clv_mean": 0.029,
-   "clv_positive_share": 0.096,
-   "clv_n": 188,
+   "hit_first_sighting": 0.464,
+   "legs_ever_qualified": 336,
+   "clv_mean": 0.037,
+   "clv_positive_share": 0.099,
+   "clv_n": 202,
    "by_bias": {
     "conflict": {
      "legs": 23,
      "hit": 0.739
     },
     "": {
-     "legs": 165,
-     "hit": 0.388
+     "legs": 179,
+     "hit": 0.408
     }
    },
    "by_move": {
     "harder": {
-     "legs": 106,
-     "hit_first": 0.481,
-     "hit_final": 0.462
+     "legs": 108,
+     "hit_first": 0.472,
+     "hit_final": 0.454
     },
     "flat": {
-     "legs": 195,
-     "hit_first": 0.462,
-     "hit_final": 0.462
+     "legs": 207,
+     "hit_first": 0.478,
+     "hit_final": 0.478
     },
     "easier": {
      "legs": 19,
@@ -47,7 +47,7 @@
     }
    },
    "first_half": 0.409,
-   "second_half": 0.49
+   "second_half": 0.523
   },
   "R2": {
    "name": "over_one",
@@ -97,20 +97,20 @@
   },
   "R3": {
    "name": "market_gap",
-   "legs": 631,
-   "hit": 0.542,
+   "legs": 635,
+   "hit": 0.54,
    "hit_range90": [
-    0.509,
-    0.574
+    0.508,
+    0.572
    ],
-   "player_days": 554,
-   "hit_player_day": 0.538,
+   "player_days": 558,
+   "hit_player_day": 0.536,
    "days": 32,
-   "hit_first_sighting": 0.539,
-   "legs_ever_qualified": 1171,
+   "hit_first_sighting": 0.537,
+   "legs_ever_qualified": 1180,
    "clv_mean": -0.005,
    "clv_positive_share": 0.005,
-   "clv_n": 615,
+   "clv_n": 619,
    "by_bias": {
     "conflict": {
      "legs": 11,
@@ -121,20 +121,20 @@
      "hit": 0.556
     },
     "": {
-     "legs": 611,
-     "hit": 0.545
+     "legs": 615,
+     "hit": 0.543
     }
    },
    "by_move": {
     "harder": {
-     "legs": 298,
-     "hit_first": 0.5,
-     "hit_final": 0.5
+     "legs": 301,
+     "hit_first": 0.498,
+     "hit_final": 0.498
     },
     "flat": {
-     "legs": 848,
-     "hit_first": 0.546,
-     "hit_final": 0.531
+     "legs": 854,
+     "hit_first": 0.544,
+     "hit_final": 0.529
     },
     "easier": {
      "legs": 23,
@@ -143,7 +143,7 @@
     }
    },
    "first_half": 0.523,
-   "second_half": 0.567
+   "second_half": 0.562
   }
  }
 }
