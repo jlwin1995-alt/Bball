@@ -20200,6 +20200,31 @@ week,playerId,player,position,team,conference,opponent,home,carries,rushing_yard
 16,5223768,Harold Duvall,WR,Fresno State,Pac-12,South Alabama,1,0.0,0.0,0.0,2.0,46.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
 16,5291743,Dallas Gaius-Anyaegbu,TE,Fresno State,Pac-12,South Alabama,1,0.0,0.0,0.0,1.0,4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 16,-6007, Team,,Fresno State,Pac-12,South Alabama,1,4.0,-4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+16,4870999,Malachi Singleton,QB,App State,Sun Belt,Middle Tennessee,0,7.0,27.0,0.0,0.0,0.0,0.0,18.0,22.0,243.0,1.0,0.0,0.0
+16,4871065,Treyaun Webb,RB,App State,Sun Belt,Middle Tennessee,0,1.0,52.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+16,4885469,Darrin Fugitt,TE,App State,Sun Belt,Middle Tennessee,0,0.0,0.0,0.0,1.0,37.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+16,4900025,Kanye Roberts,RB,App State,Sun Belt,Middle Tennessee,0,3.0,4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+16,5077670,Jackson Grier,WR,App State,Sun Belt,Middle Tennessee,0,0.0,0.0,0.0,3.0,37.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+16,5082965,Tommy Ulatowski,QB,App State,Sun Belt,Middle Tennessee,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.0,0.0,0.0,0.0,0.0
+16,5092352,Chris Lofton,WR,App State,Sun Belt,Middle Tennessee,0,0.0,0.0,0.0,6.0,103.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+16,5146664,Henry Hasselbeck,QB,App State,Sun Belt,Middle Tennessee,0,11.0,80.0,0.0,0.0,0.0,0.0,0.0,3.0,0.0,0.0,0.0,0.0
+16,5156152,Jaquari Lewis,RB,App State,Sun Belt,Middle Tennessee,0,19.0,94.0,3.0,2.0,26.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+16,5199951,Alex Sanchez,WR,App State,Sun Belt,Middle Tennessee,0,0.0,0.0,0.0,1.0,10.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+16,5213354,Max Guest,RB,App State,Sun Belt,Middle Tennessee,0,1.0,5.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+16,5218246,Luke Douglas,TE,App State,Sun Belt,Middle Tennessee,0,0.0,0.0,0.0,2.0,15.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+16,5224355,Nate Branch,WR,App State,Sun Belt,Middle Tennessee,0,0.0,0.0,0.0,3.0,15.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+16,-5223, Team,,App State,Sun Belt,Middle Tennessee,0,1.0,-1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+16,4685436,Antonio Martin,RB,Middle Tennessee,Conference USA,App State,1,15.0,66.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+16,5086628,AJ Jones,WR,Middle Tennessee,Conference USA,App State,1,0.0,0.0,0.0,2.0,21.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+16,5193211,Aidan Butts,,Middle Tennessee,Conference USA,App State,1,1.0,14.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+16,5217200,Neo Clifton,WR,Middle Tennessee,Conference USA,App State,1,0.0,0.0,0.0,2.0,19.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+16,5220390,Evan Poticher,TE,Middle Tennessee,Conference USA,App State,1,0.0,0.0,0.0,1.0,5.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+16,5281464,Rocco Williams,QB,Middle Tennessee,Conference USA,App State,1,5.0,-6.0,0.0,0.0,0.0,0.0,18.0,36.0,198.0,1.0,1.0,1.0
+16,5290574,Bryson Maddox,WR,Middle Tennessee,Conference USA,App State,1,0.0,0.0,0.0,1.0,4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+16,5291778,Ziyon Butler,WR,Middle Tennessee,Conference USA,App State,1,0.0,0.0,0.0,6.0,108.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+16,5296412,DJ Taylor,RB,Middle Tennessee,Conference USA,App State,1,1.0,5.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+16,5306988,Terrence Brown Jr.,RB,Middle Tennessee,Conference USA,App State,1,8.0,31.0,0.0,4.0,23.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+16,5383058,Koraun Perdue,TE,Middle Tennessee,Conference USA,App State,1,0.0,0.0,0.0,2.0,18.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 16,4840118,Tucker Holloway,WR,Florida Atlantic,American Athletic,UConn,1,0.0,0.0,0.0,7.0,98.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 16,4869991,Caden Veltkamp,QB,Florida Atlantic,American Athletic,UConn,1,5.0,-3.0,0.0,0.0,0.0,0.0,24.0,36.0,288.0,1.0,1.0,0.0
 16,4878788,Antonio Johnson,TE,Florida Atlantic,American Athletic,UConn,1,0.0,0.0,0.0,3.0,19.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
@@ -20218,10 +20243,10 @@ week,playerId,player,position,team,conference,opponent,home,carries,rushing_yard
 16,4900905,Jalil Martin,,UConn,FBS Independents,Florida Atlantic,0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 16,5075952,Trey Cornist,RB,UConn,FBS Independents,Florida Atlantic,0,5.0,14.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 16,5079531,Jake Merklinger,QB,UConn,FBS Independents,Florida Atlantic,0,1.0,-3.0,0.0,0.0,0.0,0.0,1.0,2.0,13.0,0.0,0.0,0.0
-16,5079619,Kalieb Osborne,QB,UConn,FBS Independents,Florida Atlantic,0,13.0,58.0,2.0,0.0,0.0,0.0,14.0,28.0,190.0,3.0,1.0,0.0
+16,5079619,Kalieb Osborne,QB,UConn,FBS Independents,Florida Atlantic,0,13.0,58.0,2.0,0.0,0.0,0.0,14.0,26.0,199.0,3.0,1.0,0.0
 16,5125750,Jediyah Willoughby,WR,UConn,FBS Independents,Florida Atlantic,0,0.0,0.0,0.0,3.0,37.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
 16,5151689,Julian Allen,WR,UConn,FBS Independents,Florida Atlantic,0,0.0,0.0,0.0,4.0,68.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0
-16,5228882,Ryder Treadway,WR,UConn,FBS Independents,Florida Atlantic,0,0.0,0.0,0.0,1.0,23.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+16,5228882,Ryder Treadway,WR,UConn,FBS Independents,Florida Atlantic,0,0.0,0.0,0.0,2.0,32.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 16,5278798,Cam Abshire,WR,UConn,FBS Independents,Florida Atlantic,0,0.0,0.0,0.0,1.0,13.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 16,5296247,Cyncir Bowers,RB,UConn,FBS Independents,Florida Atlantic,0,12.0,26.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 16,5300740,Ky Wilson,WR,UConn,FBS Independents,Florida Atlantic,0,0.0,0.0,0.0,2.0,5.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
@@ -20316,11 +20341,11 @@ week,playerId,player,position,team,conference,opponent,home,carries,rushing_yard
 16,5229589,Javon Ross,WR,Tulsa,American Athletic,Kennesaw State,1,2.0,12.0,0.0,4.0,29.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 16,5295930,Trequan Jones,RB,Tulsa,American Athletic,Kennesaw State,1,12.0,41.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 16,5296086,Chris Gacayan II,TE,Tulsa,American Athletic,Kennesaw State,1,0.0,0.0,0.0,1.0,12.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-16,5081089,Dylan Gary,WR,Kennesaw State,Conference USA,Tulsa,0,0.0,0.0,0.0,11.0,131.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+16,5081089,Dylan Gary,WR,Kennesaw State,Conference USA,Tulsa,0,0.0,0.0,0.0,11.0,121.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
 16,5083103,Davis Bryson,WR,Kennesaw State,Conference USA,Tulsa,0,2.0,2.0,0.0,7.0,62.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 16,5147382,Reed Jesiolowski,TE,Kennesaw State,Conference USA,Tulsa,0,0.0,0.0,0.0,3.0,20.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 16,5154227,Navelle Dean,WR,Kennesaw State,Conference USA,Tulsa,0,0.0,0.0,0.0,4.0,63.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 16,5168788,Brayden Munroe,WR,Kennesaw State,Conference USA,Tulsa,0,0.0,0.0,0.0,6.0,62.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
 16,5220641,Alan Woods III,RB,Kennesaw State,Conference USA,Tulsa,0,13.0,34.0,0.0,6.0,45.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 16,5224714,Latrelle Murrell,RB,Kennesaw State,Conference USA,Tulsa,0,3.0,12.0,0.0,1.0,4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-16,5382898,Landon Varnes,QB,Kennesaw State,Conference USA,Tulsa,0,5.0,8.0,0.0,0.0,0.0,0.0,38.0,47.0,382.0,2.0,0.0,0.0
+16,5382898,Landon Varnes,QB,Kennesaw State,Conference USA,Tulsa,0,5.0,8.0,0.0,0.0,6.0,0.0,38.0,47.0,383.0,2.0,0.0,0.0
