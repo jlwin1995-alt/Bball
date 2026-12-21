@@ -210,6 +210,7 @@ pid,name,team
 5105854,Braden Smith,IND
 4278355,Obi Toppin,IND
 5106060,Jarace Walker,IND
+4683935,Blake Wesley,IND
 4017837,Ivica Zubac,IND
 6580,Bradley Beal,LAC
 4845363,Cam Christie,LAC
@@ -228,7 +229,6 @@ pid,name,team
 4702352,Kobe Sanders,LAC
 4065778,Max Strus,LAC
 5254165,Keaton Wagler,LAC
-4683935,Blake Wesley,LAC
 5113969,Cameron Carr,LAL
 5105817,Carson Cooper,LAL
 3945274,Luka Doncic,LAL
@@ -483,6 +483,7 @@ pid,name,team
 4432737,Jaden Bradley,TOR
 5149115,Allen Graves,TOR
 4431684,Trayce Jackson-Davis,TOR
+4279143,Tyreke Key,TOR
 6450,Kawhi Leonard,TOR
 4702656,Alijah Martin,TOR
 4411057,Kevin McCullar Jr.,TOR
