@@ -1,51 +1,172 @@
 ts,event,commence,game,home,away,player,stat,book,line,over,under
-2026-12-22T02:34:23+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware Blue Hens @ Miami,Miami,Delaware Blue Hens,Nick Minicucci,passY,fanduel,293.5,-114,-114
-2026-12-22T02:34:23+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware Blue Hens @ Miami,Miami,Delaware Blue Hens,Drew Bellisari,passY,fanduel,183.5,-114,-114
-2026-12-22T02:34:23+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware Blue Hens @ Miami,Miami,Delaware Blue Hens,Maleek Huggins,recY,fanduel,47.5,-114,-114
-2026-12-22T02:34:23+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware Blue Hens @ Miami,Miami,Delaware Blue Hens,Bryson Graves,recY,fanduel,64.5,-114,-114
-2026-12-22T02:34:23+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware Blue Hens @ Miami,Miami,Delaware Blue Hens,Donovan Lewis,recY,fanduel,49.5,-114,-114
-2026-12-22T02:34:23+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware Blue Hens @ Miami,Miami,Delaware Blue Hens,Sean Wilson,recY,fanduel,73.5,-114,-114
-2026-12-22T02:34:23+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware Blue Hens @ Miami,Miami,Delaware Blue Hens,Maleek Huggins,rec,fanduel,3.5,124,-166
-2026-12-22T02:34:23+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware Blue Hens @ Miami,Miami,Delaware Blue Hens,Sean Wilson,rec,fanduel,6.5,-130,-102
-2026-12-22T02:34:23+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware Blue Hens @ Miami,Miami,Delaware Blue Hens,Bryson Graves,rec,fanduel,5.5,102,-136
-2026-12-22T02:34:23+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware Blue Hens @ Miami,Miami,Delaware Blue Hens,Donovan Lewis,rec,fanduel,4.5,124,-166
-2026-12-22T02:34:23+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware Blue Hens @ Miami,Miami,Delaware Blue Hens,D'Shawntae Jones,rushY,fanduel,56.5,-114,-114
-2026-12-22T02:34:23+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware Blue Hens @ Miami,Miami,Delaware Blue Hens,Rodney Nelson,rushY,fanduel,42.5,-114,-114
-2026-12-22T02:34:23+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware Blue Hens @ Miami,Miami,Delaware Blue Hens,Jo Silver,rushY,fanduel,36.5,-114,-114
-2026-12-22T02:34:23+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware Blue Hens @ Miami,Miami,Delaware Blue Hens,Drew Bellisari,rushY,fanduel,42.5,-114,-114
-2026-12-22T02:34:23+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware Blue Hens @ Miami,Miami,Delaware Blue Hens,Nick Minicucci,passY,williamhill_us,294.5,-114,
-2026-12-22T02:34:23+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware Blue Hens @ Miami,Miami,Delaware Blue Hens,Drew Bellisari,passY,williamhill_us,184.5,-115,
-2026-12-22T02:34:23+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware Blue Hens @ Miami,Miami,Delaware Blue Hens,Sean Wilson,recY,williamhill_us,74.5,-114,
-2026-12-22T02:34:23+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware Blue Hens @ Miami,Miami,Delaware Blue Hens,Maleek Huggins,recY,williamhill_us,48.5,-115,
-2026-12-22T02:34:23+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware Blue Hens @ Miami,Miami,Delaware Blue Hens,Donovan Lewis,recY,williamhill_us,50.5,-113,
-2026-12-22T02:34:23+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware Blue Hens @ Miami,Miami,Delaware Blue Hens,Bryson Graves,recY,williamhill_us,64.5,-114,
-2026-12-22T02:34:23+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware Blue Hens @ Miami,Miami,Delaware Blue Hens,Maleek Huggins,rec,williamhill_us,3.5,127,-170
-2026-12-22T02:34:23+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware Blue Hens @ Miami,Miami,Delaware Blue Hens,D'Shawntae Jones,rushY,williamhill_us,58.5,-117,
-2026-12-22T02:34:23+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware Blue Hens @ Miami,Miami,Delaware Blue Hens,Drew Bellisari,rushY,williamhill_us,43.5,-114,
-2026-12-22T02:34:23+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware Blue Hens @ Miami,Miami,Delaware Blue Hens,Nick Minicucci,passY,betrivers,294.5,-115,
-2026-12-22T02:34:23+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware Blue Hens @ Miami,Miami,Delaware Blue Hens,Drew Bellisari,passY,betrivers,187.5,-124,
-2026-12-22T02:34:23+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware Blue Hens @ Miami,Miami,Delaware Blue Hens,Donovan Lewis,recY,betrivers,50.5,-122,
-2026-12-22T02:34:23+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware Blue Hens @ Miami,Miami,Delaware Blue Hens,Sean Wilson,recY,betrivers,82.5,-118,
-2026-12-22T02:34:23+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware Blue Hens @ Miami,Miami,Delaware Blue Hens,Braylon Isom,recY,betrivers,31.5,-122,
-2026-12-22T02:34:23+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware Blue Hens @ Miami,Miami,Delaware Blue Hens,Maleek Huggins,recY,betrivers,46.5,-124,
-2026-12-22T02:34:23+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware Blue Hens @ Miami,Miami,Delaware Blue Hens,Bryson Graves,recY,betrivers,63.5,-121,
-2026-12-22T02:34:23+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware Blue Hens @ Miami,Miami,Delaware Blue Hens,Donovan Lewis,rec,betrivers,3.5,-155,
-2026-12-22T02:34:23+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware Blue Hens @ Miami,Miami,Delaware Blue Hens,Sean Wilson,rec,betrivers,6.5,-125,
-2026-12-22T02:34:23+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware Blue Hens @ Miami,Miami,Delaware Blue Hens,Maleek Huggins,rec,betrivers,3.5,100,
-2026-12-22T02:34:23+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware Blue Hens @ Miami,Miami,Delaware Blue Hens,Bryson Graves,rec,betrivers,5.5,104,
-2026-12-22T02:34:23+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware Blue Hens @ Miami,Miami,Delaware Blue Hens,Braylon Isom,rec,betrivers,2.5,-120,
-2026-12-22T02:34:23+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware Blue Hens @ Miami,Miami,Delaware Blue Hens,Drew Bellisari,rushY,betrivers,46.5,-121,
-2026-12-22T02:34:23+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware Blue Hens @ Miami,Miami,Delaware Blue Hens,D'Shawntae Jones,rushY,betrivers,65.5,-122,
-2026-12-22T02:51:25+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware Blue Hens @ Miami,Miami,Delaware Blue Hens,Donovan Lewis,rec,prizepicks,4.0,-137,-137
-2026-12-22T02:51:25+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware Blue Hens @ Miami,Miami,Delaware Blue Hens,Donovan Lewis,recY,prizepicks,49.5,-137,-137
-2026-12-22T02:51:25+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware Blue Hens @ Miami,Miami,Delaware Blue Hens,Bryson Graves,recY,prizepicks,64.5,-137,-137
-2026-12-22T02:51:25+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware Blue Hens @ Miami,Miami,Delaware Blue Hens,Maleek Huggins,recY,prizepicks,44.5,-137,-137
-2026-12-22T02:51:25+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware Blue Hens @ Miami,Miami,Delaware Blue Hens,Nick Minicucci,passY,prizepicks,293.5,-137,-137
-2026-12-22T02:51:25+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware Blue Hens @ Miami,Miami,Delaware Blue Hens,Lynel Billups-Williams,recY,prizepicks,25.5,-137,-137
-2026-12-22T02:51:25+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware Blue Hens @ Miami,Miami,Delaware Blue Hens,Braylon Isom,recY,prizepicks,33.5,-137,-137
-2026-12-22T02:51:25+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware Blue Hens @ Miami,Miami,Delaware Blue Hens,Bryson Graves,rec,prizepicks,5.5,-137,-137
-2026-12-22T02:51:25+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware Blue Hens @ Miami,Miami,Delaware Blue Hens,Drew Bellisari,passY,prizepicks,184.5,-137,-137
-2026-12-22T02:51:25+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware Blue Hens @ Miami,Miami,Delaware Blue Hens,Sean Wilson,recY,prizepicks,77.5,-137,-137
-2026-12-22T02:51:25+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware Blue Hens @ Miami,Miami,Delaware Blue Hens,D'Shawntae Jones,rushY,prizepicks,58.5,-137,-137
-2026-12-22T02:51:25+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware Blue Hens @ Miami,Miami,Delaware Blue Hens,Rodney Nelson,rushY,prizepicks,42.5,-137,-137
-2026-12-22T02:51:25+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware Blue Hens @ Miami,Miami,Delaware Blue Hens,Drew Bellisari,rushY,prizepicks,42.5,-137,-137
+2026-12-22T06:26:24+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware @ Miami (OH),Miami (OH),Delaware,Nick Minicucci,passY,fanduel,293.5,-114,-114
+2026-12-22T06:26:24+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware @ Miami (OH),Miami (OH),Delaware,Drew Bellisari,passY,fanduel,183.5,-114,-114
+2026-12-22T06:26:24+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware @ Miami (OH),Miami (OH),Delaware,Maleek Huggins,recY,fanduel,47.5,-114,-114
+2026-12-22T06:26:24+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware @ Miami (OH),Miami (OH),Delaware,Bryson Graves,recY,fanduel,61.5,-114,-114
+2026-12-22T06:26:24+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware @ Miami (OH),Miami (OH),Delaware,Donovan Lewis,recY,fanduel,49.5,-114,-114
+2026-12-22T06:26:24+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware @ Miami (OH),Miami (OH),Delaware,Sean Wilson,recY,fanduel,73.5,-114,-114
+2026-12-22T06:26:24+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware @ Miami (OH),Miami (OH),Delaware,Maleek Huggins,rec,fanduel,3.5,124,-166
+2026-12-22T06:26:24+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware @ Miami (OH),Miami (OH),Delaware,Sean Wilson,rec,fanduel,6.5,-114,-114
+2026-12-22T06:26:24+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware @ Miami (OH),Miami (OH),Delaware,Bryson Graves,rec,fanduel,5.5,116,-154
+2026-12-22T06:26:24+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware @ Miami (OH),Miami (OH),Delaware,Donovan Lewis,rec,fanduel,4.5,124,-166
+2026-12-22T06:26:24+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware @ Miami (OH),Miami (OH),Delaware,D'Shawntae Jones,rushY,fanduel,56.5,-114,-114
+2026-12-22T06:26:24+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware @ Miami (OH),Miami (OH),Delaware,Rodney Nelson,rushY,fanduel,42.5,-114,-114
+2026-12-22T06:26:24+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware @ Miami (OH),Miami (OH),Delaware,Jo Silver,rushY,fanduel,36.5,-114,-114
+2026-12-22T06:26:24+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware @ Miami (OH),Miami (OH),Delaware,Drew Bellisari,rushY,fanduel,42.5,-114,-114
+2026-12-22T06:26:24+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware @ Miami (OH),Miami (OH),Delaware,Nick Minicucci,passY,williamhill_us,293.5,-114,
+2026-12-22T06:26:24+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware @ Miami (OH),Miami (OH),Delaware,Drew Bellisari,passY,williamhill_us,183.5,-115,
+2026-12-22T06:26:24+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware @ Miami (OH),Miami (OH),Delaware,Sean Wilson,recY,williamhill_us,73.5,-114,
+2026-12-22T06:26:24+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware @ Miami (OH),Miami (OH),Delaware,Maleek Huggins,recY,williamhill_us,47.5,-115,
+2026-12-22T06:26:24+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware @ Miami (OH),Miami (OH),Delaware,Donovan Lewis,recY,williamhill_us,50.5,-113,
+2026-12-22T06:26:24+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware @ Miami (OH),Miami (OH),Delaware,Bryson Graves,recY,williamhill_us,62.5,-114,
+2026-12-22T06:26:24+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware @ Miami (OH),Miami (OH),Delaware,Donovan Lewis,rec,williamhill_us,4.5,120,-159
+2026-12-22T06:26:24+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware @ Miami (OH),Miami (OH),Delaware,Bryson Graves,rec,williamhill_us,5.5,110,-145
+2026-12-22T06:26:24+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware @ Miami (OH),Miami (OH),Delaware,D'Shawntae Jones,rushY,williamhill_us,57.5,-117,
+2026-12-22T06:26:24+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware @ Miami (OH),Miami (OH),Delaware,Drew Bellisari,rushY,williamhill_us,43.5,-114,
+2026-12-22T06:26:24+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware @ Miami (OH),Miami (OH),Delaware,Drew Bellisari,passY,betrivers,187.5,-122,
+2026-12-22T06:26:24+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware @ Miami (OH),Miami (OH),Delaware,Nick Minicucci,passY,betrivers,293.5,-121,
+2026-12-22T06:26:24+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware @ Miami (OH),Miami (OH),Delaware,Donovan Lewis,recY,betrivers,50.5,-122,
+2026-12-22T06:26:24+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware @ Miami (OH),Miami (OH),Delaware,Sean Wilson,recY,betrivers,82.5,-121,
+2026-12-22T06:26:24+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware @ Miami (OH),Miami (OH),Delaware,Braylon Isom,recY,betrivers,31.5,-122,
+2026-12-22T06:26:24+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware @ Miami (OH),Miami (OH),Delaware,Maleek Huggins,recY,betrivers,47.5,-117,
+2026-12-22T06:26:24+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware @ Miami (OH),Miami (OH),Delaware,Bryson Graves,recY,betrivers,63.5,-122,
+2026-12-22T06:26:24+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware @ Miami (OH),Miami (OH),Delaware,Donovan Lewis,rec,betrivers,3.5,-152,
+2026-12-22T06:26:24+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware @ Miami (OH),Miami (OH),Delaware,Sean Wilson,rec,betrivers,6.5,-127,
+2026-12-22T06:26:24+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware @ Miami (OH),Miami (OH),Delaware,Maleek Huggins,rec,betrivers,3.5,100,
+2026-12-22T06:26:24+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware @ Miami (OH),Miami (OH),Delaware,Bryson Graves,rec,betrivers,5.5,104,
+2026-12-22T06:26:24+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware @ Miami (OH),Miami (OH),Delaware,Braylon Isom,rec,betrivers,2.5,-120,
+2026-12-22T06:26:24+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware @ Miami (OH),Miami (OH),Delaware,Drew Bellisari,rushY,betrivers,46.5,-120,
+2026-12-22T06:26:24+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware @ Miami (OH),Miami (OH),Delaware,D'Shawntae Jones,rushY,betrivers,65.5,-120,
+2026-12-22T06:26:24+00:00,ebb4c46adec63fa370e60207b51e0400,2026-12-22T22:00:00Z,Toledo @ Georgia Southern,Georgia Southern,Toledo,Max Johnson,passY,fanduel,240.5,-114,-114
+2026-12-22T06:26:24+00:00,ebb4c46adec63fa370e60207b51e0400,2026-12-22T22:00:00Z,Toledo @ Georgia Southern,Georgia Southern,Toledo,Bryson Hammer,recY,fanduel,25.5,-118,-112
+2026-12-22T06:26:24+00:00,ebb4c46adec63fa370e60207b51e0400,2026-12-22T22:00:00Z,Toledo @ Georgia Southern,Georgia Southern,Toledo,Andre Greene Jr.,recY,fanduel,34.5,-114,-114
+2026-12-22T06:26:24+00:00,ebb4c46adec63fa370e60207b51e0400,2026-12-22T22:00:00Z,Toledo @ Georgia Southern,Georgia Southern,Toledo,Adjatay Dabbs,recY,fanduel,58.5,-114,-114
+2026-12-22T06:26:24+00:00,ebb4c46adec63fa370e60207b51e0400,2026-12-22T22:00:00Z,Toledo @ Georgia Southern,Georgia Southern,Toledo,River Helms,recY,fanduel,33.5,-114,-114
+2026-12-22T06:26:24+00:00,ebb4c46adec63fa370e60207b51e0400,2026-12-22T22:00:00Z,Toledo @ Georgia Southern,Georgia Southern,Toledo,Daryl Barnett Jr.,recY,fanduel,39.5,-114,-114
+2026-12-22T06:26:24+00:00,ebb4c46adec63fa370e60207b51e0400,2026-12-22T22:00:00Z,Toledo @ Georgia Southern,Georgia Southern,Toledo,Josh Dallas,recY,fanduel,55.5,-114,-114
+2026-12-22T06:26:24+00:00,ebb4c46adec63fa370e60207b51e0400,2026-12-22T22:00:00Z,Toledo @ Georgia Southern,Georgia Southern,Toledo,Alex Taylor,recY,fanduel,83.5,-114,-114
+2026-12-22T06:26:24+00:00,ebb4c46adec63fa370e60207b51e0400,2026-12-22T22:00:00Z,Toledo @ Georgia Southern,Georgia Southern,Toledo,Josh Dallas,rec,fanduel,5.5,102,-136
+2026-12-22T06:26:24+00:00,ebb4c46adec63fa370e60207b51e0400,2026-12-22T22:00:00Z,Toledo @ Georgia Southern,Georgia Southern,Toledo,Daryl Barnett Jr.,rec,fanduel,3.5,-102,-130
+2026-12-22T06:26:24+00:00,ebb4c46adec63fa370e60207b51e0400,2026-12-22T22:00:00Z,Toledo @ Georgia Southern,Georgia Southern,Toledo,Adjatay Dabbs,rec,fanduel,4.5,-130,-102
+2026-12-22T06:26:24+00:00,ebb4c46adec63fa370e60207b51e0400,2026-12-22T22:00:00Z,Toledo @ Georgia Southern,Georgia Southern,Toledo,Andre Greene Jr.,rec,fanduel,2.5,-148,112
+2026-12-22T06:26:24+00:00,ebb4c46adec63fa370e60207b51e0400,2026-12-22T22:00:00Z,Toledo @ Georgia Southern,Georgia Southern,Toledo,River Helms,rec,fanduel,3.5,106,-140
+2026-12-22T06:26:24+00:00,ebb4c46adec63fa370e60207b51e0400,2026-12-22T22:00:00Z,Toledo @ Georgia Southern,Georgia Southern,Toledo,Bryson Hammer,rec,fanduel,2.5,-102,-130
+2026-12-22T06:26:24+00:00,ebb4c46adec63fa370e60207b51e0400,2026-12-22T22:00:00Z,Toledo @ Georgia Southern,Georgia Southern,Toledo,Alex Taylor,rec,fanduel,5.5,-148,112
+2026-12-22T06:26:24+00:00,ebb4c46adec63fa370e60207b51e0400,2026-12-22T22:00:00Z,Toledo @ Georgia Southern,Georgia Southern,Toledo,Weston Bryan,rushY,fanduel,28.5,-114,-114
+2026-12-22T06:26:24+00:00,ebb4c46adec63fa370e60207b51e0400,2026-12-22T22:00:00Z,Toledo @ Georgia Southern,Georgia Southern,Toledo,David Mbadinga,rushY,fanduel,24.5,-114,-114
+2026-12-22T06:26:24+00:00,ebb4c46adec63fa370e60207b51e0400,2026-12-22T22:00:00Z,Toledo @ Georgia Southern,Georgia Southern,Toledo,Taeo Todd,rushY,fanduel,21.5,-114,-114
+2026-12-22T06:26:24+00:00,ebb4c46adec63fa370e60207b51e0400,2026-12-22T22:00:00Z,Toledo @ Georgia Southern,Georgia Southern,Toledo,Max Johnson,passY,williamhill_us,238.5,-115,
+2026-12-22T06:26:24+00:00,ebb4c46adec63fa370e60207b51e0400,2026-12-22T22:00:00Z,Toledo @ Georgia Southern,Georgia Southern,Toledo,Alex Taylor,recY,williamhill_us,84.5,-117,
+2026-12-22T06:26:24+00:00,ebb4c46adec63fa370e60207b51e0400,2026-12-22T22:00:00Z,Toledo @ Georgia Southern,Georgia Southern,Toledo,Daryl Barnett Jr.,recY,williamhill_us,40.5,-117,
+2026-12-22T06:26:24+00:00,ebb4c46adec63fa370e60207b51e0400,2026-12-22T22:00:00Z,Toledo @ Georgia Southern,Georgia Southern,Toledo,Bryson Hammer,recY,williamhill_us,26.5,-114,
+2026-12-22T06:26:24+00:00,ebb4c46adec63fa370e60207b51e0400,2026-12-22T22:00:00Z,Toledo @ Georgia Southern,Georgia Southern,Toledo,River Helms,recY,williamhill_us,34.5,-113,
+2026-12-22T06:26:24+00:00,ebb4c46adec63fa370e60207b51e0400,2026-12-22T22:00:00Z,Toledo @ Georgia Southern,Georgia Southern,Toledo,Josh Dallas,recY,williamhill_us,56.5,-113,
+2026-12-22T06:26:24+00:00,ebb4c46adec63fa370e60207b51e0400,2026-12-22T22:00:00Z,Toledo @ Georgia Southern,Georgia Southern,Toledo,David Mbadinga,rushY,williamhill_us,24.5,-117,
+2026-12-22T06:26:24+00:00,ebb4c46adec63fa370e60207b51e0400,2026-12-22T22:00:00Z,Toledo @ Georgia Southern,Georgia Southern,Toledo,Max Johnson,passY,underdog,240.5,-137,-137
+2026-12-22T06:26:24+00:00,ebb4c46adec63fa370e60207b51e0400,2026-12-22T22:00:00Z,Toledo @ Georgia Southern,Georgia Southern,Toledo,Adjatay Dabbs,recY,underdog,58.5,-137,-137
+2026-12-22T06:26:24+00:00,ebb4c46adec63fa370e60207b51e0400,2026-12-22T22:00:00Z,Toledo @ Georgia Southern,Georgia Southern,Toledo,Daryl Barnett Jr.,recY,underdog,39.5,-137,-137
+2026-12-22T06:26:24+00:00,ebb4c46adec63fa370e60207b51e0400,2026-12-22T22:00:00Z,Toledo @ Georgia Southern,Georgia Southern,Toledo,Alex Taylor,recY,underdog,83.5,-137,-137
+2026-12-22T06:26:24+00:00,ebb4c46adec63fa370e60207b51e0400,2026-12-22T22:00:00Z,Toledo @ Georgia Southern,Georgia Southern,Toledo,Andre Greene Jr.,recY,underdog,34.5,-137,-137
+2026-12-22T06:26:24+00:00,ebb4c46adec63fa370e60207b51e0400,2026-12-22T22:00:00Z,Toledo @ Georgia Southern,Georgia Southern,Toledo,Bryson Hammer,recY,underdog,25.5,-137,-137
+2026-12-22T06:26:24+00:00,ebb4c46adec63fa370e60207b51e0400,2026-12-22T22:00:00Z,Toledo @ Georgia Southern,Georgia Southern,Toledo,Josh Dallas,recY,underdog,55.5,-137,-137
+2026-12-22T06:26:24+00:00,ebb4c46adec63fa370e60207b51e0400,2026-12-22T22:00:00Z,Toledo @ Georgia Southern,Georgia Southern,Toledo,River Helms,recY,underdog,33.5,-137,-137
+2026-12-22T06:26:24+00:00,ebb4c46adec63fa370e60207b51e0400,2026-12-22T22:00:00Z,Toledo @ Georgia Southern,Georgia Southern,Toledo,Weston Bryan,rushY,underdog,28.5,-137,-137
+2026-12-22T06:26:24+00:00,ebb4c46adec63fa370e60207b51e0400,2026-12-22T22:00:00Z,Toledo @ Georgia Southern,Georgia Southern,Toledo,David Mbadinga,rushY,underdog,24.5,-137,-137
+2026-12-22T06:26:24+00:00,ebb4c46adec63fa370e60207b51e0400,2026-12-22T22:00:00Z,Toledo @ Georgia Southern,Georgia Southern,Toledo,Taeo Todd,rushY,underdog,21.5,-137,-137
+2026-12-22T06:26:24+00:00,d677fdea16b36a6b8db435d9decff508,2026-12-23T01:30:00Z,Arizona State @ Washington,Washington,Arizona State,Demond Williams Jr.,passY,fanduel,251.5,-114,-114
+2026-12-22T06:26:24+00:00,d677fdea16b36a6b8db435d9decff508,2026-12-23T01:30:00Z,Arizona State @ Washington,Washington,Arizona State,Jake Fette,passY,fanduel,205.5,-114,-114
+2026-12-22T06:26:24+00:00,d677fdea16b36a6b8db435d9decff508,2026-12-23T01:30:00Z,Arizona State @ Washington,Washington,Arizona State,Jayden Limar,recY,fanduel,10.5,-114,-114
+2026-12-22T06:26:24+00:00,d677fdea16b36a6b8db435d9decff508,2026-12-23T01:30:00Z,Arizona State @ Washington,Washington,Arizona State,Rashid Williams,recY,fanduel,26.5,-114,-114
+2026-12-22T06:26:24+00:00,d677fdea16b36a6b8db435d9decff508,2026-12-23T01:30:00Z,Arizona State @ Washington,Washington,Arizona State,Cardae Mack,recY,fanduel,16.5,-114,-114
+2026-12-22T06:26:24+00:00,d677fdea16b36a6b8db435d9decff508,2026-12-23T01:30:00Z,Arizona State @ Washington,Washington,Arizona State,Chris Lawson,recY,fanduel,82.5,-114,-114
+2026-12-22T06:26:24+00:00,d677fdea16b36a6b8db435d9decff508,2026-12-23T01:30:00Z,Arizona State @ Washington,Washington,Arizona State,Dezmen Roebuck,recY,fanduel,68.5,-114,-114
+2026-12-22T06:26:24+00:00,d677fdea16b36a6b8db435d9decff508,2026-12-23T01:30:00Z,Arizona State @ Washington,Washington,Arizona State,Raiden Vines-Bright,recY,fanduel,45.5,-112,-118
+2026-12-22T06:26:24+00:00,d677fdea16b36a6b8db435d9decff508,2026-12-23T01:30:00Z,Arizona State @ Washington,Washington,Arizona State,Decker DeGraaf,recY,fanduel,30.5,-114,-114
+2026-12-22T06:26:24+00:00,d677fdea16b36a6b8db435d9decff508,2026-12-23T01:30:00Z,Arizona State @ Washington,Washington,Arizona State,Derek Eusebio,recY,fanduel,48.5,-114,-114
+2026-12-22T06:26:24+00:00,d677fdea16b36a6b8db435d9decff508,2026-12-23T01:30:00Z,Arizona State @ Washington,Washington,Arizona State,Raiden Vines-Bright,rec,fanduel,2.5,-130,-102
+2026-12-22T06:26:24+00:00,d677fdea16b36a6b8db435d9decff508,2026-12-23T01:30:00Z,Arizona State @ Washington,Washington,Arizona State,Derek Eusebio,rec,fanduel,4.5,-108,-122
+2026-12-22T06:26:24+00:00,d677fdea16b36a6b8db435d9decff508,2026-12-23T01:30:00Z,Arizona State @ Washington,Washington,Arizona State,Dezmen Roebuck,rec,fanduel,6.5,-108,-122
+2026-12-22T06:26:24+00:00,d677fdea16b36a6b8db435d9decff508,2026-12-23T01:30:00Z,Arizona State @ Washington,Washington,Arizona State,Jake Fette,rushY,fanduel,23.5,-114,-114
+2026-12-22T06:26:24+00:00,d677fdea16b36a6b8db435d9decff508,2026-12-23T01:30:00Z,Arizona State @ Washington,Washington,Arizona State,Cardae Mack,rushY,fanduel,69.5,-114,-114
+2026-12-22T06:26:24+00:00,d677fdea16b36a6b8db435d9decff508,2026-12-23T01:30:00Z,Arizona State @ Washington,Washington,Arizona State,Jayden Limar,rushY,fanduel,44.5,-114,-114
+2026-12-22T06:26:24+00:00,d677fdea16b36a6b8db435d9decff508,2026-12-23T01:30:00Z,Arizona State @ Washington,Washington,Arizona State,Demond Williams Jr.,rushY,fanduel,32.5,-114,-114
+2026-12-22T06:26:24+00:00,d677fdea16b36a6b8db435d9decff508,2026-12-23T01:30:00Z,Arizona State @ Washington,Washington,Arizona State,Demond Williams Jr.,passY,williamhill_us,251.5,-115,
+2026-12-22T06:26:24+00:00,d677fdea16b36a6b8db435d9decff508,2026-12-23T01:30:00Z,Arizona State @ Washington,Washington,Arizona State,Jake Fette,passY,williamhill_us,206.5,-115,
+2026-12-22T06:26:24+00:00,d677fdea16b36a6b8db435d9decff508,2026-12-23T01:30:00Z,Arizona State @ Washington,Washington,Arizona State,Rashid Williams,recY,williamhill_us,27.5,-117,
+2026-12-22T06:26:24+00:00,d677fdea16b36a6b8db435d9decff508,2026-12-23T01:30:00Z,Arizona State @ Washington,Washington,Arizona State,Dezmen Roebuck,recY,williamhill_us,68.5,-115,
+2026-12-22T06:26:24+00:00,d677fdea16b36a6b8db435d9decff508,2026-12-23T01:30:00Z,Arizona State @ Washington,Washington,Arizona State,Raiden Vines-Bright,recY,williamhill_us,45.5,-114,
+2026-12-22T06:26:24+00:00,d677fdea16b36a6b8db435d9decff508,2026-12-23T01:30:00Z,Arizona State @ Washington,Washington,Arizona State,Chris Lawson,recY,williamhill_us,81.5,-113,
+2026-12-22T06:26:24+00:00,d677fdea16b36a6b8db435d9decff508,2026-12-23T01:30:00Z,Arizona State @ Washington,Washington,Arizona State,Decker DeGraaf,recY,williamhill_us,30.5,-114,
+2026-12-22T06:26:24+00:00,d677fdea16b36a6b8db435d9decff508,2026-12-23T01:30:00Z,Arizona State @ Washington,Washington,Arizona State,Jayden Limar,recY,williamhill_us,10.5,-112,
+2026-12-22T06:26:24+00:00,d677fdea16b36a6b8db435d9decff508,2026-12-23T01:30:00Z,Arizona State @ Washington,Washington,Arizona State,Cardae Mack,recY,williamhill_us,16.5,-117,
+2026-12-22T06:26:24+00:00,d677fdea16b36a6b8db435d9decff508,2026-12-23T01:30:00Z,Arizona State @ Washington,Washington,Arizona State,Derek Eusebio,recY,williamhill_us,49.5,-111,
+2026-12-22T06:26:24+00:00,d677fdea16b36a6b8db435d9decff508,2026-12-23T01:30:00Z,Arizona State @ Washington,Washington,Arizona State,Dezmen Roebuck,rec,williamhill_us,6.5,-107,
+2026-12-22T06:26:24+00:00,d677fdea16b36a6b8db435d9decff508,2026-12-23T01:30:00Z,Arizona State @ Washington,Washington,Arizona State,Raiden Vines-Bright,rec,williamhill_us,2.5,-136,
+2026-12-22T06:26:24+00:00,d677fdea16b36a6b8db435d9decff508,2026-12-23T01:30:00Z,Arizona State @ Washington,Washington,Arizona State,Derek Eusebio,rec,williamhill_us,4.5,-114,
+2026-12-22T06:26:24+00:00,d677fdea16b36a6b8db435d9decff508,2026-12-23T01:30:00Z,Arizona State @ Washington,Washington,Arizona State,Cardae Mack,rushY,williamhill_us,70.5,-108,
+2026-12-22T06:26:24+00:00,d677fdea16b36a6b8db435d9decff508,2026-12-23T01:30:00Z,Arizona State @ Washington,Washington,Arizona State,Jayden Limar,rushY,williamhill_us,44.5,-118,
+2026-12-22T06:26:24+00:00,d677fdea16b36a6b8db435d9decff508,2026-12-23T01:30:00Z,Arizona State @ Washington,Washington,Arizona State,Demond Williams Jr.,rushY,williamhill_us,33.5,-111,
+2026-12-22T06:26:24+00:00,d677fdea16b36a6b8db435d9decff508,2026-12-23T01:30:00Z,Arizona State @ Washington,Washington,Arizona State,Jake Fette,rushY,williamhill_us,23.5,100,
+2026-12-22T06:26:24+00:00,d677fdea16b36a6b8db435d9decff508,2026-12-23T01:30:00Z,Arizona State @ Washington,Washington,Arizona State,Demond Williams Jr.,passY,underdog,251.5,-137,-137
+2026-12-22T06:26:24+00:00,d677fdea16b36a6b8db435d9decff508,2026-12-23T01:30:00Z,Arizona State @ Washington,Washington,Arizona State,Jake Fette,passY,underdog,205.5,-137,-137
+2026-12-22T06:26:24+00:00,d677fdea16b36a6b8db435d9decff508,2026-12-23T01:30:00Z,Arizona State @ Washington,Washington,Arizona State,Jayden Limar,recY,underdog,10.5,-137,-137
+2026-12-22T06:26:24+00:00,d677fdea16b36a6b8db435d9decff508,2026-12-23T01:30:00Z,Arizona State @ Washington,Washington,Arizona State,Rashid Williams,recY,underdog,26.5,-137,-137
+2026-12-22T06:26:24+00:00,d677fdea16b36a6b8db435d9decff508,2026-12-23T01:30:00Z,Arizona State @ Washington,Washington,Arizona State,Raiden Vines-Bright,recY,underdog,45.5,-137,-137
+2026-12-22T06:26:24+00:00,d677fdea16b36a6b8db435d9decff508,2026-12-23T01:30:00Z,Arizona State @ Washington,Washington,Arizona State,Dezmen Roebuck,recY,underdog,68.5,-137,-137
+2026-12-22T06:26:24+00:00,d677fdea16b36a6b8db435d9decff508,2026-12-23T01:30:00Z,Arizona State @ Washington,Washington,Arizona State,Chris Lawson,recY,underdog,82.5,-137,-137
+2026-12-22T06:26:24+00:00,d677fdea16b36a6b8db435d9decff508,2026-12-23T01:30:00Z,Arizona State @ Washington,Washington,Arizona State,Derek Eusebio,recY,underdog,48.5,-137,-137
+2026-12-22T06:26:24+00:00,d677fdea16b36a6b8db435d9decff508,2026-12-23T01:30:00Z,Arizona State @ Washington,Washington,Arizona State,Decker DeGraaf,recY,underdog,30.5,-137,-137
+2026-12-22T06:26:24+00:00,d677fdea16b36a6b8db435d9decff508,2026-12-23T01:30:00Z,Arizona State @ Washington,Washington,Arizona State,Cardae Mack,recY,underdog,16.5,-137,-137
+2026-12-22T06:26:24+00:00,d677fdea16b36a6b8db435d9decff508,2026-12-23T01:30:00Z,Arizona State @ Washington,Washington,Arizona State,Dezmen Roebuck,rec,underdog,6.5,-137,-137
+2026-12-22T06:26:24+00:00,d677fdea16b36a6b8db435d9decff508,2026-12-23T01:30:00Z,Arizona State @ Washington,Washington,Arizona State,Derek Eusebio,rec,underdog,4.5,-137,-137
+2026-12-22T06:26:24+00:00,d677fdea16b36a6b8db435d9decff508,2026-12-23T01:30:00Z,Arizona State @ Washington,Washington,Arizona State,Decker DeGraaf,rec,underdog,2.5,-137,
+2026-12-22T06:26:24+00:00,d677fdea16b36a6b8db435d9decff508,2026-12-23T01:30:00Z,Arizona State @ Washington,Washington,Arizona State,Demond Williams Jr.,rushY,underdog,32.5,-137,-137
+2026-12-22T06:26:24+00:00,d677fdea16b36a6b8db435d9decff508,2026-12-23T01:30:00Z,Arizona State @ Washington,Washington,Arizona State,Jayden Limar,rushY,underdog,44.5,-137,-137
+2026-12-22T06:26:24+00:00,d677fdea16b36a6b8db435d9decff508,2026-12-23T01:30:00Z,Arizona State @ Washington,Washington,Arizona State,Jake Fette,rushY,underdog,23.5,-137,-137
+2026-12-22T06:26:24+00:00,d677fdea16b36a6b8db435d9decff508,2026-12-23T01:30:00Z,Arizona State @ Washington,Washington,Arizona State,Cardae Mack,rushY,underdog,69.5,-137,-137
+2026-12-22T06:26:25+00:00,d677fdea16b36a6b8db435d9decff508,2026-12-23T01:30:00Z,Arizona State @ Washington,Washington,Arizona State,Jayden Limar,rushY,prizepicks,44.5,-137,-137
+2026-12-22T06:26:25+00:00,d677fdea16b36a6b8db435d9decff508,2026-12-23T01:30:00Z,Arizona State @ Washington,Washington,Arizona State,Rashid Williams,recY,prizepicks,26.5,-137,-137
+2026-12-22T06:26:25+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware @ Miami (OH),Miami (OH),Delaware,Donovan Lewis,rec,prizepicks,4.0,-137,-137
+2026-12-22T06:26:25+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware @ Miami (OH),Miami (OH),Delaware,Donovan Lewis,recY,prizepicks,49.5,-137,-137
+2026-12-22T06:26:25+00:00,d677fdea16b36a6b8db435d9decff508,2026-12-23T01:30:00Z,Arizona State @ Washington,Washington,Arizona State,Derek Eusebio,recY,prizepicks,48.5,-137,-137
+2026-12-22T06:26:25+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware @ Miami (OH),Miami (OH),Delaware,Maleek Huggins,recY,prizepicks,44.5,-137,-137
+2026-12-22T06:26:25+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware @ Miami (OH),Miami (OH),Delaware,Nick Minicucci,passY,prizepicks,293.5,-137,-137
+2026-12-22T06:26:25+00:00,ebb4c46adec63fa370e60207b51e0400,2026-12-22T22:00:00Z,Toledo @ Georgia Southern,Georgia Southern,Toledo,Daryl Barnett Jr.,recY,prizepicks,39.5,-137,-137
+2026-12-22T06:26:25+00:00,ebb4c46adec63fa370e60207b51e0400,2026-12-22T22:00:00Z,Toledo @ Georgia Southern,Georgia Southern,Toledo,Weston Bryan,rushY,prizepicks,28.5,-137,-137
+2026-12-22T06:26:25+00:00,ebb4c46adec63fa370e60207b51e0400,2026-12-22T22:00:00Z,Toledo @ Georgia Southern,Georgia Southern,Toledo,Andre Greene Jr.,recY,prizepicks,34.5,-137,-137
+2026-12-22T06:26:25+00:00,ebb4c46adec63fa370e60207b51e0400,2026-12-22T22:00:00Z,Toledo @ Georgia Southern,Georgia Southern,Toledo,River Helms,recY,prizepicks,33.5,-137,-137
+2026-12-22T06:26:25+00:00,ebb4c46adec63fa370e60207b51e0400,2026-12-22T22:00:00Z,Toledo @ Georgia Southern,Georgia Southern,Toledo,Josh Dallas,recY,prizepicks,55.5,-137,-137
+2026-12-22T06:26:25+00:00,d677fdea16b36a6b8db435d9decff508,2026-12-23T01:30:00Z,Arizona State @ Washington,Washington,Arizona State,Decker DeGraaf,recY,prizepicks,30.5,-137,-137
+2026-12-22T06:26:25+00:00,d677fdea16b36a6b8db435d9decff508,2026-12-23T01:30:00Z,Arizona State @ Washington,Washington,Arizona State,Decker DeGraaf,rec,prizepicks,2.5,-137,-137
+2026-12-22T06:26:25+00:00,d677fdea16b36a6b8db435d9decff508,2026-12-23T01:30:00Z,Arizona State @ Washington,Washington,Arizona State,Jayden Limar,recY,prizepicks,10.5,-137,-137
+2026-12-22T06:26:25+00:00,d677fdea16b36a6b8db435d9decff508,2026-12-23T01:30:00Z,Arizona State @ Washington,Washington,Arizona State,Chris Lawson,recY,prizepicks,82.5,-137,-137
+2026-12-22T06:26:25+00:00,d677fdea16b36a6b8db435d9decff508,2026-12-23T01:30:00Z,Arizona State @ Washington,Washington,Arizona State,Dezmen Roebuck,recY,prizepicks,68.5,-137,-137
+2026-12-22T06:26:25+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware @ Miami (OH),Miami (OH),Delaware,Lynel Billups-Williams,recY,prizepicks,25.5,-137,-137
+2026-12-22T06:26:25+00:00,ebb4c46adec63fa370e60207b51e0400,2026-12-22T22:00:00Z,Toledo @ Georgia Southern,Georgia Southern,Toledo,Bryson Hammer,rec,prizepicks,2.5,-137,-137
+2026-12-22T06:26:25+00:00,ebb4c46adec63fa370e60207b51e0400,2026-12-22T22:00:00Z,Toledo @ Georgia Southern,Georgia Southern,Toledo,Bryson Hammer,recY,prizepicks,25.5,-137,-137
+2026-12-22T06:26:25+00:00,d677fdea16b36a6b8db435d9decff508,2026-12-23T01:30:00Z,Arizona State @ Washington,Washington,Arizona State,Cardae Mack,recY,prizepicks,16.5,-137,-137
+2026-12-22T06:26:25+00:00,d677fdea16b36a6b8db435d9decff508,2026-12-23T01:30:00Z,Arizona State @ Washington,Washington,Arizona State,Demond Williams Jr.,rushY,prizepicks,32.5,-137,-137
+2026-12-22T06:26:25+00:00,d677fdea16b36a6b8db435d9decff508,2026-12-23T01:30:00Z,Arizona State @ Washington,Washington,Arizona State,Derek Eusebio,rec,prizepicks,4.5,-137,-137
+2026-12-22T06:26:25+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware @ Miami (OH),Miami (OH),Delaware,Sean Wilson,recY,prizepicks,77.5,-137,-137
+2026-12-22T06:26:25+00:00,ebb4c46adec63fa370e60207b51e0400,2026-12-22T22:00:00Z,Toledo @ Georgia Southern,Georgia Southern,Toledo,Alex Taylor,recY,prizepicks,83.5,-137,-137
+2026-12-22T06:26:25+00:00,ebb4c46adec63fa370e60207b51e0400,2026-12-22T22:00:00Z,Toledo @ Georgia Southern,Georgia Southern,Toledo,Adjatay Dabbs,recY,prizepicks,61.5,-137,-137
+2026-12-22T06:26:25+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware @ Miami (OH),Miami (OH),Delaware,D'Shawntae Jones,rushY,prizepicks,58.5,-137,-137
+2026-12-22T06:26:25+00:00,d677fdea16b36a6b8db435d9decff508,2026-12-23T01:30:00Z,Arizona State @ Washington,Washington,Arizona State,Raiden Vines-Bright,recY,prizepicks,45.5,-137,-137
+2026-12-22T06:26:25+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware @ Miami (OH),Miami (OH),Delaware,Rodney Nelson,rushY,prizepicks,42.5,-137,-137
+2026-12-22T06:26:25+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware @ Miami (OH),Miami (OH),Delaware,Drew Bellisari,rushY,prizepicks,42.5,-137,-137
+2026-12-22T06:26:25+00:00,ebb4c46adec63fa370e60207b51e0400,2026-12-22T22:00:00Z,Toledo @ Georgia Southern,Georgia Southern,Toledo,Taeo Todd,rushY,prizepicks,23.5,-137,-137
+2026-12-22T06:26:25+00:00,ebb4c46adec63fa370e60207b51e0400,2026-12-22T22:00:00Z,Toledo @ Georgia Southern,Georgia Southern,Toledo,David Mbadinga,rushY,prizepicks,24.5,-137,-137
+2026-12-22T06:26:25+00:00,ebb4c46adec63fa370e60207b51e0400,2026-12-22T22:00:00Z,Toledo @ Georgia Southern,Georgia Southern,Toledo,Khamoni Robinson,passY,prizepicks,166.5,-137,-137
+2026-12-22T06:26:25+00:00,ebb4c46adec63fa370e60207b51e0400,2026-12-22T22:00:00Z,Toledo @ Georgia Southern,Georgia Southern,Toledo,Max Johnson,passY,prizepicks,240.5,-137,-137
+2026-12-22T06:26:25+00:00,d677fdea16b36a6b8db435d9decff508,2026-12-23T01:30:00Z,Arizona State @ Washington,Washington,Arizona State,Dezmen Roebuck,rec,prizepicks,6.5,-137,-137
+2026-12-22T06:26:25+00:00,d677fdea16b36a6b8db435d9decff508,2026-12-23T01:30:00Z,Arizona State @ Washington,Washington,Arizona State,Cardae Mack,rushY,prizepicks,69.5,-137,-137
+2026-12-22T06:26:25+00:00,d677fdea16b36a6b8db435d9decff508,2026-12-23T01:30:00Z,Arizona State @ Washington,Washington,Arizona State,Jake Fette,rushY,prizepicks,23.5,-137,-137
+2026-12-22T06:26:25+00:00,ebb4c46adec63fa370e60207b51e0400,2026-12-22T22:00:00Z,Toledo @ Georgia Southern,Georgia Southern,Toledo,Alex Taylor,rec,prizepicks,6.0,-137,-137
+2026-12-22T06:26:25+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware @ Miami (OH),Miami (OH),Delaware,Braylon Isom,recY,prizepicks,32.5,-137,-137
+2026-12-22T06:26:25+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware @ Miami (OH),Miami (OH),Delaware,Drew Bellisari,passY,prizepicks,180.5,-137,-137
+2026-12-22T06:26:25+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware @ Miami (OH),Miami (OH),Delaware,Bryson Graves,recY,prizepicks,61.5,-137,-137
+2026-12-22T06:26:25+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware @ Miami (OH),Miami (OH),Delaware,Sean Wilson,rec,prizepicks,6.5,-137,-137
+2026-12-22T06:26:25+00:00,d677fdea16b36a6b8db435d9decff508,2026-12-23T01:30:00Z,Arizona State @ Washington,Washington,Arizona State,Demond Williams Jr.,passY,prizepicks,251.5,-137,-137
+2026-12-22T06:26:25+00:00,d677fdea16b36a6b8db435d9decff508,2026-12-23T01:30:00Z,Arizona State @ Washington,Washington,Arizona State,Jake Fette,passY,prizepicks,205.5,-137,-137
+2026-12-22T06:26:25+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Delaware @ Miami (OH),Miami (OH),Delaware,Bryson Graves,rec,prizepicks,5.0,-137,-137
+2026-12-22T06:26:25+00:00,ebb4c46adec63fa370e60207b51e0400,2026-12-22T22:00:00Z,Toledo @ Georgia Southern,Georgia Southern,Toledo,Daryl Barnett Jr.,rec,prizepicks,3.5,-137,-137
