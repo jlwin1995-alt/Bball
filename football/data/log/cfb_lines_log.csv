@@ -5693,53 +5693,55 @@ commence,game,player_id,name,team,stat,cons_line,cons_p_over,n_books,pp_line,ud_
 2026-12-23T01:30:00Z,Arizona State @ Washington,4871068,Rashid Williams,Washington,recY,,,,27.5,27.5,2026-12-22T20:19:57+00:00,17
 2026-12-23T01:30:00Z,Arizona State @ Washington,5274332,Trez Davis,Washington,rec,1.5,0.5585,1,,,2026-12-22T20:19:57+00:00,17
 2026-12-23T01:30:00Z,Arizona State @ Washington,5274332,Trez Davis,Washington,recY,20.5,0.5,1,20.5,20.5,2026-12-22T20:19:57+00:00,17
-2026-12-23T19:00:00Z,Louisiana @ Jacksonville State,5160197,Darius Cannon,Jacksonville State,rec,3.5,0.4718,1,3.5,,2026-12-22T20:19:57+00:00,17
-2026-12-23T19:00:00Z,Louisiana @ Jacksonville State,5160197,Darius Cannon,Jacksonville State,recY,29.5,0.5,1,29.5,,2026-12-22T20:19:57+00:00,17
-2026-12-23T19:00:00Z,Louisiana @ Jacksonville State,5069231,Deondre Johnson,Jacksonville State,rec,3.5,0.5905,1,,,2026-12-22T20:19:57+00:00,17
-2026-12-23T19:00:00Z,Louisiana @ Jacksonville State,5069231,Deondre Johnson,Jacksonville State,recY,60.5,0.5,1,60.5,,2026-12-22T20:19:57+00:00,17
-2026-12-23T19:00:00Z,Louisiana @ Jacksonville State,5087930,Jamill Williams,Jacksonville State,rec,4.5,0.417,1,,,2026-12-22T20:19:57+00:00,17
-2026-12-23T19:00:00Z,Louisiana @ Jacksonville State,5087930,Jamill Williams,Jacksonville State,recY,38.5,0.5,1,38.5,,2026-12-22T20:19:57+00:00,17
-2026-12-23T19:00:00Z,Louisiana @ Jacksonville State,5176911,Justus Savage,Jacksonville State,rushY,32.5,0.5,1,32.5,,2026-12-22T20:19:57+00:00,17
-2026-12-23T19:00:00Z,Louisiana @ Jacksonville State,5122096,Kedarius Wade,Louisiana,rec,1.5,0.5717,1,,,2026-12-22T20:19:57+00:00,17
-2026-12-23T19:00:00Z,Louisiana @ Jacksonville State,5122096,Kedarius Wade,Louisiana,recY,26.5,0.5,1,26.5,,2026-12-22T20:19:57+00:00,17
-2026-12-23T19:00:00Z,Louisiana @ Jacksonville State,5226550,Khristian Lando,Jacksonville State,rushY,22.5,0.5,1,22.5,,2026-12-22T20:19:57+00:00,17
-2026-12-23T19:00:00Z,Louisiana @ Jacksonville State,5265478,Luke Gilbert,Jacksonville State,rec,4.5,0.4718,1,4.5,,2026-12-22T20:19:57+00:00,17
-2026-12-23T19:00:00Z,Louisiana @ Jacksonville State,5265478,Luke Gilbert,Jacksonville State,recY,49.5,0.5,1,49.5,,2026-12-22T20:19:57+00:00,17
-2026-12-23T19:00:00Z,Louisiana @ Jacksonville State,5161162,Ronnel Johnson,Jacksonville State,rec,2.5,0.433,1,,,2026-12-22T20:19:57+00:00,17
-2026-12-23T19:00:00Z,Louisiana @ Jacksonville State,5161162,Ronnel Johnson,Jacksonville State,recY,21.5,0.5,1,21.5,,2026-12-22T20:19:57+00:00,17
-2026-12-23T19:00:00Z,Louisiana @ Jacksonville State,5194804,Steven Blanco,Louisiana,rushY,88.5,0.5,1,88.5,,2026-12-22T20:19:57+00:00,17
-2026-12-23T19:00:00Z,Louisiana @ Jacksonville State,5222654,Trenton Chaney,Louisiana,rec,2.5,0.3993,1,,,2026-12-22T20:19:57+00:00,17
-2026-12-23T19:00:00Z,Louisiana @ Jacksonville State,5222654,Trenton Chaney,Louisiana,recY,19.5,0.5,1,19.5,,2026-12-22T20:19:57+00:00,17
-2026-12-23T22:30:00Z,UTSA @ Air Force,5084802,AJ Wilson,UTSA,rec,4.5,0.4248,1,,,2026-12-22T20:19:57+00:00,17
-2026-12-23T22:30:00Z,UTSA @ Air Force,5084802,AJ Wilson,UTSA,recY,57.5,0.5,1,57.5,57.5,2026-12-22T20:19:57+00:00,17
-2026-12-23T22:30:00Z,UTSA @ Air Force,5146987,Brandon Young Jr.,UTSA,rec,2.5,0.5585,1,,,2026-12-22T20:19:57+00:00,17
-2026-12-23T22:30:00Z,UTSA @ Air Force,5146987,Brandon Young Jr.,UTSA,recY,23.5,0.5,1,23.5,23.5,2026-12-22T20:19:57+00:00,17
-2026-12-23T22:30:00Z,UTSA @ Air Force,5306440,Evan Medders,Air Force,passY,83.5,0.5,1,83.5,83.5,2026-12-22T20:19:57+00:00,17
-2026-12-23T22:30:00Z,UTSA @ Air Force,5306440,Evan Medders,Air Force,rushY,119.5,0.5,1,119.5,119.5,2026-12-22T20:19:57+00:00,17
-2026-12-23T22:30:00Z,UTSA @ Air Force,5295010,Gage LaDue,Air Force,rushY,40.5,0.5,1,40.5,40.5,2026-12-22T20:19:57+00:00,17
-2026-12-23T22:30:00Z,UTSA @ Air Force,5238869,Matt Long,Air Force,recY,,,,8.5,8.5,2026-12-22T20:19:57+00:00,17
-2026-12-23T22:30:00Z,UTSA @ Air Force,5238869,Matt Long,Air Force,rushY,,,,7.5,7.5,2026-12-22T20:19:57+00:00,17
-2026-12-23T22:30:00Z,UTSA @ Air Force,5223119,Owen Allen,Air Force,rushY,54.5,0.5,1,54.5,54.5,2026-12-22T20:19:57+00:00,17
-2026-12-23T22:30:00Z,UTSA @ Air Force,4775136,Owen McCown,UTSA,passY,218.5,0.5,1,218.5,218.5,2026-12-22T20:19:57+00:00,17
-2026-12-23T22:30:00Z,UTSA @ Air Force,5223147,Simon Kibbee,Air Force,recY,,,,9.5,9.5,2026-12-22T20:19:57+00:00,17
-2026-12-24T00:30:00Z,Stanford @ Oregon State,5231354,Caden High,Stanford,recY,,,,49.5,49.5,2026-12-22T20:19:57+00:00,17
-2026-12-24T00:30:00Z,Stanford @ Oregon State,4878681,Davis Warren,Stanford,passY,,,,261.5,261.5,2026-12-22T20:19:57+00:00,17
-2026-12-24T00:30:00Z,Stanford @ Oregon State,5143191,Micah Ford,Stanford,recY,,,,18.5,18.5,2026-12-22T20:19:57+00:00,17
-2026-12-24T00:30:00Z,Stanford @ Oregon State,5143191,Micah Ford,Stanford,rushY,,,,99.5,99.5,2026-12-22T20:19:57+00:00,17
-2026-12-24T00:30:00Z,Stanford @ Oregon State,5094032,Nico Brown,Stanford,recY,,,,61.5,61.5,2026-12-22T20:19:57+00:00,17
-2026-12-24T02:00:00Z,Liberty @ New Mexico,5326947,Bailen George,New Mexico,rec,7.5,0.433,1,,,2026-12-22T20:19:57+00:00,17
-2026-12-24T02:00:00Z,Liberty @ New Mexico,5326947,Bailen George,New Mexico,recY,63.5,0.5,1,63.5,63.5,2026-12-22T20:19:57+00:00,17
-2026-12-24T02:00:00Z,Liberty @ New Mexico,5219572,Cade Keith,New Mexico,rec,3.5,0.3896,1,,,2026-12-22T20:19:57+00:00,17
-2026-12-24T02:00:00Z,Liberty @ New Mexico,5219572,Cade Keith,New Mexico,recY,34.5,0.5,1,34.5,34.5,2026-12-22T20:19:57+00:00,17
-2026-12-24T02:00:00Z,Liberty @ New Mexico,5282659,DJ Darling,New Mexico,rec,2.5,0.4621,1,,,2026-12-22T20:19:57+00:00,17
-2026-12-24T02:00:00Z,Liberty @ New Mexico,5282659,DJ Darling,New Mexico,recY,27.5,0.5,1,27.5,27.5,2026-12-22T20:19:57+00:00,17
-2026-12-24T02:00:00Z,Liberty @ New Mexico,5138131,Deshawn Purdie,Liberty,passY,180.5,0.5,1,180.5,180.5,2026-12-22T20:19:57+00:00,17
-2026-12-24T02:00:00Z,Liberty @ New Mexico,5138131,Deshawn Purdie,Liberty,rushY,19.5,0.5,1,19.5,19.5,2026-12-22T20:19:57+00:00,17
-2026-12-24T02:00:00Z,Liberty @ New Mexico,5117836,Jamari Person,Liberty,recY,,,,32.5,32.5,2026-12-22T20:19:57+00:00,17
-2026-12-24T02:00:00Z,Liberty @ New Mexico,5079364,Kam Davis,Liberty,rushY,,,,62.5,62.5,2026-12-22T20:19:57+00:00,17
-2026-12-24T02:00:00Z,Liberty @ New Mexico,5146726,Kiefer Sibley,New Mexico,recY,,,,13.5,13.5,2026-12-22T20:19:57+00:00,17
-2026-12-24T02:00:00Z,Liberty @ New Mexico,5146726,Kiefer Sibley,New Mexico,rushY,74.5,0.5,1,74.5,74.5,2026-12-22T20:19:57+00:00,17
-2026-12-24T02:00:00Z,Liberty @ New Mexico,5122887,Luke Moga,New Mexico,passY,218.5,0.5,1,218.5,218.5,2026-12-22T20:19:57+00:00,17
-2026-12-24T02:00:00Z,Liberty @ New Mexico,5088336,Makai Jackson,Liberty,rec,3.5,0.4858,1,3.5,3.5,2026-12-22T20:19:57+00:00,17
-2026-12-24T02:00:00Z,Liberty @ New Mexico,5088336,Makai Jackson,Liberty,recY,53.5,0.5,1,53.5,53.5,2026-12-22T20:19:57+00:00,17
-2026-12-24T02:00:00Z,Liberty @ New Mexico,5150694,Tripp Walsh,New Mexico,recY,,,,8.5,8.5,2026-12-22T20:19:57+00:00,17
+2026-12-23T19:00:00Z,Louisiana @ Jacksonville State,5160197,Darius Cannon,Jacksonville State,rec,3.5,0.4718,1,3.5,,2026-12-23T02:08:18+00:00,17
+2026-12-23T19:00:00Z,Louisiana @ Jacksonville State,5160197,Darius Cannon,Jacksonville State,recY,29.5,0.5,1,29.5,,2026-12-23T02:08:18+00:00,17
+2026-12-23T19:00:00Z,Louisiana @ Jacksonville State,5069231,Deondre Johnson,Jacksonville State,rec,3.5,0.5905,1,,,2026-12-23T02:08:18+00:00,17
+2026-12-23T19:00:00Z,Louisiana @ Jacksonville State,5069231,Deondre Johnson,Jacksonville State,recY,60.5,0.5,1,60.5,,2026-12-23T02:08:18+00:00,17
+2026-12-23T19:00:00Z,Louisiana @ Jacksonville State,5087930,Jamill Williams,Jacksonville State,rec,4.5,0.417,1,,,2026-12-23T02:08:18+00:00,17
+2026-12-23T19:00:00Z,Louisiana @ Jacksonville State,5087930,Jamill Williams,Jacksonville State,recY,38.5,0.5,1,38.5,,2026-12-23T02:08:18+00:00,17
+2026-12-23T19:00:00Z,Louisiana @ Jacksonville State,5176911,Justus Savage,Jacksonville State,rushY,32.5,0.5,1,32.5,,2026-12-23T02:08:18+00:00,17
+2026-12-23T19:00:00Z,Louisiana @ Jacksonville State,5122096,Kedarius Wade,Louisiana,rec,1.5,0.5717,1,,,2026-12-23T02:08:18+00:00,17
+2026-12-23T19:00:00Z,Louisiana @ Jacksonville State,5122096,Kedarius Wade,Louisiana,recY,26.5,0.5,1,26.5,,2026-12-23T02:08:18+00:00,17
+2026-12-23T19:00:00Z,Louisiana @ Jacksonville State,5226550,Khristian Lando,Jacksonville State,rushY,22.5,0.5,1,22.5,,2026-12-23T02:08:18+00:00,17
+2026-12-23T19:00:00Z,Louisiana @ Jacksonville State,5265478,Luke Gilbert,Jacksonville State,rec,4.5,0.4718,1,4.5,,2026-12-23T02:08:18+00:00,17
+2026-12-23T19:00:00Z,Louisiana @ Jacksonville State,5265478,Luke Gilbert,Jacksonville State,recY,49.5,0.5,1,49.5,,2026-12-23T02:08:18+00:00,17
+2026-12-23T19:00:00Z,Louisiana @ Jacksonville State,5161162,Ronnel Johnson,Jacksonville State,rec,2.5,0.4064,1,,,2026-12-23T02:08:18+00:00,17
+2026-12-23T19:00:00Z,Louisiana @ Jacksonville State,5161162,Ronnel Johnson,Jacksonville State,recY,20.5,0.5,1,20.5,,2026-12-23T02:08:18+00:00,17
+2026-12-23T19:00:00Z,Louisiana @ Jacksonville State,4871010,Shelton Sampson Jr.,Louisiana,recY,,,,40.5,,2026-12-23T02:08:18+00:00,17
+2026-12-23T19:00:00Z,Louisiana @ Jacksonville State,5194804,Steven Blanco,Louisiana,rushY,88.5,0.5,1,88.5,,2026-12-23T02:08:18+00:00,17
+2026-12-23T19:00:00Z,Louisiana @ Jacksonville State,5222654,Trenton Chaney,Louisiana,rec,2.5,0.3993,1,,,2026-12-23T02:08:18+00:00,17
+2026-12-23T19:00:00Z,Louisiana @ Jacksonville State,5222654,Trenton Chaney,Louisiana,recY,19.5,0.5,1,19.5,,2026-12-23T02:08:18+00:00,17
+2026-12-23T22:30:00Z,UTSA @ Air Force,5084802,AJ Wilson,UTSA,rec,4.5,0.4248,1,,,2026-12-23T02:08:18+00:00,17
+2026-12-23T22:30:00Z,UTSA @ Air Force,5084802,AJ Wilson,UTSA,recY,57.5,0.5,1,57.5,57.5,2026-12-23T02:08:18+00:00,17
+2026-12-23T22:30:00Z,UTSA @ Air Force,5078422,Brandon High,UTSA,rushY,,,,,59.5,2026-12-23T02:08:18+00:00,17
+2026-12-23T22:30:00Z,UTSA @ Air Force,5146987,Brandon Young Jr.,UTSA,rec,2.5,0.5585,1,,,2026-12-23T02:08:18+00:00,17
+2026-12-23T22:30:00Z,UTSA @ Air Force,5146987,Brandon Young Jr.,UTSA,recY,23.5,0.5,1,23.5,23.5,2026-12-23T02:08:18+00:00,17
+2026-12-23T22:30:00Z,UTSA @ Air Force,5306440,Evan Medders,Air Force,passY,83.5,0.5,1,83.5,83.5,2026-12-23T02:08:18+00:00,17
+2026-12-23T22:30:00Z,UTSA @ Air Force,5306440,Evan Medders,Air Force,rushY,119.5,0.5,1,119.5,119.5,2026-12-23T02:08:18+00:00,17
+2026-12-23T22:30:00Z,UTSA @ Air Force,5295010,Gage LaDue,Air Force,rushY,40.5,0.5,1,40.5,40.5,2026-12-23T02:08:18+00:00,17
+2026-12-23T22:30:00Z,UTSA @ Air Force,5238869,Matt Long,Air Force,recY,,,,8.5,8.5,2026-12-23T02:08:18+00:00,17
+2026-12-23T22:30:00Z,UTSA @ Air Force,5238869,Matt Long,Air Force,rushY,,,,7.5,7.5,2026-12-23T02:08:18+00:00,17
+2026-12-23T22:30:00Z,UTSA @ Air Force,5223119,Owen Allen,Air Force,rushY,47.5,0.5,1,47.5,47.5,2026-12-23T02:08:18+00:00,17
+2026-12-23T22:30:00Z,UTSA @ Air Force,4775136,Owen McCown,UTSA,passY,218.5,0.5,1,218.5,218.5,2026-12-23T02:08:18+00:00,17
+2026-12-23T22:30:00Z,UTSA @ Air Force,5223147,Simon Kibbee,Air Force,recY,,,,9.5,9.5,2026-12-23T02:08:18+00:00,17
+2026-12-24T00:30:00Z,Stanford @ Oregon State,5231354,Caden High,Stanford,recY,,,,49.5,49.5,2026-12-23T02:08:18+00:00,17
+2026-12-24T00:30:00Z,Stanford @ Oregon State,4878681,Davis Warren,Stanford,passY,,,,261.5,261.5,2026-12-23T02:08:18+00:00,17
+2026-12-24T00:30:00Z,Stanford @ Oregon State,5143191,Micah Ford,Stanford,recY,,,,18.5,18.5,2026-12-23T02:08:18+00:00,17
+2026-12-24T00:30:00Z,Stanford @ Oregon State,5143191,Micah Ford,Stanford,rushY,,,,99.5,99.5,2026-12-23T02:08:18+00:00,17
+2026-12-24T00:30:00Z,Stanford @ Oregon State,5094032,Nico Brown,Stanford,recY,,,,61.5,61.5,2026-12-23T02:08:18+00:00,17
+2026-12-24T02:00:00Z,Liberty @ New Mexico,5326947,Bailen George,New Mexico,rec,7.5,0.433,1,,,2026-12-23T02:08:18+00:00,17
+2026-12-24T02:00:00Z,Liberty @ New Mexico,5326947,Bailen George,New Mexico,recY,63.5,0.5,1,63.5,63.5,2026-12-23T02:08:18+00:00,17
+2026-12-24T02:00:00Z,Liberty @ New Mexico,5219572,Cade Keith,New Mexico,rec,3.5,0.3896,1,,,2026-12-23T02:08:18+00:00,17
+2026-12-24T02:00:00Z,Liberty @ New Mexico,5219572,Cade Keith,New Mexico,recY,34.5,0.5,1,34.5,34.5,2026-12-23T02:08:18+00:00,17
+2026-12-24T02:00:00Z,Liberty @ New Mexico,5282659,DJ Darling,New Mexico,rec,2.5,0.4621,1,,,2026-12-23T02:08:18+00:00,17
+2026-12-24T02:00:00Z,Liberty @ New Mexico,5282659,DJ Darling,New Mexico,recY,27.5,0.5,1,27.5,27.5,2026-12-23T02:08:18+00:00,17
+2026-12-24T02:00:00Z,Liberty @ New Mexico,5138131,Deshawn Purdie,Liberty,passY,180.5,0.5,1,180.5,180.5,2026-12-23T02:08:18+00:00,17
+2026-12-24T02:00:00Z,Liberty @ New Mexico,5138131,Deshawn Purdie,Liberty,rushY,19.5,0.5,1,19.5,19.5,2026-12-23T02:08:18+00:00,17
+2026-12-24T02:00:00Z,Liberty @ New Mexico,5117836,Jamari Person,Liberty,recY,,,,32.5,32.5,2026-12-23T02:08:18+00:00,17
+2026-12-24T02:00:00Z,Liberty @ New Mexico,5079364,Kam Davis,Liberty,rushY,,,,62.5,62.5,2026-12-23T02:08:18+00:00,17
+2026-12-24T02:00:00Z,Liberty @ New Mexico,5146726,Kiefer Sibley,New Mexico,recY,,,,13.5,13.5,2026-12-23T02:08:18+00:00,17
+2026-12-24T02:00:00Z,Liberty @ New Mexico,5146726,Kiefer Sibley,New Mexico,rushY,74.5,0.5,1,74.5,74.5,2026-12-23T02:08:18+00:00,17
+2026-12-24T02:00:00Z,Liberty @ New Mexico,5122887,Luke Moga,New Mexico,passY,218.5,0.5,1,218.5,218.5,2026-12-23T02:08:18+00:00,17
+2026-12-24T02:00:00Z,Liberty @ New Mexico,5088336,Makai Jackson,Liberty,rec,3.5,0.4858,1,3.5,3.5,2026-12-23T02:08:18+00:00,17
+2026-12-24T02:00:00Z,Liberty @ New Mexico,5088336,Makai Jackson,Liberty,recY,53.5,0.5,1,53.5,53.5,2026-12-23T02:08:18+00:00,17
+2026-12-24T02:00:00Z,Liberty @ New Mexico,5150694,Tripp Walsh,New Mexico,recY,,,,8.5,8.5,2026-12-23T02:08:18+00:00,17
