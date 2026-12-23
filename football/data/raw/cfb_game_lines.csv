@@ -1581,11 +1581,11 @@ id,season,week,home,away,home_spread,total,n_spread,n_total,open_spread,open_tot
 401874409,2026,18,Miami (OH),Delaware,4.0,58.5,2,2,2.25,55.75
 401874410,2026,18,Georgia Southern,Toledo,-13.5,50.5,2,2,-7.0,51.5
 401874411,2026,18,Washington,Arizona State,-9.75,47.25,2,2,-4.25,49.75
-401874412,2026,18,Jacksonville State,Louisiana,4.25,48.75,2,2,1.25,51.5
-401874413,2026,18,Air Force,UTSA,-10.0,53.5,2,2,-7.25,53.5
-401874414,2026,18,New Mexico,Liberty,3.5,45.25,2,2,2.5,41.75
+401874412,2026,18,Jacksonville State,Louisiana,6.0,48.5,2,2,1.25,51.5
+401874413,2026,18,Air Force,UTSA,-9.75,52.75,2,2,-7.25,53.5
+401874414,2026,18,New Mexico,Liberty,3.0,45.25,2,2,2.5,41.75
 401874415,2026,18,Tulane,Wyoming,1.5,46.5,2,2,2.75,45.5
-401874416,2026,18,UNLV,San Diego State,-2.5,50.75,2,2,-2.25,51.75
+401874416,2026,18,UNLV,San Diego State,-3.0,50.75,2,2,-2.25,51.75
 401874417,2026,18,Northwestern,Virginia,-2.5,42.75,2,2,-1.25,42.5
 401874418,2026,18,Pittsburgh,James Madison,4.75,51.5,2,2,2.5,53.75
 401874419,2026,18,North Carolina,Illinois,-6.5,47.75,2,2,-3.75,48.5
@@ -1617,6 +1617,6 @@ id,season,week,home,away,home_spread,total,n_spread,n_total,open_spread,open_tot
 401874298,2026,17,Miami,Texas Tech,-8.5,61.5,2,2,-6.75,64.0
 401874299,2026,19,Utah,Miami,1.0,59.0,1,1,1.0,59.0
 401874320,2026,19,Notre Dame,Iowa,-9.5,43.5,2,2,-9.75,43.25
-401874321,2026,19,Wake Forest,Texas,3.25,51.0,2,2,3.25,51.25
+401874321,2026,19,Wake Forest,Texas,3.0,51.0,2,2,3.25,51.25
 401934117,2026,20,Montana State,South Dakota State,-1.5,51.5,1,1,-1.5,50.5
 401874408,2026,17,Texas State,Western Michigan,-16.25,59.5,2,2,-7.25,55.5
