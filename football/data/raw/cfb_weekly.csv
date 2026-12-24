@@ -20394,6 +20394,24 @@ week,playerId,player,position,team,conference,opponent,home,carries,rushing_yard
 17,5212641,Weston Bryan,QB,Georgia Southern,Sun Belt,Toledo,1,5.0,24.0,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0
 17,5390044,Tyrese Woodgett,RB,Georgia Southern,Sun Belt,Toledo,1,5.0,20.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 17,-6034, Team,,Georgia Southern,Sun Belt,Toledo,1,2.0,-4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,5069231,Deondre Johnson,WR,Jacksonville State,Conference USA,Louisiana,1,0.0,0.0,0.0,5.0,81.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,5081443,Caleb Nix,,Jacksonville State,Conference USA,Louisiana,1,0.0,0.0,0.0,0.0,0.0,0.0,2.0,2.0,25.0,1.0,0.0,0.0
+17,5160197,Darius Cannon,WR,Jacksonville State,Conference USA,Louisiana,1,0.0,0.0,0.0,4.0,54.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,5161162,Ronnel Johnson,WR,Jacksonville State,Conference USA,Louisiana,1,0.0,0.0,0.0,3.0,39.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,5176911,Justus Savage,RB,Jacksonville State,Conference USA,Louisiana,1,6.0,11.0,0.0,4.0,19.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,5222557,Jack Moran,QB,Jacksonville State,Conference USA,Louisiana,1,3.0,-3.0,1.0,0.0,0.0,0.0,18.0,29.0,211.0,0.0,3.0,0.0
+17,5226550,Khristian Lando,RB,Jacksonville State,Conference USA,Louisiana,1,5.0,14.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,5226551,Jalen Likely,RB,Jacksonville State,Conference USA,Louisiana,1,1.0,13.0,0.0,1.0,26.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,5265478,Luke Gilbert,TE,Jacksonville State,Conference USA,Louisiana,1,0.0,0.0,0.0,3.0,17.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,4871010,Shelton Sampson Jr.,WR,Louisiana,Sun Belt,Jacksonville State,0,0.0,0.0,0.0,5.0,59.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,4871091,D'Wayne' Winfield,QB,Louisiana,Sun Belt,Jacksonville State,0,19.0,57.0,2.0,0.0,0.0,0.0,15.0,19.0,182.0,1.0,2.0,0.0
+17,5122096,Kedarius Wade,WR,Louisiana,Sun Belt,Jacksonville State,0,0.0,0.0,0.0,1.0,11.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,5194804,Steven Blanco,RB,Louisiana,Sun Belt,Jacksonville State,0,23.0,104.0,0.0,2.0,17.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,5200377,Ke'Rynn Smith,RB,Louisiana,Sun Belt,Jacksonville State,0,14.0,49.0,1.0,1.0,4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,5221103,Landon Strother,WR,Louisiana,Sun Belt,Jacksonville State,0,0.0,0.0,0.0,1.0,33.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,5221109,Teddy Gawlik,TE,Louisiana,Sun Belt,Jacksonville State,0,0.0,0.0,0.0,1.0,11.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,5222654,Trenton Chaney,WR,Louisiana,Sun Belt,Jacksonville State,0,2.0,35.0,0.0,4.0,47.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,-6360, Team,,Louisiana,Sun Belt,Jacksonville State,0,1.0,-2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 17,5079772,Damarion Witten,WR,Miami (OH),Mid-American,Delaware,1,0.0,0.0,0.0,2.0,61.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 17,5153885,Rodney Nelson,RB,Miami (OH),Mid-American,Delaware,1,13.0,124.0,1.0,1.0,15.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 17,5193270,D'Shawntae Jones,RB,Miami (OH),Mid-American,Delaware,1,7.0,67.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
@@ -20412,6 +20430,29 @@ week,playerId,player,position,team,conference,opponent,home,carries,rushing_yard
 17,5224764,Sean Wilson,WR,Delaware,Conference USA,Miami (OH),0,0.0,0.0,0.0,5.0,61.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 17,5289314,Tyler Bell,QB,Delaware,Conference USA,Miami (OH),0,5.0,-1.0,0.0,0.0,0.0,0.0,4.0,8.0,58.0,0.0,0.0,1.0
 17,5296328,Scott Moore,TE,Delaware,Conference USA,Miami (OH),0,0.0,0.0,0.0,2.0,7.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,5223119,Owen Allen,RB,Air Force,Mountain West,UTSA,1,12.0,74.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,5223131,Rocco Conti,RB,Air Force,Mountain West,UTSA,1,11.0,55.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,5223147,Simon Kibbee,TE,Air Force,Mountain West,UTSA,1,0.0,0.0,0.0,1.0,6.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,5238869,Matt Long,WR,Air Force,Mountain West,UTSA,1,4.0,8.0,0.0,1.0,25.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,5295010,Gage LaDue,FB,Air Force,Mountain West,UTSA,1,10.0,58.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,5295013,Mason Hayes,WR,Air Force,Mountain West,UTSA,1,2.0,10.0,0.0,1.0,22.0,0.0,1.0,1.0,22.0,0.0,0.0,0.0
+17,5306440,Evan Medders,QB,Air Force,Mountain West,UTSA,1,13.0,88.0,2.0,1.0,22.0,0.0,3.0,3.0,53.0,0.0,0.0,0.0
+17,5388359,Keegan Sack,,Air Force,Mountain West,UTSA,1,3.0,13.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,5388367,Major Quin,WR,Air Force,Mountain West,UTSA,1,1.0,5.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,-5147, Team,,Air Force,Mountain West,UTSA,1,3.0,-5.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,4683417,Miles Campbell,TE,UTSA,American Athletic,Air Force,0,0.0,0.0,0.0,2.0,27.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,4775136,Owen McCown,QB,UTSA,American Athletic,Air Force,0,4.0,10.0,0.0,0.0,0.0,0.0,17.0,29.0,189.0,1.0,1.0,1.0
+17,4923281,Jamel Hardy,WR,UTSA,American Athletic,Air Force,0,0.0,0.0,0.0,3.0,10.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,5078422,Brandon High,RB,UTSA,American Athletic,Air Force,0,2.0,5.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,5079300,Frankie Arthur,RB,UTSA,American Athletic,Air Force,0,1.0,-4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,5084802,AJ Wilson,WR,UTSA,American Athletic,Air Force,0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,5146987,Brandon Young Jr.,TE,UTSA,American Athletic,Air Force,0,0.0,0.0,0.0,6.0,96.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,5151316,Brandon Tennison,QB,UTSA,American Athletic,Air Force,0,1.0,7.0,0.0,0.0,0.0,0.0,1.0,2.0,3.0,0.0,0.0,0.0
+17,5223167,Will Henderson III,RB,UTSA,American Athletic,Air Force,0,3.0,5.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,5296013,Mark Wiepert,QB,UTSA,American Athletic,Air Force,0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,5297102,John Solitaire,RB,UTSA,American Athletic,Air Force,0,7.0,33.0,0.0,1.0,14.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,5297107,Wyatt Smiley,WR,UTSA,American Athletic,Air Force,0,1.0,2.0,0.0,2.0,18.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,5326943,Chris Dupree,WR,UTSA,American Athletic,Air Force,0,0.0,0.0,0.0,3.0,27.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 17,4870868,Jayden Limar,RB,Washington,Big Ten,Arizona State,1,5.0,-6.0,0.0,1.0,5.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 17,5077668,Kade Eldridge,TE,Washington,Big Ten,Arizona State,1,2.0,7.0,1.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 17,5079318,Elijah Brown,QB,Washington,Big Ten,Arizona State,1,1.0,-5.0,0.0,0.0,0.0,0.0,1.0,1.0,2.0,0.0,0.0,0.0
