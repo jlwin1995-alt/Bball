@@ -2678,6 +2678,8 @@ date,pid,name,team,stat,rule,first_side,first_line,last_side,last_line,last_pw,l
 2026-12-23,2991070,Jerami Grant,MEM,pts,R2,O,10.5,O,10.5,0.6357,1,25.3,True,conflict,19.0,False,1.0,1.0,0.0,0.0
 2026-12-23,4278073,Shai Gilgeous-Alexander,OKC,pra,R3,U,42.5,O,42.5,0.6362,5,35.5,False,,28.0,False,0.0,1.0,,-0.0
 2026-12-23,4278073,Shai Gilgeous-Alexander,OKC,pts,R3,U,32.5,O,32.5,0.601,5,35.5,False,,20.0,False,0.0,1.0,,-0.0
+2026-12-23,4396909,Aaron Nesmith,IND,pra,R3,O,20.5,U,21.5,0.628,2,29.2,False,,29.0,False,0.0,1.0,,1.0
+2026-12-23,3133603,Kelly Oubre Jr.,IND,pts,R3,U,12.5,U,12.5,0.5842,2,25.8,False,,6.0,False,1.0,1.0,0.0,-0.0
 2026-12-23,5104155,Bilal Coulibaly,WSH,pr,R2,O,8.5,O,8.5,0.6731,2,22.9,False,,21.0,False,1.0,1.0,0.0,0.0
 2026-12-23,5104155,Bilal Coulibaly,WSH,pts,R2,O,5.5,O,5.5,0.6773,2,22.9,False,,15.0,False,1.0,1.0,0.0,0.0
 2026-12-23,3908809,Donovan Mitchell,CLE,fg3m,R2,O,2.5,O,2.5,0.6567,1,35.0,True,,2.0,False,0.0,0.0,0.0,0.0
@@ -2744,5 +2746,6 @@ date,pid,name,team,stat,rule,first_side,first_line,last_side,last_line,last_pw,l
 2026-12-23,5105623,Kel'el Ware,MIL,pr,R3,U,24.5,U,24.5,0.5432,3,27.3,True,,38.0,False,0.0,0.0,0.0,-0.0
 2026-12-23,4432816,LaMelo Ball,MIN,pr,R3,U,28.5,U,28.5,0.5101,2,32.3,True,,16.0,False,1.0,1.0,0.0,-0.0
 2026-12-23,4395625,RJ Barrett,TOR,pts,R3,U,20.5,U,20.5,0.5351,2,33.2,True,,19.0,False,1.0,1.0,0.0,-0.0
+2026-12-23,4017837,Ivica Zubac,IND,pr,R3,U,24.5,U,24.5,0.67,2,25.7,True,,21.0,False,1.0,1.0,0.0,-0.0
 2026-12-23,3934672,Jalen Brunson,NY,pa,R2,O,32.5,O,32.5,0.6834,1,37.9,True,,36.0,False,1.0,1.0,0.0,0.0
 2026-12-23,3934672,Jalen Brunson,NY,pra,R2,O,36.5,O,36.5,0.6384,1,37.9,True,,38.0,False,1.0,1.0,0.0,0.0
