@@ -20371,6 +20371,33 @@ week,playerId,player,position,team,conference,opponent,home,carries,rushing_yard
 16,5220641,Alan Woods III,RB,Kennesaw State,Conference USA,Tulsa,0,13.0,34.0,0.0,6.0,45.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 16,5224714,Latrelle Murrell,RB,Kennesaw State,Conference USA,Tulsa,0,3.0,12.0,0.0,1.0,4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 16,5382898,Landon Varnes,QB,Kennesaw State,Conference USA,Tulsa,0,5.0,8.0,0.0,0.0,6.0,0.0,38.0,47.0,383.0,2.0,0.0,0.0
+17,4870802,Sedrick Irvin,RB,Stanford,ACC,Oregon State,0,4.0,14.0,0.0,2.0,8.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,4876144,Tuna Altahir,RB,Stanford,ACC,Oregon State,0,1.0,-1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,4878681,Davis Warren,QB,Stanford,ACC,Oregon State,0,1.0,-13.0,0.0,0.0,0.0,0.0,21.0,32.0,349.0,2.0,1.0,0.0
+17,5077804,Chico Holt,TE,Stanford,ACC,Oregon State,0,0.0,0.0,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,5094032,Nico Brown,WR,Stanford,ACC,Oregon State,0,0.0,0.0,0.0,2.0,21.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,5114313,Jordan Onovughe,WR,Stanford,ACC,Oregon State,0,0.0,0.0,0.0,2.0,64.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,5143191,Micah Ford,RB,Stanford,ACC,Oregon State,0,23.0,89.0,2.0,3.0,47.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+17,5146764,Benjamin Blackburn,TE,Stanford,ACC,Oregon State,0,0.0,0.0,0.0,1.0,11.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,5156056,Caleb Hampton,RB,Stanford,ACC,Oregon State,0,5.0,16.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,5208218,Jonanthony Hall,WR,Stanford,ACC,Oregon State,0,0.0,0.0,0.0,3.0,99.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,5211073,Mike Mitchell Jr.,QB,Stanford,ACC,Oregon State,0,1.0,11.0,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0
+17,5219250,Aiden Black,TE,Stanford,ACC,Oregon State,0,0.0,0.0,0.0,1.0,11.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,5231354,Caden High,WR,Stanford,ACC,Oregon State,0,0.0,0.0,0.0,3.0,48.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,5279420,Jacob Butler,WR,Stanford,ACC,Oregon State,0,0.0,0.0,0.0,1.0,7.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,5294219,Atticus Joseph,WR,Stanford,ACC,Oregon State,0,0.0,0.0,0.0,2.0,30.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,-7422, Team,,Stanford,ACC,Oregon State,0,2.0,-2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,4685497,Maalik Murphy,QB,Oregon State,Pac-12,Stanford,1,0.0,0.0,0.0,0.0,0.0,0.0,29.0,39.0,285.0,3.0,3.0,0.0
+17,4869821,D.C. Temple,TE,Oregon State,Pac-12,Stanford,1,0.0,0.0,0.0,5.0,45.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,4917981,AJ Newberry,RB,Oregon State,Pac-12,Stanford,1,2.0,6.0,0.0,2.0,6.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,5079357,Aaron Butler,WR,Oregon State,Pac-12,Stanford,1,2.0,9.0,0.0,2.0,47.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,5085883,Jake Reichle,RB,Oregon State,Pac-12,Stanford,1,12.0,64.0,1.0,1.0,4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,5088952,Eric Olsen,TE,Oregon State,Pac-12,Stanford,1,0.0,0.0,0.0,3.0,23.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,5160504,Cynai Thomas,WR,Oregon State,Pac-12,Stanford,1,0.0,0.0,0.0,4.0,60.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,5209304,Kourdey Glass,RB,Oregon State,Pac-12,Stanford,1,10.0,37.0,1.0,4.0,17.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,5209415,Jameson Powell,WR,Oregon State,Pac-12,Stanford,1,0.0,0.0,0.0,2.0,21.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+17,5289510,Jesse Legree,WR,Oregon State,Pac-12,Stanford,1,0.0,0.0,0.0,2.0,32.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,5300309,Adonis McDaniel,WR,Oregon State,Pac-12,Stanford,1,0.0,0.0,0.0,4.0,30.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 17,5078063,Connor Walendzak,RB,Toledo,Mid-American,Georgia Southern,0,8.0,22.0,0.0,2.0,10.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 17,5079699,Corey Smith,RB,Toledo,Mid-American,Georgia Southern,0,5.0,26.0,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 17,5087060,Ethan Malafa,TE,Toledo,Mid-American,Georgia Southern,0,0.0,0.0,0.0,1.0,8.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
@@ -20453,6 +20480,31 @@ week,playerId,player,position,team,conference,opponent,home,carries,rushing_yard
 17,5297102,John Solitaire,RB,UTSA,American Athletic,Air Force,0,7.0,33.0,0.0,1.0,14.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 17,5297107,Wyatt Smiley,WR,UTSA,American Athletic,Air Force,0,1.0,2.0,0.0,2.0,18.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 17,5326943,Chris Dupree,WR,UTSA,American Athletic,Air Force,0,0.0,0.0,0.0,3.0,27.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,5084027,Miles Williams,WR,New Mexico,Mountain West,Liberty,1,0.0,0.0,0.0,1.0,41.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,5122887,Luke Moga,QB,New Mexico,Mountain West,Liberty,1,3.0,30.0,0.0,0.0,0.0,0.0,18.0,29.0,187.0,1.0,0.0,0.0
+17,5146726,Kiefer Sibley,RB,New Mexico,Mountain West,Liberty,1,15.0,162.0,1.0,2.0,7.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,5150694,Tripp Walsh,TE,New Mexico,Mountain West,Liberty,1,0.0,0.0,0.0,2.0,25.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,5165109,Deshaun Buchanan,RB,New Mexico,Mountain West,Liberty,1,4.0,17.0,0.0,2.0,11.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,5261479,Toa Faavae,QB,New Mexico,Mountain West,Liberty,1,1.0,-2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,5282659,DJ Darling,WR,New Mexico,Mountain West,Liberty,1,0.0,0.0,0.0,3.0,43.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,5295363,Cameron Mathews,RB,New Mexico,Mountain West,Liberty,1,3.0,39.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,5296587,Zhaiel Smith,WR,New Mexico,Mountain West,Liberty,1,0.0,0.0,0.0,2.0,29.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,5326947,Bailen George,WR,New Mexico,Mountain West,Liberty,1,0.0,0.0,0.0,5.0,29.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,5388850,Trey Moore,TE,New Mexico,Mountain West,Liberty,1,0.0,0.0,0.0,1.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,-6869, Team,,New Mexico,Mountain West,Liberty,1,2.0,-3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,4702826,Kelsey Johnson,TE,Liberty,Conference USA,New Mexico,0,0.0,0.0,0.0,1.0,5.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,4832918,Ethan Vasko,QB,Liberty,Conference USA,New Mexico,0,2.0,6.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,4880964,Terron Kellman,RB,Liberty,Conference USA,New Mexico,0,9.0,37.0,0.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,5081710,Jaylin Belford,RB,Liberty,Conference USA,New Mexico,0,1.0,-1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,5088336,Makai Jackson,WR,Liberty,Conference USA,New Mexico,0,0.0,0.0,0.0,9.0,95.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,5117836,Jamari Person,WR,Liberty,Conference USA,New Mexico,0,0.0,0.0,0.0,3.0,35.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,5138131,Deshawn Purdie,QB,Liberty,Conference USA,New Mexico,0,12.0,76.0,0.0,0.0,0.0,0.0,17.0,38.0,149.0,2.0,1.0,0.0
+17,5150313,Kanye Udoh,RB,Liberty,Conference USA,New Mexico,0,2.0,8.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,5162399,Darius Copeland,WR,Liberty,Conference USA,New Mexico,0,1.0,5.0,0.0,2.0,8.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,5220265,Jon Montiero,WR,Liberty,Conference USA,New Mexico,0,0.0,0.0,0.0,1.0,8.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,5224354,Rashawn Cunningham,WR,Liberty,Conference USA,New Mexico,0,0.0,0.0,0.0,2.0,26.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,5295943,Jachin Davis,QB,Liberty,Conference USA,New Mexico,0,1.0,5.0,0.0,0.0,0.0,0.0,2.0,5.0,29.0,0.0,0.0,0.0
+17,5296294,Jaylon Coleman,RB,Liberty,Conference USA,New Mexico,0,7.0,59.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 17,4870868,Jayden Limar,RB,Washington,Big Ten,Arizona State,1,5.0,-6.0,0.0,1.0,5.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 17,5077668,Kade Eldridge,TE,Washington,Big Ten,Arizona State,1,2.0,7.0,1.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 17,5079318,Elijah Brown,QB,Washington,Big Ten,Arizona State,1,1.0,-5.0,0.0,0.0,0.0,0.0,1.0,1.0,2.0,0.0,0.0,0.0
