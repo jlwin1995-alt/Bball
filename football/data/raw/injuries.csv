@@ -4869,6 +4869,7 @@ season,season_type,game_type,team,week,gsis_id,position,full_name,first_name,las
 2026,REG,REG,ARI,16,00-0034381,LB,Josh Sweat,Josh,Sweat,,,,Not injury related - resting player,Shoulder,Did Not Participate In Practice
 2026,REG,REG,ARI,16,00-0035378,S,Andrew Wingard,Andrew,Wingard,,,,Elbow,,Limited Participation in Practice
 2026,REG,REG,ARI,16,00-0039577,QB,Kedon Slovis,Kedon,Slovis,,,,Chest,,Did Not Participate In Practice
+2026,REG,REG,ARI,16,00-0040534,WR,Ke'Shawn Williams,Ke'Shawn,Williams,,,,Knee,,Limited Participation in Practice
 2026,REG,REG,ARI,16,00-0040645,LB,Cody Simon,Cody,Simon,,,,Shoulder,,Limited Participation in Practice
 2026,REG,REG,ARI,16,00-0041027,RB,Jeremiyah Love,Jeremiyah,Love,,,,Ankle,,Limited Participation in Practice
 2026,REG,REG,ARI,16,00-0041093,LB,Karson Sharar,Karson,Sharar,,,,Concussion,,Did Not Participate In Practice
@@ -5147,6 +5148,11 @@ season,season_type,game_type,team,week,gsis_id,position,full_name,first_name,las
 2026,REG,REG,SF,16,00-0039351,G,Dominick Puni,Dominick,Puni,,,,Knee,,Did Not Participate In Practice
 2026,REG,REG,SF,16,00-0039363,RB,Isaac Guerendo,Isaac,Guerendo,,,,Pectoral,,Limited Participation in Practice
 2026,REG,REG,SF,16,00-0040152,CB,Upton Stout,Upton,Stout,,,,Shoulder,,Limited Participation in Practice
+2026,REG,REG,TB,16,00-0033914,LB,Alex Anzalone,Alexander,Anzalone,,,,Ankle,,Did Not Participate In Practice
+2026,REG,REG,TB,16,00-0034989,T,Justin Skule,Justin,Skule,,,,Calf,,Limited Participation in Practice
+2026,REG,REG,TB,16,00-0036411,S,Antoine Winfield Jr.,Antoine,Winfield,,,,Ankle,,Limited Participation in Practice
+2026,REG,REG,TB,16,00-0038817,LS,Evan Deckers,Evan,Deckers,,,,Shoulder,,Full Participation in Practice
+2026,REG,REG,TB,16,00-0039361,RB,Bucky Irving,Mar'Keise,Irving,,,,Ankle,Not injury related - personal matter,Did Not Participate In Practice
 2026,REG,REG,TEN,16,00-0034805,DE,John Franklin-Myers,John,Franklin-Myers,,,,Concussion,Back,Did Not Participate In Practice
 2026,REG,REG,TEN,16,00-0035889,P,Tommy Townsend,Tommy,Townsend,,,,Achilles,Knee,Limited Participation in Practice
 2026,REG,REG,TEN,16,00-0038514,DE,Truman Jones,Truman,Jones,,,,Hamstring,,Did Not Participate In Practice
