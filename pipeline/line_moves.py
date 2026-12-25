@@ -136,6 +136,52 @@ def gain_report(path=PATH, out=GAIN_OUT):
     return res
 
 
+IDEAS_OUT = f"{LOG}/under_ideas.json"
+
+
+def _block(x, col):
+    """legs, team-days, rate of `col` (True = the idea's side won), and a bootstrap 90% range over team-days (legs on one team share one game, so the team-day is the unit)."""
+    if not len(x): return {"legs": 0}
+    rng = np.random.default_rng(11)
+    t = x.groupby(["date", "team"])[col].agg(["size", "mean"]).reset_index(); v = []
+    for _ in range(1000):
+        s = t.sample(len(t), replace=True, random_state=int(rng.integers(1e9))); v.append((s["mean"] * s["size"]).sum() / s["size"].sum())
+    lo, hi = np.percentile(v, [5, 95])
+    return {"legs": int(len(x)), "team_days": int(len(t)), "rate": round(float(x[col].mean()), 3), "team_day_mean": round(float(t["mean"].mean()), 3), "range90": [round(float(lo), 3), round(float(hi), 3)],
+            "by_stat": {s: [int(len(y)), round(float(y[col].mean()), 3)] for s, y in x.groupby("stat")}}
+
+
+def ideas_report(path=PATH, out=IDEAS_OUT):
+    """Two frozen UNDER ideas, graded by team-day (research only; nothing feeds the model or the pick rules). Found on Nov 20 - Dec 1 data; slate days from FORWARD_FROM are the forward test.
+      B2B_STARTER_UNDER  a starter (projected 30+ minutes) on the second night of a back-to-back, last PrizePicks line: the Under  (in sample 56.8%, 1,154 legs, 92 team-days)
+      LINE_UP_UNDER      a line that MOVED UP between its first and last pre-tip sighting while the team did not gain an absence in that window, graded at the last PrizePicks line: the Under (55.6%, 550 legs;
+                         58.2% when the team already had 1+ rotation players out, 50.8% with none out)."""
+    from . import player_bias as PB
+    m = PB.load(); stats = [s for s in PB.STATS if s not in ("min", "fp")]
+    A = pd.concat([m[["date", "pid", "min_p", s]].rename(columns={s: "act"}).assign(stat=s) for s in stats])
+    g = pd.read_csv(f"{RAW}/games.csv", dtype={"pid": str}); g["date"] = pd.to_datetime(g.date)
+    tm = g.groupby(["team", "date"]).size().reset_index()[["team", "date"]].sort_values(["team", "date"]); tm["rest"] = (tm.date - tm.groupby("team").date.shift()).dt.days
+    res = {"forward_from": FORWARD_FROM, "break_even": 0.544}
+    # 1 back-to-back starters, from the last line logged for every (slate day, player, stat)
+    L = pd.read_csv(f"{LOG}/lines_log.csv", dtype={"pid": str}).sort_values("ts").drop_duplicates(["date", "pid", "stat"], keep="last").dropna(subset=["pp_line"])
+    B = L.merge(A, on=["date", "pid", "stat"]); B["d"] = pd.to_datetime(B.date)
+    B = B.merge(tm.rename(columns={"date": "d"}), on=["team", "d"], how="left")
+    B = B[(B.rest == 1) & (B.min_p >= 30) & (B.act != B.pp_line)].assign(under=lambda x: x.act < x.pp_line)
+    res["B2B_STARTER_UNDER"] = {"insample": _block(B[B.date < FORWARD_FROM], "under"), "forward": _block(B[B.date >= FORWARD_FROM], "under")}
+    # 2 lines that moved up with no new absence
+    LM = pd.read_csv(path, dtype={"pid": str}); LM = LM[LM.n_seen >= 2]
+    U = LM.merge(A[["date", "pid", "stat", "act"]], on=["date", "pid", "stat"]); U = U[~(U.last_out_n > U.first_out_n)].dropna(subset=["first_pp", "last_pp"])
+    U = U[(U.last_pp > U.first_pp) & (U.act != U.last_pp)].assign(under=lambda x: x.act < x.last_pp)
+    res["LINE_UP_UNDER"] = {"insample": _block(U[U.date < FORWARD_FROM], "under"), "forward": _block(U[U.date >= FORWARD_FROM], "under"),
+                            "forward_team_has_out": _block(U[(U.date >= FORWARD_FROM) & (U.last_out_n >= 1)], "under"), "forward_team_no_out": _block(U[(U.date >= FORWARD_FROM) & (U.last_out_n == 0)], "under")}
+    with open(out, "w") as f: json.dump(res, f, indent=1)
+    for k in ("B2B_STARTER_UNDER", "LINE_UP_UNDER"):
+        i, w = res[k]["insample"], res[k]["forward"]
+        print(f"{k}: in-sample {i.get('legs', 0)} legs / {i.get('team_days', 0)} team-days under {i.get('rate')} {i.get('range90')}; forward {w.get('legs', 0)} legs / {w.get('team_days', 0)} team-days under {w.get('rate')} {w.get('range90')}")
+    return res
+
+
 if __name__ == "__main__":
-    if "--gain" in sys.argv: gain_report()
+    if "--ideas" in sys.argv: ideas_report()
+    elif "--gain" in sys.argv: gain_report()
     else: report() if "--report" in sys.argv else log_moves()
