@@ -1,196 +1,179 @@
 ts,event,commence,game,home,away,player,stat,book,line,over,under
-2026-12-24T19:54:47+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Stone Saunders,passY,fanduel,158.5,-114,-114
-2026-12-24T19:54:47+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Jackson Arnold,passY,fanduel,203.5,-114,-114
-2026-12-24T19:54:47+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Will Cianfrini,recY,fanduel,25.5,-114,-114
-2026-12-24T19:54:47+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Javion Kinnard,recY,fanduel,9.5,-114,-114
-2026-12-24T19:54:47+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Taeshaun Lyons,recY,fanduel,49.5,-114,-114
-2026-12-24T19:54:47+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Jai'Den Thomas,recY,fanduel,14.5,-114,-114
-2026-12-24T19:54:47+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Kayden McGee,recY,fanduel,38.5,-114,-114
-2026-12-24T19:54:47+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Keyan Burnett,recY,fanduel,21.5,-114,-114
-2026-12-24T19:54:47+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Taz Reddicks,recY,fanduel,17.5,-114,-114
-2026-12-24T19:54:47+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Nathan Acevedo,recY,fanduel,50.5,-114,-114
-2026-12-24T19:54:47+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Taeshaun Lyons,rec,fanduel,3.5,-114,-114
-2026-12-24T19:54:47+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Nathan Acevedo,rec,fanduel,4.5,116,-154
-2026-12-24T19:54:47+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Keyan Burnett,rec,fanduel,2.5,124,-166
-2026-12-24T19:54:47+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Kayden McGee,rec,fanduel,2.5,116,-154
-2026-12-24T19:54:47+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Taz Reddicks,rec,fanduel,1.5,-130,-102
-2026-12-24T19:54:47+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Will Cianfrini,rec,fanduel,2.5,112,-148
-2026-12-24T19:54:47+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Stone Saunders,rushY,fanduel,4.5,-114,-114
-2026-12-24T19:54:47+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Jackson Arnold,rushY,fanduel,61.5,-114,-114
-2026-12-24T19:54:47+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Lucky Sutton,rushY,fanduel,73.5,-114,-114
-2026-12-24T19:54:47+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Jaylon Glover,rushY,fanduel,29.5,-114,-114
-2026-12-24T19:54:47+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Javion Kinnard,rushY,fanduel,78.5,-114,-114
-2026-12-24T19:54:47+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Jai'Den Thomas,rushY,fanduel,69.5,-114,-114
-2026-12-24T19:54:47+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Stone Saunders,passY,williamhill_us,160.5,-114,-115
-2026-12-24T19:54:47+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Jackson Arnold,passY,williamhill_us,204.5,-114,-115
-2026-12-24T19:54:47+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Javion Kinnard,recY,williamhill_us,8.5,-113,-118
-2026-12-24T19:54:47+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Keyan Burnett,recY,williamhill_us,21.5,-118,-113
-2026-12-24T19:54:47+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Taeshaun Lyons,recY,williamhill_us,50.5,-114,-115
-2026-12-24T19:54:47+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Jai'Den Thomas,recY,williamhill_us,14.5,-115,-114
-2026-12-24T19:54:47+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Will Cianfrini,recY,williamhill_us,25.5,-115,-118
-2026-12-24T19:54:47+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Kayden McGee,recY,williamhill_us,38.5,-113,-117
-2026-12-24T19:54:47+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Taz Reddicks,recY,williamhill_us,17.5,-115,-114
-2026-12-24T19:54:47+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Nathan Acevedo,recY,williamhill_us,50.5,-117,-114
-2026-12-24T19:54:47+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Will Cianfrini,rec,williamhill_us,2.5,108,-143
-2026-12-24T19:54:47+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Kayden McGee,rec,williamhill_us,2.5,120,-159
-2026-12-24T19:54:47+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Keyan Burnett,rec,williamhill_us,2.5,129,-173
-2026-12-24T19:54:47+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Taeshaun Lyons,rec,williamhill_us,3.5,-115,-115
-2026-12-24T19:54:47+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Nathan Acevedo,rec,williamhill_us,4.5,121,-159
-2026-12-24T19:54:47+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Jaylon Glover,rushY,williamhill_us,30.5,-118,-112
-2026-12-24T19:54:47+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Jai'Den Thomas,rushY,williamhill_us,69.5,-114,-115
-2026-12-24T19:54:47+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Lucky Sutton,rushY,williamhill_us,73.5,-113,-117
-2026-12-24T19:54:47+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Jackson Arnold,rushY,williamhill_us,61.5,-115,-114
-2026-12-24T19:54:47+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Javion Kinnard,rushY,williamhill_us,80.5,-114,-115
-2026-12-24T19:54:47+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Jackson Arnold,passY,betrivers,204.5,-127,
-2026-12-24T19:54:47+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Stone Saunders,passY,betrivers,169.5,-115,
-2026-12-24T19:54:47+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Nathan Acevedo,recY,betrivers,45.5,-115,
-2026-12-24T19:54:47+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Will Cianfrini,recY,betrivers,26.5,-115,
-2026-12-24T19:54:47+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Jai'Den Thomas,recY,betrivers,15.5,-127,
-2026-12-24T19:54:47+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Donovan Brown,recY,betrivers,30.5,-118,
-2026-12-24T19:54:47+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Kayden McGee,recY,betrivers,29.5,-115,
-2026-12-24T19:54:47+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Taeshaun Lyons,recY,betrivers,50.5,-130,
-2026-12-24T19:54:47+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Keyan Burnett,recY,betrivers,20.5,-122,
-2026-12-24T19:54:47+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Donovan Brown,rec,betrivers,3.5,123,
-2026-12-24T19:54:47+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Nathan Acevedo,rec,betrivers,4.5,117,
-2026-12-24T19:54:47+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Taeshaun Lyons,rec,betrivers,3.5,-157,
-2026-12-24T19:54:47+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Kayden McGee,rec,betrivers,2.5,-108,
-2026-12-24T19:54:47+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Will Cianfrini,rec,betrivers,2.5,-143,
-2026-12-24T19:54:47+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Keyan Burnett,rec,betrivers,1.5,-215,
-2026-12-24T19:54:47+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Jaylon Glover,rushY,betrivers,25.5,-122,
-2026-12-24T19:54:47+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Jai'Den Thomas,rushY,betrivers,72.5,-124,
-2026-12-24T19:54:47+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Javion Kinnard,rushY,betrivers,81.5,-113,
-2026-12-24T19:54:47+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Jackson Arnold,rushY,betrivers,62.5,-134,
-2026-12-24T19:54:47+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Lucky Sutton,rushY,betrivers,72.5,-113,
-2026-12-24T19:54:47+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Jackson Arnold,passY,underdog,203.5,-137,-137
-2026-12-24T19:54:47+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Stone Saunders,passY,underdog,158.5,-137,-137
-2026-12-24T19:54:47+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Javion Kinnard,recY,underdog,9.5,-137,-137
-2026-12-24T19:54:47+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Jai'Den Thomas,recY,underdog,14.5,-137,-137
-2026-12-24T19:54:47+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Lucky Sutton,recY,underdog,3.5,-137,
-2026-12-24T19:54:47+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Kayden McGee,recY,underdog,38.5,-137,-137
-2026-12-24T19:54:47+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Taz Reddicks,recY,underdog,17.5,-137,-137
-2026-12-24T19:54:47+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Will Cianfrini,recY,underdog,25.5,-137,-137
-2026-12-24T19:54:47+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Taeshaun Lyons,recY,underdog,49.5,-137,-137
-2026-12-24T19:54:47+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Nathan Acevedo,recY,underdog,50.5,-137,-137
-2026-12-24T19:54:47+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Donovan Brown,recY,underdog,28.5,-137,
-2026-12-24T19:54:47+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Keyan Burnett,recY,underdog,21.5,-137,-137
-2026-12-24T19:54:47+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Taeshaun Lyons,rec,underdog,3.5,-137,-137
-2026-12-24T19:54:47+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Jackson Arnold,rushY,underdog,61.5,-137,-137
-2026-12-24T19:54:47+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Stone Saunders,rushY,underdog,4.5,-137,-137
-2026-12-24T19:54:47+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Javion Kinnard,rushY,underdog,78.5,-137,-137
-2026-12-24T19:54:47+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Jai'Den Thomas,rushY,underdog,69.5,-137,-137
-2026-12-24T19:54:47+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Jaylon Glover,rushY,underdog,29.5,-137,-137
-2026-12-24T19:54:47+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Lucky Sutton,rushY,underdog,73.5,-137,-137
-2026-12-24T16:26:06+00:00,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Wyoming @ Tulane,Tulane,Wyoming,Trace Johnson,passY,fanduel,208.5,-114,-114
-2026-12-24T16:26:06+00:00,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Wyoming @ Tulane,Tulane,Wyoming,Tyler Hughes,passY,fanduel,166.5,-114,-114
-2026-12-24T16:26:06+00:00,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Wyoming @ Tulane,Tulane,Wyoming,Bredell Richardson,recY,fanduel,24.5,-114,-114
-2026-12-24T16:26:06+00:00,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Wyoming @ Tulane,Tulane,Wyoming,Eric Richardson,recY,fanduel,23.5,-114,-114
-2026-12-24T16:26:06+00:00,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Wyoming @ Tulane,Tulane,Wyoming,Jaylin Lucas,recY,fanduel,18.5,-114,-114
-2026-12-24T16:26:06+00:00,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Wyoming @ Tulane,Tulane,Wyoming,Destyn Hill,recY,fanduel,57.5,-114,-114
-2026-12-24T16:26:06+00:00,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Wyoming @ Tulane,Tulane,Wyoming,Zycarl Lewis Jr.,recY,fanduel,20.5,-114,-114
-2026-12-24T16:26:06+00:00,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Wyoming @ Tulane,Tulane,Wyoming,Oliver Mitchell Jr.,recY,fanduel,17.5,-114,-114
-2026-12-24T16:26:06+00:00,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Wyoming @ Tulane,Tulane,Wyoming,Kyle Frendt,recY,fanduel,29.5,-114,-114
-2026-12-24T16:26:06+00:00,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Wyoming @ Tulane,Tulane,Wyoming,Jake Wilson,recY,fanduel,22.5,-114,-114
-2026-12-24T16:26:06+00:00,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Wyoming @ Tulane,Tulane,Wyoming,Kyle Frendt,rec,fanduel,2.5,-148,112
-2026-12-24T16:26:06+00:00,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Wyoming @ Tulane,Tulane,Wyoming,Eric Richardson,rec,fanduel,2.5,-114,-114
-2026-12-24T16:26:06+00:00,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Wyoming @ Tulane,Tulane,Wyoming,Jaylin Lucas,rec,fanduel,2.5,-114,-114
-2026-12-24T16:26:06+00:00,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Wyoming @ Tulane,Tulane,Wyoming,Destyn Hill,rec,fanduel,4.5,-148,112
-2026-12-24T16:26:06+00:00,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Wyoming @ Tulane,Tulane,Wyoming,Oliver Mitchell Jr.,rec,fanduel,1.5,-130,-102
-2026-12-24T16:26:06+00:00,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Wyoming @ Tulane,Tulane,Wyoming,Zycarl Lewis Jr.,rec,fanduel,1.5,-205,152
-2026-12-24T16:26:06+00:00,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Wyoming @ Tulane,Tulane,Wyoming,Bredell Richardson,rec,fanduel,2.5,-130,-102
-2026-12-24T16:26:06+00:00,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Wyoming @ Tulane,Tulane,Wyoming,Jake Wilson,rec,fanduel,2.5,112,-148
-2026-12-24T16:26:06+00:00,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Wyoming @ Tulane,Tulane,Wyoming,Trace Johnson,rushY,fanduel,12.5,-114,-114
-2026-12-24T16:26:06+00:00,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Wyoming @ Tulane,Tulane,Wyoming,Jaden Lawrence,rushY,fanduel,49.5,-114,-114
-2026-12-24T16:26:06+00:00,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Wyoming @ Tulane,Tulane,Wyoming,Jaylin Lucas,rushY,fanduel,22.5,-114,-114
-2026-12-24T16:26:06+00:00,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Wyoming @ Tulane,Tulane,Wyoming,Tyler Hughes,rushY,fanduel,68.5,-114,-114
-2026-12-24T16:26:06+00:00,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Wyoming @ Tulane,Tulane,Wyoming,Tyler Hughes,passY,williamhill_us,166.5,-114,-117
-2026-12-24T16:26:06+00:00,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Wyoming @ Tulane,Tulane,Wyoming,Trace Johnson,passY,williamhill_us,208.5,-115,-114
-2026-12-24T16:26:06+00:00,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Wyoming @ Tulane,Tulane,Wyoming,Oliver Mitchell Jr.,recY,williamhill_us,16.5,-117,-114
-2026-12-24T16:26:06+00:00,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Wyoming @ Tulane,Tulane,Wyoming,Destyn Hill,recY,williamhill_us,58.5,-114,
-2026-12-24T16:26:06+00:00,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Wyoming @ Tulane,Tulane,Wyoming,Bredell Richardson,recY,williamhill_us,25.5,-117,-113
-2026-12-24T16:26:06+00:00,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Wyoming @ Tulane,Tulane,Wyoming,Jake Wilson,recY,williamhill_us,22.5,-115,
-2026-12-24T16:26:06+00:00,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Wyoming @ Tulane,Tulane,Wyoming,Eric Richardson,recY,williamhill_us,24.5,-112,
-2026-12-24T16:26:06+00:00,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Wyoming @ Tulane,Tulane,Wyoming,Kyle Frendt,recY,williamhill_us,30.5,-113,
-2026-12-24T16:26:06+00:00,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Wyoming @ Tulane,Tulane,Wyoming,Zycarl Lewis Jr.,recY,williamhill_us,21.5,-112,
-2026-12-24T16:26:06+00:00,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Wyoming @ Tulane,Tulane,Wyoming,Zycarl Lewis Jr.,rec,williamhill_us,1.5,-197,147
-2026-12-24T16:26:06+00:00,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Wyoming @ Tulane,Tulane,Wyoming,Eric Richardson,rec,williamhill_us,2.5,-121,-109
-2026-12-24T16:26:06+00:00,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Wyoming @ Tulane,Tulane,Wyoming,Kyle Frendt,rec,williamhill_us,2.5,-148,111
-2026-12-24T16:26:06+00:00,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Wyoming @ Tulane,Tulane,Wyoming,Bredell Richardson,rec,williamhill_us,2.5,-120,-110
-2026-12-24T16:26:06+00:00,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Wyoming @ Tulane,Tulane,Wyoming,Destyn Hill,rec,williamhill_us,4.5,-132,100
-2026-12-24T16:26:06+00:00,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Wyoming @ Tulane,Tulane,Wyoming,Jake Wilson,rec,williamhill_us,2.5,112,-155
-2026-12-24T16:26:06+00:00,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Wyoming @ Tulane,Tulane,Wyoming,Jaylin Lucas,rushY,williamhill_us,22.5,-117,-113
-2026-12-24T16:26:06+00:00,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Wyoming @ Tulane,Tulane,Wyoming,Jaden Lawrence,rushY,williamhill_us,50.5,-114,-115
-2026-12-24T16:26:06+00:00,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Wyoming @ Tulane,Tulane,Wyoming,Trace Johnson,rushY,williamhill_us,12.5,-114,-115
-2026-12-24T16:26:06+00:00,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Wyoming @ Tulane,Tulane,Wyoming,Tyler Hughes,rushY,williamhill_us,70.5,-125,-115
-2026-12-24T16:26:06+00:00,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Wyoming @ Tulane,Tulane,Wyoming,Tyler Hughes,passY,betrivers,169.5,-120,
-2026-12-24T16:26:06+00:00,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Wyoming @ Tulane,Tulane,Wyoming,Trace Johnson,passY,betrivers,214.5,-122,
-2026-12-24T16:26:06+00:00,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Wyoming @ Tulane,Tulane,Wyoming,Zycarl Lewis Jr.,recY,betrivers,21.5,-122,
-2026-12-24T16:26:06+00:00,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Wyoming @ Tulane,Tulane,Wyoming,Bredell Richardson,recY,betrivers,22.5,-125,
-2026-12-24T16:26:06+00:00,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Wyoming @ Tulane,Tulane,Wyoming,Oliver Mitchell Jr.,recY,betrivers,20.5,-124,
-2026-12-24T16:26:06+00:00,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Wyoming @ Tulane,Tulane,Wyoming,Kyle Frendt,recY,betrivers,31.5,-118,
-2026-12-24T16:26:06+00:00,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Wyoming @ Tulane,Tulane,Wyoming,Jake Wilson,recY,betrivers,23.5,-124,
-2026-12-24T16:26:06+00:00,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Wyoming @ Tulane,Tulane,Wyoming,Eric Richardson,recY,betrivers,26.5,-122,
-2026-12-24T16:26:06+00:00,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Wyoming @ Tulane,Tulane,Wyoming,Destyn Hill,recY,betrivers,59.5,-125,
-2026-12-24T16:26:06+00:00,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Wyoming @ Tulane,Tulane,Wyoming,Eric Richardson,rec,betrivers,2.5,-109,
-2026-12-24T16:26:06+00:00,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Wyoming @ Tulane,Tulane,Wyoming,Zycarl Lewis Jr.,rec,betrivers,2.5,140,
-2026-12-24T16:26:06+00:00,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Wyoming @ Tulane,Tulane,Wyoming,Bredell Richardson,rec,betrivers,2.5,-103,
-2026-12-24T16:26:06+00:00,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Wyoming @ Tulane,Tulane,Wyoming,Destyn Hill,rec,betrivers,4.5,-112,
-2026-12-24T16:26:06+00:00,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Wyoming @ Tulane,Tulane,Wyoming,Jake Wilson,rec,betrivers,2.5,114,
-2026-12-24T16:26:06+00:00,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Wyoming @ Tulane,Tulane,Wyoming,Oliver Mitchell Jr.,rec,betrivers,2.5,138,
-2026-12-24T16:26:06+00:00,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Wyoming @ Tulane,Tulane,Wyoming,Kyle Frendt,rec,betrivers,2.5,-137,
-2026-12-24T16:26:06+00:00,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Wyoming @ Tulane,Tulane,Wyoming,Johnnie Daniels,rushY,betrivers,58.5,-121,
-2026-12-24T16:26:06+00:00,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Wyoming @ Tulane,Tulane,Wyoming,Jaylin Lucas,rushY,betrivers,23.5,-122,
-2026-12-24T16:26:06+00:00,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Wyoming @ Tulane,Tulane,Wyoming,Tyler Hughes,rushY,betrivers,74.5,-120,
-2026-12-24T16:26:06+00:00,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Wyoming @ Tulane,Tulane,Wyoming,Trace Johnson,rushY,betrivers,15.5,-122,
-2026-12-24T16:26:06+00:00,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Wyoming @ Tulane,Tulane,Wyoming,Tyler Hughes,passY,underdog,166.5,-137,-137
-2026-12-24T16:26:06+00:00,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Wyoming @ Tulane,Tulane,Wyoming,Trace Johnson,passY,underdog,208.5,-137,-137
-2026-12-24T16:26:06+00:00,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Wyoming @ Tulane,Tulane,Wyoming,Oliver Mitchell Jr.,recY,underdog,17.5,-137,-137
-2026-12-24T16:26:06+00:00,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Wyoming @ Tulane,Tulane,Wyoming,Bredell Richardson,recY,underdog,24.5,-137,-137
-2026-12-24T16:26:06+00:00,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Wyoming @ Tulane,Tulane,Wyoming,Eric Richardson,recY,underdog,23.5,-137,-137
-2026-12-24T16:26:06+00:00,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Wyoming @ Tulane,Tulane,Wyoming,Destyn Hill,recY,underdog,57.5,-137,-137
-2026-12-24T16:26:06+00:00,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Wyoming @ Tulane,Tulane,Wyoming,Zycarl Lewis Jr.,recY,underdog,20.5,-137,-137
-2026-12-24T16:26:06+00:00,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Wyoming @ Tulane,Tulane,Wyoming,Kyle Frendt,recY,underdog,29.5,-137,-137
-2026-12-24T16:26:06+00:00,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Wyoming @ Tulane,Tulane,Wyoming,Jake Wilson,recY,underdog,22.5,-137,-137
-2026-12-24T16:26:06+00:00,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Wyoming @ Tulane,Tulane,Wyoming,Eric Richardson,rec,underdog,2.5,-137,-137
-2026-12-24T16:26:06+00:00,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Wyoming @ Tulane,Tulane,Wyoming,Tyler Hughes,rushY,underdog,68.5,-137,-137
-2026-12-24T16:26:06+00:00,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Wyoming @ Tulane,Tulane,Wyoming,Jaden Lawrence,rushY,underdog,49.5,-137,-137
-2026-12-24T16:26:06+00:00,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Wyoming @ Tulane,Tulane,Wyoming,Jaylin Lucas,rushY,underdog,22.5,-137,-137
-2026-12-24T16:26:06+00:00,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Wyoming @ Tulane,Tulane,Wyoming,Trace Johnson,rushY,underdog,12.5,-137,-137
-2026-12-24T16:26:08+00:00,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Wyoming @ Tulane,Tulane,Wyoming,Trace Johnson,passY,prizepicks,210.5,-137,-137
-2026-12-24T16:26:08+00:00,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Wyoming @ Tulane,Tulane,Wyoming,Tyler Hughes,passY,prizepicks,167.5,-137,-137
-2026-12-24T16:26:08+00:00,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Wyoming @ Tulane,Tulane,Wyoming,Eric Richardson,recY,prizepicks,23.5,-137,-137
-2026-12-24T16:26:08+00:00,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Wyoming @ Tulane,Tulane,Wyoming,Jake Wilson,recY,prizepicks,22.5,-137,-137
-2026-12-24T16:26:08+00:00,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Wyoming @ Tulane,Tulane,Wyoming,Kyle Frendt,rec,prizepicks,3.0,-137,-137
-2026-12-24T16:26:08+00:00,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Wyoming @ Tulane,Tulane,Wyoming,Jaden Lawrence,rushY,prizepicks,49.5,-137,-137
-2026-12-24T16:26:08+00:00,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Wyoming @ Tulane,Tulane,Wyoming,Bredell Richardson,recY,prizepicks,24.5,-137,-137
-2026-12-24T16:26:08+00:00,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Wyoming @ Tulane,Tulane,Wyoming,Destyn Hill,recY,prizepicks,57.5,-137,-137
-2026-12-24T16:26:08+00:00,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Wyoming @ Tulane,Tulane,Wyoming,Zycarl Lewis Jr.,recY,prizepicks,20.5,-137,-137
-2026-12-24T16:26:08+00:00,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Wyoming @ Tulane,Tulane,Wyoming,Eric Richardson,rec,prizepicks,2.5,-137,-137
-2026-12-24T16:26:08+00:00,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Wyoming @ Tulane,Tulane,Wyoming,Kyle Frendt,recY,prizepicks,29.5,-137,-137
-2026-12-24T16:26:08+00:00,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Wyoming @ Tulane,Tulane,Wyoming,Jaylin Lucas,rushY,prizepicks,22.5,-137,-137
-2026-12-24T16:26:08+00:00,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Wyoming @ Tulane,Tulane,Wyoming,Trace Johnson,rushY,prizepicks,12.5,-137,-137
-2026-12-24T16:26:08+00:00,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Wyoming @ Tulane,Tulane,Wyoming,Destyn Hill,rec,prizepicks,4.5,-137,-137
-2026-12-24T16:26:08+00:00,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Wyoming @ Tulane,Tulane,Wyoming,Tyler Hughes,rushY,prizepicks,68.5,-137,-137
-2026-12-24T16:26:08+00:00,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Wyoming @ Tulane,Tulane,Wyoming,Oliver Mitchell Jr.,recY,prizepicks,15.5,-137,-137
-2026-12-24T16:26:08+00:00,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Wyoming @ Tulane,Tulane,Wyoming,Jaylin Lucas,recY,prizepicks,18.5,-137,-137
-2026-12-24T16:26:08+00:00,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Wyoming @ Tulane,Tulane,Wyoming,Oliver Mitchell Jr.,rec,prizepicks,1.5,-137,-137
-2026-12-24T16:26:08+00:00,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Wyoming @ Tulane,Tulane,Wyoming,Jaylin Lucas,rec,prizepicks,2.5,-137,-137
-2026-12-24T20:13:59+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Jackson Arnold,rushY,prizepicks,61.5,-137,-137
-2026-12-24T20:13:59+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Taeshaun Lyons,recY,prizepicks,49.5,-137,-137
-2026-12-24T20:13:59+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Jai'Den Thomas,recY,prizepicks,14.5,-137,-137
-2026-12-24T20:13:59+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Lucky Sutton,rushY,prizepicks,71.5,-137,-137
-2026-12-24T20:13:59+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Jackson Arnold,passY,prizepicks,203.5,-137,-137
-2026-12-24T20:13:59+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Keyan Burnett,recY,prizepicks,21.5,-137,-137
-2026-12-24T20:13:59+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Nathan Acevedo,recY,prizepicks,50.5,-137,-137
-2026-12-24T20:13:59+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Taeshaun Lyons,rec,prizepicks,3.5,-137,-137
-2026-12-24T20:13:59+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Javion Kinnard,rushY,prizepicks,78.5,-137,-137
-2026-12-24T20:13:59+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Kayden McGee,recY,prizepicks,38.5,-137,-137
-2026-12-24T20:13:59+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Jaylon Glover,rushY,prizepicks,29.5,-137,-137
-2026-12-24T20:13:59+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Taz Reddicks,rec,prizepicks,1.5,-137,-137
-2026-12-24T20:13:59+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Stone Saunders,passY,prizepicks,158.5,-137,-137
-2026-12-24T20:13:59+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Taz Reddicks,recY,prizepicks,17.5,-137,-137
-2026-12-24T20:13:59+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Jai'Den Thomas,rushY,prizepicks,69.5,-137,-137
-2026-12-24T20:13:59+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Will Cianfrini,recY,prizepicks,25.5,-137,-137
-2026-12-24T20:13:59+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Lucky Sutton,recY,prizepicks,3.5,-137,-137
-2026-12-24T20:13:59+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Donovan Brown,recY,prizepicks,28.5,-137,-137
-2026-12-24T20:13:59+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Stone Saunders,rushY,prizepicks,7.5,-137,-137
-2026-12-24T20:13:59+00:00,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,San Diego State @ UNLV,UNLV,San Diego State,Javion Kinnard,recY,prizepicks,9.5,-137,-137
+2026-12-25T15:53:20+00:00,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Virginia @ Northwestern,Northwestern,Virginia,Beau Pribula,passY,fanduel,175.5,-114,-114
+2026-12-25T15:53:20+00:00,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Virginia @ Northwestern,Northwestern,Virginia,Nicco Marchiol,passY,fanduel,169.5,-114,-114
+2026-12-25T15:53:20+00:00,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Virginia @ Northwestern,Northwestern,Virginia,Griffin Wilde,recY,fanduel,59.5,-114,-114
+2026-12-25T15:53:20+00:00,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Virginia @ Northwestern,Northwestern,Virginia,Drew Wagner,recY,fanduel,23.5,-114,-114
+2026-12-25T15:53:20+00:00,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Virginia @ Northwestern,Northwestern,Virginia,Da'Shawn Martin,recY,fanduel,37.5,-114,-114
+2026-12-25T15:53:20+00:00,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Virginia @ Northwestern,Northwestern,Virginia,Luke Dehnicke,recY,fanduel,42.5,-114,-114
+2026-12-25T15:53:20+00:00,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Virginia @ Northwestern,Northwestern,Virginia,Luke Dehnicke,rec,fanduel,2.5,-172,128
+2026-12-25T15:53:20+00:00,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Virginia @ Northwestern,Northwestern,Virginia,Griffin Wilde,rec,fanduel,4.5,116,-154
+2026-12-25T15:53:20+00:00,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Virginia @ Northwestern,Northwestern,Virginia,Drew Wagner,rec,fanduel,2.5,-152,114
+2026-12-25T15:53:20+00:00,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Virginia @ Northwestern,Northwestern,Virginia,Da'Shawn Martin,rec,fanduel,3.5,106,-140
+2026-12-25T15:53:20+00:00,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Virginia @ Northwestern,Northwestern,Virginia,Nicco Marchiol,rushY,fanduel,32.5,-114,-114
+2026-12-25T15:53:20+00:00,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Virginia @ Northwestern,Northwestern,Virginia,Caleb Komolafe,rushY,fanduel,82.5,-114,-114
+2026-12-25T15:53:20+00:00,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Virginia @ Northwestern,Northwestern,Virginia,Xavier Brown,rushY,fanduel,50.5,-114,-114
+2026-12-25T15:53:20+00:00,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Virginia @ Northwestern,Northwestern,Virginia,Jekail Middlebrook,rushY,fanduel,35.5,-114,-114
+2026-12-25T15:53:20+00:00,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Virginia @ Northwestern,Northwestern,Virginia,Beau Pribula,rushY,fanduel,29.5,-114,-114
+2026-12-25T15:53:20+00:00,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Virginia @ Northwestern,Northwestern,Virginia,Nicco Marchiol,passY,williamhill_us,170.5,-114,-115
+2026-12-25T15:53:20+00:00,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Virginia @ Northwestern,Northwestern,Virginia,Beau Pribula,passY,williamhill_us,176.5,-115,-114
+2026-12-25T15:53:20+00:00,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Virginia @ Northwestern,Northwestern,Virginia,Drew Wagner,recY,williamhill_us,24.5,-113,-117
+2026-12-25T15:53:20+00:00,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Virginia @ Northwestern,Northwestern,Virginia,Da'Shawn Martin,recY,williamhill_us,37.5,-117,-113
+2026-12-25T15:53:20+00:00,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Virginia @ Northwestern,Northwestern,Virginia,Griffin Wilde,recY,williamhill_us,59.5,-115,-114
+2026-12-25T15:53:20+00:00,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Virginia @ Northwestern,Northwestern,Virginia,Luke Dehnicke,recY,williamhill_us,43.5,-114,-115
+2026-12-25T15:53:20+00:00,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Virginia @ Northwestern,Northwestern,Virginia,Da'Shawn Martin,rec,williamhill_us,3.5,114,-150
+2026-12-25T15:53:20+00:00,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Virginia @ Northwestern,Northwestern,Virginia,Luke Dehnicke,rec,williamhill_us,2.5,-164,124
+2026-12-25T15:53:20+00:00,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Virginia @ Northwestern,Northwestern,Virginia,Drew Wagner,rec,williamhill_us,2.5,-157,118
+2026-12-25T15:53:20+00:00,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Virginia @ Northwestern,Northwestern,Virginia,Nicco Marchiol,rushY,williamhill_us,32.5,-115,-114
+2026-12-25T15:53:20+00:00,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Virginia @ Northwestern,Northwestern,Virginia,Caleb Komolafe,rushY,williamhill_us,82.5,-117,-113
+2026-12-25T15:53:20+00:00,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Virginia @ Northwestern,Northwestern,Virginia,Jekail Middlebrook,rushY,williamhill_us,35.5,-112,-120
+2026-12-25T15:53:20+00:00,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Virginia @ Northwestern,Northwestern,Virginia,Xavier Brown,rushY,williamhill_us,50.5,-117,-113
+2026-12-25T15:53:20+00:00,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Virginia @ Northwestern,Northwestern,Virginia,Beau Pribula,rushY,williamhill_us,30.5,-114,-115
+2026-12-25T15:53:20+00:00,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Virginia @ Northwestern,Northwestern,Virginia,Nicco Marchiol,passY,underdog,169.5,-137,-137
+2026-12-25T15:53:20+00:00,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Virginia @ Northwestern,Northwestern,Virginia,Beau Pribula,passY,underdog,175.5,-137,-137
+2026-12-25T15:53:20+00:00,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Virginia @ Northwestern,Northwestern,Virginia,Da'Shawn Martin,recY,underdog,37.5,-137,-137
+2026-12-25T15:53:20+00:00,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Virginia @ Northwestern,Northwestern,Virginia,Drew Wagner,recY,underdog,23.5,-137,-137
+2026-12-25T15:53:20+00:00,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Virginia @ Northwestern,Northwestern,Virginia,Griffin Wilde,recY,underdog,59.5,-137,-137
+2026-12-25T15:53:20+00:00,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Virginia @ Northwestern,Northwestern,Virginia,Isaiah Robinson,recY,underdog,13.5,-137,
+2026-12-25T15:53:20+00:00,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Virginia @ Northwestern,Northwestern,Virginia,Dakota Twitty,recY,underdog,14.5,-137,
+2026-12-25T15:53:20+00:00,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Virginia @ Northwestern,Northwestern,Virginia,Luke Dehnicke,recY,underdog,42.5,-137,-137
+2026-12-25T15:53:20+00:00,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Virginia @ Northwestern,Northwestern,Virginia,Dakota Twitty,rec,underdog,1.5,-137,
+2026-12-25T15:53:20+00:00,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Virginia @ Northwestern,Northwestern,Virginia,Nicco Marchiol,rushY,underdog,32.5,-137,-137
+2026-12-25T15:53:20+00:00,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Virginia @ Northwestern,Northwestern,Virginia,Beau Pribula,rushY,underdog,29.5,-137,-137
+2026-12-25T15:53:20+00:00,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Virginia @ Northwestern,Northwestern,Virginia,Jekail Middlebrook,rushY,underdog,35.5,-137,-137
+2026-12-25T15:53:20+00:00,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Virginia @ Northwestern,Northwestern,Virginia,Xavier Brown,rushY,underdog,50.5,-137,-137
+2026-12-25T15:53:20+00:00,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Virginia @ Northwestern,Northwestern,Virginia,Caleb Komolafe,rushY,underdog,82.5,-137,-137
+2026-12-25T15:53:20+00:00,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,James Madison @ Pittsburgh,Pittsburgh,James Madison,JC Evans,passY,fanduel,238.5,-114,-114
+2026-12-25T15:53:20+00:00,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,James Madison @ Pittsburgh,Pittsburgh,James Madison,Malik Knight,recY,fanduel,33.5,-114,-114
+2026-12-25T15:53:20+00:00,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,James Madison @ Pittsburgh,Pittsburgh,James Madison,Jeremiah Harrison,recY,fanduel,36.5,-114,-114
+2026-12-25T15:53:20+00:00,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,James Madison @ Pittsburgh,Pittsburgh,James Madison,Cole Keller,recY,fanduel,32.5,-114,-114
+2026-12-25T15:53:20+00:00,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,James Madison @ Pittsburgh,Pittsburgh,James Madison,Carson Kent,recY,fanduel,24.5,-114,-114
+2026-12-25T15:53:20+00:00,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,James Madison @ Pittsburgh,Pittsburgh,James Madison,Censere Lee,recY,fanduel,18.5,-114,-114
+2026-12-25T15:53:20+00:00,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,James Madison @ Pittsburgh,Pittsburgh,James Madison,Noah Grevious,recY,fanduel,19.5,-114,-114
+2026-12-25T15:53:20+00:00,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,James Madison @ Pittsburgh,Pittsburgh,James Madison,Cataurus Hicks,recY,fanduel,33.5,-114,-114
+2026-12-25T15:53:20+00:00,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,James Madison @ Pittsburgh,Pittsburgh,James Madison,Corey Scott,recY,fanduel,62.5,-114,-114
+2026-12-25T15:53:20+00:00,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,James Madison @ Pittsburgh,Pittsburgh,James Madison,Carson Kent,rec,fanduel,2.5,-154,116
+2026-12-25T15:53:20+00:00,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,James Madison @ Pittsburgh,Pittsburgh,James Madison,Malik Knight,rec,fanduel,2.5,-180,134
+2026-12-25T15:53:20+00:00,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,James Madison @ Pittsburgh,Pittsburgh,James Madison,Jeremiah Harrison,rec,fanduel,3.5,134,-180
+2026-12-25T15:53:20+00:00,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,James Madison @ Pittsburgh,Pittsburgh,James Madison,Censere Lee,rec,fanduel,2.5,110,-146
+2026-12-25T15:53:20+00:00,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,James Madison @ Pittsburgh,Pittsburgh,James Madison,Cataurus Hicks,rec,fanduel,2.5,-114,-114
+2026-12-25T15:53:20+00:00,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,James Madison @ Pittsburgh,Pittsburgh,James Madison,Noah Grevious,rec,fanduel,2.5,116,-154
+2026-12-25T15:53:20+00:00,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,James Madison @ Pittsburgh,Pittsburgh,James Madison,Cole Keller,rec,fanduel,2.5,120,-160
+2026-12-25T15:53:20+00:00,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,James Madison @ Pittsburgh,Pittsburgh,James Madison,Corey Scott,rec,fanduel,4.5,108,-144
+2026-12-25T15:53:20+00:00,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,James Madison @ Pittsburgh,Pittsburgh,James Madison,JC Evans,rushY,fanduel,46.5,-114,-114
+2026-12-25T15:53:20+00:00,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,James Madison @ Pittsburgh,Pittsburgh,James Madison,Ja'Kyrian Turner,rushY,fanduel,51.5,-114,-114
+2026-12-25T15:53:20+00:00,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,James Madison @ Pittsburgh,Pittsburgh,James Madison,JC Evans,passY,williamhill_us,241.5,-114,-115
+2026-12-25T15:53:20+00:00,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,James Madison @ Pittsburgh,Pittsburgh,James Madison,Carson Kent,recY,williamhill_us,25.5,-113,-117
+2026-12-25T15:53:20+00:00,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,James Madison @ Pittsburgh,Pittsburgh,James Madison,Malik Knight,recY,williamhill_us,34.5,-113,-117
+2026-12-25T15:53:20+00:00,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,James Madison @ Pittsburgh,Pittsburgh,James Madison,Jeremiah Harrison,recY,williamhill_us,37.5,-117,-113
+2026-12-25T15:53:20+00:00,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,James Madison @ Pittsburgh,Pittsburgh,James Madison,Corey Scott,recY,williamhill_us,62.5,-115,-114
+2026-12-25T15:53:20+00:00,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,James Madison @ Pittsburgh,Pittsburgh,James Madison,Censere Lee,recY,williamhill_us,18.5,-115,-115
+2026-12-25T15:53:20+00:00,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,James Madison @ Pittsburgh,Pittsburgh,James Madison,Cataurus Hicks,recY,williamhill_us,34.5,-113,-117
+2026-12-25T15:53:20+00:00,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,James Madison @ Pittsburgh,Pittsburgh,James Madison,Cole Keller,recY,williamhill_us,32.5,-117,-114
+2026-12-25T15:53:20+00:00,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,James Madison @ Pittsburgh,Pittsburgh,James Madison,Noah Grevious,recY,williamhill_us,20.5,-112,-118
+2026-12-25T15:53:20+00:00,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,James Madison @ Pittsburgh,Pittsburgh,James Madison,Jeremiah Harrison,rec,williamhill_us,3.5,128,-170
+2026-12-25T15:53:20+00:00,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,James Madison @ Pittsburgh,Pittsburgh,James Madison,Cole Keller,rec,williamhill_us,2.5,117,-154
+2026-12-25T15:53:20+00:00,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,James Madison @ Pittsburgh,Pittsburgh,James Madison,Corey Scott,rec,williamhill_us,4.5,105,-139
+2026-12-25T15:53:20+00:00,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,James Madison @ Pittsburgh,Pittsburgh,James Madison,JC Evans,rushY,williamhill_us,46.5,-117,-114
+2026-12-25T15:53:20+00:00,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,James Madison @ Pittsburgh,Pittsburgh,James Madison,Ja'Kyrian Turner,rushY,williamhill_us,52.5,-115,-114
+2026-12-25T15:53:20+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Travis Burgess,passY,fanduel,248.5,-114,-114
+2026-12-25T15:53:20+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Benjamin Hall,recY,fanduel,10.5,-114,-114
+2026-12-25T15:53:20+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Brayden Trimble,recY,fanduel,48.5,-114,-114
+2026-12-25T15:53:20+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Eddie Kasper,recY,fanduel,22.5,-114,-114
+2026-12-25T15:53:20+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Shamar Easter,recY,fanduel,19.5,-114,-114
+2026-12-25T15:53:20+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Jordan Shipp,recY,fanduel,89.5,-114,-114
+2026-12-25T15:53:20+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Mason Humphrey,recY,fanduel,13.5,-114,-114
+2026-12-25T15:53:20+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Trech Kekahuna,recY,fanduel,35.5,-114,-114
+2026-12-25T15:53:20+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Jordan Shipp,rec,fanduel,6.5,-130,-102
+2026-12-25T15:53:20+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Eddie Kasper,rec,fanduel,2.5,-130,-102
+2026-12-25T15:53:20+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Trech Kekahuna,rec,fanduel,3.5,-102,-130
+2026-12-25T15:53:20+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Shamar Easter,rec,fanduel,1.5,-158,118
+2026-12-25T15:53:20+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Benjamin Hall,rec,fanduel,1.5,-138,104
+2026-12-25T15:53:20+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Mason Humphrey,rec,fanduel,1.5,112,-148
+2026-12-25T15:53:20+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Brayden Trimble,rec,fanduel,4.5,-102,-130
+2026-12-25T15:53:20+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Demon June,rushY,fanduel,37.5,-114,-114
+2026-12-25T15:53:20+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Benjamin Hall,rushY,fanduel,44.5,-118,-112
+2026-12-25T15:53:20+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Jordan Anderson,rushY,fanduel,35.5,-114,-114
+2026-12-25T15:53:20+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Aidan Laughery,rushY,fanduel,75.5,-114,-114
+2026-12-25T15:53:20+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Travis Burgess,passY,williamhill_us,250.5,-115,-114
+2026-12-25T15:53:20+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Jordan Shipp,recY,williamhill_us,89.5,-115,-114
+2026-12-25T15:53:20+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Eddie Kasper,recY,williamhill_us,23.5,-112,-118
+2026-12-25T15:53:20+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Brayden Trimble,recY,williamhill_us,49.5,-114,-115
+2026-12-25T15:53:20+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Trech Kekahuna,recY,williamhill_us,35.5,-115,-114
+2026-12-25T15:53:20+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Shamar Easter,recY,williamhill_us,19.5,-115,-115
+2026-12-25T15:53:20+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Mason Humphrey,recY,williamhill_us,13.5,-114,-117
+2026-12-25T15:53:20+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Benjamin Hall,recY,williamhill_us,10.5,-114,-115
+2026-12-25T15:53:20+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Trech Kekahuna,rec,williamhill_us,3.5,110,-145
+2026-12-25T15:53:20+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Brayden Trimble,rec,williamhill_us,4.5,107,-141
+2026-12-25T15:53:20+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Shamar Easter,rec,williamhill_us,1.5,-154,117
+2026-12-25T15:53:20+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Eddie Kasper,rec,williamhill_us,2.5,-127,-105
+2026-12-25T15:53:20+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Mason Humphrey,rec,williamhill_us,1.5,108,-141
+2026-12-25T15:53:20+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Aidan Laughery,rushY,williamhill_us,75.5,-114,-117
+2026-12-25T15:53:20+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Jordan Anderson,rushY,williamhill_us,35.5,-117,-113
+2026-12-25T15:53:20+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Demon June,rushY,williamhill_us,37.5,-114,-115
+2026-12-25T15:53:20+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Benjamin Hall,rushY,williamhill_us,44.5,-113,-117
+2026-12-25T15:53:20+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Travis Burgess,passY,underdog,248.5,-137,-137
+2026-12-25T15:53:20+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Benjamin Hall,recY,underdog,10.5,-137,-137
+2026-12-25T15:53:20+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Brayden Trimble,recY,underdog,48.5,-137,-137
+2026-12-25T15:53:20+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Jordan Shipp,recY,underdog,89.5,-137,-137
+2026-12-25T15:53:20+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Trech Kekahuna,recY,underdog,35.5,-137,-137
+2026-12-25T15:53:20+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Mason Humphrey,recY,underdog,13.5,-137,-137
+2026-12-25T15:53:20+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Eddie Kasper,recY,underdog,22.5,-137,-137
+2026-12-25T15:53:20+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Ty Robinson,recY,underdog,29.5,-137,
+2026-12-25T15:53:20+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Shamar Easter,recY,underdog,19.5,-137,-137
+2026-12-25T15:53:20+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Davin Stoffel,recY,underdog,6.5,-137,
+2026-12-25T15:53:20+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Christian Abney,recY,underdog,4.5,-137,
+2026-12-25T15:53:20+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Ty Robinson,rec,underdog,2.5,-137,
+2026-12-25T15:53:20+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Demon June,rushY,underdog,37.5,-137,-137
+2026-12-25T15:53:20+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Aidan Laughery,rushY,underdog,75.5,-137,-137
+2026-12-25T15:53:20+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Benjamin Hall,rushY,underdog,44.5,-137,-137
+2026-12-25T15:53:20+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Jordan Anderson,rushY,underdog,35.5,-137,-137
+2026-12-25T15:53:20+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Travis Burgess,rushY,underdog,23.5,-137,
+2026-12-25T15:53:25+00:00,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Virginia @ Northwestern,Northwestern,Virginia,Luke Dehnicke,recY,prizepicks,42.5,-137,-137
+2026-12-25T15:53:25+00:00,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,James Madison @ Pittsburgh,Pittsburgh,James Madison,Cole Keller,recY,prizepicks,32.5,-137,-137
+2026-12-25T15:53:25+00:00,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,James Madison @ Pittsburgh,Pittsburgh,James Madison,Ja'Kyrian Turner,rushY,prizepicks,51.5,-137,-137
+2026-12-25T15:53:25+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Brayden Trimble,recY,prizepicks,48.5,-137,-137
+2026-12-25T15:53:25+00:00,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,James Madison @ Pittsburgh,Pittsburgh,James Madison,JC Evans,passY,prizepicks,238.5,-137,-137
+2026-12-25T15:53:25+00:00,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,James Madison @ Pittsburgh,Pittsburgh,James Madison,Malik Knight,recY,prizepicks,33.5,-137,-137
+2026-12-25T15:53:25+00:00,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,James Madison @ Pittsburgh,Pittsburgh,James Madison,Corey Scott,recY,prizepicks,62.5,-137,-137
+2026-12-25T15:53:25+00:00,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,James Madison @ Pittsburgh,Pittsburgh,James Madison,Jeremiah Harrison,recY,prizepicks,36.5,-137,-137
+2026-12-25T15:53:25+00:00,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,James Madison @ Pittsburgh,Pittsburgh,James Madison,Blue Hicks,recY,prizepicks,33.5,-137,-137
+2026-12-25T15:53:25+00:00,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,James Madison @ Pittsburgh,Pittsburgh,James Madison,Censere Lee,recY,prizepicks,18.5,-137,-137
+2026-12-25T15:53:25+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Eddie Kasper,recY,prizepicks,22.5,-137,-137
+2026-12-25T15:53:25+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Jordan Anderson,rushY,prizepicks,35.5,-137,-137
+2026-12-25T15:53:25+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Jordan Shipp,recY,prizepicks,89.5,-137,-137
+2026-12-25T15:53:25+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Travis Burgess,passY,prizepicks,248.5,-137,-137
+2026-12-25T15:53:25+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Shamar Easter,recY,prizepicks,19.5,-137,-137
+2026-12-25T15:53:25+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Mason Humphrey,recY,prizepicks,13.5,-137,-137
+2026-12-25T15:53:25+00:00,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,James Madison @ Pittsburgh,Pittsburgh,James Madison,Carson Kent,recY,prizepicks,24.5,-137,-137
+2026-12-25T15:53:25+00:00,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Virginia @ Northwestern,Northwestern,Virginia,Nicco Marchiol,passY,prizepicks,169.5,-137,-137
+2026-12-25T15:53:25+00:00,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Virginia @ Northwestern,Northwestern,Virginia,Beau Pribula,passY,prizepicks,175.5,-137,-137
+2026-12-25T15:53:25+00:00,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Virginia @ Northwestern,Northwestern,Virginia,Da'Shawn Martin,recY,prizepicks,37.5,-137,-137
+2026-12-25T15:53:25+00:00,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Virginia @ Northwestern,Northwestern,Virginia,Beau Pribula,rushY,prizepicks,29.5,-137,-137
+2026-12-25T15:53:25+00:00,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,James Madison @ Pittsburgh,Pittsburgh,James Madison,Noah Grevious,recY,prizepicks,19.5,-137,-137
+2026-12-25T15:53:25+00:00,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Virginia @ Northwestern,Northwestern,Virginia,Jekail Middlebrook,rushY,prizepicks,35.5,-137,-137
+2026-12-25T15:53:25+00:00,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Virginia @ Northwestern,Northwestern,Virginia,Nicco Marchiol,rushY,prizepicks,32.5,-137,-137
+2026-12-25T15:53:25+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Trech Kekahuna,recY,prizepicks,35.5,-137,-137
+2026-12-25T15:53:25+00:00,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Virginia @ Northwestern,Northwestern,Virginia,Drew Wagner,recY,prizepicks,23.5,-137,-137
+2026-12-25T15:53:25+00:00,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Virginia @ Northwestern,Northwestern,Virginia,Caleb Komolafe,rushY,prizepicks,82.5,-137,-137
+2026-12-25T15:53:25+00:00,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Virginia @ Northwestern,Northwestern,Virginia,Xavier Brown,rushY,prizepicks,50.5,-137,-137
+2026-12-25T15:53:25+00:00,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Virginia @ Northwestern,Northwestern,Virginia,Griffin Wilde,recY,prizepicks,59.5,-137,-137
+2026-12-25T15:53:25+00:00,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,James Madison @ Pittsburgh,Pittsburgh,James Madison,Blue Hicks,rec,prizepicks,2.5,-137,-137
+2026-12-25T15:53:25+00:00,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,James Madison @ Pittsburgh,Pittsburgh,James Madison,JC Evans,rushY,prizepicks,46.5,-137,-137
+2026-12-25T15:53:25+00:00,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Virginia @ Northwestern,Northwestern,Virginia,Griffin Wilde,rec,prizepicks,4.0,-137,-137
+2026-12-25T15:53:25+00:00,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Virginia @ Northwestern,Northwestern,Virginia,Da'Shawn Martin,rec,prizepicks,3.0,-137,-137
+2026-12-25T15:53:25+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Benjamin Hall,rushY,prizepicks,44.5,-137,-137
+2026-12-25T15:53:25+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Demon June,rushY,prizepicks,37.5,-137,-137
+2026-12-25T15:53:25+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Benjamin Hall,rec,prizepicks,1.5,-137,-137
+2026-12-25T15:53:25+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Aidan Laughery,rushY,prizepicks,75.5,-137,-137
+2026-12-25T15:53:25+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,BJ Thurman,rec,prizepicks,2.5,-137,-137
+2026-12-25T15:53:25+00:00,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Virginia @ Northwestern,Northwestern,Virginia,Dakota Twitty,rec,prizepicks,1.5,-137,-137
+2026-12-25T15:53:25+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,BJ Thurman,recY,prizepicks,14.5,-137,-137
+2026-12-25T15:53:25+00:00,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Virginia @ Northwestern,Northwestern,Virginia,Dakota Twitty,recY,prizepicks,14.5,-137,-137
+2026-12-25T15:53:25+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Benjamin Hall,recY,prizepicks,10.5,-137,-137
+2026-12-25T15:53:25+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Ty Robinson,rec,prizepicks,2.5,-137,-137
+2026-12-25T15:53:25+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Brayden Trimble,rec,prizepicks,4.0,-137,-137
+2026-12-25T15:53:25+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Eddie Kasper,rec,prizepicks,2.5,-137,-137
+2026-12-25T15:53:25+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Travis Burgess,rushY,prizepicks,23.5,-137,-137
+2026-12-25T15:53:25+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Christian Abney,recY,prizepicks,4.5,-137,-137
+2026-12-25T15:53:25+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Ty Robinson,recY,prizepicks,29.5,-137,-137
+2026-12-25T15:53:25+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Davin Stoffel,recY,prizepicks,6.5,-137,-137
