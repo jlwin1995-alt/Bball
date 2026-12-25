@@ -20371,6 +20371,29 @@ week,playerId,player,position,team,conference,opponent,home,carries,rushing_yard
 16,5220641,Alan Woods III,RB,Kennesaw State,Conference USA,Tulsa,0,13.0,34.0,0.0,6.0,45.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 16,5224714,Latrelle Murrell,RB,Kennesaw State,Conference USA,Tulsa,0,3.0,12.0,0.0,1.0,4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 16,5382898,Landon Varnes,QB,Kennesaw State,Conference USA,Tulsa,0,5.0,8.0,0.0,0.0,6.0,0.0,38.0,47.0,383.0,2.0,0.0,0.0
+17,4685289,Keyan Burnett,TE,UNLV,Mountain West,San Diego State,1,0.0,0.0,0.0,2.0,14.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,4685495,Alex Orji,QB,UNLV,Mountain West,San Diego State,1,5.0,9.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,4808744,Jaylon Glover,RB,UNLV,Mountain West,San Diego State,1,12.0,104.0,1.0,3.0,10.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,4870607,Jackson Arnold,QB,UNLV,Mountain West,San Diego State,1,16.0,119.0,0.0,0.0,0.0,0.0,18.0,28.0,292.0,4.0,0.0,0.0
+17,4870965,Tastean Reddicks,WR,UNLV,Mountain West,San Diego State,1,0.0,0.0,0.0,2.0,28.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,4872961,Matt Byrnes,TE,UNLV,Mountain West,San Diego State,1,0.0,0.0,0.0,1.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,4940235,Taeshaun Lyons,WR,UNLV,Mountain West,San Diego State,1,0.0,0.0,0.0,4.0,32.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,5125730,Darrien Jones,RB,UNLV,Mountain West,San Diego State,1,3.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,5125754,Jai'Den Thomas,RB,UNLV,Mountain West,San Diego State,1,4.0,15.0,0.0,1.0,22.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,5149831,Kayden McGee,WR,UNLV,Mountain West,San Diego State,1,1.0,14.0,1.0,4.0,140.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,5291092,Vincent Carner,WR,UNLV,Mountain West,San Diego State,1,0.0,0.0,0.0,1.0,44.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,5389943,Skylar Vann,RB,UNLV,Mountain West,San Diego State,1,1.0,4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,-7753, Team,,UNLV,Mountain West,San Diego State,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0
+17,4888764,Max Garrison,,San Diego State,Pac-12,UNLV,0,1.0,2.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,4912453,Lucky Sutton,RB,San Diego State,Pac-12,UNLV,0,11.0,148.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,5082315,Nathan Acevedo,WR,San Diego State,Pac-12,UNLV,0,1.0,0.0,0.0,2.0,32.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,5141664,Stone Saunders,QB,San Diego State,Pac-12,UNLV,0,4.0,6.0,0.0,0.0,0.0,0.0,14.0,27.0,188.0,1.0,2.0,0.0
+17,5175719,Ryan Wolfer,TE,San Diego State,Pac-12,UNLV,0,0.0,0.0,0.0,2.0,13.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,5220411,Parker Threatt,WR,San Diego State,Pac-12,UNLV,0,0.0,0.0,0.0,1.0,25.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,5254150,Javion Kinnard,RB,San Diego State,Pac-12,UNLV,0,15.0,123.0,0.0,1.0,4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,5280600,Derek Stevenson,WR,San Diego State,Pac-12,UNLV,0,0.0,0.0,0.0,4.0,31.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,5291802,Carson Diehl,WR,San Diego State,Pac-12,UNLV,0,1.0,-4.0,0.0,3.0,53.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,5302898,Elijah Muliufi,TE,San Diego State,Pac-12,UNLV,0,0.0,0.0,0.0,1.0,30.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 17,4870802,Sedrick Irvin,RB,Stanford,ACC,Oregon State,0,4.0,14.0,0.0,2.0,8.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 17,4876144,Tuna Altahir,RB,Stanford,ACC,Oregon State,0,1.0,-1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 17,4878681,Davis Warren,QB,Stanford,ACC,Oregon State,0,1.0,-13.0,0.0,0.0,0.0,0.0,21.0,32.0,349.0,2.0,1.0,0.0
@@ -20529,3 +20552,29 @@ week,playerId,player,position,team,conference,opponent,home,carries,rushing_yard
 17,5215549,Uriah Neloms,WR,Arizona State,Big 12,Washington,0,0.0,0.0,0.0,1.0,12.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 17,5226949,David Avit,RB,Arizona State,Big 12,Washington,0,1.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
 17,5257046,Grayson Rigdon,RB,Arizona State,Big 12,Washington,0,3.0,5.0,0.0,3.0,78.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,4826579,Tyler Siddons,TE,Wyoming,Mountain West,Tulane,0,0.0,0.0,0.0,1.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,4838536,Tyler Hughes,QB,Wyoming,Mountain West,Tulane,0,6.0,25.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,4879876,Isaac Schoenfeld,TE,Wyoming,Mountain West,Tulane,0,0.0,0.0,0.0,2.0,9.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,4912280,Charlie Coenen,WR,Wyoming,Mountain West,Tulane,0,0.0,0.0,0.0,1.0,8.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,5141406,Deion DeBlanc,WR,Wyoming,Mountain West,Tulane,0,0.0,0.0,0.0,2.0,29.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,5193325,Jake Wilson,TE,Wyoming,Mountain West,Tulane,0,3.0,12.0,0.0,2.0,40.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,5215395,Kyle Frendt,TE,Wyoming,Mountain West,Tulane,0,0.0,0.0,0.0,4.0,76.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,5223800,Jaden Lawrence,RB,Wyoming,Mountain West,Tulane,0,10.0,32.0,0.0,3.0,23.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,5258137,Ke'Lyn Washom,WR,Wyoming,Mountain West,Tulane,0,0.0,0.0,0.0,2.0,19.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,5296622,Eric Richardson,WR,Wyoming,Mountain West,Tulane,0,4.0,13.0,0.0,3.0,48.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,5296625,Landon Sims,QB,Wyoming,Mountain West,Tulane,0,6.0,10.0,1.0,0.0,0.0,0.0,21.0,29.0,258.0,2.0,0.0,0.0
+17,5323607,Jordan Styles,WR,Wyoming,Mountain West,Tulane,0,0.0,0.0,0.0,1.0,4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,4837391,Maurice Turner,RB,Tulane,American Athletic,Wyoming,1,6.0,66.0,0.0,2.0,23.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,4870518,Zeon Chriss,QB,Tulane,American Athletic,Wyoming,1,2.0,6.0,1.0,0.0,0.0,0.0,1.0,1.0,13.0,0.0,0.0,0.0
+17,4870635,Anthony Brown,WR,Tulane,American Athletic,Wyoming,1,0.0,0.0,0.0,7.0,29.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,4871148,Jaylin Lucas,RB,Tulane,American Athletic,Wyoming,1,4.0,4.0,0.0,3.0,24.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,5079501,Zycarl Lewis Jr.,WR,Tulane,American Athletic,Wyoming,1,0.0,0.0,0.0,3.0,43.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,5141431,DJ Dugar Jr.,RB,Tulane,American Athletic,Wyoming,1,2.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,5150834,Destyn Hill,WR,Tulane,American Athletic,Wyoming,1,0.0,0.0,0.0,7.0,86.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,5203726,Cameron Roberts,TE,Tulane,American Athletic,Wyoming,1,0.0,0.0,0.0,3.0,17.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,5215501,Oliver Mitchell Jr.,WR,Tulane,American Athletic,Wyoming,1,0.0,0.0,0.0,5.0,29.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,5218820,Johnnie Daniels,RB,Tulane,American Athletic,Wyoming,1,6.0,12.0,0.0,1.0,11.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,5219709,Dagan Bruno,QB,Tulane,American Athletic,Wyoming,1,3.0,31.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,5239552,Gabe Lovorn,TE,Tulane,American Athletic,Wyoming,1,0.0,0.0,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17,5291713,Trace Johnson,QB,Tulane,American Athletic,Wyoming,1,7.0,-11.0,0.0,0.0,0.0,0.0,31.0,39.0,252.0,1.0,0.0,1.0
+17,-7689, Team,,Tulane,American Athletic,Wyoming,1,1.0,-1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
