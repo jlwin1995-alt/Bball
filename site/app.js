@@ -85,7 +85,7 @@ function filters(extra = "") {
   return `<div class="bar"><input id="q" placeholder="Search player / team" value="${esc(F.q)}">
   <label>Pos <select id="pos">${["", "G", "F", "C"].map(p => `<option ${F.pos === p ? "selected" : ""} value="${p}">${p || "All"}</option>`).join("")}</select></label>${extra}</div>`;
 }
-const F = {q: "", pos: "", ming: 10, lstat: "", lgame: "", lside: "", lbucket: "", lcombo: false, lhl: false, lpicks: false, rday: "", rcat: "", vstat: "pts", vpos: "G", sview: "today", smode: "soft", cteam: "", cplayer: "", cheat: "fg", cdots: "all", rmode: null, rlines: false, rpicks: false, range: true, tca: "", tcb: "", tcw: "season", tcg: ""};
+const F = {q: "", pos: "", ming: 10, lstat: "", lgame: "", lside: "", lbucket: "", lcombo: false, lhl: false, lpicks: false, lseg: false, rday: "", rcat: "", vstat: "pts", vpos: "G", sview: "today", smode: "soft", cteam: "", cplayer: "", cheat: "fg", cdots: "all", rmode: null, rlines: false, rpicks: false, range: true, tca: "", tcb: "", tcw: "season", tcg: ""};
 const RES = {};                                     // results/<date>.json cache
 function passes(r) {
   if (F.pos && r.pos !== F.pos) return false;
@@ -108,6 +108,7 @@ document.addEventListener("change", e => {
   if (e.target.id === "lside") { F.lside = e.target.value; render(true); }
   if (e.target.id === "lbucket") { F.lbucket = e.target.value; render(true); }
   if (e.target.id === "lpicks") { F.lpicks = e.target.checked; render(true); }
+  if (e.target.id === "lseg") { F.lseg = e.target.checked; render(true); }
 });
 
 // ---------- pages ---------------------------------------------------------------
@@ -223,12 +224,20 @@ function liveLines(o = {}) {
       <p class="sub">Books usually post player props a few hours before tip, and often skip preseason games entirely. This page fills in automatically on the next check (three a day on game days).</p>`;
   }
   const byId = Object.fromEntries(projMed().map(p => [p.pid, p]));
+  // Segment: low/mid usage (usg <= SEG_USG) facing a mid/tough defence (opponent rank 1-20 vs his position group, pts+reb+ast allowed summed, 1 = stingiest), model UNDERS, 20+ projected minutes.
+  // Backtest (graded model Unders on PrizePicks lines): 56.3% over 1,689 vs 50.3% for the rest; the tough cell (rank 1-10) faded 61.9% -> 51.2% across halves, the mid cell (11-20) held 55.5% / 57.2%. Found by looking at past results: best supported, not an edge.
+  const SEG_USG = 12, usgOf = Object.fromEntries((D.usage || []).map(u => [u.pid, u.usg])), segDef = {};
+  for (const pos of ["G", "F", "C"]) {
+    const sc = (D.tiers?.vspos || []).filter(t => ["pts", "reb", "ast"].every(k => t[pos + "_" + k] != null)).map(t => [t.team, ["pts", "reb", "ast"].reduce((a, k) => a + t[pos + "_" + k], 0)]).sort((a, b) => a[1] - b[1]);
+    sc.forEach(([team], i) => { (segDef[pos] = segDef[pos] || {})[team] = i + 1; });
+  }
+  const segOf = (p) => { const u = usgOf[p.pid], d = segDef[p.pos]?.[p.opp]; return {u, d, ok: u != null && u <= SEG_USG && d != null && d <= 20 && p.c.min >= 20}; };
   const sp = D.spread || D.meta.spread, BE = CFG.ppBE / 100, mins = Math.round((Date.now() - Date.parse(/[zZ]|[+-]\d\d:?\d\d$/.test(L.updated) ? L.updated : L.updated + "Z")) / 60000);
   let rows = L.rows.map(r => {
     const p = byId[r.pid]; if (!p) return null;
     const m = r.stat === "fp" ? p.c.fpPP : p.c[r.stat], [a, b] = sp[r.stat] || [1, 0.3], sd = Math.max(a + b * m, 0.1), c = r.cons, pp = r.dfs.prizepicks;
     const started = Date.now() >= Date.parse(r.commence);
-    const out = {started, name: p.name, pos: p.pos, team: p.team, game: r.game, stat: r.stat, m, c, r, pp, ud: r.dfs.underdog ?? r.dfs.pick6, out: p.c.min === 0};
+    const out = {started, name: p.name, pos: p.pos, team: p.team, game: r.game, stat: r.stat, m, c, r, pp, ud: r.dfs.underdog ?? r.dfs.pick6, out: p.c.min === 0, seg: segOf(p)};
     if (c) { const s = sides(c.line, m, sd); out.po = s.o; out.edge = (s.o - c.p_over) * 100; out.pick = started ? "LIVE" : out.out ? "OUT" : Math.abs(out.edge) >= CFG.edgeMin ? (out.edge > 0 ? "OVER" : "UNDER") : ""; }
     if (pp != null) { const s = sides(pp, m, sd); out.side = s.o >= s.u ? "OVER" : "UNDER"; out.pw = Math.max(s.o, s.u); out.ppEdge = (out.pw - BE) * 100;
       out.ppPick = started ? "LIVE" : out.out ? "OUT" : out.ppEdge >= CFG.edgeMin ? "PP " + out.side : ""; out.gap = c ? pp - c.line : null; }
@@ -242,6 +251,7 @@ function liveLines(o = {}) {
   if (F.lhl) rows = rows.filter(r => hlFlag(r));
   if (F.lside) rows = rows.filter(r => r.side === F.lside);                   // PrizePicks side (the better side at the PrizePicks line)
   if (F.lbucket) { const [lo, hi] = F.lbucket.split("-").map(Number); rows = rows.filter(r => r.pw != null && r.pw * 100 >= lo && r.pw * 100 < hi); }
+  if (F.lseg) rows = rows.filter(r => r.seg.ok && r.side === "UNDER" && !r.started && !r.out);        // PrizePicks side is the Under
   if (F.lpicks) rows = rows.filter(r => (r.pick && r.pick !== "OUT" && r.pick !== "LIVE") || (r.ppPick && r.ppPick !== "OUT" && r.ppPick !== "LIVE"));
   const tip = r => r.r.books.map(b => `${b.b} ${b.line} (${b.over ?? "-"}/${b.under ?? "-"})`).join("\n");
   const cols = [{k: "name", h: "Player", l: 1, f: r => esc(r.name)}, {k: "team", h: "Team", l: 1}, {k: "game", h: "Game", l: 1, f: r => esc(r.game) + (r.started ? ` <span class="pill hot" title="Tipped off: these are the last PRE-game lines. The model's pregame probability no longer applies, so no pick is shown.">LIVE</span>` : "")}, {k: "stat", h: "Stat", l: 1, f: r => r.stat === "fp" ? "Fantasy score" : LABEL[r.stat]},
@@ -255,6 +265,8 @@ function liveLines(o = {}) {
     {k: "pp", h: "PrizePicks", v: r => r.pp, f: r => r.pp ?? ""},
     {k: "gap", h: "PP − cons", t: "Positive: PrizePicks line is higher than the books' (easier UNDER); negative: lower (easier OVER)", v: r => r.gap, f: r => r.gap == null ? "" : `<span class="${r.gap < 0 ? "good" : r.gap > 0 ? "bad" : "mut"}">${r.gap > 0 ? "+" : ""}${num(r.gap)}</span>`},
     {k: "pw", h: "PP P(win)", t: "Model probability of the better side at the PrizePicks line", v: r => r.pw, f: r => r.pw == null ? "" : `${r.side[0]} ${num(r.pw * 100)}%`},
+    {k: "seg", h: "Usg / D", t: "Usage (team-share proxy, Usage tab) and the opponent's rank against his position group on points + rebounds + assists allowed (1 = stingiest of 30). Green when he is in the low/mid-usage, mid/tough-defence segment (usage 12 or less, rank 1-20, 20+ projected minutes). The segment's model Unders hit 56.3% over 1,689 graded lines; the tough cell (rank 1-10) faded across the halves, the mid cell (11-20) held. Best supported so far, not an edge.", v: r => r.seg.ok ? 1 : 0,
+      f: r => r.seg.u == null ? "" : `<span class="${r.seg.ok ? "good" : "mut"}">${num(r.seg.u, 1)} / ${r.seg.d ?? "–"}</span>`},
     {k: "hl", h: "Flag", l: 1, t: "BACKED: a leg type whose graded PrizePicks record has held above break-even so far (small sample, found by looking at many cuts: best supported, not an edge). CAUTION: the model's own 70%+ Overs, a cold spot. Current BACKED leg type: the model's Unders at 65%+ for teams with NO rotation player out (added Nov 3; limited to zero out on Nov 16 because the record was about 64% over 525 lines with none out and about 51% over 613 with one or more out). Hover the pill for the record.", v: r => { const t = hlFlag(r); return t ? (t.kind === "backed" ? 2 : 1) : 0; },
       f: r => { const t = hlFlag(r); if (!t) return ""; const sg = (HL.segments || []).find(x => x.id === t.seg) || {};
         return `<span class="pill ${t.kind === "backed" ? "lean-strong" : "hot"}" title="${esc(sg.label)}: ${num((sg.hit || 0) * 100, 1)}% over ${sg.n} graded lines (first half of the dates ${num((sg.hitA || 0) * 100, 0)}%, second ${num((sg.hitB || 0) * 100, 0)}%)${t.out ? ` ${t.out} rotation player${t.out > 1 ? "s" : ""} out for ${esc(t.team)} tonight${t.out > 1 ? " (this segment did worse on teams with several out; the minutes model under-credits their teammates)" : ""}.` : ""}">${t.kind === "backed" ? "BACKED" : "CAUTION"}</span>`; }},
@@ -267,6 +279,7 @@ function liveLines(o = {}) {
     <label>Side <select id="lside"><option value="">Over + Under</option><option value="OVER" ${F.lside === "OVER" ? "selected" : ""}>Overs</option><option value="UNDER" ${F.lside === "UNDER" ? "selected" : ""}>Unders</option></select></label>
     <label title="Model probability of the better side at the PrizePicks line (PP P(win)). Filters to rows that have a PrizePicks line.">PP P(win) <select id="lbucket"><option value="">Any</option>${LBUCKETS.map(([v, t]) => `<option value="${v}" ${F.lbucket === v ? "selected" : ""}>${t}</option>`).join("")}</select></label>
     <label><input type="checkbox" id="lpicks" ${F.lpicks ? "checked" : ""}> picks only</label>
+    <label title="Low/mid usage (12 or less) facing a mid/tough defence (opponent rank 1-20 vs his position group on pts+reb+ast allowed), 20+ projected minutes, model Under at the PrizePicks line. Backtest 56.3% over 1,689 graded Unders (rest 50.3%); the tough-defence cell faded in the second half, the mid cell held. Best supported so far, not an edge."><input type="checkbox" id="lseg" ${F.lseg ? "checked" : ""}> low/mid usage vs mid/tough D, Unders</label>
     <label><input type="checkbox" id="lhl" ${F.lhl ? "checked" : ""}> flagged only</label>`;
   const hlCard = (() => {
     if (!HL || !(HL.segments || []).some(x => x.active)) return "";
