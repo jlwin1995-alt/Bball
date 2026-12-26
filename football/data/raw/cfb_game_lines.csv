@@ -1586,9 +1586,9 @@ id,season,week,home,away,home_spread,total,n_spread,n_total,open_spread,open_tot
 401874414,2026,18,New Mexico,Liberty,1.75,45.5,2,2,2.5,41.75
 401874415,2026,18,Tulane,Wyoming,1.5,46.5,2,2,2.75,45.5
 401874416,2026,18,UNLV,San Diego State,-7.0,50.5,2,2,-2.25,51.75
-401874417,2026,18,Northwestern,Virginia,-2.75,42.5,2,2,-1.25,42.5
-401874418,2026,18,Pittsburgh,James Madison,6.5,50.5,2,2,2.5,53.75
-401874419,2026,18,North Carolina,Illinois,-7.5,47.25,2,2,-3.75,48.5
+401874417,2026,18,Northwestern,Virginia,-2.75,42.75,2,2,-1.25,42.5
+401874418,2026,18,Pittsburgh,James Madison,6.75,50.25,2,2,2.5,53.75
+401874419,2026,18,North Carolina,Illinois,-7.5,46.75,2,2,-3.75,48.5
 401874422,2026,18,UCF,Minnesota,-3.5,41.5,2,2,-3.5,41.5
 401874423,2026,18,Virginia Tech,Army,-1.5,48.5,2,2,-3.5,50.5
 401874424,2026,19,South Carolina,East Carolina,-15.0,46.75,2,2,-12.0,45.5
@@ -1600,7 +1600,7 @@ id,season,week,home,away,home_spread,total,n_spread,n_total,open_spread,open_tot
 401874395,2026,19,LSU,Iowa State,-7.0,52.5,2,2,-6.5,52.25
 401874403,2026,17,Tulsa,Kennesaw State,-3.5,56.5,2,2,-7.25,54.25
 401874405,2026,17,Florida Atlantic,UConn,1.25,69.0,2,2,3.5,65.5
-401874420,2026,18,Central Michigan,Marshall,3.75,44.5,2,2,2.25,49.75
+401874420,2026,18,Central Michigan,Marshall,4.0,44.25,2,2,2.25,49.75
 401923399,2026,19,North Dakota State,Ohio,-10.25,44.5,2,2,-10.0,44.5
 401932016,2026,17,Fresno State,South Alabama,-2.75,55.5,2,2,-6.0,55.5
 401915245,2026,18,Oregon State,Stanford,-1.5,65.5,2,2,-1.5,65.75
