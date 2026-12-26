@@ -3,7 +3,7 @@
     python -m pipeline.build [--raw data/raw] [--out site/data] [--no-log] [--no-weather] [--week N]
 """
 import argparse, csv, datetime as dt, json, os, re, sys
-from . import config as C, analysis, scorecard, weather, results, legacy, teamstats, pff_roles, pff_matchups, hitrates, cal_prob, prob, lines as lines_mod
+from . import config as C, analysis, scorecard, weather, results, legacy, teamstats, pff_roles, pff_matchups, pff_contact, hitrates, cal_prob, prob, lines as lines_mod
 from .model import (load_weekly, nfl_core, derive, params, rnd, td_adj, td_base, opp_pos_factor, pos_group, REC_POS, num)
 from . import nfl_noline, espn_inj
 from .slate import load_csv, target_week, matchups, kickoffs, statuses, manual_statuses, manual_teams, depth_moves, depth_map, week_games, game_label, history_gaps
@@ -289,7 +289,11 @@ def main(raw="data/raw", out="site/data", log=True, fetch_wx=True, force_week=No
     from . import situation as SIT
     allow, allow_lg = SIT.allowed(hist)
     allow_rows = [dict(team=t, **{f"{g.lower()}_{k}": (r(v, 2) if k == "vs" else r(v, 1)) if k != "rank" else v for g, d in gs.items() for k, v in d.items() if k in ("pts", "yds", "td", "rank", "vs")}) for t, gs in sorted(allow.items())]
-    dump(dict(week=week, allowed=dict(rows=allow_rows, lg={g: {k: r(v, 2) for k, v in d.items()} for g, d in allow_lg.items()}), rows=matchup_table(core, mu, week, P), ranks=position_rankings(core), lg=dict(ypc=r(core["LG_YPC"], 3), catch=r(core["LG_CATCH"], 4), ypr=r(core["LG_YPR"], 3),
+    mrows = matchup_table(core, mu, week, P)
+    yac, yac_lg = pff_contact.team_table(raw, C.SEASON, week)          # display only: yards after contact allowed (PFF), no model input (tested, no gain)
+    for row in mrows:
+        row["yac"] = r(yac[row["team"]]["yac"], 2) if row["team"] in yac else None
+    dump(dict(week=week, allowed=dict(rows=allow_rows, lg={g: {k: r(v, 2) for k, v in d.items()} for g, d in allow_lg.items()}), rows=mrows, ranks=position_rankings(core), lg=dict(yac=r(yac_lg, 3) if yac_lg else None, ypc=r(core["LG_YPC"], 3), catch=r(core["LG_CATCH"], 4), ypr=r(core["LG_YPR"], 3),
                                                                         pos={p: dict(catch=r(v["catch"], 3), ypr=r(v["ypr"], 2)) for p, v in core["posBase"].items()})),
          out, "matchups.json")
 

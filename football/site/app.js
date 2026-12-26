@@ -295,6 +295,7 @@ const pages = {
       const al = (p, h) => ({h: `vs ${h}`, tip: `PPR points allowed per game to ${h}s`, get: d => d[p + "_pts"], f: v => num(v, 1), rk: d => d[p + "_rank"]});
       return [
         {title: "Rushing", rows: M.rows, lines: [{h: "Y/C allowed", tip: "Yards per carry allowed", get: d => d.ypc, f: v => num(v, 2), lg: M.lg.ypc}, {h: "10+ yd run %", tip: "Share of carries that went 10+ yards (shown, not modelled)", get: d => d.r10, f: v => num(v, 1)},
+          {h: "YAC/att allowed", tip: "PFF yards after contact per carry this defence has allowed to running backs, season to date (shown, not modelled: tested over 1,320 back-games, no gain)", get: d => d.yac, f: v => num(v, 2), lg: M.lg.yac},
           {h: "Carries faced", get: d => d.car, f: v => num(v, 0), rank: false}, m("rush", "Rush Adj", "The rushing multiplier applied to this offence's backs")]},
         {title: "Receiving", rows: M.rows, lines: [{h: "Catch % allowed", get: d => d.catch_pct, f: pct, lg: M.lg.catch}, {h: "Y/Rec allowed", get: d => d.ypr_a, f: v => num(v, 2), lg: M.lg.ypr}, {h: "Targets faced", get: d => d.tgt, f: v => num(v, 0), rank: false},
           m("catch", "Catch Adj"), m("ypr", "Y/Rec Adj"), m("pass_", "Y/Tgt Adj", "Yards per target allowed (drives passing yards)"), m("comp", "Comp Adj"),

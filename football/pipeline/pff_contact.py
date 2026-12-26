@@ -20,10 +20,10 @@ K_DEF = 150.0
 RB_POS = {"HB", "FB", "RB"}
 
 
-def load_rushing(season, raw="data/raw"):
+def load_rushing(season, raw="data/raw", sched_path=None):
     """-> (by_player, opp_tw): (name_key, team) -> {week: (attempts, yac)}; (defence team, week) -> (attempts, yac) allowed. Backs only (HB / FB), quarterbacks and scrambles left out."""
     by_player, tw = {}, {}
-    sched = load_csv(f"{raw}/history/schedule_{season}.csv")
+    sched = load_csv(sched_path or f"{raw}/history/schedule_{season}.csv")
     opp = {}
     for g in sched:
         if g.get("game_type", "REG") == "REG" and g.get("week"):
@@ -45,6 +45,56 @@ def load_rushing(season, raw="data/raw"):
                 cur = tw.get((d, w), (0.0, 0.0))
                 tw[(d, w)] = (cur[0] + a, cur[1] + y)
     return by_player, tw
+
+
+def team_table(raw, season, week):
+    """Display only: season-to-date yards after contact per attempt each defence has allowed to running backs before `week`, with the league rate. -> ({team: dict(yac, att)}, league yac)"""
+    import os
+    path = f"{raw}/pff_hist/rushing_{season}.csv"
+    if not os.path.exists(path):
+        return {}, None
+    _, tw = load_rushing(season, raw, f"{raw}/schedule.csv")
+    agg = {}
+    for (t, w), (a, y) in tw.items():
+        if w < week:
+            c = agg.setdefault(t, [0.0, 0.0])
+            c[0] += a; c[1] += y
+    tot_a = sum(v[0] for v in agg.values())
+    if not tot_a:
+        return {}, None
+    return {t: dict(yac=v[1] / v[0], att=v[0]) for t, v in agg.items() if v[0] >= 20}, sum(v[1] for v in agg.values()) / tot_a
+
+
+def refresh_current(season, raw="data/raw"):
+    """Re-pull the last two weeks on file plus the next one of PFF's NFL rushing report into rushing_<season>.csv (one call a week). Skips quietly without PFF_API_KEY."""
+    import os
+    from . import pff_hist
+    key = os.environ.get("PFF_API_KEY", "").strip()
+    if not key:
+        print("PFF_API_KEY not set; contact yards not refreshed")
+        return
+    path = f"{raw}/pff_hist/rushing_{season}.csv"
+    old = list(csv.DictReader(open(path, newline=""))) if os.path.exists(path) else []
+    last = max([int(r["week"]) for r in old] or [0])
+    _, rk, cols, _ = pff_hist.REPORTS["rushing"]
+    pth = pff_hist.REPORTS["rushing"][0]
+    fields = ["season", "week"] + [c for c in cols if c not in ("season", "week")]
+    new = []
+    for wk in range(max(1, last - 1), min(last + 2, 23)):
+        r = pff_hist.get(pth, dict(league="nfl", season=season, week=wk), key)
+        if r.status_code != 200:
+            print(f"PFF rushing week {wk}: HTTP {r.status_code}")
+            continue
+        new += [{k: (season if k == "season" else wk if k == "week" else x.get(k)) for k in fields} for x in r.json().get(rk, [])]
+    if not new:
+        return
+    got = {int(r["week"]) for r in new}
+    rows = [r for r in old if int(r["week"]) not in got] + new
+    with open(path, "w", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=fields, extrasaction="ignore")
+        w.writeheader()
+        w.writerows(rows)
+    print(f"PFF rushing refreshed: weeks {sorted(got)}, {len(new)} rows")
 
 
 def regressed(pairs, lg, k):
