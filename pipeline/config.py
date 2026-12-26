@@ -57,7 +57,7 @@ EARLY_TIGHTEN_GAMES = 10
 EARLY_TIGHTEN_CUTS = (0.03, 0.08, 0.12)
 
 # --- minutes -------------------------------------------------------------
-RECENT_WEIGHT_MIN = 0.5            # share of projected minutes taken from the rolling window
+RECENT_WEIGHT_MIN = 0.7            # share of projected minutes taken from the rolling window. MEASURED (Dec 2026, walk-forward, 2026-27 season, 3,220 identical player-days, absences known): 0.5 -> 0.7 cuts minutes MAE 4.48 -> 4.40 (4.67 -> 4.60 and 4.33 -> 4.24 in the two halves); 0.85 is no better (4.41), a 3-game window 4.45
 TEAM_MINUTES = 240.0               # a game's worth of player minutes
 RESCALE_CLIP = (0.80, 1.25)        # how far the team rescale may move anyone's minutes
 MAX_MIN = 42.0
