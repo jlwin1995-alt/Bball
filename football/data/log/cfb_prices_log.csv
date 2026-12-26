@@ -5777,102 +5777,102 @@ commence,game,player_id,stat,book,line,over,under,ts,week
 2026-12-25T00:00:00Z,San Diego State @ UNLV,4940235,recY,fanduel,49.5,-114.0,-114.0,2026-12-24T20:13:59+00:00,17
 2026-12-25T00:00:00Z,San Diego State @ UNLV,4940235,recY,williamhill_us,50.5,-114.0,-115.0,2026-12-24T20:13:59+00:00,17
 2026-12-25T00:00:00Z,San Diego State @ UNLV,4940235,recY,betrivers,50.5,-130.0,,2026-12-24T20:13:59+00:00,17
-2026-12-26T17:00:00Z,Virginia @ Northwestern,4685696,passY,fanduel,175.5,-114.0,-114.0,2026-12-26T01:04:28+00:00,17
-2026-12-26T17:00:00Z,Virginia @ Northwestern,4685696,passY,williamhill_us,176.5,-115.0,-114.0,2026-12-26T01:04:28+00:00,17
-2026-12-26T17:00:00Z,Virginia @ Northwestern,4685696,rushY,fanduel,29.5,-114.0,-114.0,2026-12-26T01:04:28+00:00,17
-2026-12-26T17:00:00Z,Virginia @ Northwestern,4685696,rushY,williamhill_us,30.5,-114.0,-115.0,2026-12-26T01:04:28+00:00,17
-2026-12-26T17:00:00Z,Virginia @ Northwestern,5078244,rushY,fanduel,82.5,-114.0,-114.0,2026-12-26T01:04:28+00:00,17
-2026-12-26T17:00:00Z,Virginia @ Northwestern,5078244,rushY,williamhill_us,82.5,-117.0,-113.0,2026-12-26T01:04:28+00:00,17
-2026-12-26T17:00:00Z,Virginia @ Northwestern,5222394,rec,fanduel,3.5,106.0,-140.0,2026-12-26T01:04:28+00:00,17
-2026-12-26T17:00:00Z,Virginia @ Northwestern,5222394,rec,williamhill_us,3.5,114.0,-150.0,2026-12-26T01:04:28+00:00,17
-2026-12-26T17:00:00Z,Virginia @ Northwestern,5222394,recY,fanduel,37.5,-114.0,-114.0,2026-12-26T01:04:28+00:00,17
-2026-12-26T17:00:00Z,Virginia @ Northwestern,5222394,recY,williamhill_us,37.5,-117.0,-113.0,2026-12-26T01:04:28+00:00,17
-2026-12-26T17:00:00Z,Virginia @ Northwestern,5222752,rec,fanduel,2.5,-152.0,114.0,2026-12-26T01:04:28+00:00,17
-2026-12-26T17:00:00Z,Virginia @ Northwestern,5222752,rec,williamhill_us,2.5,-157.0,118.0,2026-12-26T01:04:28+00:00,17
-2026-12-26T17:00:00Z,Virginia @ Northwestern,5222752,recY,fanduel,23.5,-114.0,-114.0,2026-12-26T01:04:28+00:00,17
-2026-12-26T17:00:00Z,Virginia @ Northwestern,5222752,recY,williamhill_us,24.5,-113.0,-117.0,2026-12-26T01:04:28+00:00,17
-2026-12-26T17:00:00Z,Virginia @ Northwestern,5154734,rec,fanduel,4.5,116.0,-154.0,2026-12-26T01:04:28+00:00,17
-2026-12-26T17:00:00Z,Virginia @ Northwestern,5154734,recY,fanduel,59.5,-114.0,-114.0,2026-12-26T01:04:28+00:00,17
-2026-12-26T17:00:00Z,Virginia @ Northwestern,5154734,recY,williamhill_us,59.5,-115.0,-114.0,2026-12-26T01:04:28+00:00,17
-2026-12-26T17:00:00Z,Virginia @ Northwestern,5121721,rushY,fanduel,35.5,-114.0,-114.0,2026-12-26T01:04:28+00:00,17
-2026-12-26T17:00:00Z,Virginia @ Northwestern,5121721,rushY,williamhill_us,35.5,-112.0,-120.0,2026-12-26T01:04:28+00:00,17
-2026-12-26T17:00:00Z,Virginia @ Northwestern,5328488,rec,fanduel,2.5,-172.0,128.0,2026-12-26T01:04:28+00:00,17
-2026-12-26T17:00:00Z,Virginia @ Northwestern,5328488,rec,williamhill_us,2.5,-164.0,124.0,2026-12-26T01:04:28+00:00,17
-2026-12-26T17:00:00Z,Virginia @ Northwestern,5328488,recY,fanduel,42.5,-114.0,-114.0,2026-12-26T01:04:28+00:00,17
-2026-12-26T17:00:00Z,Virginia @ Northwestern,5328488,recY,williamhill_us,43.5,-114.0,-115.0,2026-12-26T01:04:28+00:00,17
-2026-12-26T17:00:00Z,Virginia @ Northwestern,4685459,passY,fanduel,169.5,-114.0,-114.0,2026-12-26T01:04:28+00:00,17
-2026-12-26T17:00:00Z,Virginia @ Northwestern,4685459,passY,williamhill_us,170.5,-114.0,-115.0,2026-12-26T01:04:28+00:00,17
-2026-12-26T17:00:00Z,Virginia @ Northwestern,4685459,rushY,fanduel,32.5,-114.0,-114.0,2026-12-26T01:04:28+00:00,17
-2026-12-26T17:00:00Z,Virginia @ Northwestern,4685459,rushY,williamhill_us,32.5,-115.0,-114.0,2026-12-26T01:04:28+00:00,17
-2026-12-26T17:00:00Z,Virginia @ Northwestern,4873442,rushY,fanduel,50.5,-114.0,-114.0,2026-12-26T01:04:28+00:00,17
-2026-12-26T17:00:00Z,Virginia @ Northwestern,4873442,rushY,williamhill_us,50.5,-117.0,-113.0,2026-12-26T01:04:28+00:00,17
-2026-12-26T19:00:00Z,James Madison @ Pittsburgh,5083135,rec,fanduel,2.5,-154.0,116.0,2026-12-26T01:04:28+00:00,17
-2026-12-26T19:00:00Z,James Madison @ Pittsburgh,5083135,recY,fanduel,24.5,-114.0,-114.0,2026-12-26T01:04:28+00:00,17
-2026-12-26T19:00:00Z,James Madison @ Pittsburgh,5083135,recY,williamhill_us,25.5,-113.0,-117.0,2026-12-26T01:04:28+00:00,17
-2026-12-26T19:00:00Z,James Madison @ Pittsburgh,5102556,rec,fanduel,2.5,-114.0,-114.0,2026-12-26T01:04:28+00:00,17
-2026-12-26T19:00:00Z,James Madison @ Pittsburgh,5102556,recY,fanduel,33.5,-114.0,-114.0,2026-12-26T01:04:28+00:00,17
-2026-12-26T19:00:00Z,James Madison @ Pittsburgh,5102556,recY,williamhill_us,34.5,-113.0,-117.0,2026-12-26T01:04:28+00:00,17
-2026-12-26T19:00:00Z,James Madison @ Pittsburgh,5089539,rec,fanduel,2.5,110.0,-146.0,2026-12-26T01:04:28+00:00,17
-2026-12-26T19:00:00Z,James Madison @ Pittsburgh,5089539,recY,fanduel,18.5,-114.0,-114.0,2026-12-26T01:04:28+00:00,17
-2026-12-26T19:00:00Z,James Madison @ Pittsburgh,5089539,recY,williamhill_us,18.5,-115.0,-115.0,2026-12-26T01:04:28+00:00,17
-2026-12-26T19:00:00Z,James Madison @ Pittsburgh,5301871,rec,fanduel,2.5,120.0,-160.0,2026-12-26T01:04:28+00:00,17
-2026-12-26T19:00:00Z,James Madison @ Pittsburgh,5301871,rec,williamhill_us,2.5,117.0,-154.0,2026-12-26T01:04:28+00:00,17
-2026-12-26T19:00:00Z,James Madison @ Pittsburgh,5301871,recY,fanduel,32.5,-114.0,-114.0,2026-12-26T01:04:28+00:00,17
-2026-12-26T19:00:00Z,James Madison @ Pittsburgh,5301871,recY,williamhill_us,32.5,-117.0,-114.0,2026-12-26T01:04:28+00:00,17
-2026-12-26T19:00:00Z,James Madison @ Pittsburgh,5165803,rec,fanduel,4.5,108.0,-144.0,2026-12-26T01:04:28+00:00,17
-2026-12-26T19:00:00Z,James Madison @ Pittsburgh,5165803,rec,williamhill_us,4.5,105.0,-139.0,2026-12-26T01:04:28+00:00,17
-2026-12-26T19:00:00Z,James Madison @ Pittsburgh,5165803,recY,fanduel,62.5,-114.0,-114.0,2026-12-26T01:04:28+00:00,17
-2026-12-26T19:00:00Z,James Madison @ Pittsburgh,5165803,recY,williamhill_us,62.5,-115.0,-114.0,2026-12-26T01:04:28+00:00,17
-2026-12-26T19:00:00Z,James Madison @ Pittsburgh,5172036,passY,fanduel,228.5,-114.0,-114.0,2026-12-26T01:04:28+00:00,17
-2026-12-26T19:00:00Z,James Madison @ Pittsburgh,5172036,passY,williamhill_us,229.5,-114.0,-115.0,2026-12-26T01:04:28+00:00,17
-2026-12-26T19:00:00Z,James Madison @ Pittsburgh,5172036,rushY,fanduel,41.5,-114.0,-114.0,2026-12-26T01:04:28+00:00,17
-2026-12-26T19:00:00Z,James Madison @ Pittsburgh,5172036,rushY,williamhill_us,42.5,-117.0,-114.0,2026-12-26T01:04:28+00:00,17
-2026-12-26T19:00:00Z,James Madison @ Pittsburgh,5141677,rushY,fanduel,51.5,-114.0,-114.0,2026-12-26T01:04:28+00:00,17
-2026-12-26T19:00:00Z,James Madison @ Pittsburgh,5141677,rushY,williamhill_us,52.5,-115.0,-114.0,2026-12-26T01:04:28+00:00,17
-2026-12-26T19:00:00Z,James Madison @ Pittsburgh,5301873,rec,fanduel,3.5,134.0,-180.0,2026-12-26T01:04:28+00:00,17
-2026-12-26T19:00:00Z,James Madison @ Pittsburgh,5301873,rec,williamhill_us,3.5,128.0,-170.0,2026-12-26T01:04:28+00:00,17
-2026-12-26T19:00:00Z,James Madison @ Pittsburgh,5301873,recY,fanduel,36.5,-114.0,-114.0,2026-12-26T01:04:28+00:00,17
-2026-12-26T19:00:00Z,James Madison @ Pittsburgh,5301873,recY,williamhill_us,37.5,-117.0,-113.0,2026-12-26T01:04:28+00:00,17
-2026-12-26T19:00:00Z,James Madison @ Pittsburgh,5089549,rec,fanduel,2.5,-180.0,134.0,2026-12-26T01:04:28+00:00,17
-2026-12-26T19:00:00Z,James Madison @ Pittsburgh,5089549,recY,fanduel,33.5,-114.0,-114.0,2026-12-26T01:04:28+00:00,17
-2026-12-26T19:00:00Z,James Madison @ Pittsburgh,5089549,recY,williamhill_us,34.5,-113.0,-117.0,2026-12-26T01:04:28+00:00,17
-2026-12-26T19:00:00Z,James Madison @ Pittsburgh,5225335,rec,fanduel,2.5,116.0,-154.0,2026-12-26T01:04:28+00:00,17
-2026-12-26T19:00:00Z,James Madison @ Pittsburgh,5225335,recY,fanduel,19.5,-114.0,-114.0,2026-12-26T01:04:28+00:00,17
-2026-12-26T19:00:00Z,James Madison @ Pittsburgh,5225335,recY,williamhill_us,19.5,-117.0,-113.0,2026-12-26T01:04:28+00:00,17
-2026-12-26T20:30:00Z,Illinois @ North Carolina,4827047,rushY,fanduel,75.5,-114.0,-114.0,2026-12-26T01:04:28+00:00,17
-2026-12-26T20:30:00Z,Illinois @ North Carolina,4827047,rushY,williamhill_us,75.5,-114.0,-117.0,2026-12-26T01:04:28+00:00,17
-2026-12-26T20:30:00Z,Illinois @ North Carolina,5008017,rec,fanduel,1.5,-138.0,104.0,2026-12-26T01:04:28+00:00,17
-2026-12-26T20:30:00Z,Illinois @ North Carolina,5008017,recY,fanduel,10.5,-114.0,-114.0,2026-12-26T01:04:28+00:00,17
-2026-12-26T20:30:00Z,Illinois @ North Carolina,5008017,recY,williamhill_us,10.5,-114.0,-115.0,2026-12-26T01:04:28+00:00,17
-2026-12-26T20:30:00Z,Illinois @ North Carolina,5008017,rushY,fanduel,44.5,-118.0,-112.0,2026-12-26T01:04:28+00:00,17
-2026-12-26T20:30:00Z,Illinois @ North Carolina,5008017,rushY,williamhill_us,44.5,-113.0,-117.0,2026-12-26T01:04:28+00:00,17
-2026-12-26T20:30:00Z,Illinois @ North Carolina,5211769,rec,fanduel,4.5,-102.0,-130.0,2026-12-26T01:04:28+00:00,17
-2026-12-26T20:30:00Z,Illinois @ North Carolina,5211769,rec,williamhill_us,4.5,107.0,-141.0,2026-12-26T01:04:28+00:00,17
-2026-12-26T20:30:00Z,Illinois @ North Carolina,5211769,recY,fanduel,48.5,-114.0,-114.0,2026-12-26T01:04:28+00:00,17
-2026-12-26T20:30:00Z,Illinois @ North Carolina,5211769,recY,williamhill_us,49.5,-114.0,-115.0,2026-12-26T01:04:28+00:00,17
-2026-12-26T20:30:00Z,Illinois @ North Carolina,5228607,rushY,fanduel,37.5,-114.0,-114.0,2026-12-26T01:04:28+00:00,17
-2026-12-26T20:30:00Z,Illinois @ North Carolina,5228607,rushY,williamhill_us,37.5,-114.0,-115.0,2026-12-26T01:04:28+00:00,17
-2026-12-26T20:30:00Z,Illinois @ North Carolina,4826636,rushY,fanduel,35.5,-114.0,-114.0,2026-12-26T01:04:28+00:00,17
-2026-12-26T20:30:00Z,Illinois @ North Carolina,4826636,rushY,williamhill_us,35.5,-117.0,-113.0,2026-12-26T01:04:28+00:00,17
-2026-12-26T20:30:00Z,Illinois @ North Carolina,5079687,rec,fanduel,6.5,-130.0,-102.0,2026-12-26T01:04:28+00:00,17
-2026-12-26T20:30:00Z,Illinois @ North Carolina,5079687,recY,fanduel,89.5,-114.0,-114.0,2026-12-26T01:04:28+00:00,17
-2026-12-26T20:30:00Z,Illinois @ North Carolina,5079687,recY,williamhill_us,89.5,-115.0,-114.0,2026-12-26T01:04:28+00:00,17
-2026-12-26T20:30:00Z,Illinois @ North Carolina,5152717,rec,fanduel,1.5,112.0,-148.0,2026-12-26T01:04:28+00:00,17
-2026-12-26T20:30:00Z,Illinois @ North Carolina,5152717,rec,williamhill_us,1.5,108.0,-141.0,2026-12-26T01:04:28+00:00,17
-2026-12-26T20:30:00Z,Illinois @ North Carolina,5152717,recY,fanduel,13.5,-114.0,-114.0,2026-12-26T01:04:28+00:00,17
-2026-12-26T20:30:00Z,Illinois @ North Carolina,5152717,recY,williamhill_us,13.5,-114.0,-117.0,2026-12-26T01:04:28+00:00,17
-2026-12-26T20:30:00Z,Illinois @ North Carolina,4870709,rec,fanduel,1.5,-158.0,118.0,2026-12-26T01:04:28+00:00,17
-2026-12-26T20:30:00Z,Illinois @ North Carolina,4870709,rec,williamhill_us,1.5,-154.0,117.0,2026-12-26T01:04:28+00:00,17
-2026-12-26T20:30:00Z,Illinois @ North Carolina,4870709,recY,fanduel,19.5,-114.0,-114.0,2026-12-26T01:04:28+00:00,17
-2026-12-26T20:30:00Z,Illinois @ North Carolina,4870709,recY,williamhill_us,19.5,-115.0,-115.0,2026-12-26T01:04:28+00:00,17
-2026-12-26T20:30:00Z,Illinois @ North Carolina,5199937,passY,fanduel,248.5,-114.0,-114.0,2026-12-26T01:04:28+00:00,17
-2026-12-26T20:30:00Z,Illinois @ North Carolina,5199937,passY,williamhill_us,250.5,-115.0,-114.0,2026-12-26T01:04:28+00:00,17
-2026-12-26T20:30:00Z,Illinois @ North Carolina,5077266,rec,fanduel,3.5,-102.0,-130.0,2026-12-26T01:04:28+00:00,17
-2026-12-26T20:30:00Z,Illinois @ North Carolina,5077266,rec,williamhill_us,3.5,110.0,-145.0,2026-12-26T01:04:28+00:00,17
-2026-12-26T20:30:00Z,Illinois @ North Carolina,5077266,recY,fanduel,35.5,-114.0,-114.0,2026-12-26T01:04:28+00:00,17
-2026-12-26T20:30:00Z,Illinois @ North Carolina,5077266,recY,williamhill_us,35.5,-115.0,-114.0,2026-12-26T01:04:28+00:00,17
-2026-12-27T00:30:00Z,Minnesota @ UCF,4920901,rec,fanduel,2.5,-130.0,-102.0,2026-12-26T01:04:28+00:00,17
-2026-12-27T00:30:00Z,Minnesota @ UCF,4920901,recY,fanduel,17.5,-114.0,-114.0,2026-12-26T01:04:28+00:00,17
-2026-12-27T00:30:00Z,Minnesota @ UCF,4920901,rushY,fanduel,49.5,-148.0,112.0,2026-12-26T01:04:28+00:00,17
-2026-12-27T00:30:00Z,Minnesota @ UCF,5136049,rushY,fanduel,64.5,-114.0,-114.0,2026-12-26T01:04:28+00:00,17
-2026-12-27T00:30:00Z,Minnesota @ UCF,5224792,rushY,fanduel,25.5,-114.0,-114.0,2026-12-26T01:04:28+00:00,17
+2026-12-26T17:00:00Z,Virginia @ Northwestern,4685696,passY,fanduel,175.5,-114.0,-114.0,2026-12-26T01:42:13+00:00,17
+2026-12-26T17:00:00Z,Virginia @ Northwestern,4685696,passY,williamhill_us,176.5,-115.0,-114.0,2026-12-26T01:42:13+00:00,17
+2026-12-26T17:00:00Z,Virginia @ Northwestern,4685696,rushY,fanduel,29.5,-114.0,-114.0,2026-12-26T01:42:13+00:00,17
+2026-12-26T17:00:00Z,Virginia @ Northwestern,4685696,rushY,williamhill_us,30.5,-114.0,-115.0,2026-12-26T01:42:13+00:00,17
+2026-12-26T17:00:00Z,Virginia @ Northwestern,5078244,rushY,fanduel,82.5,-114.0,-114.0,2026-12-26T01:42:13+00:00,17
+2026-12-26T17:00:00Z,Virginia @ Northwestern,5078244,rushY,williamhill_us,82.5,-117.0,-113.0,2026-12-26T01:42:13+00:00,17
+2026-12-26T17:00:00Z,Virginia @ Northwestern,5222394,rec,fanduel,3.5,106.0,-140.0,2026-12-26T01:42:13+00:00,17
+2026-12-26T17:00:00Z,Virginia @ Northwestern,5222394,rec,williamhill_us,3.5,114.0,-150.0,2026-12-26T01:42:13+00:00,17
+2026-12-26T17:00:00Z,Virginia @ Northwestern,5222394,recY,fanduel,37.5,-114.0,-114.0,2026-12-26T01:42:13+00:00,17
+2026-12-26T17:00:00Z,Virginia @ Northwestern,5222394,recY,williamhill_us,37.5,-117.0,-113.0,2026-12-26T01:42:13+00:00,17
+2026-12-26T17:00:00Z,Virginia @ Northwestern,5222752,rec,fanduel,2.5,-152.0,114.0,2026-12-26T01:42:13+00:00,17
+2026-12-26T17:00:00Z,Virginia @ Northwestern,5222752,rec,williamhill_us,2.5,-157.0,118.0,2026-12-26T01:42:13+00:00,17
+2026-12-26T17:00:00Z,Virginia @ Northwestern,5222752,recY,fanduel,23.5,-114.0,-114.0,2026-12-26T01:42:13+00:00,17
+2026-12-26T17:00:00Z,Virginia @ Northwestern,5222752,recY,williamhill_us,24.5,-113.0,-117.0,2026-12-26T01:42:13+00:00,17
+2026-12-26T17:00:00Z,Virginia @ Northwestern,5154734,rec,fanduel,4.5,116.0,-154.0,2026-12-26T01:42:13+00:00,17
+2026-12-26T17:00:00Z,Virginia @ Northwestern,5154734,recY,fanduel,59.5,-114.0,-114.0,2026-12-26T01:42:13+00:00,17
+2026-12-26T17:00:00Z,Virginia @ Northwestern,5154734,recY,williamhill_us,59.5,-115.0,-114.0,2026-12-26T01:42:13+00:00,17
+2026-12-26T17:00:00Z,Virginia @ Northwestern,5121721,rushY,fanduel,35.5,-114.0,-114.0,2026-12-26T01:42:13+00:00,17
+2026-12-26T17:00:00Z,Virginia @ Northwestern,5121721,rushY,williamhill_us,35.5,-112.0,-120.0,2026-12-26T01:42:13+00:00,17
+2026-12-26T17:00:00Z,Virginia @ Northwestern,5328488,rec,fanduel,2.5,-172.0,128.0,2026-12-26T01:42:13+00:00,17
+2026-12-26T17:00:00Z,Virginia @ Northwestern,5328488,rec,williamhill_us,2.5,-164.0,124.0,2026-12-26T01:42:13+00:00,17
+2026-12-26T17:00:00Z,Virginia @ Northwestern,5328488,recY,fanduel,42.5,-114.0,-114.0,2026-12-26T01:42:13+00:00,17
+2026-12-26T17:00:00Z,Virginia @ Northwestern,5328488,recY,williamhill_us,43.5,-114.0,-115.0,2026-12-26T01:42:13+00:00,17
+2026-12-26T17:00:00Z,Virginia @ Northwestern,4685459,passY,fanduel,169.5,-114.0,-114.0,2026-12-26T01:42:13+00:00,17
+2026-12-26T17:00:00Z,Virginia @ Northwestern,4685459,passY,williamhill_us,170.5,-114.0,-115.0,2026-12-26T01:42:13+00:00,17
+2026-12-26T17:00:00Z,Virginia @ Northwestern,4685459,rushY,fanduel,32.5,-114.0,-114.0,2026-12-26T01:42:13+00:00,17
+2026-12-26T17:00:00Z,Virginia @ Northwestern,4685459,rushY,williamhill_us,32.5,-115.0,-114.0,2026-12-26T01:42:13+00:00,17
+2026-12-26T17:00:00Z,Virginia @ Northwestern,4873442,rushY,fanduel,50.5,-114.0,-114.0,2026-12-26T01:42:13+00:00,17
+2026-12-26T17:00:00Z,Virginia @ Northwestern,4873442,rushY,williamhill_us,50.5,-117.0,-113.0,2026-12-26T01:42:13+00:00,17
+2026-12-26T19:00:00Z,James Madison @ Pittsburgh,5083135,rec,fanduel,2.5,-154.0,116.0,2026-12-26T01:42:13+00:00,17
+2026-12-26T19:00:00Z,James Madison @ Pittsburgh,5083135,recY,fanduel,24.5,-114.0,-114.0,2026-12-26T01:42:13+00:00,17
+2026-12-26T19:00:00Z,James Madison @ Pittsburgh,5083135,recY,williamhill_us,25.5,-113.0,-117.0,2026-12-26T01:42:13+00:00,17
+2026-12-26T19:00:00Z,James Madison @ Pittsburgh,5102556,rec,fanduel,2.5,-114.0,-114.0,2026-12-26T01:42:13+00:00,17
+2026-12-26T19:00:00Z,James Madison @ Pittsburgh,5102556,recY,fanduel,33.5,-114.0,-114.0,2026-12-26T01:42:13+00:00,17
+2026-12-26T19:00:00Z,James Madison @ Pittsburgh,5102556,recY,williamhill_us,34.5,-113.0,-117.0,2026-12-26T01:42:13+00:00,17
+2026-12-26T19:00:00Z,James Madison @ Pittsburgh,5089539,rec,fanduel,2.5,110.0,-146.0,2026-12-26T01:42:13+00:00,17
+2026-12-26T19:00:00Z,James Madison @ Pittsburgh,5089539,recY,fanduel,18.5,-114.0,-114.0,2026-12-26T01:42:13+00:00,17
+2026-12-26T19:00:00Z,James Madison @ Pittsburgh,5089539,recY,williamhill_us,18.5,-115.0,-115.0,2026-12-26T01:42:13+00:00,17
+2026-12-26T19:00:00Z,James Madison @ Pittsburgh,5301871,rec,fanduel,2.5,120.0,-160.0,2026-12-26T01:42:13+00:00,17
+2026-12-26T19:00:00Z,James Madison @ Pittsburgh,5301871,rec,williamhill_us,2.5,117.0,-154.0,2026-12-26T01:42:13+00:00,17
+2026-12-26T19:00:00Z,James Madison @ Pittsburgh,5301871,recY,fanduel,32.5,-114.0,-114.0,2026-12-26T01:42:13+00:00,17
+2026-12-26T19:00:00Z,James Madison @ Pittsburgh,5301871,recY,williamhill_us,32.5,-117.0,-114.0,2026-12-26T01:42:13+00:00,17
+2026-12-26T19:00:00Z,James Madison @ Pittsburgh,5165803,rec,fanduel,4.5,108.0,-144.0,2026-12-26T01:42:13+00:00,17
+2026-12-26T19:00:00Z,James Madison @ Pittsburgh,5165803,rec,williamhill_us,4.5,105.0,-139.0,2026-12-26T01:42:13+00:00,17
+2026-12-26T19:00:00Z,James Madison @ Pittsburgh,5165803,recY,fanduel,62.5,-114.0,-114.0,2026-12-26T01:42:13+00:00,17
+2026-12-26T19:00:00Z,James Madison @ Pittsburgh,5165803,recY,williamhill_us,62.5,-115.0,-114.0,2026-12-26T01:42:13+00:00,17
+2026-12-26T19:00:00Z,James Madison @ Pittsburgh,5172036,passY,fanduel,228.5,-114.0,-114.0,2026-12-26T01:42:13+00:00,17
+2026-12-26T19:00:00Z,James Madison @ Pittsburgh,5172036,passY,williamhill_us,229.5,-114.0,-115.0,2026-12-26T01:42:13+00:00,17
+2026-12-26T19:00:00Z,James Madison @ Pittsburgh,5172036,rushY,fanduel,41.5,-114.0,-114.0,2026-12-26T01:42:13+00:00,17
+2026-12-26T19:00:00Z,James Madison @ Pittsburgh,5172036,rushY,williamhill_us,42.5,-117.0,-114.0,2026-12-26T01:42:13+00:00,17
+2026-12-26T19:00:00Z,James Madison @ Pittsburgh,5141677,rushY,fanduel,51.5,-114.0,-114.0,2026-12-26T01:42:13+00:00,17
+2026-12-26T19:00:00Z,James Madison @ Pittsburgh,5141677,rushY,williamhill_us,52.5,-115.0,-114.0,2026-12-26T01:42:13+00:00,17
+2026-12-26T19:00:00Z,James Madison @ Pittsburgh,5301873,rec,fanduel,3.5,134.0,-180.0,2026-12-26T01:42:13+00:00,17
+2026-12-26T19:00:00Z,James Madison @ Pittsburgh,5301873,rec,williamhill_us,3.5,128.0,-170.0,2026-12-26T01:42:13+00:00,17
+2026-12-26T19:00:00Z,James Madison @ Pittsburgh,5301873,recY,fanduel,36.5,-114.0,-114.0,2026-12-26T01:42:13+00:00,17
+2026-12-26T19:00:00Z,James Madison @ Pittsburgh,5301873,recY,williamhill_us,37.5,-117.0,-113.0,2026-12-26T01:42:13+00:00,17
+2026-12-26T19:00:00Z,James Madison @ Pittsburgh,5089549,rec,fanduel,2.5,-180.0,134.0,2026-12-26T01:42:13+00:00,17
+2026-12-26T19:00:00Z,James Madison @ Pittsburgh,5089549,recY,fanduel,33.5,-114.0,-114.0,2026-12-26T01:42:13+00:00,17
+2026-12-26T19:00:00Z,James Madison @ Pittsburgh,5089549,recY,williamhill_us,34.5,-113.0,-117.0,2026-12-26T01:42:13+00:00,17
+2026-12-26T19:00:00Z,James Madison @ Pittsburgh,5225335,rec,fanduel,2.5,116.0,-154.0,2026-12-26T01:42:13+00:00,17
+2026-12-26T19:00:00Z,James Madison @ Pittsburgh,5225335,recY,fanduel,19.5,-114.0,-114.0,2026-12-26T01:42:13+00:00,17
+2026-12-26T19:00:00Z,James Madison @ Pittsburgh,5225335,recY,williamhill_us,19.5,-117.0,-113.0,2026-12-26T01:42:13+00:00,17
+2026-12-26T20:30:00Z,Illinois @ North Carolina,4827047,rushY,fanduel,75.5,-114.0,-114.0,2026-12-26T01:42:13+00:00,17
+2026-12-26T20:30:00Z,Illinois @ North Carolina,4827047,rushY,williamhill_us,75.5,-114.0,-117.0,2026-12-26T01:42:13+00:00,17
+2026-12-26T20:30:00Z,Illinois @ North Carolina,5008017,rec,fanduel,1.5,-138.0,104.0,2026-12-26T01:42:13+00:00,17
+2026-12-26T20:30:00Z,Illinois @ North Carolina,5008017,recY,fanduel,10.5,-114.0,-114.0,2026-12-26T01:42:13+00:00,17
+2026-12-26T20:30:00Z,Illinois @ North Carolina,5008017,recY,williamhill_us,10.5,-114.0,-115.0,2026-12-26T01:42:13+00:00,17
+2026-12-26T20:30:00Z,Illinois @ North Carolina,5008017,rushY,fanduel,44.5,-118.0,-112.0,2026-12-26T01:42:13+00:00,17
+2026-12-26T20:30:00Z,Illinois @ North Carolina,5008017,rushY,williamhill_us,44.5,-113.0,-117.0,2026-12-26T01:42:13+00:00,17
+2026-12-26T20:30:00Z,Illinois @ North Carolina,5211769,rec,fanduel,4.5,-102.0,-130.0,2026-12-26T01:42:13+00:00,17
+2026-12-26T20:30:00Z,Illinois @ North Carolina,5211769,rec,williamhill_us,4.5,107.0,-141.0,2026-12-26T01:42:13+00:00,17
+2026-12-26T20:30:00Z,Illinois @ North Carolina,5211769,recY,fanduel,48.5,-114.0,-114.0,2026-12-26T01:42:13+00:00,17
+2026-12-26T20:30:00Z,Illinois @ North Carolina,5211769,recY,williamhill_us,49.5,-114.0,-115.0,2026-12-26T01:42:13+00:00,17
+2026-12-26T20:30:00Z,Illinois @ North Carolina,5228607,rushY,fanduel,37.5,-114.0,-114.0,2026-12-26T01:42:13+00:00,17
+2026-12-26T20:30:00Z,Illinois @ North Carolina,5228607,rushY,williamhill_us,37.5,-114.0,-115.0,2026-12-26T01:42:13+00:00,17
+2026-12-26T20:30:00Z,Illinois @ North Carolina,4826636,rushY,fanduel,35.5,-114.0,-114.0,2026-12-26T01:42:13+00:00,17
+2026-12-26T20:30:00Z,Illinois @ North Carolina,4826636,rushY,williamhill_us,35.5,-117.0,-113.0,2026-12-26T01:42:13+00:00,17
+2026-12-26T20:30:00Z,Illinois @ North Carolina,5079687,rec,fanduel,6.5,-130.0,-102.0,2026-12-26T01:42:13+00:00,17
+2026-12-26T20:30:00Z,Illinois @ North Carolina,5079687,recY,fanduel,89.5,-114.0,-114.0,2026-12-26T01:42:13+00:00,17
+2026-12-26T20:30:00Z,Illinois @ North Carolina,5079687,recY,williamhill_us,89.5,-115.0,-114.0,2026-12-26T01:42:13+00:00,17
+2026-12-26T20:30:00Z,Illinois @ North Carolina,5152717,rec,fanduel,1.5,112.0,-148.0,2026-12-26T01:42:13+00:00,17
+2026-12-26T20:30:00Z,Illinois @ North Carolina,5152717,rec,williamhill_us,1.5,108.0,-141.0,2026-12-26T01:42:13+00:00,17
+2026-12-26T20:30:00Z,Illinois @ North Carolina,5152717,recY,fanduel,13.5,-114.0,-114.0,2026-12-26T01:42:13+00:00,17
+2026-12-26T20:30:00Z,Illinois @ North Carolina,5152717,recY,williamhill_us,13.5,-114.0,-117.0,2026-12-26T01:42:13+00:00,17
+2026-12-26T20:30:00Z,Illinois @ North Carolina,4870709,rec,fanduel,1.5,-158.0,118.0,2026-12-26T01:42:13+00:00,17
+2026-12-26T20:30:00Z,Illinois @ North Carolina,4870709,rec,williamhill_us,1.5,-154.0,117.0,2026-12-26T01:42:13+00:00,17
+2026-12-26T20:30:00Z,Illinois @ North Carolina,4870709,recY,fanduel,19.5,-114.0,-114.0,2026-12-26T01:42:13+00:00,17
+2026-12-26T20:30:00Z,Illinois @ North Carolina,4870709,recY,williamhill_us,19.5,-115.0,-115.0,2026-12-26T01:42:13+00:00,17
+2026-12-26T20:30:00Z,Illinois @ North Carolina,5199937,passY,fanduel,248.5,-114.0,-114.0,2026-12-26T01:42:13+00:00,17
+2026-12-26T20:30:00Z,Illinois @ North Carolina,5199937,passY,williamhill_us,250.5,-115.0,-114.0,2026-12-26T01:42:13+00:00,17
+2026-12-26T20:30:00Z,Illinois @ North Carolina,5077266,rec,fanduel,3.5,-102.0,-130.0,2026-12-26T01:42:13+00:00,17
+2026-12-26T20:30:00Z,Illinois @ North Carolina,5077266,rec,williamhill_us,3.5,110.0,-145.0,2026-12-26T01:42:13+00:00,17
+2026-12-26T20:30:00Z,Illinois @ North Carolina,5077266,recY,fanduel,35.5,-114.0,-114.0,2026-12-26T01:42:13+00:00,17
+2026-12-26T20:30:00Z,Illinois @ North Carolina,5077266,recY,williamhill_us,35.5,-115.0,-114.0,2026-12-26T01:42:13+00:00,17
+2026-12-27T00:30:00Z,Minnesota @ UCF,4920901,rec,fanduel,2.5,-130.0,-102.0,2026-12-26T01:42:13+00:00,17
+2026-12-27T00:30:00Z,Minnesota @ UCF,4920901,recY,fanduel,17.5,-114.0,-114.0,2026-12-26T01:42:13+00:00,17
+2026-12-27T00:30:00Z,Minnesota @ UCF,4920901,rushY,fanduel,49.5,-148.0,112.0,2026-12-26T01:42:13+00:00,17
+2026-12-27T00:30:00Z,Minnesota @ UCF,5136049,rushY,fanduel,64.5,-114.0,-114.0,2026-12-26T01:42:13+00:00,17
+2026-12-27T00:30:00Z,Minnesota @ UCF,5224792,rushY,fanduel,25.5,-114.0,-114.0,2026-12-26T01:42:13+00:00,17

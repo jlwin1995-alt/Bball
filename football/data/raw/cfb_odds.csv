@@ -159,84 +159,86 @@ ts,event,commence,game,home,away,player,stat,book,line,over,under
 2026-12-26T01:04:22+00:00,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:30:00Z,Minnesota @ UCF,UCF,Minnesota,Tyren Hornes,recY,underdog,42.5,-137,
 2026-12-26T01:04:22+00:00,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:30:00Z,Minnesota @ UCF,UCF,Minnesota,TJ Thomas,rushY,underdog,25.5,-137,-137
 2026-12-26T01:04:22+00:00,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:30:00Z,Minnesota @ UCF,UCF,Minnesota,Duke Watson,rushY,underdog,64.5,-137,-137
-2026-12-26T01:04:28+00:00,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Virginia @ Northwestern,Northwestern,Virginia,Luke Dehnicke,recY,prizepicks,42.5,-137,-137
-2026-12-26T01:04:28+00:00,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,James Madison @ Pittsburgh,Pittsburgh,James Madison,Cole Keller,recY,prizepicks,32.5,-137,-137
-2026-12-26T01:04:28+00:00,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,James Madison @ Pittsburgh,Pittsburgh,James Madison,Ja'Kyrian Turner,rushY,prizepicks,51.5,-137,-137
-2026-12-26T01:04:28+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Brayden Trimble,recY,prizepicks,48.5,-137,-137
-2026-12-26T01:04:28+00:00,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:30:00Z,Minnesota @ UCF,UCF,Minnesota,Max Shikenjanski,passY,prizepicks,160.5,-137,-137
-2026-12-26T01:04:28+00:00,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,James Madison @ Pittsburgh,Pittsburgh,James Madison,Malik Knight,recY,prizepicks,33.5,-137,-137
-2026-12-26T01:04:28+00:00,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,James Madison @ Pittsburgh,Pittsburgh,James Madison,Corey Scott,recY,prizepicks,62.5,-137,-137
-2026-12-26T01:04:28+00:00,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,James Madison @ Pittsburgh,Pittsburgh,James Madison,Jeremiah Harrison,recY,prizepicks,36.5,-137,-137
-2026-12-26T01:04:28+00:00,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,James Madison @ Pittsburgh,Pittsburgh,James Madison,Blue Hicks,recY,prizepicks,33.5,-137,-137
-2026-12-26T01:04:28+00:00,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,James Madison @ Pittsburgh,Pittsburgh,James Madison,Censere Lee,recY,prizepicks,18.5,-137,-137
-2026-12-26T01:04:28+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Eddie Kasper,recY,prizepicks,22.5,-137,-137
-2026-12-26T01:04:28+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Jordan Anderson,rushY,prizepicks,35.5,-137,-137
-2026-12-26T01:04:28+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Jordan Shipp,recY,prizepicks,89.5,-137,-137
-2026-12-26T01:04:28+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Travis Burgess,passY,prizepicks,248.5,-137,-137
-2026-12-26T01:04:28+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Shamar Easter,recY,prizepicks,19.5,-137,-137
-2026-12-26T01:04:28+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Mason Humphrey,recY,prizepicks,13.5,-137,-137
-2026-12-26T01:04:28+00:00,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:30:00Z,Minnesota @ UCF,UCF,Minnesota,Duke Watson,rushY,prizepicks,64.5,-137,-137
-2026-12-26T01:04:28+00:00,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:30:00Z,Minnesota @ UCF,UCF,Minnesota,Darius Taylor,recY,prizepicks,17.5,-137,-137
-2026-12-26T01:04:28+00:00,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,James Madison @ Pittsburgh,Pittsburgh,James Madison,Carson Kent,recY,prizepicks,24.5,-137,-137
-2026-12-26T01:04:28+00:00,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Virginia @ Northwestern,Northwestern,Virginia,Nicco Marchiol,passY,prizepicks,169.5,-137,-137
-2026-12-26T01:04:28+00:00,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Virginia @ Northwestern,Northwestern,Virginia,Beau Pribula,passY,prizepicks,175.5,-137,-137
-2026-12-26T01:04:28+00:00,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Virginia @ Northwestern,Northwestern,Virginia,Da'Shawn Martin,recY,prizepicks,37.5,-137,-137
-2026-12-26T01:04:28+00:00,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Virginia @ Northwestern,Northwestern,Virginia,Beau Pribula,rushY,prizepicks,29.5,-137,-137
-2026-12-26T01:04:28+00:00,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,James Madison @ Pittsburgh,Pittsburgh,James Madison,Noah Grevious,recY,prizepicks,19.5,-137,-137
-2026-12-26T01:04:28+00:00,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Virginia @ Northwestern,Northwestern,Virginia,Jekail Middlebrook,rushY,prizepicks,35.5,-137,-137
-2026-12-26T01:04:28+00:00,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Virginia @ Northwestern,Northwestern,Virginia,Nicco Marchiol,rushY,prizepicks,32.5,-137,-137
-2026-12-26T01:04:28+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Trech Kekahuna,recY,prizepicks,35.5,-137,-137
-2026-12-26T01:04:28+00:00,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Virginia @ Northwestern,Northwestern,Virginia,Drew Wagner,recY,prizepicks,23.5,-137,-137
-2026-12-26T01:04:28+00:00,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Virginia @ Northwestern,Northwestern,Virginia,Caleb Komolafe,rushY,prizepicks,82.5,-137,-137
-2026-12-26T01:04:28+00:00,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Virginia @ Northwestern,Northwestern,Virginia,Xavier Brown,rushY,prizepicks,50.5,-137,-137
-2026-12-26T01:04:28+00:00,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Virginia @ Northwestern,Northwestern,Virginia,Griffin Wilde,recY,prizepicks,59.5,-137,-137
-2026-12-26T01:04:28+00:00,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,James Madison @ Pittsburgh,Pittsburgh,James Madison,Blue Hicks,rec,prizepicks,2.5,-137,-137
-2026-12-26T01:04:28+00:00,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:30:00Z,Minnesota @ UCF,UCF,Minnesota,TJ Thomas,rushY,prizepicks,25.5,-137,-137
-2026-12-26T01:04:28+00:00,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Virginia @ Northwestern,Northwestern,Virginia,Griffin Wilde,rec,prizepicks,4.0,-137,-137
-2026-12-26T01:04:28+00:00,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Virginia @ Northwestern,Northwestern,Virginia,Da'Shawn Martin,rec,prizepicks,3.0,-137,-137
-2026-12-26T01:04:28+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Benjamin Hall,rushY,prizepicks,44.5,-137,-137
-2026-12-26T01:04:28+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Demon June,rushY,prizepicks,37.5,-137,-137
-2026-12-26T01:04:28+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Benjamin Hall,rec,prizepicks,1.5,-137,-137
-2026-12-26T01:04:28+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Aidan Laughery,rushY,prizepicks,75.5,-137,-137
-2026-12-26T01:04:28+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,BJ Thurman,rec,prizepicks,2.5,-137,-137
-2026-12-26T01:04:28+00:00,68a4f15bd92b2fba6805710e62db9180,2026-12-26T22:30:00Z,Marshall @ Central Michigan,Central Michigan,Marshall,Braylen Naves,recY,prizepicks,36.5,-137,-137
-2026-12-26T01:04:28+00:00,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Virginia @ Northwestern,Northwestern,Virginia,Dakota Twitty,rec,prizepicks,1.5,-137,-137
-2026-12-26T01:04:28+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,BJ Thurman,recY,prizepicks,14.5,-137,-137
-2026-12-26T01:04:28+00:00,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Virginia @ Northwestern,Northwestern,Virginia,Dakota Twitty,recY,prizepicks,14.5,-137,-137
-2026-12-26T01:04:28+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Benjamin Hall,recY,prizepicks,10.5,-137,-137
-2026-12-26T01:04:28+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Ty Robinson,rec,prizepicks,2.5,-137,-137
-2026-12-26T01:04:28+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Brayden Trimble,rec,prizepicks,4.0,-137,-137
-2026-12-26T01:04:28+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Davin Stoffel,recY,prizepicks,6.5,-137,-137
-2026-12-26T01:04:28+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Eddie Kasper,rec,prizepicks,2.5,-137,-137
-2026-12-26T01:04:28+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Christian Abney,recY,prizepicks,4.5,-137,-137
-2026-12-26T01:04:28+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Ty Robinson,recY,prizepicks,29.5,-137,-137
-2026-12-26T01:04:28+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Travis Burgess,rushY,prizepicks,23.5,-137,-137
-2026-12-26T01:04:28+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Jordan Shipp,rec,prizepicks,7.0,-137,-137
-2026-12-26T01:04:28+00:00,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,James Madison @ Pittsburgh,Pittsburgh,James Madison,Corey Scott,rec,prizepicks,4.0,-137,-137
-2026-12-26T01:04:28+00:00,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,James Madison @ Pittsburgh,Pittsburgh,James Madison,Jeremiah Harrison,rec,prizepicks,3.0,-137,-137
-2026-12-26T01:04:28+00:00,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,James Madison @ Pittsburgh,Pittsburgh,James Madison,Carson Kent,rec,prizepicks,3.0,-137,-137
-2026-12-26T01:04:28+00:00,68a4f15bd92b2fba6805710e62db9180,2026-12-26T22:30:00Z,Marshall @ Central Michigan,Central Michigan,Marshall,Jo'Shon Barbie,recY,prizepicks,5.5,-137,-137
-2026-12-26T01:04:28+00:00,68a4f15bd92b2fba6805710e62db9180,2026-12-26T22:30:00Z,Marshall @ Central Michigan,Central Michigan,Marshall,Toby Payne,recY,prizepicks,10.5,-137,-137
-2026-12-26T01:04:28+00:00,68a4f15bd92b2fba6805710e62db9180,2026-12-26T22:30:00Z,Marshall @ Central Michigan,Central Michigan,Marshall,Jayden Clerveaux,rushY,prizepicks,39.5,-137,-137
-2026-12-26T01:04:28+00:00,68a4f15bd92b2fba6805710e62db9180,2026-12-26T22:30:00Z,Marshall @ Central Michigan,Central Michigan,Marshall,Justin Ruffin Jr.,recY,prizepicks,42.5,-137,-137
-2026-12-26T01:04:28+00:00,68a4f15bd92b2fba6805710e62db9180,2026-12-26T22:30:00Z,Marshall @ Central Michigan,Central Michigan,Marshall,Nick Woodford,recY,prizepicks,0.5,-137,-137
-2026-12-26T01:04:28+00:00,68a4f15bd92b2fba6805710e62db9180,2026-12-26T22:30:00Z,Marshall @ Central Michigan,Central Michigan,Marshall,Jo'Shon Barbie,rushY,prizepicks,44.5,-137,-137
-2026-12-26T01:04:28+00:00,68a4f15bd92b2fba6805710e62db9180,2026-12-26T22:30:00Z,Marshall @ Central Michigan,Central Michigan,Marshall,Marcus Beamon,passY,prizepicks,162.5,-137,-137
-2026-12-26T01:04:28+00:00,68a4f15bd92b2fba6805710e62db9180,2026-12-26T22:30:00Z,Marshall @ Central Michigan,Central Michigan,Marshall,Judah Price,rushY,prizepicks,30.5,-137,-137
-2026-12-26T01:04:28+00:00,68a4f15bd92b2fba6805710e62db9180,2026-12-26T22:30:00Z,Marshall @ Central Michigan,Central Michigan,Marshall,Owen Sweeney,recY,prizepicks,37.5,-137,-137
-2026-12-26T01:04:28+00:00,68a4f15bd92b2fba6805710e62db9180,2026-12-26T22:30:00Z,Marshall @ Central Michigan,Central Michigan,Marshall,Chris Culliver,recY,prizepicks,28.5,-137,-137
-2026-12-26T01:04:28+00:00,68a4f15bd92b2fba6805710e62db9180,2026-12-26T22:30:00Z,Marshall @ Central Michigan,Central Michigan,Marshall,Braylen Naves,rec,prizepicks,2.5,-137,-137
-2026-12-26T01:04:28+00:00,68a4f15bd92b2fba6805710e62db9180,2026-12-26T22:30:00Z,Marshall @ Central Michigan,Central Michigan,Marshall,Nick Woodford,rushY,prizepicks,54.5,-137,-137
-2026-12-26T01:04:28+00:00,68a4f15bd92b2fba6805710e62db9180,2026-12-26T22:30:00Z,Marshall @ Central Michigan,Central Michigan,Marshall,Marcus Beamon,rushY,prizepicks,24.5,-137,-137
-2026-12-26T01:04:28+00:00,68a4f15bd92b2fba6805710e62db9180,2026-12-26T22:30:00Z,Marshall @ Central Michigan,Central Michigan,Marshall,Judah Price,recY,prizepicks,8.5,-137,-137
-2026-12-26T01:04:28+00:00,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:30:00Z,Minnesota @ UCF,UCF,Minnesota,Darius Taylor,rushY,prizepicks,50.5,-137,-137
-2026-12-26T01:04:28+00:00,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,James Madison @ Pittsburgh,Pittsburgh,James Madison,JC Evans,rushY,prizepicks,41.5,-137,-137
-2026-12-26T01:04:28+00:00,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,James Madison @ Pittsburgh,Pittsburgh,James Madison,JC Evans,passY,prizepicks,228.5,-137,-137
-2026-12-26T01:04:28+00:00,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:30:00Z,Minnesota @ UCF,UCF,Minnesota,Darius Taylor,rec,prizepicks,2.5,-137,-137
-2026-12-26T01:04:28+00:00,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:30:00Z,Minnesota @ UCF,UCF,Minnesota,Josh Derry,recY,prizepicks,64.5,-137,-137
-2026-12-26T01:04:28+00:00,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:30:00Z,Minnesota @ UCF,UCF,Minnesota,Pierce Walsh,recY,prizepicks,2.5,-137,-137
-2026-12-26T01:04:28+00:00,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:30:00Z,Minnesota @ UCF,UCF,Minnesota,Noah Jennings,recY,prizepicks,34.5,-137,-137
-2026-12-26T01:04:28+00:00,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:30:00Z,Minnesota @ UCF,UCF,Minnesota,Tyren Hornes,recY,prizepicks,42.5,-137,-137
-2026-12-26T01:04:28+00:00,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:30:00Z,Minnesota @ UCF,UCF,Minnesota,Jalen Smith,recY,prizepicks,35.5,-137,-137
-2026-12-26T01:04:28+00:00,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:30:00Z,Minnesota @ UCF,UCF,Minnesota,Javon Tracy,recY,prizepicks,43.5,-137,-137
-2026-12-26T01:04:28+00:00,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:30:00Z,Minnesota @ UCF,UCF,Minnesota,Caden Piening,recY,prizepicks,16.5,-137,-137
+2026-12-26T01:42:13+00:00,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Virginia @ Northwestern,Northwestern,Virginia,Luke Dehnicke,recY,prizepicks,42.5,-137,-137
+2026-12-26T01:42:13+00:00,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,James Madison @ Pittsburgh,Pittsburgh,James Madison,Cole Keller,recY,prizepicks,32.5,-137,-137
+2026-12-26T01:42:13+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Brayden Trimble,recY,prizepicks,48.5,-137,-137
+2026-12-26T01:42:13+00:00,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:30:00Z,Minnesota @ UCF,UCF,Minnesota,Max Shikenjanski,passY,prizepicks,160.5,-137,-137
+2026-12-26T01:42:13+00:00,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,James Madison @ Pittsburgh,Pittsburgh,James Madison,Malik Knight,recY,prizepicks,33.5,-137,-137
+2026-12-26T01:42:13+00:00,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,James Madison @ Pittsburgh,Pittsburgh,James Madison,Corey Scott,recY,prizepicks,62.5,-137,-137
+2026-12-26T01:42:13+00:00,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,James Madison @ Pittsburgh,Pittsburgh,James Madison,Jeremiah Harrison,recY,prizepicks,36.5,-137,-137
+2026-12-26T01:42:13+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Eddie Kasper,recY,prizepicks,22.5,-137,-137
+2026-12-26T01:42:13+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Jordan Anderson,rushY,prizepicks,35.5,-137,-137
+2026-12-26T01:42:13+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Jordan Shipp,recY,prizepicks,89.5,-137,-137
+2026-12-26T01:42:13+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Travis Burgess,passY,prizepicks,248.5,-137,-137
+2026-12-26T01:42:13+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Shamar Easter,recY,prizepicks,19.5,-137,-137
+2026-12-26T01:42:13+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Mason Humphrey,recY,prizepicks,13.5,-137,-137
+2026-12-26T01:42:13+00:00,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:30:00Z,Minnesota @ UCF,UCF,Minnesota,Duke Watson,rushY,prizepicks,64.5,-137,-137
+2026-12-26T01:42:13+00:00,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:30:00Z,Minnesota @ UCF,UCF,Minnesota,Darius Taylor,recY,prizepicks,17.5,-137,-137
+2026-12-26T01:42:13+00:00,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,James Madison @ Pittsburgh,Pittsburgh,James Madison,Carson Kent,recY,prizepicks,24.5,-137,-137
+2026-12-26T01:42:13+00:00,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Virginia @ Northwestern,Northwestern,Virginia,Nicco Marchiol,passY,prizepicks,169.5,-137,-137
+2026-12-26T01:42:13+00:00,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Virginia @ Northwestern,Northwestern,Virginia,Beau Pribula,passY,prizepicks,175.5,-137,-137
+2026-12-26T01:42:13+00:00,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Virginia @ Northwestern,Northwestern,Virginia,Da'Shawn Martin,recY,prizepicks,37.5,-137,-137
+2026-12-26T01:42:13+00:00,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Virginia @ Northwestern,Northwestern,Virginia,Beau Pribula,rushY,prizepicks,29.5,-137,-137
+2026-12-26T01:42:13+00:00,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,James Madison @ Pittsburgh,Pittsburgh,James Madison,Noah Grevious,recY,prizepicks,19.5,-137,-137
+2026-12-26T01:42:13+00:00,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Virginia @ Northwestern,Northwestern,Virginia,Jekail Middlebrook,rushY,prizepicks,35.5,-137,-137
+2026-12-26T01:42:13+00:00,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Virginia @ Northwestern,Northwestern,Virginia,Nicco Marchiol,rushY,prizepicks,32.5,-137,-137
+2026-12-26T01:42:13+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Trech Kekahuna,recY,prizepicks,35.5,-137,-137
+2026-12-26T01:42:13+00:00,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Virginia @ Northwestern,Northwestern,Virginia,Drew Wagner,recY,prizepicks,23.5,-137,-137
+2026-12-26T01:42:13+00:00,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Virginia @ Northwestern,Northwestern,Virginia,Xavier Brown,rushY,prizepicks,50.5,-137,-137
+2026-12-26T01:42:13+00:00,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:30:00Z,Minnesota @ UCF,UCF,Minnesota,TJ Thomas,rushY,prizepicks,25.5,-137,-137
+2026-12-26T01:42:13+00:00,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Virginia @ Northwestern,Northwestern,Virginia,Griffin Wilde,rec,prizepicks,4.0,-137,-137
+2026-12-26T01:42:13+00:00,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Virginia @ Northwestern,Northwestern,Virginia,Da'Shawn Martin,rec,prizepicks,3.0,-137,-137
+2026-12-26T01:42:13+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Benjamin Hall,rushY,prizepicks,44.5,-137,-137
+2026-12-26T01:42:13+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Demon June,rushY,prizepicks,37.5,-137,-137
+2026-12-26T01:42:13+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Benjamin Hall,rec,prizepicks,1.5,-137,-137
+2026-12-26T01:42:13+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,BJ Thurman,rec,prizepicks,2.5,-137,-137
+2026-12-26T01:42:13+00:00,68a4f15bd92b2fba6805710e62db9180,2026-12-26T22:30:00Z,Marshall @ Central Michigan,Central Michigan,Marshall,Braylen Naves,recY,prizepicks,36.5,-137,-137
+2026-12-26T01:42:13+00:00,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Virginia @ Northwestern,Northwestern,Virginia,Dakota Twitty,rec,prizepicks,1.5,-137,-137
+2026-12-26T01:42:13+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,BJ Thurman,recY,prizepicks,14.5,-137,-137
+2026-12-26T01:42:13+00:00,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Virginia @ Northwestern,Northwestern,Virginia,Dakota Twitty,recY,prizepicks,14.5,-137,-137
+2026-12-26T01:42:13+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Benjamin Hall,recY,prizepicks,10.5,-137,-137
+2026-12-26T01:42:13+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Ty Robinson,rec,prizepicks,2.5,-137,-137
+2026-12-26T01:42:13+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Brayden Trimble,rec,prizepicks,4.0,-137,-137
+2026-12-26T01:42:13+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Davin Stoffel,recY,prizepicks,6.5,-137,-137
+2026-12-26T01:42:13+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Eddie Kasper,rec,prizepicks,2.5,-137,-137
+2026-12-26T01:42:13+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Christian Abney,recY,prizepicks,4.5,-137,-137
+2026-12-26T01:42:13+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Ty Robinson,recY,prizepicks,29.5,-137,-137
+2026-12-26T01:42:13+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Travis Burgess,rushY,prizepicks,23.5,-137,-137
+2026-12-26T01:42:13+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Jordan Shipp,rec,prizepicks,7.0,-137,-137
+2026-12-26T01:42:13+00:00,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,James Madison @ Pittsburgh,Pittsburgh,James Madison,Corey Scott,rec,prizepicks,4.0,-137,-137
+2026-12-26T01:42:13+00:00,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,James Madison @ Pittsburgh,Pittsburgh,James Madison,Jeremiah Harrison,rec,prizepicks,3.0,-137,-137
+2026-12-26T01:42:13+00:00,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,James Madison @ Pittsburgh,Pittsburgh,James Madison,Carson Kent,rec,prizepicks,3.0,-137,-137
+2026-12-26T01:42:13+00:00,68a4f15bd92b2fba6805710e62db9180,2026-12-26T22:30:00Z,Marshall @ Central Michigan,Central Michigan,Marshall,Jo'Shon Barbie,recY,prizepicks,5.5,-137,-137
+2026-12-26T01:42:13+00:00,68a4f15bd92b2fba6805710e62db9180,2026-12-26T22:30:00Z,Marshall @ Central Michigan,Central Michigan,Marshall,Toby Payne,recY,prizepicks,10.5,-137,-137
+2026-12-26T01:42:13+00:00,68a4f15bd92b2fba6805710e62db9180,2026-12-26T22:30:00Z,Marshall @ Central Michigan,Central Michigan,Marshall,Jayden Clerveaux,rushY,prizepicks,39.5,-137,-137
+2026-12-26T01:42:13+00:00,68a4f15bd92b2fba6805710e62db9180,2026-12-26T22:30:00Z,Marshall @ Central Michigan,Central Michigan,Marshall,Justin Ruffin Jr.,recY,prizepicks,42.5,-137,-137
+2026-12-26T01:42:13+00:00,68a4f15bd92b2fba6805710e62db9180,2026-12-26T22:30:00Z,Marshall @ Central Michigan,Central Michigan,Marshall,Nick Woodford,recY,prizepicks,0.5,-137,-137
+2026-12-26T01:42:13+00:00,68a4f15bd92b2fba6805710e62db9180,2026-12-26T22:30:00Z,Marshall @ Central Michigan,Central Michigan,Marshall,Jo'Shon Barbie,rushY,prizepicks,44.5,-137,-137
+2026-12-26T01:42:13+00:00,68a4f15bd92b2fba6805710e62db9180,2026-12-26T22:30:00Z,Marshall @ Central Michigan,Central Michigan,Marshall,Marcus Beamon,passY,prizepicks,162.5,-137,-137
+2026-12-26T01:42:13+00:00,68a4f15bd92b2fba6805710e62db9180,2026-12-26T22:30:00Z,Marshall @ Central Michigan,Central Michigan,Marshall,Judah Price,rushY,prizepicks,30.5,-137,-137
+2026-12-26T01:42:13+00:00,68a4f15bd92b2fba6805710e62db9180,2026-12-26T22:30:00Z,Marshall @ Central Michigan,Central Michigan,Marshall,Owen Sweeney,recY,prizepicks,37.5,-137,-137
+2026-12-26T01:42:13+00:00,68a4f15bd92b2fba6805710e62db9180,2026-12-26T22:30:00Z,Marshall @ Central Michigan,Central Michigan,Marshall,Chris Culliver,recY,prizepicks,28.5,-137,-137
+2026-12-26T01:42:13+00:00,68a4f15bd92b2fba6805710e62db9180,2026-12-26T22:30:00Z,Marshall @ Central Michigan,Central Michigan,Marshall,Braylen Naves,rec,prizepicks,2.5,-137,-137
+2026-12-26T01:42:13+00:00,68a4f15bd92b2fba6805710e62db9180,2026-12-26T22:30:00Z,Marshall @ Central Michigan,Central Michigan,Marshall,Nick Woodford,rushY,prizepicks,54.5,-137,-137
+2026-12-26T01:42:13+00:00,68a4f15bd92b2fba6805710e62db9180,2026-12-26T22:30:00Z,Marshall @ Central Michigan,Central Michigan,Marshall,Marcus Beamon,rushY,prizepicks,24.5,-137,-137
+2026-12-26T01:42:13+00:00,68a4f15bd92b2fba6805710e62db9180,2026-12-26T22:30:00Z,Marshall @ Central Michigan,Central Michigan,Marshall,Judah Price,recY,prizepicks,8.5,-137,-137
+2026-12-26T01:42:13+00:00,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:30:00Z,Minnesota @ UCF,UCF,Minnesota,Darius Taylor,rushY,prizepicks,50.5,-137,-137
+2026-12-26T01:42:13+00:00,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,James Madison @ Pittsburgh,Pittsburgh,James Madison,JC Evans,rushY,prizepicks,41.5,-137,-137
+2026-12-26T01:42:13+00:00,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,James Madison @ Pittsburgh,Pittsburgh,James Madison,JC Evans,passY,prizepicks,228.5,-137,-137
+2026-12-26T01:42:13+00:00,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:30:00Z,Minnesota @ UCF,UCF,Minnesota,Darius Taylor,rec,prizepicks,2.5,-137,-137
+2026-12-26T01:42:13+00:00,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:30:00Z,Minnesota @ UCF,UCF,Minnesota,Josh Derry,recY,prizepicks,64.5,-137,-137
+2026-12-26T01:42:13+00:00,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:30:00Z,Minnesota @ UCF,UCF,Minnesota,Pierce Walsh,recY,prizepicks,2.5,-137,-137
+2026-12-26T01:42:13+00:00,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:30:00Z,Minnesota @ UCF,UCF,Minnesota,Noah Jennings,recY,prizepicks,34.5,-137,-137
+2026-12-26T01:42:13+00:00,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:30:00Z,Minnesota @ UCF,UCF,Minnesota,Tyren Hornes,recY,prizepicks,42.5,-137,-137
+2026-12-26T01:42:13+00:00,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:30:00Z,Minnesota @ UCF,UCF,Minnesota,Jalen Smith,recY,prizepicks,35.5,-137,-137
+2026-12-26T01:42:13+00:00,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:30:00Z,Minnesota @ UCF,UCF,Minnesota,Javon Tracy,recY,prizepicks,43.5,-137,-137
+2026-12-26T01:42:13+00:00,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:30:00Z,Minnesota @ UCF,UCF,Minnesota,Caden Piening,recY,prizepicks,16.5,-137,-137
+2026-12-26T01:42:13+00:00,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Virginia @ Northwestern,Northwestern,Virginia,Griffin Wilde,recY,prizepicks,61.5,-137,-137
+2026-12-26T01:42:13+00:00,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Virginia @ Northwestern,Northwestern,Virginia,Caleb Komolafe,rushY,prizepicks,84.5,-137,-137
+2026-12-26T01:42:13+00:00,68a4f15bd92b2fba6805710e62db9180,2026-12-26T22:30:00Z,Marshall @ Central Michigan,Central Michigan,Marshall,Carlos Del Rio-Wilson,rushY,prizepicks,37.5,-137,-137
+2026-12-26T01:42:13+00:00,68a4f15bd92b2fba6805710e62db9180,2026-12-26T22:30:00Z,Marshall @ Central Michigan,Central Michigan,Marshall,Carlos Del Rio-Wilson,passY,prizepicks,155.5,-137,-137
+2026-12-26T01:42:13+00:00,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,James Madison @ Pittsburgh,Pittsburgh,James Madison,Ja'Kyrian Turner,rushY,prizepicks,50.5,-137,-137
+2026-12-26T01:42:13+00:00,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,Illinois @ North Carolina,North Carolina,Illinois,Aidan Laughery,rushY,prizepicks,75.5,-137,-137
+2026-12-26T01:42:13+00:00,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,James Madison @ Pittsburgh,Pittsburgh,James Madison,Censere Lee,recY,prizepicks,19.5,-137,-137
+2026-12-26T01:42:13+00:00,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,James Madison @ Pittsburgh,Pittsburgh,James Madison,Blue Hicks,recY,prizepicks,36.5,-137,-137
+2026-12-26T01:42:13+00:00,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,James Madison @ Pittsburgh,Pittsburgh,James Madison,Blue Hicks,rec,prizepicks,2.5,-137,-137
