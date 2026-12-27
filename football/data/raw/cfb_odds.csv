@@ -1,58 +1,55 @@
 ts,event,commence,game,home,away,player,stat,book,line,over,under
-2026-12-27T00:36:55+00:00,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:40:00Z,Minnesota @ UCF,UCF,Minnesota,Max Shikenjanski,passY,fanduel,164.5,-112,-112
-2026-12-27T00:36:55+00:00,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:40:00Z,Minnesota @ UCF,UCF,Minnesota,Caden Piening,recY,fanduel,17.5,-112,-112
-2026-12-27T00:36:55+00:00,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:40:00Z,Minnesota @ UCF,UCF,Minnesota,Dylan Wade,recY,fanduel,10.5,-112,-112
-2026-12-27T00:36:55+00:00,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:40:00Z,Minnesota @ UCF,UCF,Minnesota,Josh Derry,recY,fanduel,72.5,-112,-112
-2026-12-27T00:36:55+00:00,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:40:00Z,Minnesota @ UCF,UCF,Minnesota,Caden Piening,rec,fanduel,2.5,116,-148
-2026-12-27T00:36:55+00:00,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:40:00Z,Minnesota @ UCF,UCF,Minnesota,Dylan Wade,rec,fanduel,1.5,-126,-102
-2026-12-27T00:36:55+00:00,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:40:00Z,Minnesota @ UCF,UCF,Minnesota,Darius Taylor,rec,fanduel,2.5,-142,112
-2026-12-27T00:36:55+00:00,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:40:00Z,Minnesota @ UCF,UCF,Minnesota,Josh Derry,rec,fanduel,4.5,-152,120
-2026-12-27T00:36:55+00:00,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:40:00Z,Minnesota @ UCF,UCF,Minnesota,Taevion Swint,rushY,fanduel,18.5,-112,-112
-2026-12-27T00:36:55+00:00,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:40:00Z,Minnesota @ UCF,UCF,Minnesota,Darius Taylor,rushY,fanduel,44.5,-112,-112
-2026-12-27T00:36:55+00:00,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:40:00Z,Minnesota @ UCF,UCF,Minnesota,Duke Watson,rushY,fanduel,67.5,-112,-112
-2026-12-27T00:36:55+00:00,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:40:00Z,Minnesota @ UCF,UCF,Minnesota,Alonza Barnett III,passY,williamhill_us,179.5,-115,
-2026-12-27T00:36:55+00:00,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:40:00Z,Minnesota @ UCF,UCF,Minnesota,Darius Taylor,recY,williamhill_us,17.5,-117,
-2026-12-27T00:36:55+00:00,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:40:00Z,Minnesota @ UCF,UCF,Minnesota,Noah Jennings,recY,williamhill_us,44.5,-114,
-2026-12-27T00:36:55+00:00,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:40:00Z,Minnesota @ UCF,UCF,Minnesota,Dylan Wade,recY,williamhill_us,9.5,-112,-118
-2026-12-27T00:36:55+00:00,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:40:00Z,Minnesota @ UCF,UCF,Minnesota,Josh Derry,recY,williamhill_us,72.5,-115,-114
-2026-12-27T00:36:55+00:00,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:40:00Z,Minnesota @ UCF,UCF,Minnesota,Jalen Smith,recY,williamhill_us,42.5,-114,
-2026-12-27T00:36:55+00:00,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:40:00Z,Minnesota @ UCF,UCF,Minnesota,Caden Piening,recY,williamhill_us,17.5,-114,-115
-2026-12-27T00:36:55+00:00,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:40:00Z,Minnesota @ UCF,UCF,Minnesota,Darius Taylor,rec,williamhill_us,2.5,-141,108
-2026-12-27T00:36:55+00:00,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:40:00Z,Minnesota @ UCF,UCF,Minnesota,Dylan Wade,rec,williamhill_us,1.5,-134,101
-2026-12-27T00:36:55+00:00,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:40:00Z,Minnesota @ UCF,UCF,Minnesota,Josh Derry,rec,williamhill_us,4.5,-150,114
-2026-12-27T00:36:55+00:00,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:40:00Z,Minnesota @ UCF,UCF,Minnesota,Caden Piening,rec,williamhill_us,2.5,116,-154
-2026-12-27T00:36:55+00:00,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:40:00Z,Minnesota @ UCF,UCF,Minnesota,Noah Jennings,rec,williamhill_us,2.5,-190,
-2026-12-27T00:36:55+00:00,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:40:00Z,Minnesota @ UCF,UCF,Minnesota,Darius Taylor,rushY,williamhill_us,45.5,-108,-125
-2026-12-27T00:36:55+00:00,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:40:00Z,Minnesota @ UCF,UCF,Minnesota,Taevion Swint,rushY,williamhill_us,18.5,-114,-115
-2026-12-27T00:36:55+00:00,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:40:00Z,Minnesota @ UCF,UCF,Minnesota,Alonza Barnett III,rushY,williamhill_us,17.5,-115,
-2026-12-27T00:36:55+00:00,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:40:00Z,Minnesota @ UCF,UCF,Minnesota,TJ Thomas,rushY,williamhill_us,26.5,-117,
-2026-12-27T00:36:55+00:00,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:40:00Z,Minnesota @ UCF,UCF,Minnesota,Duke Watson,rushY,williamhill_us,67.5,-115,-114
-2026-12-27T00:36:55+00:00,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:40:00Z,Minnesota @ UCF,UCF,Minnesota,Max Shikenjanski,passY,underdog,164.5,-137,-137
-2026-12-27T00:36:55+00:00,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:40:00Z,Minnesota @ UCF,UCF,Minnesota,Darius Taylor,recY,underdog,17.5,-137,-137
-2026-12-27T00:36:55+00:00,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:40:00Z,Minnesota @ UCF,UCF,Minnesota,Duke Watson,recY,underdog,3.5,-137,
-2026-12-27T00:36:55+00:00,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:40:00Z,Minnesota @ UCF,UCF,Minnesota,Josh Derry,recY,underdog,72.5,-137,-137
-2026-12-27T00:36:55+00:00,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:40:00Z,Minnesota @ UCF,UCF,Minnesota,Javon Tracy,recY,underdog,44.5,-137,
-2026-12-27T00:36:55+00:00,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:40:00Z,Minnesota @ UCF,UCF,Minnesota,Duane Thomas Jr.,recY,underdog,20.5,-137,
-2026-12-27T00:36:55+00:00,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:40:00Z,Minnesota @ UCF,UCF,Minnesota,Caden Piening,recY,underdog,17.5,-137,-137
-2026-12-27T00:36:55+00:00,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:40:00Z,Minnesota @ UCF,UCF,Minnesota,Pierce Walsh,recY,underdog,2.5,-137,
-2026-12-27T00:36:55+00:00,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:40:00Z,Minnesota @ UCF,UCF,Minnesota,Tyren Hornes,recY,underdog,39.5,-137,
-2026-12-27T00:36:55+00:00,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:40:00Z,Minnesota @ UCF,UCF,Minnesota,Jalen Smith,rec,underdog,3.5,-137,
-2026-12-27T00:36:55+00:00,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:40:00Z,Minnesota @ UCF,UCF,Minnesota,Noah Jennings,rec,underdog,3.5,-137,
-2026-12-27T00:36:55+00:00,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:40:00Z,Minnesota @ UCF,UCF,Minnesota,TJ Thomas,rushY,underdog,25.5,-137,-137
-2026-12-27T00:36:55+00:00,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:40:00Z,Minnesota @ UCF,UCF,Minnesota,Darius Taylor,rushY,underdog,44.5,-137,-137
-2026-12-27T00:36:55+00:00,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:40:00Z,Minnesota @ UCF,UCF,Minnesota,Duke Watson,rushY,underdog,67.5,-137,-137
-2026-12-27T00:36:55+00:00,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:40:00Z,Minnesota @ UCF,UCF,Minnesota,Jalen Smith,recY,prizepicks,35.5,-137,-137
-2026-12-27T00:36:55+00:00,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:40:00Z,Minnesota @ UCF,UCF,Minnesota,Noah Jennings,recY,prizepicks,34.5,-137,-137
-2026-12-27T00:36:55+00:00,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:40:00Z,Minnesota @ UCF,UCF,Minnesota,Darius Taylor,recY,prizepicks,17.5,-137,-137
-2026-12-27T00:36:55+00:00,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:40:00Z,Minnesota @ UCF,UCF,Minnesota,Tyren Hornes,rec,prizepicks,3.5,-137,-137
-2026-12-27T00:36:55+00:00,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:40:00Z,Minnesota @ UCF,UCF,Minnesota,TJ Thomas,rushY,prizepicks,25.5,-137,-137
-2026-12-27T00:36:59+00:00,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:40:00Z,Minnesota @ UCF,UCF,Minnesota,Max Shikenjanski,passY,prizepicks,160.5,-137,-137
-2026-12-27T00:36:59+00:00,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:40:00Z,Minnesota @ UCF,UCF,Minnesota,Josh Derry,recY,prizepicks,69.5,-137,-137
-2026-12-27T00:36:59+00:00,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:40:00Z,Minnesota @ UCF,UCF,Minnesota,Darius Taylor,rushY,prizepicks,44.5,-137,-137
-2026-12-27T00:36:59+00:00,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:40:00Z,Minnesota @ UCF,UCF,Minnesota,Taevion Swint,rushY,prizepicks,18.5,-137,-137
-2026-12-27T00:36:59+00:00,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:40:00Z,Minnesota @ UCF,UCF,Minnesota,Dylan Wade,recY,prizepicks,10.5,-137,-137
-2026-12-27T00:36:59+00:00,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:40:00Z,Minnesota @ UCF,UCF,Minnesota,Tyren Hornes,recY,prizepicks,39.5,-137,-137
-2026-12-27T00:36:59+00:00,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:40:00Z,Minnesota @ UCF,UCF,Minnesota,Duane Thomas Jr.,recY,prizepicks,20.5,-137,-137
-2026-12-27T00:36:59+00:00,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:40:00Z,Minnesota @ UCF,UCF,Minnesota,Javon Tracy,recY,prizepicks,44.5,-137,-137
-2026-12-27T00:36:59+00:00,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:40:00Z,Minnesota @ UCF,UCF,Minnesota,Caden Piening,recY,prizepicks,17.5,-137,-137
-2026-12-27T00:36:59+00:00,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:40:00Z,Minnesota @ UCF,UCF,Minnesota,Duke Watson,rushY,prizepicks,67.5,-137,-137
+2026-12-27T16:35:49+00:00,a4b7793adf371b39719d8a86e500e038,2026-12-28T19:00:00Z,Army @ Virginia Tech,Virginia Tech,Army,Cale Hellums,passY,fanduel,61.5,-114,-114
+2026-12-27T16:35:49+00:00,a4b7793adf371b39719d8a86e500e038,2026-12-28T19:00:00Z,Army @ Virginia Tech,Virginia Tech,Army,Ethan Grunkemeyer,passY,fanduel,215.5,-114,-114
+2026-12-27T16:35:49+00:00,a4b7793adf371b39719d8a86e500e038,2026-12-28T19:00:00Z,Army @ Virginia Tech,Virginia Tech,Army,Que'Sean Brown,recY,fanduel,63.5,-114,-114
+2026-12-27T16:35:49+00:00,a4b7793adf371b39719d8a86e500e038,2026-12-28T19:00:00Z,Army @ Virginia Tech,Virginia Tech,Army,Luke Reynolds,recY,fanduel,51.5,-114,-114
+2026-12-27T16:35:49+00:00,a4b7793adf371b39719d8a86e500e038,2026-12-28T19:00:00Z,Army @ Virginia Tech,Virginia Tech,Army,Que'Sean Brown,rec,fanduel,6.5,124,-166
+2026-12-27T16:35:49+00:00,a4b7793adf371b39719d8a86e500e038,2026-12-28T19:00:00Z,Army @ Virginia Tech,Virginia Tech,Army,Luke Reynolds,rec,fanduel,5.5,-130,-102
+2026-12-27T16:35:49+00:00,a4b7793adf371b39719d8a86e500e038,2026-12-28T19:00:00Z,Army @ Virginia Tech,Virginia Tech,Army,Godspower Nwawuihe,rushY,fanduel,59.5,-114,-114
+2026-12-27T16:35:49+00:00,a4b7793adf371b39719d8a86e500e038,2026-12-28T19:00:00Z,Army @ Virginia Tech,Virginia Tech,Army,Jeffrey Overton Jr.,rushY,fanduel,77.5,-114,-114
+2026-12-27T16:35:49+00:00,a4b7793adf371b39719d8a86e500e038,2026-12-28T19:00:00Z,Army @ Virginia Tech,Virginia Tech,Army,Cale Hellums,rushY,fanduel,74.5,-114,-114
+2026-12-27T16:35:49+00:00,a4b7793adf371b39719d8a86e500e038,2026-12-28T19:00:00Z,Army @ Virginia Tech,Virginia Tech,Army,Bryson Luter,rushY,fanduel,48.5,-114,-114
+2026-12-27T16:35:49+00:00,a4b7793adf371b39719d8a86e500e038,2026-12-28T19:00:00Z,Army @ Virginia Tech,Virginia Tech,Army,Ethan Grunkemeyer,passY,williamhill_us,216.5,-114,
+2026-12-27T16:35:49+00:00,a4b7793adf371b39719d8a86e500e038,2026-12-28T19:00:00Z,Army @ Virginia Tech,Virginia Tech,Army,Que'Sean Brown,recY,williamhill_us,66.5,-117,
+2026-12-27T16:35:49+00:00,a4b7793adf371b39719d8a86e500e038,2026-12-28T19:00:00Z,Army @ Virginia Tech,Virginia Tech,Army,Luke Reynolds,recY,williamhill_us,52.5,-115,
+2026-12-27T16:35:49+00:00,a4b7793adf371b39719d8a86e500e038,2026-12-28T19:00:00Z,Army @ Virginia Tech,Virginia Tech,Army,Bryson Luter,rushY,williamhill_us,50.5,-117,
+2026-12-27T16:35:49+00:00,a4b7793adf371b39719d8a86e500e038,2026-12-28T19:00:00Z,Army @ Virginia Tech,Virginia Tech,Army,Cale Hellums,rushY,williamhill_us,75.5,-115,
+2026-12-27T16:35:49+00:00,a4b7793adf371b39719d8a86e500e038,2026-12-28T19:00:00Z,Army @ Virginia Tech,Virginia Tech,Army,Jeffrey Overton Jr.,rushY,williamhill_us,78.5,-114,
+2026-12-27T16:35:49+00:00,a4b7793adf371b39719d8a86e500e038,2026-12-28T19:00:00Z,Army @ Virginia Tech,Virginia Tech,Army,Godspower Nwawuihe,rushY,williamhill_us,61.5,-115,
+2026-12-27T16:35:49+00:00,a4b7793adf371b39719d8a86e500e038,2026-12-28T19:00:00Z,Army @ Virginia Tech,Virginia Tech,Army,Ethan Grunkemeyer,passY,underdog,215.5,-137,-137
+2026-12-27T16:35:49+00:00,a4b7793adf371b39719d8a86e500e038,2026-12-28T19:00:00Z,Army @ Virginia Tech,Virginia Tech,Army,Cale Hellums,passY,underdog,61.5,-137,-137
+2026-12-27T16:35:49+00:00,a4b7793adf371b39719d8a86e500e038,2026-12-28T19:00:00Z,Army @ Virginia Tech,Virginia Tech,Army,Que'Sean Brown,recY,underdog,63.5,-137,-137
+2026-12-27T16:35:49+00:00,a4b7793adf371b39719d8a86e500e038,2026-12-28T19:00:00Z,Army @ Virginia Tech,Virginia Tech,Army,Luke Reynolds,recY,underdog,51.5,-137,-137
+2026-12-27T16:35:49+00:00,a4b7793adf371b39719d8a86e500e038,2026-12-28T19:00:00Z,Army @ Virginia Tech,Virginia Tech,Army,Cale Hellums,rushY,underdog,74.5,-137,-137
+2026-12-27T16:35:49+00:00,a4b7793adf371b39719d8a86e500e038,2026-12-28T19:00:00Z,Army @ Virginia Tech,Virginia Tech,Army,Bryson Luter,rushY,underdog,48.5,-137,-137
+2026-12-27T16:35:49+00:00,a4b7793adf371b39719d8a86e500e038,2026-12-28T19:00:00Z,Army @ Virginia Tech,Virginia Tech,Army,Godspower Nwawuihe,rushY,underdog,59.5,-137,-137
+2026-12-27T16:35:49+00:00,a4b7793adf371b39719d8a86e500e038,2026-12-28T19:00:00Z,Army @ Virginia Tech,Virginia Tech,Army,Jeffrey Overton Jr.,rushY,underdog,77.5,-137,-137
+2026-12-27T16:35:49+00:00,300f25965fc41a09de342864c6acebca,2026-12-28T22:00:00Z,Duke @ Arizona,Arizona,Duke,Gio Richardson,recY,underdog,84.5,-137,
+2026-12-27T16:35:49+00:00,300f25965fc41a09de342864c6acebca,2026-12-28T22:00:00Z,Duke @ Arizona,Arizona,Duke,Jonah Burton,recY,underdog,37.5,-137,
+2026-12-27T16:35:49+00:00,300f25965fc41a09de342864c6acebca,2026-12-28T22:00:00Z,Duke @ Arizona,Arizona,Duke,Javen Nicholas,recY,underdog,28.5,-137,
+2026-12-27T16:35:49+00:00,300f25965fc41a09de342864c6acebca,2026-12-28T22:00:00Z,Duke @ Arizona,Arizona,Duke,Chris Hunter,recY,underdog,37.5,-137,
+2026-12-27T16:35:49+00:00,300f25965fc41a09de342864c6acebca,2026-12-28T22:00:00Z,Duke @ Arizona,Arizona,Duke,Brody Keefe,recY,underdog,10.5,-137,
+2026-12-27T16:35:49+00:00,300f25965fc41a09de342864c6acebca,2026-12-28T22:00:00Z,Duke @ Arizona,Arizona,Duke,Gio Richardson,rec,underdog,5.5,-137,
+2026-12-27T16:35:49+00:00,300f25965fc41a09de342864c6acebca,2026-12-28T22:00:00Z,Duke @ Arizona,Arizona,Duke,Noah Fifita,rushY,underdog,8.5,-137,
+2026-12-27T16:35:49+00:00,300f25965fc41a09de342864c6acebca,2026-12-28T22:00:00Z,Duke @ Arizona,Arizona,Duke,Nate Sheppard,rushY,underdog,103.5,-137,
+2026-12-27T16:35:49+00:00,300f25965fc41a09de342864c6acebca,2026-12-28T22:00:00Z,Duke @ Arizona,Arizona,Duke,Gio Richardson,recY,prizepicks,84.5,-137,-137
+2026-12-27T16:35:49+00:00,300f25965fc41a09de342864c6acebca,2026-12-28T22:00:00Z,Duke @ Arizona,Arizona,Duke,Gio Richardson,rec,prizepicks,5.5,-137,-137
+2026-12-27T16:35:55+00:00,300f25965fc41a09de342864c6acebca,2026-12-28T22:00:00Z,Duke @ Arizona,Arizona,Duke,Giovanni Richardson,rec,prizepicks,5.5,-137,-137
+2026-12-27T16:35:55+00:00,a4b7793adf371b39719d8a86e500e038,2026-12-28T19:00:00Z,Army @ Virginia Tech,Virginia Tech,Army,Luke Reynolds,rec,prizepicks,5.5,-137,-137
+2026-12-27T16:35:55+00:00,300f25965fc41a09de342864c6acebca,2026-12-28T22:00:00Z,Duke @ Arizona,Arizona,Duke,Noah Fifita,rushY,prizepicks,8.5,-137,-137
+2026-12-27T16:35:55+00:00,300f25965fc41a09de342864c6acebca,2026-12-28T22:00:00Z,Duke @ Arizona,Arizona,Duke,Chris Hunter,recY,prizepicks,37.5,-137,-137
+2026-12-27T16:35:55+00:00,300f25965fc41a09de342864c6acebca,2026-12-28T22:00:00Z,Duke @ Arizona,Arizona,Duke,Brody Keefe,recY,prizepicks,10.5,-137,-137
+2026-12-27T16:35:55+00:00,300f25965fc41a09de342864c6acebca,2026-12-28T22:00:00Z,Duke @ Arizona,Arizona,Duke,Jonah Burton,recY,prizepicks,37.5,-137,-137
+2026-12-27T16:35:55+00:00,300f25965fc41a09de342864c6acebca,2026-12-28T22:00:00Z,Duke @ Arizona,Arizona,Duke,Javen Nicholas,recY,prizepicks,28.5,-137,-137
+2026-12-27T16:35:55+00:00,300f25965fc41a09de342864c6acebca,2026-12-28T22:00:00Z,Duke @ Arizona,Arizona,Duke,Noah Fifita,passY,prizepicks,293.5,-137,-137
+2026-12-27T16:35:55+00:00,300f25965fc41a09de342864c6acebca,2026-12-28T22:00:00Z,Duke @ Arizona,Arizona,Duke,Giovanni Richardson,recY,prizepicks,84.5,-137,-137
+2026-12-27T16:35:55+00:00,300f25965fc41a09de342864c6acebca,2026-12-28T22:00:00Z,Duke @ Arizona,Arizona,Duke,Nate Sheppard,rushY,prizepicks,103.5,-137,-137
+2026-12-27T16:35:55+00:00,a4b7793adf371b39719d8a86e500e038,2026-12-28T19:00:00Z,Army @ Virginia Tech,Virginia Tech,Army,Que'Sean Brown,rec,prizepicks,6.0,-137,-137
+2026-12-27T16:35:55+00:00,a4b7793adf371b39719d8a86e500e038,2026-12-28T19:00:00Z,Army @ Virginia Tech,Virginia Tech,Army,Cale Hellums,passY,prizepicks,61.5,-137,-137
+2026-12-27T16:35:55+00:00,a4b7793adf371b39719d8a86e500e038,2026-12-28T19:00:00Z,Army @ Virginia Tech,Virginia Tech,Army,Ethan Grunkemeyer,passY,prizepicks,215.5,-137,-137
+2026-12-27T16:35:55+00:00,a4b7793adf371b39719d8a86e500e038,2026-12-28T19:00:00Z,Army @ Virginia Tech,Virginia Tech,Army,Luke Reynolds,recY,prizepicks,51.5,-137,-137
+2026-12-27T16:35:55+00:00,a4b7793adf371b39719d8a86e500e038,2026-12-28T19:00:00Z,Army @ Virginia Tech,Virginia Tech,Army,Bryson Luter,rushY,prizepicks,48.5,-137,-137
+2026-12-27T16:35:55+00:00,a4b7793adf371b39719d8a86e500e038,2026-12-28T19:00:00Z,Army @ Virginia Tech,Virginia Tech,Army,Godspower Nwawuihe,rushY,prizepicks,59.5,-137,-137
+2026-12-27T16:35:55+00:00,a4b7793adf371b39719d8a86e500e038,2026-12-28T19:00:00Z,Army @ Virginia Tech,Virginia Tech,Army,Jeffrey Overton Jr.,rushY,prizepicks,77.5,-137,-137
+2026-12-27T16:35:55+00:00,a4b7793adf371b39719d8a86e500e038,2026-12-28T19:00:00Z,Army @ Virginia Tech,Virginia Tech,Army,Cale Hellums,rushY,prizepicks,74.5,-137,-137
+2026-12-27T16:35:55+00:00,a4b7793adf371b39719d8a86e500e038,2026-12-28T19:00:00Z,Army @ Virginia Tech,Virginia Tech,Army,Que'Sean Brown,recY,prizepicks,63.5,-137,-137
