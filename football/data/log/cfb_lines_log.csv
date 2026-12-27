@@ -5886,27 +5886,34 @@ commence,game,player_id,name,team,stat,cons_line,cons_p_over,n_books,pp_line,ud_
 2026-12-27T00:40:00Z,Minnesota @ UCF,5385726,Tyren Hornes,UCF,rec,,,,3.5,,2026-12-27T00:36:59+00:00,17
 2026-12-27T00:40:00Z,Minnesota @ UCF,5385726,Tyren Hornes,UCF,recY,,,,39.5,39.5,2026-12-27T00:36:59+00:00,17
 2026-12-28T22:00:00Z,Duke @ Arizona,5217700,Gio Richardson,Arizona,rec,,,,5.5,5.5,2026-12-27T17:49:57+00:00,17
-2026-12-28T19:00:00Z,Army @ Virginia Tech,5293684,Bryson Luter,Army,rushY,52.5,0.5,1,48.5,52.5,2026-12-27T19:38:16+00:00,17
-2026-12-28T19:00:00Z,Army @ Virginia Tech,5150297,Cale Hellums,Army,passY,61.5,0.5,1,61.5,61.5,2026-12-27T19:38:16+00:00,17
-2026-12-28T19:00:00Z,Army @ Virginia Tech,5150297,Cale Hellums,Army,rushY,74.5,0.5,1,74.5,74.5,2026-12-27T19:38:16+00:00,17
-2026-12-28T19:00:00Z,Army @ Virginia Tech,5144078,Ethan Grunkemeyer,Virginia Tech,passY,203.5,0.5,1,203.5,203.5,2026-12-27T19:38:16+00:00,17
-2026-12-28T19:00:00Z,Army @ Virginia Tech,5293685,Godspower Nwawuihe,Army,rushY,61.5,0.5,1,61.5,61.5,2026-12-27T19:38:16+00:00,17
-2026-12-28T19:00:00Z,Army @ Virginia Tech,5214409,Jeffrey Overton Jr.,Virginia Tech,rec,1.5,0.5585,1,,,2026-12-27T19:38:16+00:00,17
-2026-12-28T19:00:00Z,Army @ Virginia Tech,5214409,Jeffrey Overton Jr.,Virginia Tech,recY,12.5,0.5,1,12.5,,2026-12-27T19:38:16+00:00,17
-2026-12-28T19:00:00Z,Army @ Virginia Tech,5214409,Jeffrey Overton Jr.,Virginia Tech,rushY,77.5,0.5,1,77.5,77.5,2026-12-27T19:38:16+00:00,17
-2026-12-28T19:00:00Z,Army @ Virginia Tech,5138451,Luke Reynolds,Virginia Tech,rec,5.5,0.5282,1,5.5,,2026-12-27T19:38:16+00:00,17
-2026-12-28T19:00:00Z,Army @ Virginia Tech,5138451,Luke Reynolds,Virginia Tech,recY,51.5,0.5,1,51.5,51.5,2026-12-27T19:38:16+00:00,17
-2026-12-28T19:00:00Z,Army @ Virginia Tech,5092787,Marlion Jackson,Virginia Tech,rec,2.5,0.4542,1,,,2026-12-27T19:38:16+00:00,17
-2026-12-28T19:00:00Z,Army @ Virginia Tech,5092787,Marlion Jackson,Virginia Tech,recY,27.5,0.5,1,27.5,,2026-12-27T19:38:16+00:00,17
-2026-12-28T19:00:00Z,Army @ Virginia Tech,5150333,Parker Poloskey,Army,rec,2.5,0.417,1,,,2026-12-27T19:38:16+00:00,17
-2026-12-28T19:00:00Z,Army @ Virginia Tech,5150333,Parker Poloskey,Army,recY,19.5,0.5,1,19.5,,2026-12-27T19:38:16+00:00,17
-2026-12-28T19:00:00Z,Army @ Virginia Tech,5218787,Que'Sean Brown,Virginia Tech,rec,6.5,0.417,1,5.5,,2026-12-27T19:38:16+00:00,17
-2026-12-28T19:00:00Z,Army @ Virginia Tech,5218787,Que'Sean Brown,Virginia Tech,recY,63.5,0.5,1,63.5,63.5,2026-12-27T19:38:16+00:00,17
-2026-12-28T22:00:00Z,Duke @ Arizona,5161004,Brody Keefe,Duke,recY,,,,10.5,,2026-12-27T19:38:16+00:00,17
-2026-12-28T22:00:00Z,Duke @ Arizona,5093837,Chris Hunter,Arizona,recY,,,,36.5,36.5,2026-12-27T19:38:16+00:00,17
-2026-12-28T22:00:00Z,Duke @ Arizona,5217700,Gio Richardson,Arizona,recY,,,,83.5,83.5,2026-12-27T19:38:16+00:00,17
-2026-12-28T22:00:00Z,Duke @ Arizona,5081131,Javen Nicholas,Duke,recY,,,,28.5,,2026-12-27T19:38:16+00:00,17
-2026-12-28T22:00:00Z,Duke @ Arizona,4879192,Jonah Burton,Duke,recY,,,,37.5,,2026-12-27T19:38:16+00:00,17
-2026-12-28T22:00:00Z,Duke @ Arizona,5164332,Nate Sheppard,Duke,rushY,,,,103.5,,2026-12-27T19:38:16+00:00,17
-2026-12-28T22:00:00Z,Duke @ Arizona,4801717,Noah Fifita,Arizona,passY,,,,287.5,309.5,2026-12-27T19:38:16+00:00,17
-2026-12-28T22:00:00Z,Duke @ Arizona,4801717,Noah Fifita,Arizona,rushY,,,,9.5,9.5,2026-12-27T19:38:16+00:00,17
+2026-12-28T19:00:00Z,Army @ Virginia Tech,5293684,Bryson Luter,Army,rushY,52.5,0.5,1,52.5,52.5,2026-12-27T21:19:34+00:00,17
+2026-12-28T19:00:00Z,Army @ Virginia Tech,5150297,Cale Hellums,Army,passY,61.5,0.5,1,54.5,61.5,2026-12-27T21:19:34+00:00,17
+2026-12-28T19:00:00Z,Army @ Virginia Tech,5150297,Cale Hellums,Army,rushY,74.5,0.5,1,74.5,74.5,2026-12-27T21:19:34+00:00,17
+2026-12-28T19:00:00Z,Army @ Virginia Tech,5144078,Ethan Grunkemeyer,Virginia Tech,passY,203.5,0.5,1,203.5,203.5,2026-12-27T21:19:34+00:00,17
+2026-12-28T19:00:00Z,Army @ Virginia Tech,5293685,Godspower Nwawuihe,Army,rushY,61.5,0.5,1,61.5,61.5,2026-12-27T21:19:34+00:00,17
+2026-12-28T19:00:00Z,Army @ Virginia Tech,5214409,Jeffrey Overton Jr.,Virginia Tech,rec,1.5,0.5585,1,,,2026-12-27T21:19:34+00:00,17
+2026-12-28T19:00:00Z,Army @ Virginia Tech,5214409,Jeffrey Overton Jr.,Virginia Tech,recY,12.5,0.5,1,12.5,,2026-12-27T21:19:34+00:00,17
+2026-12-28T19:00:00Z,Army @ Virginia Tech,5214409,Jeffrey Overton Jr.,Virginia Tech,rushY,77.5,0.5,1,77.5,77.5,2026-12-27T21:19:34+00:00,17
+2026-12-28T19:00:00Z,Army @ Virginia Tech,5138451,Luke Reynolds,Virginia Tech,rec,5.5,0.5282,1,5.5,,2026-12-27T21:19:34+00:00,17
+2026-12-28T19:00:00Z,Army @ Virginia Tech,5138451,Luke Reynolds,Virginia Tech,recY,51.5,0.5,1,51.5,51.5,2026-12-27T21:19:34+00:00,17
+2026-12-28T19:00:00Z,Army @ Virginia Tech,5092787,Marlion Jackson,Virginia Tech,rec,2.5,0.4542,1,,,2026-12-27T21:19:34+00:00,17
+2026-12-28T19:00:00Z,Army @ Virginia Tech,5092787,Marlion Jackson,Virginia Tech,recY,27.5,0.5,1,27.5,,2026-12-27T21:19:34+00:00,17
+2026-12-28T19:00:00Z,Army @ Virginia Tech,5150333,Parker Poloskey,Army,rec,2.5,0.417,1,,,2026-12-27T21:19:34+00:00,17
+2026-12-28T19:00:00Z,Army @ Virginia Tech,5150333,Parker Poloskey,Army,recY,19.5,0.5,1,15.5,,2026-12-27T21:19:34+00:00,17
+2026-12-28T19:00:00Z,Army @ Virginia Tech,5218787,Que'Sean Brown,Virginia Tech,rec,6.5,0.417,1,5.5,,2026-12-27T21:19:34+00:00,17
+2026-12-28T19:00:00Z,Army @ Virginia Tech,5218787,Que'Sean Brown,Virginia Tech,recY,63.5,0.5,1,63.5,63.5,2026-12-27T21:19:34+00:00,17
+2026-12-28T22:00:00Z,Duke @ Arizona,5161004,Brody Keefe,Duke,recY,,,,8.5,,2026-12-27T21:19:34+00:00,17
+2026-12-28T22:00:00Z,Duke @ Arizona,5093837,Chris Hunter,Arizona,rec,,,,2.5,,2026-12-27T21:19:34+00:00,17
+2026-12-28T22:00:00Z,Duke @ Arizona,5093837,Chris Hunter,Arizona,recY,,,,32.5,36.5,2026-12-27T21:19:34+00:00,17
+2026-12-28T22:00:00Z,Duke @ Arizona,5185699,Dan Mahan,Duke,passY,,,,164.5,,2026-12-27T21:19:34+00:00,17
+2026-12-28T22:00:00Z,Duke @ Arizona,5217700,Gio Richardson,Arizona,recY,,,,83.5,83.5,2026-12-27T21:19:34+00:00,17
+2026-12-28T22:00:00Z,Duke @ Arizona,5198318,Isaiah Mizell,Arizona,rec,,,,4.5,,2026-12-27T21:19:34+00:00,17
+2026-12-28T22:00:00Z,Duke @ Arizona,5198318,Isaiah Mizell,Arizona,recY,,,,70.5,,2026-12-27T21:19:34+00:00,17
+2026-12-28T22:00:00Z,Duke @ Arizona,5081131,Javen Nicholas,Duke,recY,,,,24.5,,2026-12-27T21:19:34+00:00,17
+2026-12-28T22:00:00Z,Duke @ Arizona,4869728,Jeremiah Hasley,Duke,recY,,,,26.5,,2026-12-27T21:19:34+00:00,17
+2026-12-28T22:00:00Z,Duke @ Arizona,4879192,Jonah Burton,Duke,recY,,,,28.5,,2026-12-27T21:19:34+00:00,17
+2026-12-28T22:00:00Z,Duke @ Arizona,4899361,Kedrick Reescano,Arizona,rushY,,,,31.5,,2026-12-27T21:19:34+00:00,17
+2026-12-28T22:00:00Z,Duke @ Arizona,5164332,Nate Sheppard,Duke,recY,,,,28.5,,2026-12-27T21:19:34+00:00,17
+2026-12-28T22:00:00Z,Duke @ Arizona,5164332,Nate Sheppard,Duke,rushY,,,,101.5,,2026-12-27T21:19:34+00:00,17
+2026-12-28T22:00:00Z,Duke @ Arizona,4801717,Noah Fifita,Arizona,passY,,,,296.5,309.5,2026-12-27T21:19:34+00:00,17
+2026-12-28T22:00:00Z,Duke @ Arizona,4801717,Noah Fifita,Arizona,rushY,,,,15.5,9.5,2026-12-27T21:19:34+00:00,17
