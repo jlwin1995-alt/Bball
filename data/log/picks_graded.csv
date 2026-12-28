@@ -2951,3 +2951,23 @@ date,pid,name,team,stat,rule,first_side,first_line,last_side,last_line,last_pw,l
 2026-12-26,4702352,Kobe Sanders,LAC,pra,R3,O,12.5,O,12.5,0.5604,1,25.0,True,,8.0,False,0.0,0.0,0.0,0.0
 2026-12-26,4873138,Ace Bailey,UTAH,pa,R2,O,15.5,O,15.5,0.6134,1,30.9,True,,15.0,False,0.0,0.0,0.0,0.0
 2026-12-26,5108024,Yanic Konan Niederhauser,LAC,reb,R2,O,4.5,O,4.5,0.6135,1,18.2,True,,5.0,False,1.0,1.0,0.0,0.0
+2026-12-27,5174983,Aday Mara,OKC,pr,R3,U,27.5,U,25.5,0.5227,7,28.1,True,,19.0,False,1.0,1.0,2.0,2.0
+2026-12-27,4871144,Alperen Sengun,HOU,pa,R1,U,28.5,U,27.5,0.639,0,31.7,False,,40.0,False,0.0,0.0,1.0,1.0
+2026-12-27,4871144,Alperen Sengun,HOU,pra,R1,U,37.5,U,36.5,0.6257,0,31.7,False,,58.0,False,0.0,0.0,1.0,1.0
+2026-12-27,4871144,Alperen Sengun,HOU,pts,R1,U,21.5,U,20.5,0.6029,0,31.7,False,,36.0,False,0.0,0.0,1.0,1.0
+2026-12-27,2991230,Fred VanVleet,HOU,pa,R1,U,17.5,U,17.5,0.6546,0,28.9,True,,13.0,False,1.0,1.0,0.0,-0.0
+2026-12-27,2991230,Fred VanVleet,HOU,pra,R1,U,20.5,U,19.5,0.6083,0,28.9,False,,13.0,False,1.0,1.0,1.0,1.0
+2026-12-27,2991230,Fred VanVleet,HOU,pts,R1,U,12.5,U,11.5,0.6073,0,28.9,False,,8.0,False,1.0,1.0,1.0,1.0
+2026-12-27,2991230,Fred VanVleet,HOU,pts,R3,U,12.5,U,11.5,0.6073,0,28.9,False,,8.0,False,1.0,1.0,1.0,1.0
+2026-12-27,4432639,Jabari Smith Jr.,HOU,pa,R1,U,15.5,U,15.5,0.6832,0,28.4,True,,14.0,False,1.0,1.0,0.0,-0.0
+2026-12-27,4432639,Jabari Smith Jr.,HOU,pa,R3,U,15.5,U,15.5,0.6832,0,28.4,False,,14.0,False,1.0,1.0,0.0,-0.0
+2026-12-27,4432639,Jabari Smith Jr.,HOU,pr,R1,U,20.5,U,19.5,0.627,0,28.4,False,,16.0,False,1.0,1.0,1.0,1.0
+2026-12-27,4432639,Jabari Smith Jr.,HOU,pr,R3,U,20.5,U,19.5,0.627,0,28.4,False,,16.0,False,1.0,1.0,1.0,1.0
+2026-12-27,4432639,Jabari Smith Jr.,HOU,pra,R1,U,21.5,U,21.5,0.6597,0,28.4,True,,17.0,False,1.0,1.0,0.0,-0.0
+2026-12-27,4432639,Jabari Smith Jr.,HOU,pts,R1,U,13.5,U,13.5,0.6452,0,28.4,False,,13.0,False,1.0,1.0,0.0,-0.0
+2026-12-27,4683778,Jared McCain,OKC,pts,R3,U,21.5,O,20.5,0.5004,7,31.2,False,agree,29.0,False,1.0,0.0,,1.0
+2026-12-27,5159925,Nikola Topic,OKC,pa,R3,O,15.5,U,16.0,0.562,7,21.5,False,,21.0,False,0.0,1.0,,0.5
+2026-12-27,4871144,Alperen Sengun,HOU,pts,R3,O,20.5,O,20.5,0.6029,0,31.7,True,,36.0,False,1.0,1.0,0.0,0.0
+2026-12-27,5241364,Bennett Stirtz,OKC,pra,R3,U,19.5,U,19.5,0.6234,7,24.7,True,,32.0,False,0.0,0.0,0.0,-0.0
+2026-12-27,2990992,Marcus Smart,HOU,pra,R3,O,11.5,O,11.5,0.5756,0,24.5,True,,3.0,False,0.0,0.0,0.0,0.0
+2026-12-27,5159925,Nikola Topic,OKC,pra,R3,O,18.5,O,18.5,0.5525,7,21.5,True,,24.0,False,1.0,1.0,0.0,0.0
