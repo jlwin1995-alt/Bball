@@ -1,19 +1,13 @@
 pid,name,team,status,note,ts
-2490149,CJ McCollum,ATL,Out,"McCollum (calf) has been upgraded to probable for Tuesday's game against the Bulls, Kevin Chouinard of the Hawks' official site reports.",2026-12-29T17:06Z
 4712863,Mouhamed Gueye,ATL,Out,"Gueye (foot) will be re-evaluated in approximately two weeks, Brad Rowland of the Locked On Podcast Network reports.",2026-12-28T23:11Z
 4397183,Aaron Wiggins,ATL,Out,"Wiggins (left Achilles tendinitis) is progressing in his rehabilitation and will be re-evaluated in approximately seven to 10 days, per Brad Rowland of the Locked On Podcast Network.",2026-12-28T23:11Z
 4701230,Jalen Johnson,ATL,Out,"Johnson (ankle) has progressed to on-court activities and he'll be re-evaluated in 7-10 days, Brad Rowland of the Locked On Podcast Network reports.",2026-12-28T23:10Z
-4280151,Corey Kispert,ATL,Day-To-Day,Kispert (personal) is listed as questionable for Tuesday's game against Chicago.,2026-12-28T22:20Z
 4873201,Asa Newell,ATL,Out,"Newell underwent surgery Tuesday for a plantar plate tear in his left great toe, and he will be re-evaluated in approximately four months, Brad Rowland of the Locked On Podcast Network reports.",2026-11-17T21:16Z
 5105571,Henri Veesaar,ATL,Out,"Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, the Hawks announced Monday.",2026-09-21T19:50Z
 4433188,Devin Carter,BOS,Day-To-Day,"Carter (right wrist sprain) is questionable for Wednesday's game against Chicago, per Taylor Snow of the Celtics' official site.",2026-12-29T21:46Z
 5279130,Nolan Traore,BKN,Out,"Traore will be re-evaluated in approximately 8-10 weeks due to a right hamstring strain, Michael Scotto of HoopsHype.com reports.",2026-11-23T15:22Z
 5061575,Kon Knueppel,CHA,Out,"Knueppel (hamstring) is now practicing with the Hornets after progressing from individual activities, per Nick Carboni of WCNC Charlotte.",2026-12-29T19:33Z
 4395651,Coby White,CHA,Out,"White (groin strain) will be re-evaluated in two weeks, per Nick Carboni of WCNC Charlotte.",2026-12-29T19:29Z
-4433249,Moussa Diabate,CHA,Out,Diabate (concussion-like symptoms) is listed as probable for Tuesday's game against Orlando.,2026-12-28T22:34Z
-4396971,Naz Reid,CHA,Day-To-Day,Reid (right patellar tendinopathy) is probable for Tuesday's game against Orlando.,2026-12-28T22:15Z
-4066650,Zach Collins,CHI,Day-To-Day,Collins (illness) has been downgraded to questionable for Tuesday's game at Atlanta.,2026-12-29T16:21Z
-4278067,Nic Claxton,CHI,Day-To-Day,Claxton (foot) has been upgraded to probable for Tuesday's game at Atlanta.,2026-12-29T16:19Z
 4397189,Jalen Smith,CHI,Out,"Smith (calf) will be re-evaluated in one week, K.C. Johnson of Chicago Sports Network reports.",2026-12-27T00:30Z
 4683747,Jaylon Tyson,CLE,Out,Tyson is expected to miss at least the next 7-10 days while continuing treatment and rehabilitation of his right ankle.,2026-12-23T17:26Z
 5106268,Nae'Qwan Tomlin,CLE,Out,Tomlin (back) has been ruled out for Tuesday's game against the Spurs.,2026-12-14T22:05Z
@@ -38,14 +32,10 @@ pid,name,team,status,note,ts
 4066436,De'Anthony Melton,GS,Out,"Head coach Steve Kerr stated postgame Sunday that Melton (knee) is out for Monday's game against the Suns, Nick Friedell of The Athletic reports.",2026-12-28T04:40Z
 6430,Jimmy Butler III,GS,Out,Butler (knee) has been gradually increasing the intensity of his on-court workouts and could be cleared for certain periods of team practice within the next few weeks.,2026-12-11T01:02Z
 4433192,Tari Eason,HOU,Day-To-Day,Eason (thigh) is questionable for Tuesday's game against the Lakers.,2026-12-29T20:34Z
-5106060,Jarace Walker,IND,Day-To-Day,Walker (illness) is listed as questionable for Tuesday's game against the Clippers.,2026-12-28T22:38Z
-3149673,Pascal Siakam,IND,Day-To-Day,Siakam (personal reasons) is questionable for Tuesday's game against the Clippers.,2026-12-28T22:19Z
 4396993,Tyrese Haliburton,IND,Out,"Haliburton (hamstring) will be re-evaluated in approximately three weeks, Tony East of Forbes.com reports.",2026-12-19T00:26Z
 4592829,Quenton Jackson,IND,Out,"Jackson (foot) is expected to miss 10-to-12 weeks, per Dustin Dopirak of The Indianapolis Star.",2026-12-04T18:42Z
 4433076,Ben Sheppard,IND,Out,"Head coach Rick Carlise confirmed Sheppard will miss ""months"" after undergoing surgery to repair a torn meniscus in his left knee, Tony East of Forbes.com reports.",2026-10-28T21:41Z
-5075626,Baba Miller,LAC,Day-To-Day,Miller (foot) has been upgraded to probable for Tuesday's game at Indiana.,2026-12-29T17:51Z
-4432170,Isaiah Jackson,LAC,Out,"Jackson (illness) has been upgraded to probable for Tuesday's game against Indiana, per the Clippers' official injury report.",2026-12-29T17:47Z
-4396907,Darius Garland,LAC,Day-To-Day,"Garland (ankle) has been downgraded to doubtful for Tuesday's game against Indiana, per the Clippers' official injury report.",2026-12-29T17:43Z
+4396907,Darius Garland,LAC,Out,Garland (ankle) has been ruled out for Tuesday's game at Indiana.,2026-12-29T22:50Z
 6580,Bradley Beal,LAC,Out,"Beal (knee) will not be ready for the start of the regular season, NBA writer Justin Russo reports.",2026-10-15T01:03Z
 4396818,Jordan Miller,LAC,Out,"Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic.",2026-08-26T20:04Z
 3945274,Luka Doncic,LAL,Day-To-Day,Doncic (quadriceps) is listed as questionable for Tuesday's game against the Rockets.,2026-12-29T01:19Z
@@ -68,9 +58,10 @@ pid,name,team,status,note,ts
 4592492,Bones Hyland,MIN,Out,Hyland (right ankle sprain) is out for Monday's game against the Nuggets.,2026-12-28T20:04Z
 4594268,Anthony Edwards,MIN,Out,"Edwards (knee) is aiming for a mid-to-late January return, Shams Charania of ESPN reports.",2026-12-24T19:06Z
 4397136,Saddiq Bey,NO,Day-To-Day,Bey (illness) is questionable for Wednesday's game against the Pistons.,2026-12-29T21:34Z
+3914044,Landry Shamet,NY,Day-To-Day,Shamet (calf) is listed as probable for Wednesday's game against the Jazz.,2026-12-29T22:38Z
+4431823,Miles McBride,NY,Out,McBride (groin) is out for Wednesday's game against the Jazz.,2026-12-29T22:34Z
 4838721,Tyler Nickel,NY,Day-To-Day,"Nickel recorded 11 points (3-11 FG, 1-9 3Pt, 4-5 FT), two rebounds and two steals in 21 minutes during Tuesday's 148-98 preseason loss to the Raptors.",2026-12-28T16:36Z
 5289900,Mohamed Diawara,NY,Out,Diawara (calf) has been ruled out for Sunday's game against the Nets.,2026-12-26T21:39Z
-4431823,Miles McBride,NY,Out,McBride (groin) has been ruled out for Sunday's game against Brooklyn.,2026-12-26T21:36Z
 4432823,Jaylin Williams,OKC,Out,Williams (illness) is out for Tuesday's game against the Bucks.,2026-12-28T23:19Z
 4900671,Ajay Mitchell,OKC,Out,"The Thunder announced that Mitchell suffered a torn ACL and MCL in his left knee and will miss the remainder of the season, Shams Charania of ESPN reports.",2026-12-19T19:23Z
 4593803,Jalen Williams,OKC,Out,"Williams (ankle) has been ruled out for Monday's game against the Pacers, according to the NBA's official injury report.",2026-11-23T18:43Z
@@ -102,7 +93,7 @@ pid,name,team,status,note,ts
 5101845,Jayden Quaintance,SA,Out,"Quaintance (knee) has been ruled out for Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports.",2026-12-14T22:27Z
 4066259,De'Aaron Fox,SA,Out,"Fox is expected to miss several weeks due to a right hamstring strain, Shams Charania of ESPN reports.",2026-12-14T17:28Z
 4395723,Keldon Johnson,SA,Out,"Johnson will miss at least a few weeks due to a right hamstring strain, Shams Charania of ESPN reports.",2026-12-10T16:22Z
-4432586,Nate Bittle,TOR,Day-To-Day,Bittle (shin) is available for Monday's game against the Pelicans.,2026-12-29T21:59Z
+4432586,Nate Bittle,TOR,Day-To-Day,Bittle (shin) is listed as questionable for Wednesday's game against the Wizards.,2026-12-29T22:06Z
 4395724,Immanuel Quickley,TOR,Day-To-Day,"Quickley (finger sprain) is questionable for Wednesday's game against the Wizards, per Blake Murphy of Sportsnet.ca.",2026-12-29T21:31Z
 4433134,Scottie Barnes,TOR,Out,"Barnes (right knee strain) has resumed on-court activities as part of his return-to-play progression and will be re-evaluated in one week, per Marc J. Spears of ESPN.com.",2026-12-28T19:09Z
 4431684,Trayce Jackson-Davis,TOR,Out,"Jackson-Davis (ankle) has been ruled out for Monday's game against New Orleans, Vivek Jacob of the Raptors' official site reports.",2026-12-27T21:19Z
@@ -111,11 +102,11 @@ pid,name,team,status,note,ts
 4065663,Josh Okogie,UTAH,Day-To-Day,Okogie will not return to Sunday's game against the Kings due to a back injury.,2026-12-28T00:34Z
 4432811,Josh Green,UTAH,Out,Green (ankle) was cleared to return to practice Saturday.,2026-12-26T20:08Z
 5041955,Darryn Peterson,UTAH,Out,Peterson (adductor) will be re-evaluated in one week.,2026-12-26T20:06Z
+5174563,Kyshawn George,WSH,Day-To-Day,George (groin) is questionable for Wednesday's game against Toronto.,2026-12-29T22:08Z
+5144126,Will Riley,WSH,Day-To-Day,Riley (migraine) is listed as questionable for Wednesday's game at Toronto.,2026-12-29T22:06Z
 3102531,Kristaps Porzingis,WSH,Out,"Porzingis (illness) was traded to the Wizards as part of Washington's deal with the Warriors centered around Anthony Davis, per Josh Robbins of The Athletic.",2026-12-29T18:50Z
 4432171,Moses Moody,WSH,Out,"Moody was traded by the Warriors to Washington as part of the deal for Anthony Davis, per Brett Siegel of ClutchPoints.com.",2026-12-29T18:35Z
 6589,Draymond Green,WSH,Day-To-Day,"Green was traded to the Wizards on Tuesday as part of a deal that sends Anthony Davis to the Warriors, per Shams Charania of ESPN.",2026-12-29T18:30Z
-5174563,Kyshawn George,WSH,Day-To-Day,George (groin) has been ruled out for Sunday's game at Cleveland.,2026-12-28T15:18Z
-5144126,Will Riley,WSH,Day-To-Day,"Riley will not return to Sunday's game against the Cavaliers due to a migraine, Josh Robbins of The Athletic reports.",2026-12-28T01:02Z
 4997537,Tristan Vukcevic,WSH,Out,Vukcevic (hip) has been ruled out for Sunday's game at Cleveland.,2026-12-27T17:43Z
 4432907,Justin Champagnie,WSH,Out,"Champagnie (foot) is expected to miss several months, per Josh Robbins of The Athletic.",2026-10-28T18:38Z
 4606840,Jamir Watkins,WSH,Out,The Wizards announced Thursday that Watkins has undergone surgery for a torn ACL.,2026-07-30T20:11Z
