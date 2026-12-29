@@ -1022,6 +1022,6 @@ Prompted by Sunday's week 16 misses (McMillan and Pickens 15 targets each, Kelce
 
 ### NFL week 16 Monday graded (NYG 10 @ DET 17 final, 2026-12-29) and the two bowls
 
-**NFL: 0 of 2** on the 2026-12-28 22:50 UTC board (both DET receptions Unders 4.5, FAV 7.0 tag): Jameson Williams 6 (94 yards, 6 targets) MISS; Sam LaPorta 3 (25 yards, 4 targets) HIT. Correction: that is **1 of 2**. Amon-Ra St. Brown (Questionable, not a play) had 5 for 104. **Week 16 final: 18 of 26 (69%); weeks 15 and 16: 33 of 54 (61%).** The FAV tag: favourite-team receptions Unders this slate 1 of 2.
+**NFL: 1 of 2** on the 2026-12-28 22:50 UTC board (both DET receptions Unders 4.5, FAV 7.0 tag): Jameson Williams 6 (94 yards, 6 targets) MISS; Sam LaPorta 3 (25 yards, 4 targets) HIT. Amon-Ra St. Brown (Questionable, not a play) had 5 for 104. **Week 16 final: 18 of 26 (69%); weeks 15 and 16: 33 of 54 (61%).** The FAV tag: favourite-team receptions Unders this slate 1 of 2.
 
 **Bowls (Duke 14 @ Arizona 24, Virginia Tech 18 @ Army 34, both final): no college plays to grade.** The last board run (06:41 UTC Dec 28) had 0 plays on 31 lines; later boards were not re-ranked or logged, and the replay tool can't rebuild a pre-kick board for those games (it treats finished games as no longer upcoming), so no later play is claimed. Bowl totals unchanged at 6 of 10.
