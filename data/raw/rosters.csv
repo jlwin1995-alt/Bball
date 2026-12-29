@@ -162,17 +162,15 @@ pid,name,team
 6430,Jimmy Butler III,GS
 4433149,LJ Cryer,GS
 3975,Stephen Curry,GS
-6589,Draymond Green,GS
+6583,Anthony Davis,GS
 3213,Al Horford,GS
 4703396,Graham Ike,GS
 5175737,Yaxel Lendeborg,GS
 4897449,Malevy Leons,GS
 4066436,De'Anthony Melton,GS
-4432171,Moses Moody,GS
 2990969,Georges Niang,GS
 3134903,Gary Payton II,GS
 4709138,Brandin Podziemski,GS
-3102531,Kristaps Porzingis,GS
 4897262,Will Richard,GS
 4997536,Gui Santos,GS
 4397040,Brandon Williams,GS
@@ -514,14 +512,16 @@ pid,name,team
 4845374,Bub Carrington,WSH
 4432907,Justin Champagnie,WSH
 5104155,Bilal Coulibaly,WSH
-6583,Anthony Davis,WSH
 5142718,AJ Dybantsa,WSH
 5174563,Kyshawn George,WSH
 2581184,Anthony Gill,WSH
+6589,Draymond Green,WSH
 5238230,Tre Johnson,WSH
 4432819,Tre Mann,WSH
 6609,Khris Middleton,WSH
+4432171,Moses Moody,WSH
 5105841,Felix Okpara,WSH
+3102531,Kristaps Porzingis,WSH
 5144126,Will Riley,WSH
 5160992,Alex Sarr,WSH
 5106708,John Ukomadu,WSH
