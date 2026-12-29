@@ -20713,3 +20713,30 @@ week,playerId,player,position,team,conference,opponent,home,carries,rushing_yard
 17,5239552,Gabe Lovorn,TE,Tulane,American Athletic,Wyoming,1,0.0,0.0,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 17,5291713,Trace Johnson,QB,Tulane,American Athletic,Wyoming,1,7.0,-11.0,0.0,0.0,0.0,0.0,31.0,39.0,252.0,1.0,0.0,1.0
 17,-7689, Team,,Tulane,American Athletic,Wyoming,1,1.0,-1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,4433829,Mitch Griffis,QB,East Carolina,American Athletic,South Carolina,0,8.0,-1.0,0.0,0.0,0.0,0.0,18.0,34.0,301.0,1.0,0.0,0.0
+18,4870770,Nathaniel Joseph,WR,East Carolina,American Athletic,South Carolina,0,2.0,13.0,0.0,5.0,85.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,4911906,Kanen Hamlett,TE,East Carolina,American Athletic,South Carolina,0,0.0,0.0,0.0,2.0,16.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5079419,TJ Engleman,RB,East Carolina,American Athletic,South Carolina,0,22.0,96.0,1.0,3.0,29.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5122006,Landon Sides,WR,East Carolina,American Athletic,South Carolina,0,0.0,0.0,0.0,2.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5125012,Ismael Smith Flores,,East Carolina,American Athletic,South Carolina,0,0.0,0.0,0.0,2.0,66.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5160081,Mason Brown,TE,East Carolina,American Athletic,South Carolina,0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5194306,Ashton Gray,RB,East Carolina,American Athletic,South Carolina,0,3.0,7.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5226083,Jason Dickerson,WR,East Carolina,American Athletic,South Carolina,0,0.0,0.0,0.0,3.0,103.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0
+18,5293902,DeJuan Lacy,RB,East Carolina,American Athletic,South Carolina,0,2.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5331728,Meliq Mcgowan,RB,East Carolina,American Athletic,South Carolina,0,2.0,5.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,4683210,Brady Hunt,TE,South Carolina,SEC,East Carolina,1,0.0,0.0,0.0,3.0,43.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,4875127,Lanorris Sellers,QB,South Carolina,SEC,East Carolina,1,13.0,85.0,1.0,0.0,0.0,0.0,20.0,31.0,258.0,1.0,2.0,0.0
+18,4921292,Isaiah Augustave,RB,South Carolina,SEC,East Carolina,1,10.0,33.0,0.0,1.0,7.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5077874,Max Drag,TE,South Carolina,SEC,East Carolina,1,0.0,0.0,0.0,1.0,9.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5081213,DJ Black,WR,South Carolina,SEC,East Carolina,1,0.0,0.0,0.0,3.0,40.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5127724,Christian Clark,RB,South Carolina,SEC,East Carolina,1,5.0,29.0,1.0,1.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5141742,Jabree Coleman,RB,South Carolina,SEC,East Carolina,1,6.0,25.0,1.0,1.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5154341,Maurice Brown II,TE,South Carolina,SEC,East Carolina,1,1.0,1.0,1.0,1.0,11.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+18,5159232,Jawarn Howell,RB,South Carolina,SEC,East Carolina,1,11.0,61.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5164334,Cutter Woods,QB,South Carolina,SEC,East Carolina,1,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,7.0,0.0,0.0,0.0
+18,5200374,Donovan Murph,WR,South Carolina,SEC,East Carolina,1,0.0,0.0,0.0,4.0,70.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5202117,Malik Clark,WR,South Carolina,SEC,East Carolina,1,0.0,0.0,0.0,1.0,20.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5214451,Mike Tyler,TE,South Carolina,SEC,East Carolina,1,0.0,0.0,0.0,1.0,4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5280258,Sequel Patterson,WR,South Carolina,SEC,East Carolina,1,0.0,0.0,0.0,3.0,53.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5308461,Caden Ramsey,TE,South Carolina,SEC,East Carolina,1,0.0,0.0,0.0,1.0,4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,-7352, Team,,South Carolina,SEC,East Carolina,1,1.0,-1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0
