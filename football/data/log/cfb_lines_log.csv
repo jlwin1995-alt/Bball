@@ -5920,3 +5920,68 @@ commence,game,player_id,name,team,stat,cons_line,cons_p_over,n_books,pp_line,ud_
 2026-12-28T22:00:00Z,Duke @ Arizona,5164332,Nate Sheppard,Duke,rushY,88.5,0.5,1,88.5,88.5,2026-12-28T06:38:42+00:00,17
 2026-12-28T22:00:00Z,Duke @ Arizona,4801717,Noah Fifita,Arizona,passY,298.5,0.5,1,296.5,,2026-12-28T06:38:42+00:00,17
 2026-12-28T22:00:00Z,Duke @ Arizona,4801717,Noah Fifita,Arizona,rushY,14.5,0.4939,1,15.5,15.5,2026-12-28T06:38:42+00:00,17
+2026-12-30T16:30:00Z,Louisville @ Auburn,4880272,Byrum Brown,Auburn,passY,193.5,0.5,1,193.5,193.5,2026-12-30T02:36:37+00:00,18
+2026-12-30T16:30:00Z,Louisville @ Auburn,4880272,Byrum Brown,Auburn,rushY,87.5,0.5,1,87.5,87.5,2026-12-30T02:36:37+00:00,18
+2026-12-30T16:30:00Z,Louisville @ Auburn,5081367,Chas Nimrod,Auburn,rec,3.5,0.5282,1,,,2026-12-30T02:36:37+00:00,18
+2026-12-30T16:30:00Z,Louisville @ Auburn,5081367,Chas Nimrod,Auburn,recY,45.5,0.5,1,45.5,45.5,2026-12-30T02:36:37+00:00,18
+2026-12-30T16:30:00Z,Louisville @ Auburn,5209337,DeShawn Spencer,Auburn,rec,2.5,0.433,1,,,2026-12-30T02:36:37+00:00,18
+2026-12-30T16:30:00Z,Louisville @ Auburn,5209337,DeShawn Spencer,Auburn,recY,24.5,0.5,1,24.5,24.5,2026-12-30T02:36:37+00:00,18
+2026-12-30T16:30:00Z,Louisville @ Auburn,4870642,Jeremiah Cobb,Auburn,rec,,,,1.5,1.5,2026-12-30T02:36:37+00:00,18
+2026-12-30T16:30:00Z,Louisville @ Auburn,4870642,Jeremiah Cobb,Auburn,recY,,,,8.5,8.5,2026-12-30T02:36:37+00:00,18
+2026-12-30T16:30:00Z,Louisville @ Auburn,4870642,Jeremiah Cobb,Auburn,rushY,41.5,0.5,1,41.5,41.5,2026-12-30T02:36:37+00:00,18
+2026-12-30T16:30:00Z,Louisville @ Auburn,5121879,Keshaun Singleton,Auburn,rec,5.5,0.433,1,,,2026-12-30T02:36:37+00:00,18
+2026-12-30T16:30:00Z,Louisville @ Auburn,5121879,Keshaun Singleton,Auburn,recY,67.5,0.5,1,67.5,67.5,2026-12-30T02:36:37+00:00,18
+2026-12-30T16:30:00Z,Louisville @ Auburn,4923046,Keyjuan Brown,Louisville,rushY,51.5,0.5061,1,51.5,51.5,2026-12-30T02:36:37+00:00,18
+2026-12-30T16:30:00Z,Louisville @ Auburn,5086096,Lawayne McCoy,Louisville,rec,4.5,0.417,1,,,2026-12-30T02:36:37+00:00,18
+2026-12-30T16:30:00Z,Louisville @ Auburn,5086096,Lawayne McCoy,Louisville,recY,56.5,0.5,1,56.5,56.5,2026-12-30T02:36:37+00:00,18
+2026-12-30T16:30:00Z,Louisville @ Auburn,5141420,Marquise Davis,Louisville,rushY,25.5,0.5,1,25.5,25.5,2026-12-30T02:36:37+00:00,18
+2026-12-30T16:30:00Z,Louisville @ Auburn,5217041,Omar Mabson Ii,Auburn,rushY,23.5,0.5,1,23.5,23.5,2026-12-30T02:36:37+00:00,18
+2026-12-30T16:30:00Z,Louisville @ Auburn,5085609,Treyshun Hurry,Louisville,rec,4.5,0.4542,1,,,2026-12-30T02:36:37+00:00,18
+2026-12-30T16:30:00Z,Louisville @ Auburn,5085609,Treyshun Hurry,Louisville,recY,40.5,0.4939,1,40.5,40.5,2026-12-30T02:36:37+00:00,18
+2026-12-30T20:00:00Z,Penn State @ Kentucky,4870608,Benjamin Brahmer,Penn State,recY,32.5,0.5,1,32.5,32.5,2026-12-30T02:36:37+00:00,18
+2026-12-30T20:00:00Z,Penn State @ Kentucky,5148535,Brett Eskildsen,Penn State,rec,,,,2.5,,2026-12-30T02:36:37+00:00,18
+2026-12-30T20:00:00Z,Penn State @ Kentucky,5148535,Brett Eskildsen,Penn State,recY,,,,38.5,38.5,2026-12-30T02:36:37+00:00,18
+2026-12-30T20:00:00Z,Penn State @ Kentucky,5121541,Cam Wallace,Penn State,rushY,43.5,0.5,1,43.5,43.5,2026-12-30T02:36:37+00:00,18
+2026-12-30T20:00:00Z,Penn State @ Kentucky,5077502,Carson Hansen,Penn State,rushY,52.5,0.5,1,52.5,52.5,2026-12-30T02:36:37+00:00,18
+2026-12-30T20:00:00Z,Penn State @ Kentucky,5294137,DJ Miller,Kentucky,recY,,,,37.5,,2026-12-30T02:36:37+00:00,18
+2026-12-30T20:00:00Z,Penn State @ Kentucky,5215172,Kenny Darby,Kentucky,rec,,,,4.5,4.5,2026-12-30T02:36:37+00:00,18
+2026-12-30T20:00:00Z,Penn State @ Kentucky,5215172,Kenny Darby,Kentucky,recY,,,,43.5,,2026-12-30T02:36:37+00:00,18
+2026-12-30T20:00:00Z,Penn State @ Kentucky,4699866,Nic Anderson,Kentucky,recY,,,,21.5,21.5,2026-12-30T02:36:37+00:00,18
+2026-12-30T20:00:00Z,Penn State @ Kentucky,4801299,Rocco Becht,Penn State,passY,172.5,0.5,1,172.5,172.5,2026-12-30T02:36:37+00:00,18
+2026-12-30T20:00:00Z,Penn State @ Kentucky,5136838,Willie Rodriguez,Kentucky,recY,,,,38.5,,2026-12-30T02:36:37+00:00,18
+2026-12-31T00:30:00Z,Miami @ Utah,4869422,Braden Pegan,Utah,rec,4.5,0.5566,3,5.0,,2026-12-30T02:36:37+00:00,18
+2026-12-31T00:30:00Z,Miami @ Utah,4869422,Braden Pegan,Utah,recY,83.5,0.501,1,84.5,80.5,2026-12-30T02:36:37+00:00,18
+2026-12-31T00:30:00Z,Miami @ Utah,4804878,Cooper Barkate,Miami,rec,4.5,0.4299,3,4.0,,2026-12-30T02:36:37+00:00,18
+2026-12-31T00:30:00Z,Miami @ Utah,4804878,Cooper Barkate,Miami,recY,47.5,0.4831,1,49.5,45.5,2026-12-30T02:36:37+00:00,18
+2026-12-31T00:30:00Z,Miami @ Utah,4871040,Creed Whittemore,Utah,rec,2.5,0.5707,2,3.0,,2026-12-30T02:36:37+00:00,18
+2026-12-31T00:30:00Z,Miami @ Utah,4871040,Creed Whittemore,Utah,recY,40.5,0.499,1,39.5,39.5,2026-12-30T02:36:37+00:00,18
+2026-12-31T00:30:00Z,Miami @ Utah,5203476,Daniel Bray,Utah,rec,1.5,0.5,1,1.5,1.5,2026-12-30T02:36:37+00:00,18
+2026-12-31T00:30:00Z,Miami @ Utah,5203476,Daniel Bray,Utah,recY,8.5,0.4975,2,8.5,8.5,2026-12-30T02:36:37+00:00,18
+2026-12-31T00:30:00Z,Miami @ Utah,5203476,Daniel Bray,Utah,rushY,11.5,0.5,1,11.5,11.5,2026-12-30T02:36:37+00:00,18
+2026-12-31T00:30:00Z,Miami @ Utah,5121169,Darian Mensah,Miami,passY,302.5,0.501,1,300.5,300.5,2026-12-30T02:36:37+00:00,18
+2026-12-31T00:30:00Z,Miami @ Utah,5121169,Darian Mensah,Miami,rushY,12.5,0.498,2,12.5,12.5,2026-12-30T02:36:37+00:00,18
+2026-12-31T00:30:00Z,Miami @ Utah,5164365,Daylyn Upshaw,Miami,rec,2.5,0.4221,3,,,2026-12-30T02:36:37+00:00,18
+2026-12-31T00:30:00Z,Miami @ Utah,5164365,Daylyn Upshaw,Miami,recY,24.5,0.5183,2,24.5,24.5,2026-12-30T02:36:37+00:00,18
+2026-12-31T00:30:00Z,Miami @ Utah,5105849,Devon Dampier,Utah,passY,254.5,0.5051,2,250.5,254.5,2026-12-30T02:36:37+00:00,18
+2026-12-31T00:30:00Z,Miami @ Utah,5105849,Devon Dampier,Utah,rushY,69.5,0.5061,4,69.5,69.5,2026-12-30T02:36:37+00:00,18
+2026-12-31T00:30:00Z,Miami @ Utah,5079503,Elija Lofton,Miami,rec,3.5,0.4256,3,3.0,,2026-12-30T02:36:37+00:00,18
+2026-12-31T00:30:00Z,Miami @ Utah,5079503,Elija Lofton,Miami,recY,31.5,0.5,1,33.5,31.5,2026-12-30T02:36:37+00:00,18
+2026-12-31T00:30:00Z,Miami @ Utah,5148821,Hunter Andrews,Utah,rec,1.5,0.3439,1,,,2026-12-30T02:36:37+00:00,18
+2026-12-31T00:30:00Z,Miami @ Utah,5148821,Hunter Andrews,Utah,recY,6.5,0.5051,2,6.5,6.5,2026-12-30T02:36:37+00:00,18
+2026-12-31T00:30:00Z,Miami @ Utah,5160496,Javian Mallory,Miami,rec,1.5,0.4324,2,,,2026-12-30T02:36:37+00:00,18
+2026-12-31T00:30:00Z,Miami @ Utah,5160496,Javian Mallory,Miami,recY,7.5,0.506,2,7.5,7.5,2026-12-30T02:36:37+00:00,18
+2026-12-31T00:30:00Z,Miami @ Utah,5160496,Javian Mallory,Miami,rushY,12.5,0.5,1,12.5,12.5,2026-12-30T02:36:37+00:00,18
+2026-12-31T00:30:00Z,Miami @ Utah,4685704,Larry Simmons,Utah,rec,2.5,0.3991,3,2.0,,2026-12-30T02:36:37+00:00,18
+2026-12-31T00:30:00Z,Miami @ Utah,4685704,Larry Simmons,Utah,recY,23.5,0.501,1,22.5,22.5,2026-12-30T02:36:37+00:00,18
+2026-12-31T00:30:00Z,Miami @ Utah,5159175,Malachi Toney,Miami,rec,10.5,0.4674,3,10.0,,2026-12-30T02:36:37+00:00,18
+2026-12-31T00:30:00Z,Miami @ Utah,5159175,Malachi Toney,Miami,recY,124.5,0.499,1,122.5,122.5,2026-12-30T02:36:37+00:00,18
+2026-12-31T00:30:00Z,Miami @ Utah,4870736,Mark Fletcher Jr.,Miami,rec,2.5,0.4683,3,,,2026-12-30T02:36:37+00:00,18
+2026-12-31T00:30:00Z,Miami @ Utah,4870736,Mark Fletcher Jr.,Miami,recY,15.5,0.5037,3,15.5,14.5,2026-12-30T02:36:37+00:00,18
+2026-12-31T00:30:00Z,Miami @ Utah,4870736,Mark Fletcher Jr.,Miami,rushY,55.5,0.502,2,54.5,54.5,2026-12-30T02:36:37+00:00,18
+2026-12-31T00:30:00Z,Miami @ Utah,4900351,Noah Bennee,Utah,rec,1.5,0.5867,2,2.0,,2026-12-30T02:36:37+00:00,18
+2026-12-31T00:30:00Z,Miami @ Utah,4900351,Noah Bennee,Utah,recY,26.5,0.498,2,28.5,25.5,2026-12-30T02:36:37+00:00,18
+2026-12-31T00:30:00Z,Miami @ Utah,5132652,Ricky Johnson,Utah,rec,1.5,0.3487,1,,,2026-12-30T02:36:37+00:00,18
+2026-12-31T00:30:00Z,Miami @ Utah,5132652,Ricky Johnson,Utah,recY,14.5,0.4983,3,14.5,14.5,2026-12-30T02:36:37+00:00,18
+2026-12-31T00:30:00Z,Miami @ Utah,5173431,Wayshawn Parker,Utah,rec,2.5,0.5283,3,,,2026-12-30T02:36:37+00:00,18
+2026-12-31T00:30:00Z,Miami @ Utah,5173431,Wayshawn Parker,Utah,recY,20.5,0.5036,2,20.5,19.5,2026-12-30T02:36:37+00:00,18
+2026-12-31T00:30:00Z,Miami @ Utah,5173431,Wayshawn Parker,Utah,rushY,50.5,0.5,2,50.5,50.5,2026-12-30T02:36:37+00:00,18
