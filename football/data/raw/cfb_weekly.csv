@@ -20713,6 +20713,49 @@ week,playerId,player,position,team,conference,opponent,home,carries,rushing_yard
 17,5239552,Gabe Lovorn,TE,Tulane,American Athletic,Wyoming,1,0.0,0.0,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 17,5291713,Trace Johnson,QB,Tulane,American Athletic,Wyoming,1,7.0,-11.0,0.0,0.0,0.0,0.0,31.0,39.0,252.0,1.0,0.0,1.0
 17,-7689, Team,,Tulane,American Athletic,Wyoming,1,1.0,-1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5079324,Christian Bentancur,TE,Clemson,ACC,Oklahoma State,1,0.0,0.0,0.0,1.0,31.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5081434,Trent Pearman,QB,Clemson,ACC,Oklahoma State,1,6.0,9.0,0.0,0.0,0.0,0.0,19.0,37.0,161.0,1.0,3.0,0.0
+18,5112674,Bryant Wesco Jr.,WR,Clemson,ACC,Oklahoma State,1,0.0,0.0,0.0,6.0,99.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5141422,Gideon Davidson,RB,Clemson,ACC,Oklahoma State,1,7.0,12.0,0.0,3.0,33.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5148628,Logan Brooking,TE,Clemson,ACC,Oklahoma State,1,0.0,0.0,0.0,2.0,6.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5150561,Olsen Patt-Henry,TE,Clemson,ACC,Oklahoma State,1,0.0,0.0,0.0,2.0,7.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5156116,Juju Preston,WR,Clemson,ACC,Oklahoma State,1,0.0,0.0,0.0,3.0,9.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5159948,Chris Johnson Jr.,RB,Clemson,ACC,Oklahoma State,1,0.0,0.0,0.0,1.0,21.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5200187,Brock Bradley,QB,Clemson,ACC,Oklahoma State,1,3.0,7.0,0.0,0.0,0.0,0.0,6.0,9.0,91.0,0.0,0.0,0.0
+18,5210003,Chris Denson,QB,Clemson,ACC,Oklahoma State,1,11.0,41.0,1.0,2.0,5.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5218753,T.J. Moore,WR,Clemson,ACC,Oklahoma State,1,0.0,0.0,0.0,1.0,14.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5294145,Max Wilson,RB,Clemson,ACC,Oklahoma State,1,1.0,2.0,0.0,1.0,5.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5371961,Gordon Sellars III,WR,Clemson,ACC,Oklahoma State,1,0.0,0.0,0.0,3.0,22.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,-5650, Team,,Clemson,ACC,Oklahoma State,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0
+18,4875861,Ayo Adeyi,RB,Oklahoma State,Big 12,Clemson,0,2.0,11.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5083747,Justin Bowick,WR,Oklahoma State,Big 12,Clemson,0,0.0,0.0,0.0,2.0,17.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5148787,Wyatt Young,WR,Oklahoma State,Big 12,Clemson,0,1.0,2.0,0.0,4.0,38.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5149007,Miles Coleman,WR,Oklahoma State,Big 12,Clemson,0,0.0,0.0,0.0,5.0,63.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5219835,Oscar Hammond,TE,Oklahoma State,Big 12,Clemson,0,0.0,0.0,0.0,3.0,12.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5258016,Caleb Hawkins,RB,Oklahoma State,Big 12,Clemson,0,19.0,137.0,2.0,4.0,38.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5291690,Broderick Vehrs,QB,Oklahoma State,Big 12,Clemson,0,10.0,9.0,0.0,0.0,0.0,0.0,18.0,27.0,168.0,2.0,0.0,0.0
+18,5390453,William Mason,RB,Oklahoma State,Big 12,Clemson,0,10.0,94.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,-7029, Team,,Oklahoma State,Big 12,Clemson,0,1.0,-2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,4922988,Jamari Johnson,TE,Oregon,Big Ten,Houston,1,2.0,-1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5079519,Jeremiah McClellan,WR,Oregon,Big Ten,Houston,1,0.0,0.0,0.0,8.0,128.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0
+18,5079572,Dylan Raiola,QB,Oregon,Big Ten,Houston,1,2.0,-6.0,0.0,0.0,0.0,0.0,23.0,36.0,292.0,1.0,0.0,0.0
+18,5141423,Jordon Davison,RB,Oregon,Big Ten,Houston,1,9.0,26.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5141499,Dierre Hill Jr.,RB,Oregon,Big Ten,Houston,1,13.0,62.0,0.0,1.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5141586,Dakorien Moore,WR,Oregon,Big Ten,Houston,1,0.0,0.0,0.0,6.0,38.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5158939,Tradarian Ball,RB,Oregon,Big Ten,Houston,1,4.0,21.0,1.0,1.0,7.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5158995,Jalen Lott,WR,Oregon,Big Ten,Houston,1,0.0,0.0,0.0,4.0,93.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5159026,Kendre Harrison,TE,Oregon,Big Ten,Houston,1,0.0,0.0,0.0,2.0,15.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5198506,Brandon Smith,RB,Oregon,Big Ten,Houston,1,7.0,25.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5201878,Andrew Olesh,TE,Oregon,Big Ten,Houston,1,0.0,0.0,0.0,1.0,9.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,-7045, Team,,Oregon,Big Ten,Houston,1,1.0,-2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,4816098,Makhi Hughes,RB,Houston,Big 12,Oregon,0,19.0,107.0,1.0,2.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,4879567,Trent Walker,WR,Houston,Big 12,Oregon,0,0.0,0.0,0.0,1.0,14.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5077060,Amare Thomas,WR,Houston,Big 12,Oregon,0,0.0,0.0,0.0,7.0,39.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5120299,Patrick Overmyer,TE,Houston,Big 12,Oregon,0,0.0,0.0,0.0,4.0,78.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5146728,Koby Young,WR,Houston,Big 12,Oregon,0,1.0,-1.0,0.0,3.0,62.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5149563,DJ Butler,RB,Houston,Big 12,Oregon,0,9.0,52.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5159035,Keisean Henderson,QB,Houston,Big 12,Oregon,0,9.0,5.0,0.0,1.0,-4.0,0.0,18.0,32.0,192.0,0.0,2.0,1.0
+18,-6175, Team,,Houston,Big 12,Oregon,0,1.0,-1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 18,4433829,Mitch Griffis,QB,East Carolina,American Athletic,South Carolina,0,8.0,-1.0,0.0,0.0,0.0,0.0,18.0,34.0,301.0,1.0,0.0,0.0
 18,4870770,Nathaniel Joseph,WR,East Carolina,American Athletic,South Carolina,0,2.0,13.0,0.0,5.0,85.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 18,4911906,Kanen Hamlett,TE,East Carolina,American Athletic,South Carolina,0,0.0,0.0,0.0,2.0,16.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
