@@ -3339,6 +3339,21 @@ date,pid,name,team,stat,rule,first_side,first_line,last_side,last_line,last_pw,l
 2026-12-30,5124612,VJ Edgecombe,PHI,pr,R1,U,20.5,U,21.5,0.5681,2,34.3,False,,12.0,False,1.0,1.0,-1.0,-1.0
 2026-12-30,5124612,VJ Edgecombe,PHI,pr,R3,U,20.5,U,21.5,0.5681,2,34.3,False,,12.0,False,1.0,1.0,-1.0,-1.0
 2026-12-30,5124612,VJ Edgecombe,PHI,pra,R1,U,24.5,U,26.5,0.5859,2,34.3,False,,14.0,False,1.0,1.0,-2.0,-2.0
+2026-12-30,4684740,Amen Thompson,HOU,pr,R1,U,23.5,U,25.5,0.5923,2,34.1,False,,22.0,False,1.0,1.0,-2.0,-2.0
+2026-12-30,4684740,Amen Thompson,HOU,pr,R3,U,23.5,U,25.5,0.5923,2,34.1,False,,22.0,False,1.0,1.0,-2.0,-2.0
+2026-12-30,4997536,Gui Santos,GS,pra,R3,U,18.5,O,18.5,0.5384,2,26.6,False,,24.0,False,1.0,0.0,,-0.0
+2026-12-30,4432639,Jabari Smith Jr.,HOU,pa,R1,U,16.5,U,18.5,0.7187,2,28.5,False,,31.0,False,0.0,0.0,-2.0,-2.0
+2026-12-30,4432639,Jabari Smith Jr.,HOU,pr,R1,U,20.5,U,22.5,0.6833,2,28.5,False,,30.0,False,0.0,0.0,-2.0,-2.0
+2026-12-30,4432639,Jabari Smith Jr.,HOU,pra,R1,U,22.5,U,24.5,0.6997,2,28.5,False,,33.0,False,0.0,0.0,-2.0,-2.0
+2026-12-30,4432639,Jabari Smith Jr.,HOU,pts,R1,U,14.5,U,15.5,0.6435,2,28.5,False,,28.0,False,0.0,0.0,-1.0,-1.0
+2026-12-30,4432639,Jabari Smith Jr.,HOU,ra,R1,U,7.5,U,8.0,0.5614,2,28.5,False,,5.0,False,1.0,1.0,-0.5,-0.5
+2026-12-30,4432639,Jabari Smith Jr.,HOU,reb,R1,U,6.5,U,6.5,0.6212,2,28.5,False,,2.0,False,1.0,1.0,0.0,-0.0
+2026-12-30,2990992,Marcus Smart,HOU,pa,R1,U,13.5,U,14.5,0.6938,2,22.8,False,,12.0,False,1.0,1.0,-1.0,-1.0
+2026-12-30,2990992,Marcus Smart,HOU,pr,R1,U,12.5,U,13.5,0.6724,2,22.8,False,,13.0,False,1.0,0.0,-1.0,-1.0
+2026-12-30,2990992,Marcus Smart,HOU,pra,R1,U,16.5,U,17.5,0.7009,2,22.8,False,,15.0,False,1.0,1.0,-1.0,-1.0
+2026-12-30,2990992,Marcus Smart,HOU,pts,R1,U,9.5,U,10.5,0.6582,2,22.8,False,,10.0,False,1.0,0.0,-1.0,-1.0
+2026-12-30,2990992,Marcus Smart,HOU,ra,R1,U,7.0,U,7.0,0.7484,0,21.3,True,,5.0,False,1.0,1.0,0.0,-0.0
+2026-12-30,5175737,Yaxel Lendeborg,GS,pa,R3,O,22.5,O,23.5,0.5765,2,35.1,False,,21.0,False,0.0,0.0,1.0,1.0
 2026-12-30,3157465,Duncan Robinson,DET,pra,R3,U,20.5,U,20.5,0.5431,3,30.3,True,,12.0,False,1.0,1.0,0.0,-0.0
 2026-12-30,4437244,Jalen Green,NO,fg3m,R2,O,1.5,O,1.5,0.6365,2,30.9,False,,2.0,False,1.0,1.0,0.0,0.0
 2026-12-30,4437244,Jalen Green,NO,pts,R3,U,16.5,U,16.5,0.5519,2,30.9,True,,19.0,False,0.0,0.0,0.0,-0.0
@@ -3364,3 +3379,4 @@ date,pid,name,team,stat,rule,first_side,first_line,last_side,last_line,last_pw,l
 2026-12-30,3133602,Svi Mykhailiuk,UTAH,pra,R3,O,11.5,O,11.5,0.5063,2,22.3,True,,32.0,False,1.0,1.0,0.0,0.0
 2026-12-30,4431678,Tyrese Maxey,PHI,pra,R3,U,37.5,U,37.5,0.5645,2,35.3,True,,47.0,False,0.0,0.0,0.0,-0.0
 2026-12-30,5124612,VJ Edgecombe,PHI,pra,R3,U,26.5,U,26.5,0.5859,2,34.3,True,,14.0,False,1.0,1.0,0.0,-0.0
+2026-12-30,4711272,Reed Sheppard,HOU,pr,R3,O,13.5,O,13.5,0.5315,2,23.6,True,,17.0,False,1.0,1.0,0.0,0.0
