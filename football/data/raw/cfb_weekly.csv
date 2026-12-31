@@ -20756,6 +20756,56 @@ week,playerId,player,position,team,conference,opponent,home,carries,rushing_yard
 18,5149563,DJ Butler,RB,Houston,Big 12,Oregon,0,9.0,52.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 18,5159035,Keisean Henderson,QB,Houston,Big 12,Oregon,0,9.0,5.0,0.0,1.0,-4.0,0.0,18.0,32.0,192.0,0.0,2.0,1.0
 18,-6175, Team,,Houston,Big 12,Oregon,0,1.0,-1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,4685269,Jovantae Barnes,RB,Kentucky,SEC,Penn State,1,15.0,91.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,4699866,Nic Anderson,WR,Kentucky,SEC,Penn State,1,0.0,0.0,0.0,2.0,32.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,4826637,Henry Boyer,TE,Kentucky,SEC,Penn State,1,0.0,0.0,0.0,4.0,26.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5123048,Jason Patterson,RB,Kentucky,SEC,Penn State,1,10.0,37.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5164333,Brennen Ward,QB,Kentucky,SEC,Penn State,1,1.0,4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5212635,Mikkel Skinner,TE,Kentucky,SEC,Penn State,1,1.0,0.0,0.0,2.0,5.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5215172,Kenny Darby,WR,Kentucky,SEC,Penn State,1,0.0,0.0,0.0,2.0,11.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5224388,Shane Carr,WR,Kentucky,SEC,Penn State,1,0.0,0.0,0.0,3.0,23.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5243671,Brock Coffman,WR,Kentucky,SEC,Penn State,1,0.0,0.0,0.0,1.0,18.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5244730,Matt Ponatoski,QB,Kentucky,SEC,Penn State,1,3.0,-21.0,0.0,0.0,0.0,0.0,14.0,39.0,115.0,0.0,2.0,1.0
+18,4801299,Rocco Becht,QB,Penn State,Big Ten,Kentucky,0,6.0,21.0,1.0,0.0,0.0,0.0,8.0,10.0,134.0,1.0,1.0,1.0
+18,4869519,Gabe Burkle,TE,Penn State,Big Ten,Kentucky,0,0.0,0.0,0.0,2.0,10.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,4870608,Benjamin Brahmer,TE,Penn State,Big Ten,Kentucky,0,0.0,0.0,0.0,9.0,161.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0
+18,5077502,Carson Hansen,RB,Penn State,Big Ten,Kentucky,0,11.0,24.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5079577,Quinton Martin Jr.,RB,Penn State,Big Ten,Kentucky,0,3.0,55.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5121541,Cam Wallace,RB,Penn State,Big Ten,Kentucky,0,2.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5148535,Brett Eskildsen,WR,Penn State,Big Ten,Kentucky,0,0.0,0.0,0.0,3.0,36.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5164316,Alex Manske,QB,Penn State,Big Ten,Kentucky,0,9.0,16.0,0.0,0.0,0.0,0.0,6.0,16.0,73.0,1.0,1.0,0.0
+18,5296212,Zay Robinson,WR,Penn State,Big Ten,Kentucky,0,1.0,5.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,-7088, Team,,Penn State,Big Ten,Kentucky,0,1.0,-4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,4819226,Brody Foley,TE,Louisville,ACC,Auburn,0,0.0,0.0,0.0,1.0,20.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,4836476,Davin Wydner,QB,Louisville,ACC,Auburn,0,4.0,38.0,0.0,0.0,0.0,0.0,4.0,6.0,53.0,0.0,0.0,1.0
+18,4923046,Keyjuan Brown,RB,Louisville,ACC,Auburn,0,12.0,58.0,1.0,4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+18,5077877,Justyn Reid,TE,Louisville,ACC,Auburn,0,0.0,0.0,0.0,2.0,25.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5078049,T.J. McWilliams,WR,Louisville,ACC,Auburn,0,0.0,0.0,0.0,2.0,15.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5079590,Dylan Mesman,TE,Louisville,ACC,Auburn,0,0.0,0.0,0.0,1.0,5.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5085609,Treyshun Hurry,WR,Louisville,ACC,Auburn,0,0.0,0.0,0.0,6.0,89.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5086096,Lawayne McCoy,WR,Louisville,ACC,Auburn,0,0.0,0.0,0.0,2.0,18.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5141420,Marquise Davis,RB,Louisville,ACC,Auburn,0,4.0,9.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5144023,Jackson Voth,WR,Louisville,ACC,Auburn,0,0.0,0.0,0.0,6.0,56.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5158996,Briggs Cherry,QB,Louisville,ACC,Auburn,0,2.0,-3.0,0.0,0.0,0.0,0.0,22.0,29.0,180.0,1.0,0.0,0.0
+18,5210046,Marlon Harbin,WR,Louisville,ACC,Auburn,0,0.0,0.0,0.0,1.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5224791,Brycen Scott,,Louisville,ACC,Auburn,0,0.0,0.0,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5296136,Braxton Jennings,RB,Louisville,ACC,Auburn,0,6.0,18.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,4685414,Jake Johnson,TE,Auburn,SEC,Louisville,1,0.0,0.0,0.0,3.0,27.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,4870642,Jeremiah Cobb,RB,Auburn,SEC,Louisville,1,15.0,107.0,0.0,1.0,4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,4880272,Byrum Brown,QB,Auburn,SEC,Louisville,1,22.0,204.0,2.0,0.0,0.0,0.0,19.0,26.0,179.0,3.0,0.0,0.0
+18,5079382,Jonathan Echols,TE,Auburn,SEC,Louisville,1,0.0,0.0,0.0,2.0,38.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5081367,Chas Nimrod,WR,Auburn,SEC,Louisville,1,0.0,0.0,0.0,3.0,52.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5088774,Hudson Kaak,,Auburn,SEC,Louisville,1,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,20.0,0.0,0.0,0.0
+18,5121879,Keshaun Singleton,WR,Auburn,SEC,Louisville,1,0.0,0.0,0.0,8.0,59.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5184165,Nykahi Davenport,RB,Auburn,SEC,Louisville,1,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5209337,DeShawn Spencer,WR,Auburn,SEC,Louisville,1,0.0,0.0,0.0,4.0,39.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5209679,Jeremiah Koger,WR,Auburn,SEC,Louisville,1,0.0,0.0,0.0,2.0,22.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5210501,Tristan Ti'a,QB,Auburn,SEC,Louisville,1,0.0,0.0,0.0,0.0,0.0,0.0,4.0,5.0,49.0,1.0,0.0,0.0
+18,5216510,Kory Pettigrew,WR,Auburn,SEC,Louisville,1,2.0,19.0,0.0,1.0,7.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5217041,Omar Mabson Ii,RB,Auburn,SEC,Louisville,1,5.0,11.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5294521,Cody Sigler,,Auburn,SEC,Louisville,1,1.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5296027,Christian Neptune,WR,Auburn,SEC,Louisville,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0
+18,-5275, Team,,Auburn,SEC,Louisville,1,2.0,-5.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 18,4433829,Mitch Griffis,QB,East Carolina,American Athletic,South Carolina,0,8.0,-1.0,0.0,0.0,0.0,0.0,18.0,34.0,301.0,1.0,0.0,0.0
 18,4870770,Nathaniel Joseph,WR,East Carolina,American Athletic,South Carolina,0,2.0,13.0,0.0,5.0,85.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 18,4911906,Kanen Hamlett,TE,East Carolina,American Athletic,South Carolina,0,0.0,0.0,0.0,2.0,16.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
