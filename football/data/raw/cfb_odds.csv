@@ -1,267 +1,446 @@
 ts,event,commence,game,home,away,player,stat,book,line,over,under
-2026-12-30T02:36:35+00:00,bf2ce709283431569460ec0071bc947b,2026-12-30T16:30:00Z,Louisville @ Auburn,Auburn,Louisville,Byrum Brown,passY,fanduel,193.5,-114,-114
-2026-12-30T02:36:35+00:00,bf2ce709283431569460ec0071bc947b,2026-12-30T16:30:00Z,Louisville @ Auburn,Auburn,Louisville,TreyShun Hurry,recY,fanduel,40.5,-112,-118
-2026-12-30T02:36:35+00:00,bf2ce709283431569460ec0071bc947b,2026-12-30T16:30:00Z,Louisville @ Auburn,Auburn,Louisville,Chas Nimrod,recY,fanduel,45.5,-114,-114
-2026-12-30T02:36:35+00:00,bf2ce709283431569460ec0071bc947b,2026-12-30T16:30:00Z,Louisville @ Auburn,Auburn,Louisville,Keshaun Singleton,recY,fanduel,67.5,-114,-114
-2026-12-30T02:36:35+00:00,bf2ce709283431569460ec0071bc947b,2026-12-30T16:30:00Z,Louisville @ Auburn,Auburn,Louisville,DeShawn Spencer,recY,fanduel,24.5,-114,-114
-2026-12-30T02:36:35+00:00,bf2ce709283431569460ec0071bc947b,2026-12-30T16:30:00Z,Louisville @ Auburn,Auburn,Louisville,Jackson Voth,recY,fanduel,20.5,-114,-114
-2026-12-30T02:36:35+00:00,bf2ce709283431569460ec0071bc947b,2026-12-30T16:30:00Z,Louisville @ Auburn,Auburn,Louisville,Lawayne McCoy,recY,fanduel,56.5,-114,-114
-2026-12-30T02:36:35+00:00,bf2ce709283431569460ec0071bc947b,2026-12-30T16:30:00Z,Louisville @ Auburn,Auburn,Louisville,Lawayne McCoy,rec,fanduel,4.5,124,-166
-2026-12-30T02:36:35+00:00,bf2ce709283431569460ec0071bc947b,2026-12-30T16:30:00Z,Louisville @ Auburn,Auburn,Louisville,Keshaun Singleton,rec,fanduel,5.5,116,-154
-2026-12-30T02:36:35+00:00,bf2ce709283431569460ec0071bc947b,2026-12-30T16:30:00Z,Louisville @ Auburn,Auburn,Louisville,Jackson Voth,rec,fanduel,2.5,-102,-130
-2026-12-30T02:36:35+00:00,bf2ce709283431569460ec0071bc947b,2026-12-30T16:30:00Z,Louisville @ Auburn,Auburn,Louisville,TreyShun Hurry,rec,fanduel,4.5,106,-140
-2026-12-30T02:36:35+00:00,bf2ce709283431569460ec0071bc947b,2026-12-30T16:30:00Z,Louisville @ Auburn,Auburn,Louisville,Chas Nimrod,rec,fanduel,3.5,-130,-102
-2026-12-30T02:36:35+00:00,bf2ce709283431569460ec0071bc947b,2026-12-30T16:30:00Z,Louisville @ Auburn,Auburn,Louisville,DeShawn Spencer,rec,fanduel,2.5,116,-154
-2026-12-30T02:36:35+00:00,bf2ce709283431569460ec0071bc947b,2026-12-30T16:30:00Z,Louisville @ Auburn,Auburn,Louisville,Byrum Brown,rushY,fanduel,87.5,-114,-114
-2026-12-30T02:36:35+00:00,bf2ce709283431569460ec0071bc947b,2026-12-30T16:30:00Z,Louisville @ Auburn,Auburn,Louisville,Marquise Davis,rushY,fanduel,25.5,-114,-114
-2026-12-30T02:36:35+00:00,bf2ce709283431569460ec0071bc947b,2026-12-30T16:30:00Z,Louisville @ Auburn,Auburn,Louisville,Omar Mabson II,rushY,fanduel,23.5,-114,-114
-2026-12-30T02:36:35+00:00,bf2ce709283431569460ec0071bc947b,2026-12-30T16:30:00Z,Louisville @ Auburn,Auburn,Louisville,Jeremiah Cobb,rushY,fanduel,41.5,-114,-114
-2026-12-30T02:36:35+00:00,bf2ce709283431569460ec0071bc947b,2026-12-30T16:30:00Z,Louisville @ Auburn,Auburn,Louisville,Keyjuan Brown,rushY,fanduel,51.5,-118,-112
-2026-12-30T02:36:35+00:00,bf2ce709283431569460ec0071bc947b,2026-12-30T16:30:00Z,Louisville @ Auburn,Auburn,Louisville,Byrum Brown,passY,williamhill_us,195.5,-114,
-2026-12-30T02:36:35+00:00,bf2ce709283431569460ec0071bc947b,2026-12-30T16:30:00Z,Louisville @ Auburn,Auburn,Louisville,DeShawn Spencer,recY,williamhill_us,25.5,-115,
-2026-12-30T02:36:35+00:00,bf2ce709283431569460ec0071bc947b,2026-12-30T16:30:00Z,Louisville @ Auburn,Auburn,Louisville,Jackson Voth,recY,williamhill_us,20.5,-117,
-2026-12-30T02:36:35+00:00,bf2ce709283431569460ec0071bc947b,2026-12-30T16:30:00Z,Louisville @ Auburn,Auburn,Louisville,Chas Nimrod,recY,williamhill_us,46.5,-117,
-2026-12-30T02:36:35+00:00,bf2ce709283431569460ec0071bc947b,2026-12-30T16:30:00Z,Louisville @ Auburn,Auburn,Louisville,Keshaun Singleton,recY,williamhill_us,68.5,-115,
-2026-12-30T02:36:35+00:00,bf2ce709283431569460ec0071bc947b,2026-12-30T16:30:00Z,Louisville @ Auburn,Auburn,Louisville,Lawayne McCoy,recY,williamhill_us,56.5,-117,
-2026-12-30T02:36:35+00:00,bf2ce709283431569460ec0071bc947b,2026-12-30T16:30:00Z,Louisville @ Auburn,Auburn,Louisville,TreyShun Hurry,recY,williamhill_us,41.5,-115,
-2026-12-30T02:36:35+00:00,bf2ce709283431569460ec0071bc947b,2026-12-30T16:30:00Z,Louisville @ Auburn,Auburn,Louisville,Lawayne McCoy,rec,williamhill_us,4.5,117,
-2026-12-30T02:36:35+00:00,bf2ce709283431569460ec0071bc947b,2026-12-30T16:30:00Z,Louisville @ Auburn,Auburn,Louisville,Chas Nimrod,rec,williamhill_us,3.5,-134,
-2026-12-30T02:36:35+00:00,bf2ce709283431569460ec0071bc947b,2026-12-30T16:30:00Z,Louisville @ Auburn,Auburn,Louisville,Keshaun Singleton,rec,williamhill_us,5.5,115,
-2026-12-30T02:36:35+00:00,bf2ce709283431569460ec0071bc947b,2026-12-30T16:30:00Z,Louisville @ Auburn,Auburn,Louisville,TreyShun Hurry,rec,williamhill_us,4.5,121,
-2026-12-30T02:36:35+00:00,bf2ce709283431569460ec0071bc947b,2026-12-30T16:30:00Z,Louisville @ Auburn,Auburn,Louisville,DeShawn Spencer,rec,williamhill_us,2.5,115,
-2026-12-30T02:36:35+00:00,bf2ce709283431569460ec0071bc947b,2026-12-30T16:30:00Z,Louisville @ Auburn,Auburn,Louisville,Marquise Davis,rushY,williamhill_us,26.5,-114,
-2026-12-30T02:36:35+00:00,bf2ce709283431569460ec0071bc947b,2026-12-30T16:30:00Z,Louisville @ Auburn,Auburn,Louisville,Omar Mabson II,rushY,williamhill_us,23.5,-117,
-2026-12-30T02:36:35+00:00,bf2ce709283431569460ec0071bc947b,2026-12-30T16:30:00Z,Louisville @ Auburn,Auburn,Louisville,Byrum Brown,rushY,williamhill_us,87.5,-114,
-2026-12-30T02:36:35+00:00,bf2ce709283431569460ec0071bc947b,2026-12-30T16:30:00Z,Louisville @ Auburn,Auburn,Louisville,Keyjuan Brown,rushY,williamhill_us,52.5,-122,
-2026-12-30T02:36:35+00:00,bf2ce709283431569460ec0071bc947b,2026-12-30T16:30:00Z,Louisville @ Auburn,Auburn,Louisville,Jeremiah Cobb,rushY,williamhill_us,42.5,-114,
-2026-12-30T02:36:35+00:00,bf2ce709283431569460ec0071bc947b,2026-12-30T16:30:00Z,Louisville @ Auburn,Auburn,Louisville,Byrum Brown,passY,underdog,193.5,-137,-137
-2026-12-30T02:36:35+00:00,bf2ce709283431569460ec0071bc947b,2026-12-30T16:30:00Z,Louisville @ Auburn,Auburn,Louisville,Jeremiah Cobb,recY,underdog,8.5,-137,
-2026-12-30T02:36:35+00:00,bf2ce709283431569460ec0071bc947b,2026-12-30T16:30:00Z,Louisville @ Auburn,Auburn,Louisville,Lawayne McCoy,recY,underdog,56.5,-137,-137
-2026-12-30T02:36:35+00:00,bf2ce709283431569460ec0071bc947b,2026-12-30T16:30:00Z,Louisville @ Auburn,Auburn,Louisville,TreyShun Hurry,recY,underdog,40.5,-137,-137
-2026-12-30T02:36:35+00:00,bf2ce709283431569460ec0071bc947b,2026-12-30T16:30:00Z,Louisville @ Auburn,Auburn,Louisville,Chas Nimrod,recY,underdog,45.5,-137,-137
-2026-12-30T02:36:35+00:00,bf2ce709283431569460ec0071bc947b,2026-12-30T16:30:00Z,Louisville @ Auburn,Auburn,Louisville,Jackson Voth,recY,underdog,20.5,-137,-137
-2026-12-30T02:36:35+00:00,bf2ce709283431569460ec0071bc947b,2026-12-30T16:30:00Z,Louisville @ Auburn,Auburn,Louisville,Keshaun Singleton,recY,underdog,67.5,-137,-137
-2026-12-30T02:36:35+00:00,bf2ce709283431569460ec0071bc947b,2026-12-30T16:30:00Z,Louisville @ Auburn,Auburn,Louisville,DeShawn Spencer,recY,underdog,24.5,-137,-137
-2026-12-30T02:36:35+00:00,bf2ce709283431569460ec0071bc947b,2026-12-30T16:30:00Z,Louisville @ Auburn,Auburn,Louisville,Jeremiah Cobb,rec,underdog,1.5,-137,
-2026-12-30T02:36:35+00:00,bf2ce709283431569460ec0071bc947b,2026-12-30T16:30:00Z,Louisville @ Auburn,Auburn,Louisville,Byrum Brown,rushY,underdog,87.5,-137,-137
-2026-12-30T02:36:35+00:00,bf2ce709283431569460ec0071bc947b,2026-12-30T16:30:00Z,Louisville @ Auburn,Auburn,Louisville,Keyjuan Brown,rushY,underdog,51.5,-137,-137
-2026-12-30T02:36:35+00:00,bf2ce709283431569460ec0071bc947b,2026-12-30T16:30:00Z,Louisville @ Auburn,Auburn,Louisville,Marquise Davis,rushY,underdog,25.5,-137,-137
-2026-12-30T02:36:35+00:00,bf2ce709283431569460ec0071bc947b,2026-12-30T16:30:00Z,Louisville @ Auburn,Auburn,Louisville,Omar Mabson II,rushY,underdog,23.5,-137,-137
-2026-12-30T02:36:35+00:00,bf2ce709283431569460ec0071bc947b,2026-12-30T16:30:00Z,Louisville @ Auburn,Auburn,Louisville,Jeremiah Cobb,rushY,underdog,41.5,-137,-137
-2026-12-30T02:36:35+00:00,2e4a59a16f781cbe48729602229c826b,2026-12-30T20:00:00Z,Penn State @ Kentucky,Kentucky,Penn State,Rocco Becht,passY,fanduel,172.5,-114,-114
-2026-12-30T02:36:35+00:00,2e4a59a16f781cbe48729602229c826b,2026-12-30T20:00:00Z,Penn State @ Kentucky,Kentucky,Penn State,Benjamin Brahmer,recY,fanduel,32.5,-114,-114
-2026-12-30T02:36:35+00:00,2e4a59a16f781cbe48729602229c826b,2026-12-30T20:00:00Z,Penn State @ Kentucky,Kentucky,Penn State,Cam Wallace,rushY,fanduel,43.5,-114,-114
-2026-12-30T02:36:35+00:00,2e4a59a16f781cbe48729602229c826b,2026-12-30T20:00:00Z,Penn State @ Kentucky,Kentucky,Penn State,Carson Hansen,rushY,fanduel,52.5,-114,-114
-2026-12-30T02:36:35+00:00,2e4a59a16f781cbe48729602229c826b,2026-12-30T20:00:00Z,Penn State @ Kentucky,Kentucky,Penn State,Rocco Becht,passY,williamhill_us,173.5,-115,
-2026-12-30T02:36:35+00:00,2e4a59a16f781cbe48729602229c826b,2026-12-30T20:00:00Z,Penn State @ Kentucky,Kentucky,Penn State,Benjamin Brahmer,recY,williamhill_us,33.5,-113,
-2026-12-30T02:36:35+00:00,2e4a59a16f781cbe48729602229c826b,2026-12-30T20:00:00Z,Penn State @ Kentucky,Kentucky,Penn State,Cam Wallace,rushY,williamhill_us,44.5,-114,
-2026-12-30T02:36:35+00:00,2e4a59a16f781cbe48729602229c826b,2026-12-30T20:00:00Z,Penn State @ Kentucky,Kentucky,Penn State,Carson Hansen,rushY,williamhill_us,53.5,-113,
-2026-12-30T02:36:35+00:00,2e4a59a16f781cbe48729602229c826b,2026-12-30T20:00:00Z,Penn State @ Kentucky,Kentucky,Penn State,Rocco Becht,passY,underdog,172.5,-137,-137
-2026-12-30T02:36:35+00:00,2e4a59a16f781cbe48729602229c826b,2026-12-30T20:00:00Z,Penn State @ Kentucky,Kentucky,Penn State,Brett Eskildsen,recY,underdog,38.5,-137,
-2026-12-30T02:36:35+00:00,2e4a59a16f781cbe48729602229c826b,2026-12-30T20:00:00Z,Penn State @ Kentucky,Kentucky,Penn State,Nic Anderson,recY,underdog,21.5,-137,
-2026-12-30T02:36:35+00:00,2e4a59a16f781cbe48729602229c826b,2026-12-30T20:00:00Z,Penn State @ Kentucky,Kentucky,Penn State,Benjamin Brahmer,recY,underdog,32.5,-137,-137
-2026-12-30T02:36:35+00:00,2e4a59a16f781cbe48729602229c826b,2026-12-30T20:00:00Z,Penn State @ Kentucky,Kentucky,Penn State,Gabe Burkle,recY,underdog,12.5,-137,
-2026-12-30T02:36:35+00:00,2e4a59a16f781cbe48729602229c826b,2026-12-30T20:00:00Z,Penn State @ Kentucky,Kentucky,Penn State,Kenny Darby,rec,underdog,4.5,-137,
-2026-12-30T02:36:35+00:00,2e4a59a16f781cbe48729602229c826b,2026-12-30T20:00:00Z,Penn State @ Kentucky,Kentucky,Penn State,Cam Wallace,rushY,underdog,43.5,-137,-137
-2026-12-30T02:36:35+00:00,2e4a59a16f781cbe48729602229c826b,2026-12-30T20:00:00Z,Penn State @ Kentucky,Kentucky,Penn State,Carson Hansen,rushY,underdog,52.5,-137,-137
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Devon Dampier,passY,fanduel,254.5,-114,-114
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Darian Mensah,passY,fanduel,300.5,-114,-114
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Vandrevius Jacobs,recY,fanduel,12.5,-112,-118
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Malachi Toney,recY,fanduel,122.5,-114,-114
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Cooper Barkate,recY,fanduel,45.5,-112,-118
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Wayshawn Parker,recY,fanduel,19.5,-114,-114
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Hunter Andrews,recY,fanduel,6.5,-114,-114
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Elija Lofton,recY,fanduel,31.5,-114,-114
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Noah Bennee,recY,fanduel,25.5,-114,-114
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Daniel Bray,recY,fanduel,8.5,-114,-114
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Mark Fletcher Jr.,recY,fanduel,14.5,-120,-110
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Braden Pegan,recY,fanduel,80.5,-114,-114
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Larry Simmons,recY,fanduel,22.5,-114,-114
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Creed Whittemore,recY,fanduel,39.5,-114,-114
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Ricky Johnson,recY,fanduel,14.5,-114,-114
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Javian Mallory,recY,fanduel,7.5,-114,-114
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Daylyn Upshaw,recY,fanduel,24.5,-118,-112
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Vandrevius Jacobs,rec,fanduel,1.5,162,-220
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Cooper Barkate,rec,fanduel,4.5,112,-148
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Wayshawn Parker,rec,fanduel,2.5,-130,-102
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Malachi Toney,rec,fanduel,10.5,-102,-130
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Noah Bennee,rec,fanduel,1.5,-172,128
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Creed Whittemore,rec,fanduel,3.5,134,-180
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Javian Mallory,rec,fanduel,1.5,116,-154
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Elija Lofton,rec,fanduel,3.5,116,-154
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Mark Fletcher Jr.,rec,fanduel,2.5,-102,-130
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Braden Pegan,rec,fanduel,4.5,-158,118
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Larry Simmons,rec,fanduel,2.5,134,-180
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Ricky Johnson,rec,fanduel,1.5,168,-230
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Daylyn Upshaw,rec,fanduel,2.5,122,-162
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Daniel Bray,rec,fanduel,1.5,-114,-114
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Hunter Andrews,rec,fanduel,1.5,172,-235
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Javian Mallory,rushY,fanduel,12.5,-114,-114
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Daniel Bray,rushY,fanduel,11.5,-114,-114
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Mark Fletcher Jr.,rushY,fanduel,54.5,-114,-114
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Devon Dampier,rushY,fanduel,69.5,-114,-114
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Wayshawn Parker,rushY,fanduel,50.5,-114,-114
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Darian Mensah,rushY,fanduel,12.5,-114,-114
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Devon Dampier,passY,betmgm,256.5,-115,-115
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Darian Mensah,passY,betmgm,307.5,-115,-115
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Wayshawn Parker,recY,betmgm,21.5,-120,-111
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Noah Bennee,recY,betmgm,26.5,-115,-115
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Daylyn Upshaw,recY,betmgm,26.5,-120,-111
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Elija Lofton,recY,betmgm,32.5,-115,-115
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Larry Simmons,recY,betmgm,24.5,-115,-115
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Creed Whittemore,recY,betmgm,47.5,-115,-115
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Vandrevius Jacobs,recY,betmgm,11.5,-115,-115
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Braden Pegan,recY,betmgm,87.5,-115,-115
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Mark Fletcher Jr.,recY,betmgm,15.5,-115,-115
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Malachi Toney,recY,betmgm,128.5,-115,-115
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Cooper Barkate,recY,betmgm,55.5,-115,-115
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Devon Dampier,rushY,betmgm,69.5,-115,-115
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Wayshawn Parker,rushY,betmgm,50.5,-115,-115
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Mark Fletcher Jr.,rushY,betmgm,55.5,-115,-115
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Darian Mensah,passY,williamhill_us,302.5,-115,-114
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Devon Dampier,passY,williamhill_us,256.5,-114,-115
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Vandrevius Jacobs,recY,williamhill_us,11.5,-114,-115
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Malachi Toney,recY,williamhill_us,124.5,-114,-115
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Mark Fletcher Jr.,recY,williamhill_us,15.5,-115,-114
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Braden Pegan,recY,williamhill_us,83.5,-115,-114
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Daniel Bray,recY,williamhill_us,8.5,-113,-118
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Cooper Barkate,recY,williamhill_us,47.5,-108,-125
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Creed Whittemore,recY,williamhill_us,40.5,-114,-115
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Wayshawn Parker,recY,williamhill_us,20.5,-114,-117
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Larry Simmons,recY,williamhill_us,23.5,-115,-114
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Noah Bennee,recY,williamhill_us,26.5,-113,-117
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Ricky Johnson,recY,williamhill_us,14.5,-113,-118
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Daylyn Upshaw,recY,williamhill_us,26.5,-113,-118
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Javian Mallory,recY,williamhill_us,7.5,-122,-110
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Elija Lofton,recY,williamhill_us,32.5,-113,-117
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Javian Mallory,rec,williamhill_us,1.5,117,-154
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Daylyn Upshaw,rec,williamhill_us,2.5,120,-159
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Creed Whittemore,rec,williamhill_us,2.5,-154,118
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Elija Lofton,rec,williamhill_us,3.5,115,-152
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Mark Fletcher Jr.,rec,williamhill_us,2.5,102,-134
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Wayshawn Parker,rec,williamhill_us,2.5,-134,102
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Braden Pegan,rec,williamhill_us,4.5,-148,111
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Cooper Barkate,rec,williamhill_us,4.5,118,-157
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Malachi Toney,rec,williamhill_us,10.5,103,-136
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Larry Simmons,rec,williamhill_us,2.5,134,-179
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Noah Bennee,rec,williamhill_us,1.5,-164,125
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Javian Mallory,rushY,williamhill_us,11.5,-118,-113
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Darian Mensah,rushY,williamhill_us,12.5,-113,-117
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Devon Dampier,rushY,williamhill_us,69.5,-117,-113
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Mark Fletcher Jr.,rushY,williamhill_us,55.5,-117,-113
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Wayshawn Parker,rushY,williamhill_us,51.5,-113,-117
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Devon Dampier,passY,espnbet,254.5,-120,-110
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Darian Mensah,passY,espnbet,304.5,-110,-120
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Cooper Barkate,recY,espnbet,49.5,-110,-120
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Braden Pegan,recY,espnbet,84.5,-125,-105
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Malachi Toney,recY,espnbet,129.5,-110,-120
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Elija Lofton,recY,espnbet,29.5,-130,100
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Daylyn Upshaw,recY,espnbet,24.5,-130,100
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Creed Whittemore,recY,espnbet,44.5,-105,-125
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Jackson Bennee,recY,espnbet,29.5,100,-130
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Mark Fletcher Jr.,recY,espnbet,15.5,-120,-110
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Wayshawn Parker,recY,espnbet,20.5,-120,-110
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Daniel Bray,recY,espnbet,9.5,-115,-115
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Larry Simmons,recY,espnbet,24.5,-105,-125
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Ricky Johnson,recY,espnbet,14.5,-115,-115
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Vandrevius Jacobs,recY,espnbet,10.5,-135,105
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Javian Mallory,recY,espnbet,9.5,100,-130
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Hunter Andrews,recY,espnbet,6.5,-120,-110
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Malachi Toney,rec,espnbet,10.5,100,-130
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Cooper Barkate,rec,espnbet,4.5,125,-160
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Braden Pegan,rec,espnbet,4.5,-135,105
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Creed Whittemore,rec,espnbet,2.5,-155,120
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Elija Lofton,rec,espnbet,3.5,130,-170
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Mark Fletcher Jr.,rec,espnbet,2.5,100,-130
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Daylyn Upshaw,rec,espnbet,2.5,125,-160
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Wayshawn Parker,rec,espnbet,2.5,-125,-105
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Jackson Bennee,rec,espnbet,1.5,-170,130
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Larry Simmons,rec,espnbet,2.5,135,-180
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Vandrevius Jacobs,rec,espnbet,1.5,160,-220
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Devon Dampier,rushY,espnbet,69.5,-125,-105
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Wayshawn Parker,rushY,espnbet,54.5,-105,-125
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Mark Fletcher Jr.,rushY,espnbet,59.5,-105,-125
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Javian Mallory,rushY,espnbet,14.5,100,-130
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Darian Mensah,rushY,espnbet,13.5,-110,-120
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Darian Mensah,passY,underdog,300.5,-137,-137
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Devon Dampier,passY,underdog,254.5,-137,-137
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Mark Fletcher Jr.,recY,underdog,14.5,-137,-137
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Daniel Bray,recY,underdog,8.5,-137,-137
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Wayshawn Parker,recY,underdog,19.5,-137,-137
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Vandrevius Jacobs,recY,underdog,12.5,-137,-137
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Malachi Toney,recY,underdog,122.5,-137,-137
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Braden Pegan,recY,underdog,80.5,-137,-137
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Daylyn Upshaw,recY,underdog,24.5,-137,-137
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Ricky Johnson,recY,underdog,14.5,-137,-137
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Larry Simmons,recY,underdog,22.5,-137,-137
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Creed Whittemore,recY,underdog,39.5,-137,-137
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Cooper Barkate,recY,underdog,45.5,-137,-137
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Noah Bennee,recY,underdog,25.5,-137,-137
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Hunter Andrews,recY,underdog,6.5,-137,-137
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Elija Lofton,recY,underdog,31.5,-137,-137
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Javian Mallory,recY,underdog,7.5,-137,-137
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Daniel Bray,rec,underdog,1.5,-137,-137
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Darian Mensah,rushY,underdog,12.5,-137,-137
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Devon Dampier,rushY,underdog,69.5,-137,-137
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Mark Fletcher Jr.,rushY,underdog,54.5,-137,-137
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Daniel Bray,rushY,underdog,11.5,-137,-137
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Wayshawn Parker,rushY,underdog,50.5,-137,-137
-2026-12-30T02:36:35+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Javian Mallory,rushY,underdog,12.5,-137,-137
-2026-12-30T02:58:53+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Elija Lofton,recY,prizepicks,33.5,-137,-137
-2026-12-30T02:58:53+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Malachi Toney,recY,prizepicks,122.5,-137,-137
-2026-12-30T02:58:53+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Braden Pegan,recY,prizepicks,84.5,-137,-137
-2026-12-30T02:58:53+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Creed Whittemore,recY,prizepicks,39.5,-137,-137
-2026-12-30T02:58:53+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Wayshawn Parker,recY,prizepicks,20.5,-137,-137
-2026-12-30T02:58:53+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Devon Dampier,rushY,prizepicks,69.5,-137,-137
-2026-12-30T02:58:53+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Braden Pegan,rec,prizepicks,5.0,-137,-137
-2026-12-30T02:58:53+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Darian Mensah,rushY,prizepicks,12.5,-137,-137
-2026-12-30T02:58:53+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Noah Bennee,recY,prizepicks,28.5,-137,-137
-2026-12-30T02:58:53+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Noah Bennee,rec,prizepicks,2.0,-137,-137
-2026-12-30T02:58:53+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Larry Simmons,rec,prizepicks,2.0,-137,-137
-2026-12-30T02:58:53+00:00,bf2ce709283431569460ec0071bc947b,2026-12-30T16:30:00Z,Louisville @ Auburn,Auburn,Louisville,Byrum Brown,rushY,prizepicks,87.5,-137,-137
-2026-12-30T02:58:53+00:00,bf2ce709283431569460ec0071bc947b,2026-12-30T16:30:00Z,Louisville @ Auburn,Auburn,Louisville,DeShawn Spencer,recY,prizepicks,24.5,-137,-137
-2026-12-30T02:58:53+00:00,bf2ce709283431569460ec0071bc947b,2026-12-30T16:30:00Z,Louisville @ Auburn,Auburn,Louisville,Marquise Davis,rushY,prizepicks,25.5,-137,-137
-2026-12-30T02:58:53+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Elija Lofton,rec,prizepicks,3.0,-137,-137
-2026-12-30T02:58:53+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Creed Whittemore,rec,prizepicks,3.0,-137,-137
-2026-12-30T02:58:53+00:00,bf2ce709283431569460ec0071bc947b,2026-12-30T16:30:00Z,Louisville @ Auburn,Auburn,Louisville,Keshaun Singleton,recY,prizepicks,67.5,-137,-137
-2026-12-30T02:58:53+00:00,bf2ce709283431569460ec0071bc947b,2026-12-30T16:30:00Z,Louisville @ Auburn,Auburn,Louisville,Omar Mabson II,rushY,prizepicks,23.5,-137,-137
-2026-12-30T02:58:53+00:00,bf2ce709283431569460ec0071bc947b,2026-12-30T16:30:00Z,Louisville @ Auburn,Auburn,Louisville,Jeremiah Cobb,rushY,prizepicks,41.5,-137,-137
-2026-12-30T02:58:53+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Wayshawn Parker,rushY,prizepicks,50.5,-137,-137
-2026-12-30T02:58:53+00:00,bf2ce709283431569460ec0071bc947b,2026-12-30T16:30:00Z,Louisville @ Auburn,Auburn,Louisville,Byrum Brown,passY,prizepicks,193.5,-137,-137
-2026-12-30T02:58:53+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Darian Mensah,passY,prizepicks,300.5,-137,-137
-2026-12-30T02:58:53+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Larry Simmons,recY,prizepicks,22.5,-137,-137
-2026-12-30T02:58:53+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Daniel Bray,recY,prizepicks,8.5,-137,-137
-2026-12-30T02:58:53+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Javian Mallory,rushY,prizepicks,12.5,-137,-137
-2026-12-30T02:58:53+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Javian Mallory,recY,prizepicks,7.5,-137,-137
-2026-12-30T02:58:53+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Daylyn Upshaw,recY,prizepicks,24.5,-137,-137
-2026-12-30T02:58:53+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Hunter Andrews,recY,prizepicks,6.5,-137,-137
-2026-12-30T02:58:53+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Ricky Johnson,recY,prizepicks,14.5,-137,-137
-2026-12-30T02:58:53+00:00,bf2ce709283431569460ec0071bc947b,2026-12-30T16:30:00Z,Louisville @ Auburn,Auburn,Louisville,Keyjuan Brown,rushY,prizepicks,51.5,-137,-137
-2026-12-30T02:58:53+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Daniel Bray,rushY,prizepicks,11.5,-137,-137
-2026-12-30T02:58:53+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Daniel Bray,rec,prizepicks,1.5,-137,-137
-2026-12-30T02:58:53+00:00,2e4a59a16f781cbe48729602229c826b,2026-12-30T20:00:00Z,Penn State @ Kentucky,Kentucky,Penn State,Rocco Becht,passY,prizepicks,172.5,-137,-137
-2026-12-30T02:58:53+00:00,2e4a59a16f781cbe48729602229c826b,2026-12-30T20:00:00Z,Penn State @ Kentucky,Kentucky,Penn State,Cam Wallace,rushY,prizepicks,43.5,-137,-137
-2026-12-30T02:58:53+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Devon Dampier,passY,prizepicks,250.5,-137,-137
-2026-12-30T02:58:53+00:00,bf2ce709283431569460ec0071bc947b,2026-12-30T16:30:00Z,Louisville @ Auburn,Auburn,Louisville,Jackson Voth,rec,prizepicks,2.5,-137,-137
-2026-12-30T02:58:53+00:00,bf2ce709283431569460ec0071bc947b,2026-12-30T16:30:00Z,Louisville @ Auburn,Auburn,Louisville,Chas Nimrod,recY,prizepicks,45.5,-137,-137
-2026-12-30T02:58:53+00:00,bf2ce709283431569460ec0071bc947b,2026-12-30T16:30:00Z,Louisville @ Auburn,Auburn,Louisville,Jeremiah Cobb,rec,prizepicks,1.5,-137,-137
-2026-12-30T02:58:53+00:00,bf2ce709283431569460ec0071bc947b,2026-12-30T16:30:00Z,Louisville @ Auburn,Auburn,Louisville,Jeremiah Cobb,recY,prizepicks,8.5,-137,-137
-2026-12-30T02:58:53+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Cooper Barkate,recY,prizepicks,49.5,-137,-137
-2026-12-30T02:58:53+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Cooper Barkate,rec,prizepicks,4.0,-137,-137
-2026-12-30T02:58:53+00:00,bf2ce709283431569460ec0071bc947b,2026-12-30T16:30:00Z,Louisville @ Auburn,Auburn,Louisville,Jackson Voth,recY,prizepicks,20.5,-137,-137
-2026-12-30T02:58:53+00:00,bf2ce709283431569460ec0071bc947b,2026-12-30T16:30:00Z,Louisville @ Auburn,Auburn,Louisville,Lawayne McCoy,recY,prizepicks,56.5,-137,-137
-2026-12-30T02:58:53+00:00,2e4a59a16f781cbe48729602229c826b,2026-12-30T20:00:00Z,Penn State @ Kentucky,Kentucky,Penn State,Benjamin Brahmer,recY,prizepicks,32.5,-137,-137
-2026-12-30T02:58:53+00:00,bf2ce709283431569460ec0071bc947b,2026-12-30T16:30:00Z,Louisville @ Auburn,Auburn,Louisville,TreyShun Hurry,recY,prizepicks,40.5,-137,-137
-2026-12-30T02:58:53+00:00,2e4a59a16f781cbe48729602229c826b,2026-12-30T20:00:00Z,Penn State @ Kentucky,Kentucky,Penn State,Carson Hansen,rushY,prizepicks,52.5,-137,-137
-2026-12-30T02:58:53+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Malachi Toney,rec,prizepicks,10.0,-137,-137
-2026-12-30T02:58:53+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Vandrevius Jacobs,recY,prizepicks,12.5,-137,-137
-2026-12-30T02:58:53+00:00,2e4a59a16f781cbe48729602229c826b,2026-12-30T20:00:00Z,Penn State @ Kentucky,Kentucky,Penn State,Nic Anderson,recY,prizepicks,21.5,-137,-137
-2026-12-30T02:58:53+00:00,2e4a59a16f781cbe48729602229c826b,2026-12-30T20:00:00Z,Penn State @ Kentucky,Kentucky,Penn State,Gabe Burkle,recY,prizepicks,12.5,-137,-137
-2026-12-30T02:58:53+00:00,2e4a59a16f781cbe48729602229c826b,2026-12-30T20:00:00Z,Penn State @ Kentucky,Kentucky,Penn State,Kenny Darby,rec,prizepicks,4.5,-137,-137
-2026-12-30T02:58:53+00:00,2e4a59a16f781cbe48729602229c826b,2026-12-30T20:00:00Z,Penn State @ Kentucky,Kentucky,Penn State,Kenny Darby,recY,prizepicks,43.5,-137,-137
-2026-12-30T02:58:53+00:00,2e4a59a16f781cbe48729602229c826b,2026-12-30T20:00:00Z,Penn State @ Kentucky,Kentucky,Penn State,Brett Eskildsen,rec,prizepicks,2.5,-137,-137
-2026-12-30T02:58:53+00:00,2e4a59a16f781cbe48729602229c826b,2026-12-30T20:00:00Z,Penn State @ Kentucky,Kentucky,Penn State,DJ Miller,recY,prizepicks,37.5,-137,-137
-2026-12-30T02:58:53+00:00,2e4a59a16f781cbe48729602229c826b,2026-12-30T20:00:00Z,Penn State @ Kentucky,Kentucky,Penn State,Brett Eskildsen,recY,prizepicks,38.5,-137,-137
-2026-12-30T02:58:53+00:00,2e4a59a16f781cbe48729602229c826b,2026-12-30T20:00:00Z,Penn State @ Kentucky,Kentucky,Penn State,Willie Rodriguez,recY,prizepicks,38.5,-137,-137
-2026-12-30T02:58:53+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Mark Fletcher Jr.,recY,prizepicks,15.5,-137,-137
-2026-12-30T02:58:53+00:00,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Miami @ Utah,Utah,Miami,Mark Fletcher Jr.,rushY,prizepicks,54.5,-137,-137
+2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Anthony Colandrea,passY,fanduel,199.5,-112,-112
+2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Aaron Philo,passY,fanduel,183.5,-112,-112
+2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Dallas Wilson,recY,fanduel,55.5,-112,-112
+2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Eric Singleton Jr.,recY,fanduel,47.5,-112,-112
+2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Luke Lindenmeyer,recY,fanduel,42.5,-112,-116
+2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Kwazi Gilmer,recY,fanduel,48.5,-112,-112
+2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Duke Clark,recY,fanduel,14.5,-108,-118
+2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Nyziah Hunter,recY,fanduel,28.5,-112,-112
+2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Dallas Wilson,rec,fanduel,4.5,-142,112
+2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Duke Clark,rec,fanduel,2.5,134,-172
+2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Eric Singleton Jr.,rec,fanduel,3.5,116,-148
+2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Luke Lindenmeyer,rec,fanduel,4.5,134,-172
+2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Kwazi Gilmer,rec,fanduel,4.5,134,-172
+2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Nyziah Hunter,rec,fanduel,3.5,-102,-124
+2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Anthony Colandrea,rushY,fanduel,29.5,-112,-112
+2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Duke Clark,rushY,fanduel,66.5,-112,-112
+2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Isaiah Mozee,rushY,fanduel,15.5,-112,-112
+2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Jamal Rule,rushY,fanduel,77.5,-112,-112
+2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Aaron Philo,rushY,fanduel,34.5,-112,-112
+2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Anthony Colandrea,passY,williamhill_us,199.5,-115,
+2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Aaron Philo,passY,williamhill_us,185.5,-115,
+2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Kwazi Gilmer,recY,williamhill_us,48.5,-115,
+2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Eric Singleton Jr.,recY,williamhill_us,47.5,-115,
+2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Duke Clark,recY,williamhill_us,14.5,-113,
+2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Nyziah Hunter,recY,williamhill_us,29.5,-115,
+2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Luke Lindenmeyer,recY,williamhill_us,42.5,-113,
+2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Dallas Wilson,recY,williamhill_us,56.5,-115,
+2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Duke Clark,rec,williamhill_us,2.5,141,
+2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Dallas Wilson,rec,williamhill_us,4.5,-145,
+2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Luke Lindenmeyer,rec,williamhill_us,4.5,130,
+2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Nyziah Hunter,rec,williamhill_us,3.5,-106,
+2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Kwazi Gilmer,rec,williamhill_us,4.5,126,
+2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Anthony Colandrea,rushY,williamhill_us,30.5,-114,
+2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Isaiah Mozee,rushY,williamhill_us,14.5,-118,
+2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Aaron Philo,rushY,williamhill_us,35.5,-115,
+2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Duke Clark,rushY,williamhill_us,68.5,-115,
+2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Jamal Rule,rushY,williamhill_us,77.5,-114,
+2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Aaron Philo,passY,underdog,183.5,-137,-137
+2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Anthony Colandrea,passY,underdog,199.5,-137,-137
+2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Isaiah Mozee,recY,underdog,15.5,-137,
+2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Dallas Wilson,recY,underdog,55.5,-137,-137
+2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Kwazi Gilmer,recY,underdog,48.5,-137,-137
+2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Eric Singleton Jr.,recY,underdog,47.5,-137,-137
+2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Nyziah Hunter,recY,underdog,28.5,-137,-137
+2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Luke Lindenmeyer,recY,underdog,42.5,-137,-137
+2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Luke Harpring,recY,underdog,15.5,-137,
+2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Jamal Rule,recY,underdog,3.5,-137,
+2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Eric Singleton Jr.,rec,underdog,3.5,-137,-137
+2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Aaron Philo,rushY,underdog,34.5,-137,-137
+2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Anthony Colandrea,rushY,underdog,29.5,-137,-137
+2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Isaiah Mozee,rushY,underdog,15.5,-137,-137
+2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Duke Clark,rushY,underdog,66.5,-137,-137
+2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Jamal Rule,rushY,underdog,77.5,-137,-137
+2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Eric Singleton Jr.,rec,prizepicks,3.5,-137,-137
+2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Ty Dieffenbach,passY,fanduel,223.5,-114,-114
+2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Kevin Jennings,passY,fanduel,203.5,-114,-114
+2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Jalen Hale,recY,fanduel,28.5,-114,-114
+2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Brayden Loftin,recY,fanduel,12.5,-114,-114
+2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Brian Rowe Jr.,recY,fanduel,21.5,-114,-114
+2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Jalen Cooper,recY,fanduel,52.5,-114,-114
+2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Landon Ellis,recY,fanduel,15.5,-114,-114
+2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Aidan Mizell,recY,fanduel,45.5,-114,-114
+2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Wayne Knight,recY,fanduel,11.5,-114,-114
+2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Yamir Knight,recY,fanduel,61.5,-114,-114
+2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Semaj Morgan,recY,fanduel,54.5,-114,-114
+2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Landon Ellis,rec,fanduel,1.5,-172,128
+2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Brian Rowe Jr.,rec,fanduel,2.5,154,-210
+2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Jalen Hale,rec,fanduel,2.5,-114,-114
+2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Brayden Loftin,rec,fanduel,2.5,144,-194
+2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Jalen Cooper,rec,fanduel,3.5,-130,-102
+2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Wayne Knight,rec,fanduel,2.5,134,-180
+2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Aidan Mizell,rec,fanduel,3.5,116,-154
+2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Semaj Morgan,rec,fanduel,5.5,-102,-130
+2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Yamir Knight,rec,fanduel,6.5,124,-166
+2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Wayne Knight,rushY,fanduel,72.5,-118,-112
+2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Christian Rhodes,rushY,fanduel,35.5,-114,-114
+2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Dramekco Green,rushY,fanduel,28.5,-114,-114
+2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Kevin Jennings,passY,williamhill_us,205.5,-114,
+2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Ty Dieffenbach,passY,williamhill_us,224.5,-115,
+2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Brayden Loftin,recY,williamhill_us,12.5,-117,
+2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Semaj Morgan,recY,williamhill_us,55.5,-115,
+2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Aidan Mizell,recY,williamhill_us,46.5,-117,
+2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Jalen Hale,recY,williamhill_us,28.5,-118,
+2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Wayne Knight,recY,williamhill_us,11.5,-112,
+2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Landon Ellis,recY,williamhill_us,15.5,-113,
+2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Yamir Knight,recY,williamhill_us,62.5,-117,
+2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Brian Rowe Jr.,recY,williamhill_us,22.5,-113,
+2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Jalen Cooper,recY,williamhill_us,51.5,-113,
+2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Semaj Morgan,rec,williamhill_us,5.5,-104,
+2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Wayne Knight,rec,williamhill_us,2.5,139,
+2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Yamir Knight,rec,williamhill_us,6.5,124,
+2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Brian Rowe Jr.,rec,williamhill_us,2.5,145,
+2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Jalen Hale,rec,williamhill_us,2.5,-105,
+2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Aidan Mizell,rec,williamhill_us,3.5,117,
+2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Landon Ellis,rec,williamhill_us,1.5,-152,
+2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Jalen Cooper,rec,williamhill_us,3.5,-130,
+2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Brayden Loftin,rec,williamhill_us,2.5,138,
+2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Christian Rhodes,rushY,williamhill_us,35.5,-113,
+2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Wayne Knight,rushY,williamhill_us,74.5,-122,
+2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Dramekco Green,rushY,williamhill_us,28.5,-118,
+2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Kevin Jennings,passY,underdog,203.5,-137,-137
+2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Ty Dieffenbach,passY,underdog,222.5,-137,-137
+2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Wayne Knight,recY,underdog,11.5,-137,-137
+2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Brian Rowe Jr.,recY,underdog,21.5,-137,-137
+2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Landon Ellis,recY,underdog,15.5,-137,-137
+2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Semaj Morgan,recY,underdog,54.5,-137,-137
+2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Yamir Knight,recY,underdog,61.5,-137,-137
+2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Aidan Mizell,recY,underdog,45.5,-137,-137
+2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Jalen Cooper,recY,underdog,52.5,-137,-137
+2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Brayden Loftin,recY,underdog,12.5,-137,-137
+2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Jalen Hale,rec,underdog,2.5,-137,-137
+2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Ty Dieffenbach,rushY,underdog,7.5,-137,
+2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Wayne Knight,rushY,underdog,72.5,-137,-137
+2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Dramekco Green,rushY,underdog,28.5,-137,-137
+2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Christian Rhodes,rushY,underdog,35.5,-137,-137
+2026-12-31T15:27:19+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Trinidad Chambliss,passY,fanduel,262.5,-114,-114
+2026-12-31T15:27:19+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Trent Mosley,recY,fanduel,71.5,-114,-114
+2026-12-31T15:27:19+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Deuce Alexander,recY,fanduel,66.5,-114,-114
+2026-12-31T15:27:19+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Mark Bowman,recY,fanduel,38.5,-112,-118
+2026-12-31T15:27:19+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Tanook Hines,recY,fanduel,33.5,-114,-114
+2026-12-31T15:27:19+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Caleb Odom,recY,fanduel,46.5,-114,-114
+2026-12-31T15:27:19+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Horatio Fields,recY,fanduel,49.5,-114,-114
+2026-12-31T15:27:19+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Trent Mosley,rec,fanduel,5.5,-108,-122
+2026-12-31T15:27:19+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Deuce Alexander,rec,fanduel,5.5,-102,-130
+2026-12-31T15:27:19+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Caleb Odom,rec,fanduel,3.5,-148,112
+2026-12-31T15:27:19+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Mark Bowman,rec,fanduel,3.5,124,-166
+2026-12-31T15:27:19+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Tanook Hines,rec,fanduel,2.5,-148,112
+2026-12-31T15:27:19+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Horatio Fields,rec,fanduel,4.5,120,-160
+2026-12-31T15:27:19+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,King Miller,rushY,fanduel,47.5,-114,-114
+2026-12-31T15:27:19+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Waymond Jordan,rushY,fanduel,68.5,-114,-114
+2026-12-31T15:27:19+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Trinidad Chambliss,rushY,fanduel,20.5,-114,-114
+2026-12-31T15:27:19+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Trinidad Chambliss,passY,williamhill_us,263.5,-114,
+2026-12-31T15:27:19+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Trent Mosley,recY,williamhill_us,70.5,-114,
+2026-12-31T15:27:19+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Horatio Fields,recY,williamhill_us,51.5,-117,
+2026-12-31T15:27:19+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Deuce Alexander,recY,williamhill_us,67.5,-113,
+2026-12-31T15:27:19+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Tanook Hines,recY,williamhill_us,34.5,-115,
+2026-12-31T15:27:19+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Caleb Odom,recY,williamhill_us,47.5,-115,
+2026-12-31T15:27:19+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Mark Bowman,recY,williamhill_us,39.5,-117,
+2026-12-31T15:27:19+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Horatio Fields,rec,williamhill_us,4.5,112,
+2026-12-31T15:27:19+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Trent Mosley,rec,williamhill_us,5.5,101,
+2026-12-31T15:27:19+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Deuce Alexander,rec,williamhill_us,5.5,-104,
+2026-12-31T15:27:19+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Mark Bowman,rec,williamhill_us,3.5,127,
+2026-12-31T15:27:19+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Tanook Hines,rec,williamhill_us,2.5,-132,
+2026-12-31T15:27:19+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Caleb Odom,rec,williamhill_us,3.5,-141,
+2026-12-31T15:27:19+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Trinidad Chambliss,rushY,williamhill_us,20.5,-110,
+2026-12-31T15:27:19+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Waymond Jordan,rushY,williamhill_us,68.5,-115,
+2026-12-31T15:27:19+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,King Miller,rushY,williamhill_us,48.5,-117,
+2026-12-31T15:27:19+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Trinidad Chambliss,passY,underdog,262.5,-137,-137
+2026-12-31T15:27:19+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Joshua Dye,recY,underdog,20.5,-137,
+2026-12-31T15:27:19+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Waymond Jordan,recY,underdog,11.5,-137,
+2026-12-31T15:27:19+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Caleb Odom,recY,underdog,46.5,-137,-137
+2026-12-31T15:27:19+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Deuce Alexander,recY,underdog,66.5,-137,-137
+2026-12-31T15:27:19+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Horatio Fields,recY,underdog,49.5,-137,-137
+2026-12-31T15:27:19+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Tanook Hines,recY,underdog,33.5,-137,-137
+2026-12-31T15:27:19+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Trent Mosley,recY,underdog,71.5,-137,-137
+2026-12-31T15:27:19+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Mark Bowman,recY,underdog,38.5,-137,-137
+2026-12-31T15:27:19+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Trent Mosley,rec,underdog,5.5,-137,-137
+2026-12-31T15:27:19+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Trinidad Chambliss,rushY,underdog,20.5,-137,-137
+2026-12-31T15:27:19+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Waymond Jordan,rushY,underdog,70.5,-137,-137
+2026-12-31T15:27:19+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,King Miller,rushY,underdog,47.5,-137,-137
+2026-12-31T15:27:19+00:00,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Baylor @ Missouri,Missouri,Baylor,Jayden McGowan,recY,fanduel,19.5,-114,-114
+2026-12-31T15:27:19+00:00,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Baylor @ Missouri,Missouri,Baylor,Jadon Porter,recY,fanduel,27.5,-114,-114
+2026-12-31T15:27:19+00:00,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Baylor @ Missouri,Missouri,Baylor,Jayden McGowan,rec,fanduel,1.5,-158,118
+2026-12-31T15:27:19+00:00,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Baylor @ Missouri,Missouri,Baylor,Jadon Porter,rec,fanduel,2.5,162,-220
+2026-12-31T15:27:19+00:00,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Baylor @ Missouri,Missouri,Baylor,Gavin Freeman,rec,fanduel,6.5,124,-166
+2026-12-31T15:27:19+00:00,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Baylor @ Missouri,Missouri,Baylor,Ryelan Morris,rushY,fanduel,37.5,-114,-114
+2026-12-31T15:27:19+00:00,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Baylor @ Missouri,Missouri,Baylor,Gavin Freeman,recY,williamhill_us,65.5,-114,
+2026-12-31T15:27:19+00:00,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Baylor @ Missouri,Missouri,Baylor,Jadon Porter,recY,williamhill_us,27.5,-113,
+2026-12-31T15:27:19+00:00,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Baylor @ Missouri,Missouri,Baylor,Donovan Olugbode,recY,williamhill_us,47.5,-114,
+2026-12-31T15:27:19+00:00,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Baylor @ Missouri,Missouri,Baylor,Naeshaun Montgomery,recY,williamhill_us,36.5,-118,
+2026-12-31T15:27:19+00:00,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Baylor @ Missouri,Missouri,Baylor,Cayden Lee,recY,williamhill_us,69.5,-114,
+2026-12-31T15:27:19+00:00,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Baylor @ Missouri,Missouri,Baylor,Ryelan Morris,rushY,williamhill_us,37.5,-117,
+2026-12-31T15:27:19+00:00,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Baylor @ Missouri,Missouri,Baylor,Nate Bennett,passY,betrivers,218.5,-130,
+2026-12-31T15:27:19+00:00,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Baylor @ Missouri,Missouri,Baylor,Matt Zollers,passY,betrivers,193.5,-129,
+2026-12-31T15:27:19+00:00,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Baylor @ Missouri,Missouri,Baylor,Donovan Olugbode,recY,betrivers,49.5,-125,
+2026-12-31T15:27:19+00:00,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Baylor @ Missouri,Missouri,Baylor,Cayden Lee,recY,betrivers,69.5,-125,
+2026-12-31T15:27:19+00:00,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Baylor @ Missouri,Missouri,Baylor,Gavin Freeman,recY,betrivers,70.5,-127,
+2026-12-31T15:27:19+00:00,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Baylor @ Missouri,Missouri,Baylor,Jadon Porter,recY,betrivers,26.5,-121,
+2026-12-31T15:27:19+00:00,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Baylor @ Missouri,Missouri,Baylor,Louis Brown IV,recY,betrivers,21.5,-127,
+2026-12-31T15:27:19+00:00,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Baylor @ Missouri,Missouri,Baylor,Naeshaun Montgomery,recY,betrivers,39.5,-125,
+2026-12-31T15:27:19+00:00,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Baylor @ Missouri,Missouri,Baylor,Ahmad Hardy,rushY,betrivers,16.5,-124,
+2026-12-31T15:27:19+00:00,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Baylor @ Missouri,Missouri,Baylor,Ryelan Morris,rushY,betrivers,35.5,-118,
+2026-12-31T15:27:19+00:00,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Baylor @ Missouri,Missouri,Baylor,Jamal Roberts,rushY,betrivers,89.5,-120,
+2026-12-31T15:27:19+00:00,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Baylor @ Missouri,Missouri,Baylor,Gavin Freeman,recY,underdog,69.5,-137,-137
+2026-12-31T15:27:19+00:00,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Baylor @ Missouri,Missouri,Baylor,Jadon Porter,recY,underdog,27.5,-137,-137
+2026-12-31T15:27:19+00:00,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Baylor @ Missouri,Missouri,Baylor,Louis Brown IV,recY,underdog,22.5,-137,
+2026-12-31T15:27:19+00:00,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Baylor @ Missouri,Missouri,Baylor,Ahmad Hardy,rushY,underdog,15.5,-137,
+2026-12-31T15:27:19+00:00,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Baylor @ Missouri,Missouri,Baylor,Dawson Pendergrass,rushY,underdog,27.5,-137,
+2026-12-31T15:27:19+00:00,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Baylor @ Missouri,Missouri,Baylor,Ryelan Morris,rushY,underdog,37.5,-137,-137
+2026-12-31T15:27:19+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,CJ Carr,passY,fanduel,231.5,-114,-114
+2026-12-31T15:27:19+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Hank Brown,passY,fanduel,164.5,-114,-114
+2026-12-31T15:27:19+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Jordan Faison,recY,fanduel,69.5,-114,-114
+2026-12-31T15:27:19+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Nolan James Jr.,recY,fanduel,11.5,-118,-112
+2026-12-31T15:27:19+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Tony Diaz,recY,fanduel,43.5,-114,-114
+2026-12-31T15:27:19+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,DJ Vonnahme,recY,fanduel,31.5,-114,-114
+2026-12-31T15:27:19+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Micah Gilbert,recY,fanduel,55.5,-114,-114
+2026-12-31T15:27:19+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Reece Vander Zee,recY,fanduel,32.5,-114,-114
+2026-12-31T15:27:19+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Jaden Greathouse,recY,fanduel,27.5,-118,-112
+2026-12-31T15:27:19+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,DJ Vonnahme,rec,fanduel,3.5,130,-174
+2026-12-31T15:27:19+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Nolan James Jr.,rec,fanduel,1.5,106,-140
+2026-12-31T15:27:19+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Micah Gilbert,rec,fanduel,3.5,-130,-102
+2026-12-31T15:27:19+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Reece Vander Zee,rec,fanduel,2.5,-154,116
+2026-12-31T15:27:19+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Tony Diaz,rec,fanduel,3.5,-114,-114
+2026-12-31T15:27:19+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Jordan Faison,rec,fanduel,4.5,-158,118
+2026-12-31T15:27:19+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Jaden Greathouse,rec,fanduel,1.5,-158,118
+2026-12-31T15:27:19+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Nolan James Jr.,rushY,fanduel,64.5,-114,-114
+2026-12-31T15:27:19+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Hank Brown,rushY,fanduel,21.5,-114,-114
+2026-12-31T15:27:19+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Jonaz Walton,rushY,fanduel,48.5,-118,-112
+2026-12-31T15:27:19+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,L.J. Phillips Jr.,rushY,fanduel,71.5,-114,-114
+2026-12-31T15:27:19+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Hank Brown,passY,williamhill_us,166.5,-114,-115
+2026-12-31T15:27:19+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,CJ Carr,passY,williamhill_us,232.5,-112,-120
+2026-12-31T15:27:19+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Jordan Faison,recY,williamhill_us,70.5,-117,-114
+2026-12-31T15:27:19+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,DJ Vonnahme,recY,williamhill_us,32.5,-117,-113
+2026-12-31T15:27:19+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Nolan James Jr.,recY,williamhill_us,11.5,-114,-115
+2026-12-31T15:27:19+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Tony Diaz,recY,williamhill_us,43.5,-117,-113
+2026-12-31T15:27:19+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Micah Gilbert,recY,williamhill_us,55.5,-117,-114
+2026-12-31T15:27:19+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Jaden Greathouse,recY,williamhill_us,28.5,-117,-113
+2026-12-31T15:27:19+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Reece Vander Zee,recY,williamhill_us,33.5,-117,-113
+2026-12-31T15:27:19+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Jaden Greathouse,rec,williamhill_us,1.5,-157,119
+2026-12-31T15:27:19+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Micah Gilbert,rec,williamhill_us,3.5,-130,-102
+2026-12-31T15:27:19+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Tony Diaz,rec,williamhill_us,3.5,-114,-115
+2026-12-31T15:27:19+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Reece Vander Zee,rec,williamhill_us,2.5,-154,116
+2026-12-31T15:27:19+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Jordan Faison,rec,williamhill_us,4.5,-157,118
+2026-12-31T15:27:19+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Nolan James Jr.,rec,williamhill_us,1.5,107,-141
+2026-12-31T15:27:19+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,DJ Vonnahme,rec,williamhill_us,3.5,130,-173
+2026-12-31T15:27:19+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Hank Brown,rushY,williamhill_us,22.5,-117,-114
+2026-12-31T15:27:19+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Jonaz Walton,rushY,williamhill_us,48.5,-112,-120
+2026-12-31T15:27:19+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,L.J. Phillips Jr.,rushY,williamhill_us,72.5,-117,-114
+2026-12-31T15:27:19+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Nolan James Jr.,rushY,williamhill_us,65.5,-117,-113
+2026-12-31T15:27:19+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,CJ Carr,passY,espnbet,234.5,-110,-120
+2026-12-31T15:27:19+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Hank Brown,passY,espnbet,164.5,-120,-110
+2026-12-31T15:27:19+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Micah Gilbert,recY,espnbet,54.5,-125,-105
+2026-12-31T15:27:19+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Jordan Faison,recY,espnbet,69.5,-125,-105
+2026-12-31T15:27:19+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Tony Diaz,recY,espnbet,44.5,-110,-120
+2026-12-31T15:27:19+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Reece Vander Zee,recY,espnbet,33.5,-120,-110
+2026-12-31T15:27:19+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,DJ Vonnahme,recY,espnbet,34.5,100,-130
+2026-12-31T15:27:19+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Jaden Greathouse,recY,espnbet,29.5,-125,-105
+2026-12-31T15:27:19+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,James Flanigan,recY,espnbet,11.5,-120,-110
+2026-12-31T15:27:19+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Jordan Faison,rec,espnbet,5.5,115,-150
+2026-12-31T15:27:19+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Micah Gilbert,rec,espnbet,3.5,-130,100
+2026-12-31T15:27:19+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,DJ Vonnahme,rec,espnbet,2.5,-160,125
+2026-12-31T15:27:19+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Reece Vander Zee,rec,espnbet,2.5,-155,120
+2026-12-31T15:27:19+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Tony Diaz,rec,espnbet,3.5,-105,-125
+2026-12-31T15:27:19+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,James Flanigan,rec,espnbet,1.5,105,-135
+2026-12-31T15:27:19+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Jaden Greathouse,rec,espnbet,1.5,-155,120
+2026-12-31T15:27:19+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,James Flanigan,rushY,espnbet,64.5,-125,-105
+2026-12-31T15:27:19+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,L.J. Phillips Jr.,rushY,espnbet,69.5,-120,-110
+2026-12-31T15:27:19+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Jonaz Walton,rushY,espnbet,49.5,100,-130
+2026-12-31T15:27:19+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Hank Brown,rushY,espnbet,24.5,100,-130
+2026-12-31T15:27:19+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Bear Bachmeier,passY,fanduel,177.5,-114,-114
+2026-12-31T15:27:19+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Gunner Stockton,passY,fanduel,223.5,-114,-114
+2026-12-31T15:27:19+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Lawson Luckie,recY,fanduel,14.5,-114,-114
+2026-12-31T15:27:19+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Jaden Reddell,recY,fanduel,12.5,-114,-114
+2026-12-31T15:27:19+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,London Humphreys,recY,fanduel,16.5,-114,-114
+2026-12-31T15:27:19+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Kyler Kasper,recY,fanduel,36.5,-114,-114
+2026-12-31T15:27:19+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Legend Glasker,recY,fanduel,42.5,-114,-114
+2026-12-31T15:27:19+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Talyn Taylor,recY,fanduel,52.5,-114,-114
+2026-12-31T15:27:19+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Craig Dandridge,recY,fanduel,38.5,-114,-114
+2026-12-31T15:27:19+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Isiah Canion,recY,fanduel,28.5,-114,-114
+2026-12-31T15:27:19+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Walker Lyons,recY,fanduel,37.5,-114,-114
+2026-12-31T15:27:19+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Walker Lyons,rec,fanduel,3.5,-114,-114
+2026-12-31T15:27:19+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Kyler Kasper,rec,fanduel,2.5,-148,112
+2026-12-31T15:27:19+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Craig Dandridge,rec,fanduel,2.5,-138,104
+2026-12-31T15:27:19+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Isiah Canion,rec,fanduel,2.5,130,-174
+2026-12-31T15:27:19+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Talyn Taylor,rec,fanduel,3.5,112,-148
+2026-12-31T15:27:19+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Legend Glasker,rec,fanduel,3.5,-118,-112
+2026-12-31T15:27:19+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,LJ Martin,rushY,fanduel,47.5,-114,-114
+2026-12-31T15:27:19+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Bear Bachmeier,rushY,fanduel,38.5,-114,-114
+2026-12-31T15:27:19+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Gunner Stockton,rushY,fanduel,23.5,-114,-114
+2026-12-31T15:27:19+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Nate Frazier,rushY,fanduel,65.5,-114,-114
+2026-12-31T15:27:19+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Dwight Phillips Jr.,rushY,fanduel,43.5,-114,-114
+2026-12-31T15:27:19+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Gunner Stockton,passY,williamhill_us,225.5,-115,-114
+2026-12-31T15:27:19+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Bear Bachmeier,passY,williamhill_us,179.5,-114,-115
+2026-12-31T15:27:19+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Craig Dandridge,recY,williamhill_us,39.5,-114,-115
+2026-12-31T15:27:19+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Lawson Luckie,recY,williamhill_us,14.5,-113,-117
+2026-12-31T15:27:19+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Walker Lyons,recY,williamhill_us,39.5,-115,-114
+2026-12-31T15:27:19+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Legend Glasker,recY,williamhill_us,42.5,-115,-115
+2026-12-31T15:27:19+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Isiah Canion,recY,williamhill_us,28.5,-117,-114
+2026-12-31T15:27:19+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,London Humphreys,recY,williamhill_us,16.5,-118,-112
+2026-12-31T15:27:19+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Talyn Taylor,recY,williamhill_us,53.5,-114,-117
+2026-12-31T15:27:19+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Jaden Reddell,recY,williamhill_us,12.5,-114,-117
+2026-12-31T15:27:19+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Talyn Taylor,rec,williamhill_us,3.5,108,-143
+2026-12-31T15:27:19+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Isiah Canion,rec,williamhill_us,2.5,130,-173
+2026-12-31T15:27:19+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Kyler Kasper,rec,williamhill_us,2.5,-150,113
+2026-12-31T15:27:19+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Walker Lyons,rec,williamhill_us,3.5,-118,-112
+2026-12-31T15:27:19+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Craig Dandridge,rec,williamhill_us,2.5,-132,101
+2026-12-31T15:27:19+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Legend Glasker,rec,williamhill_us,3.5,-122,-108
+2026-12-31T15:27:19+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Bear Bachmeier,rushY,williamhill_us,38.5,-117,-114
+2026-12-31T15:27:19+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Gunner Stockton,rushY,williamhill_us,23.5,-115,-114
+2026-12-31T15:27:19+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Dwight Phillips Jr.,rushY,williamhill_us,43.5,-117,-114
+2026-12-31T15:27:19+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,LJ Martin,rushY,williamhill_us,48.5,-115,-115
+2026-12-31T15:27:19+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Nate Frazier,rushY,williamhill_us,65.5,-114,-117
+2026-12-31T15:27:19+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Gunner Stockton,passY,espnbet,226.5,-115,-115
+2026-12-31T15:27:19+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Bear Bachmeier,passY,espnbet,179.5,-115,-115
+2026-12-31T15:27:19+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Kyler Kasper,recY,espnbet,44.5,-110,-120
+2026-12-31T15:27:19+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Legend Glasker,recY,espnbet,44.5,100,-130
+2026-12-31T15:27:19+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Talyn Taylor,recY,espnbet,54.5,-110,-120
+2026-12-31T15:27:19+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Walker Lyons,recY,espnbet,39.5,-115,-115
+2026-12-31T15:27:19+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Craig Dandridge,recY,espnbet,39.5,-115,-115
+2026-12-31T15:27:19+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,London Humphreys,recY,espnbet,19.5,-105,-125
+2026-12-31T15:27:19+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Lawson Luckie,recY,espnbet,14.5,-115,-115
+2026-12-31T15:27:19+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Isiah Canion,recY,espnbet,29.5,-105,-125
+2026-12-31T15:27:19+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Legend Glasker,rec,espnbet,3.5,-120,-110
+2026-12-31T15:27:19+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Kyler Kasper,rec,espnbet,2.5,-150,115
+2026-12-31T15:27:19+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Walker Lyons,rec,espnbet,3.5,-115,-115
+2026-12-31T15:27:19+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Craig Dandridge,rec,espnbet,2.5,-135,105
+2026-12-31T15:27:19+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,London Humphreys,rec,espnbet,1.5,-140,110
+2026-12-31T15:27:19+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Talyn Taylor,rec,espnbet,3.5,110,-140
+2026-12-31T15:27:19+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Isiah Canion,rec,espnbet,2.5,130,-170
+2026-12-31T15:27:19+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Bear Bachmeier,rushY,espnbet,39.5,100,-130
+2026-12-31T15:27:19+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,LJ Martin,rushY,espnbet,49.5,-110,-120
+2026-12-31T15:27:19+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Dwight Phillips Jr.,rushY,espnbet,44.5,-115,-115
+2026-12-31T15:27:19+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Gunner Stockton,rushY,espnbet,24.5,-115,-115
+2026-12-31T15:27:19+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Bear Bachmeier,passY,underdog,177.5,-137,-137
+2026-12-31T15:27:19+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Gunner Stockton,passY,underdog,223.5,-137,-137
+2026-12-31T15:27:19+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,LJ Martin,recY,underdog,5.5,-137,
+2026-12-31T15:27:19+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Talyn Taylor,recY,underdog,52.5,-137,-137
+2026-12-31T15:27:19+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,London Humphreys,recY,underdog,16.5,-137,-137
+2026-12-31T15:27:19+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Isiah Canion,recY,underdog,28.5,-137,-137
+2026-12-31T15:27:19+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Kyler Kasper,recY,underdog,36.5,-137,-137
+2026-12-31T15:27:19+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Lawson Luckie,recY,underdog,14.5,-137,-137
+2026-12-31T15:27:19+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Jaden Reddell,recY,underdog,12.5,-137,-137
+2026-12-31T15:27:19+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Walker Lyons,recY,underdog,37.5,-137,-137
+2026-12-31T15:27:19+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Legend Glasker,recY,underdog,42.5,-137,-137
+2026-12-31T15:27:19+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Craig Dandridge,recY,underdog,38.5,-137,-137
+2026-12-31T15:27:19+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,London Humphreys,rec,underdog,1.5,-137,
+2026-12-31T15:27:19+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Walker Lyons,rec,underdog,3.5,-137,-137
+2026-12-31T15:27:19+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Legend Glasker,rec,underdog,3.5,-137,-137
+2026-12-31T15:27:19+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Bear Bachmeier,rushY,underdog,38.5,-137,-137
+2026-12-31T15:27:19+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Gunner Stockton,rushY,underdog,23.5,-137,-137
+2026-12-31T15:27:19+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Dwight Phillips Jr.,rushY,underdog,43.5,-137,-137
+2026-12-31T15:27:19+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,LJ Martin,rushY,underdog,47.5,-137,-137
+2026-12-31T15:27:19+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Nate Frazier,rushY,underdog,65.5,-137,-137
+2026-12-31T15:27:22+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Jordan Faison,recY,prizepicks,69.5,-137,-137
+2026-12-31T15:27:22+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,DJ Vonnahme,recY,prizepicks,31.5,-137,-137
+2026-12-31T15:27:22+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,London Humphreys,rec,prizepicks,1.5,-137,-137
+2026-12-31T15:27:22+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Jordan Faison,rec,prizepicks,5.0,-137,-137
+2026-12-31T15:27:22+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,L.J. Phillips Jr.,rushY,prizepicks,71.5,-137,-137
+2026-12-31T15:27:22+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Gunner Stockton,rushY,prizepicks,23.5,-137,-137
+2026-12-31T15:27:22+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,LJ Martin,rushY,prizepicks,47.5,-137,-137
+2026-12-31T15:27:22+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Tony Diaz,recY,prizepicks,43.5,-137,-137
+2026-12-31T15:27:22+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Micah Gilbert,recY,prizepicks,55.5,-137,-137
+2026-12-31T15:27:22+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Reece Vander Zee,recY,prizepicks,32.5,-137,-137
+2026-12-31T15:27:22+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Kyler Kasper,rec,prizepicks,3.0,-137,-137
+2026-12-31T15:27:22+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Nolan James Jr.,rushY,prizepicks,64.5,-137,-137
+2026-12-31T15:27:22+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,DJ Vonnahme,rec,prizepicks,3.0,-137,-137
+2026-12-31T15:27:22+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Talyn Taylor,recY,prizepicks,52.5,-137,-137
+2026-12-31T15:27:22+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Bear Bachmeier,rushY,prizepicks,38.5,-137,-137
+2026-12-31T15:27:22+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Bear Bachmeier,passY,prizepicks,177.5,-137,-137
+2026-12-31T15:27:22+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Isaiah Mozee,rushY,prizepicks,15.5,-137,-137
+2026-12-31T15:27:22+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Landon Ellis,recY,prizepicks,15.5,-137,-137
+2026-12-31T15:27:22+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Semaj Morgan,recY,prizepicks,54.5,-137,-137
+2026-12-31T15:27:22+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Yannick Smith,recY,prizepicks,34.5,-137,-137
+2026-12-31T15:27:22+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Hank Brown,passY,prizepicks,166.5,-137,-137
+2026-12-31T15:27:22+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Isiah Canion,recY,prizepicks,28.5,-137,-137
+2026-12-31T15:27:22+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Jonaz Walton,rushY,prizepicks,48.5,-137,-137
+2026-12-31T15:27:22+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,London Humphreys,recY,prizepicks,16.5,-137,-137
+2026-12-31T15:27:22+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Dwight Phillips Jr.,rushY,prizepicks,43.5,-137,-137
+2026-12-31T15:27:22+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Lawson Luckie,recY,prizepicks,14.5,-137,-137
+2026-12-31T15:27:22+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Kwazi Gilmer,rec,prizepicks,4.0,-137,-137
+2026-12-31T15:27:22+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Jaden Reddell,recY,prizepicks,12.5,-137,-137
+2026-12-31T15:27:22+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,CJ Carr,passY,prizepicks,232.5,-137,-137
+2026-12-31T15:27:22+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Kyler Kasper,recY,prizepicks,36.5,-137,-137
+2026-12-31T15:27:22+00:00,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Baylor @ Missouri,Missouri,Baylor,Donovan Olugbode,recY,prizepicks,49.5,-137,-137
+2026-12-31T15:27:22+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Kayden Dixon-Wyatt,recY,prizepicks,42.5,-137,-137
+2026-12-31T15:27:22+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Legend Glasker,rec,prizepicks,3.5,-137,-137
+2026-12-31T15:27:22+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Horatio Fields,recY,prizepicks,49.5,-137,-137
+2026-12-31T15:27:22+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Gunner Stockton,passY,prizepicks,225.5,-137,-137
+2026-12-31T15:27:22+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Hank Brown,rushY,prizepicks,22.5,-137,-137
+2026-12-31T15:27:22+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Nate Frazier,rushY,prizepicks,66.5,-137,-137
+2026-12-31T15:27:22+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Craig Dandridge,recY,prizepicks,39.5,-137,-137
+2026-12-31T15:27:22+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Walker Lyons,recY,prizepicks,37.5,-137,-137
+2026-12-31T15:27:22+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Tanook Hines,recY,prizepicks,33.5,-137,-137
+2026-12-31T15:27:22+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Tony Diaz,rec,prizepicks,3.5,-137,-137
+2026-12-31T15:27:22+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Jaden Greathouse,recY,prizepicks,27.5,-137,-137
+2026-12-31T15:27:22+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Walker Lyons,rec,prizepicks,3.5,-137,-137
+2026-12-31T15:27:22+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Nolan James Jr.,recY,prizepicks,10.5,-137,-137
+2026-12-31T15:27:22+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Duke Clark,rushY,prizepicks,66.5,-137,-137
+2026-12-31T15:27:22+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Trinidad Chambliss,passY,prizepicks,268.5,-137,-137
+2026-12-31T15:27:22+00:00,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Baylor @ Missouri,Missouri,Baylor,Gavin Freeman,recY,prizepicks,63.5,-137,-137
+2026-12-31T15:27:22+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Dramekco Green,rushY,prizepicks,28.5,-137,-137
+2026-12-31T15:27:22+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Brayden Loftin,recY,prizepicks,12.5,-137,-137
+2026-12-31T15:27:22+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Yamir Knight,rec,prizepicks,6.0,-137,-137
+2026-12-31T15:27:22+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Brian Rowe Jr.,recY,prizepicks,21.5,-137,-137
+2026-12-31T15:27:22+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Trinidad Chambliss,rushY,prizepicks,20.5,-137,-137
+2026-12-31T15:27:22+00:00,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Baylor @ Missouri,Missouri,Baylor,Ryelan Morris,rushY,prizepicks,37.5,-137,-137
+2026-12-31T15:27:22+00:00,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Baylor @ Missouri,Missouri,Baylor,Jadon Porter,recY,prizepicks,27.5,-137,-137
+2026-12-31T15:27:22+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Jalen Hale,recY,prizepicks,28.5,-137,-137
+2026-12-31T15:27:22+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Jamal Rule,rushY,prizepicks,77.5,-137,-137
+2026-12-31T15:27:22+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Legend Glasker,recY,prizepicks,42.5,-137,-137
+2026-12-31T15:27:22+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Braeden Jackson,rec,prizepicks,1.5,-137,-137
+2026-12-31T15:27:22+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Braeden Jackson,rushY,prizepicks,6.5,-137,-137
+2026-12-31T15:27:22+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Addison Ostrenga,recY,prizepicks,1.5,-137,-137
+2026-12-31T15:27:22+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Jonaz Walton,recY,prizepicks,1.5,-137,-137
+2026-12-31T15:27:22+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,CJ Carr,rushY,prizepicks,3.5,-137,-137
+2026-12-31T15:27:22+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Addison Ostrenga,rec,prizepicks,0.5,-137,-137
+2026-12-31T15:27:22+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Nyziah Hunter,recY,prizepicks,28.5,-137,-137
+2026-12-31T15:27:22+00:00,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Baylor @ Missouri,Missouri,Baylor,Ahmad Hardy,rushY,prizepicks,15.5,-137,-137
+2026-12-31T15:27:22+00:00,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Baylor @ Missouri,Missouri,Baylor,Cayden Lee,recY,prizepicks,68.5,-137,-137
+2026-12-31T15:27:22+00:00,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Baylor @ Missouri,Missouri,Baylor,Jamal Roberts,rushY,prizepicks,70.5,-137,-137
+2026-12-31T15:27:22+00:00,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Baylor @ Missouri,Missouri,Baylor,Naeshaun Montgomery,recY,prizepicks,34.5,-137,-137
+2026-12-31T15:27:22+00:00,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Baylor @ Missouri,Missouri,Baylor,Louis Brown IV,recY,prizepicks,22.5,-137,-137
+2026-12-31T15:27:22+00:00,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Baylor @ Missouri,Missouri,Baylor,Matt Zollers,passY,prizepicks,192.5,-137,-137
+2026-12-31T15:27:22+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,L.J. Phillips Jr.,recY,prizepicks,5.5,-137,-137
+2026-12-31T15:27:22+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Braeden Jackson,recY,prizepicks,11.5,-137,-137
+2026-12-31T15:27:22+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Kwazi Gilmer,recY,prizepicks,48.5,-137,-137
+2026-12-31T15:27:22+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,LJ Martin,recY,prizepicks,5.5,-137,-137
+2026-12-31T15:27:22+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Semaj Morgan,rec,prizepicks,5.5,-137,-137
+2026-12-31T15:27:22+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Duke Clark,recY,prizepicks,14.5,-137,-137
+2026-12-31T15:27:22+00:00,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Baylor @ Missouri,Missouri,Baylor,Jayden McGowan,recY,prizepicks,19.5,-137,-137
+2026-12-31T15:27:22+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Aaron Philo,rushY,prizepicks,34.5,-137,-137
+2026-12-31T15:27:22+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Dallas Wilson,recY,prizepicks,57.5,-137,-137
+2026-12-31T15:27:22+00:00,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Baylor @ Missouri,Missouri,Baylor,Dawson Pendergrass,rushY,prizepicks,27.5,-137,-137
+2026-12-31T15:27:22+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Anthony Colandrea,passY,prizepicks,197.5,-137,-137
+2026-12-31T15:27:22+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Nyziah Hunter,rec,prizepicks,3.5,-137,-137
+2026-12-31T15:27:22+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Yamir Knight,recY,prizepicks,61.5,-137,-137
+2026-12-31T15:27:22+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Wayne Knight,recY,prizepicks,11.5,-137,-137
+2026-12-31T15:27:22+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Ty Dieffenbach,rushY,prizepicks,7.5,-137,-137
+2026-12-31T15:27:22+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Christian Rhodes,rushY,prizepicks,33.5,-137,-137
+2026-12-31T15:27:22+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Aidan Mizell,recY,prizepicks,43.5,-137,-137
+2026-12-31T15:27:22+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Jalen Cooper,recY,prizepicks,47.5,-137,-137
+2026-12-31T15:27:22+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Mark Bowman,recY,prizepicks,38.5,-137,-137
+2026-12-31T15:27:22+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Aaron Philo,passY,prizepicks,183.5,-137,-137
+2026-12-31T15:27:22+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Trent Mosley,rec,prizepicks,5.5,-137,-137
+2026-12-31T15:27:22+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Eric Singleton Jr.,recY,prizepicks,47.5,-137,-137
+2026-12-31T15:27:22+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Luke Lindenmeyer,recY,prizepicks,39.5,-137,-137
+2026-12-31T15:27:22+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Wayne Knight,rushY,prizepicks,72.5,-137,-137
+2026-12-31T15:27:22+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Jalen Cooper,rec,prizepicks,3.5,-137,-137
+2026-12-31T15:27:22+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,King Miller,rushY,prizepicks,47.5,-137,-137
+2026-12-31T15:27:22+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Deuce Alexander,recY,prizepicks,66.5,-137,-137
+2026-12-31T15:27:22+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Ty Dieffenbach,passY,prizepicks,223.5,-137,-137
+2026-12-31T15:27:22+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Luke Harpring,rec,prizepicks,1.5,-137,-137
+2026-12-31T15:27:22+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Isaiah Mozee,recY,prizepicks,15.5,-137,-137
+2026-12-31T15:27:22+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Caleb Odom,recY,prizepicks,46.5,-137,-137
+2026-12-31T15:27:22+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Joshua Dye,recY,prizepicks,20.5,-137,-137
+2026-12-31T15:27:22+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Waymond Jordan,recY,prizepicks,11.5,-137,-137
+2026-12-31T15:27:22+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Trent Mosley,recY,prizepicks,67.5,-137,-137
+2026-12-31T15:27:22+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Shekai Mills-Knight,rushY,prizepicks,42.5,-137,-137
+2026-12-31T15:27:22+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Joshua Dye,rushY,prizepicks,75.5,-137,-137
+2026-12-31T15:27:22+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Waymond Jordan,rushY,prizepicks,68.5,-137,-137
+2026-12-31T15:27:22+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Anthony Colandrea,rushY,prizepicks,29.5,-137,-137
+2026-12-31T15:27:22+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Deuce Alexander,rec,prizepicks,5.5,-137,-137
+2026-12-31T15:27:22+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Luke Harpring,recY,prizepicks,15.5,-137,-137
+2026-12-31T15:27:22+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Kevin Jennings,passY,prizepicks,210.5,-137,-137
+2026-12-31T15:27:22+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Jalen Hale,rec,prizepicks,2.5,-137,-137
