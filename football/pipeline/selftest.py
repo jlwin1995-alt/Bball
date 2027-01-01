@@ -57,6 +57,7 @@ def main():
         assert lines.snapshot_pregame(res, log=log, now=later) == 0                                                # started: frozen, not rewritten
     cfb_checks()
     bowl_checks()
+    stakes_checks()
     cfb_lines_checks()
     print("selftest ok:", len(rows), "rows,", len(res["rows"]), "lines")
 
@@ -348,6 +349,26 @@ def espn_check():
 
 def fair_ok(x):
     return x == -150
+
+
+def stakes_checks():
+    """Playoff stakes (display only): a fixture league where the answer is known, and the week-1 and final-week edge cases."""
+    from . import stakes
+    teams = sorted(stakes.DIV)
+    rows = []
+    for i, wk in enumerate(range(1, 18)):                       # every team plays one game per week against a fixed partner, nobody ties
+        for j in range(0, 32, 2):
+            a, h = teams[j], teams[j + 1]
+            rows.append(dict(season="2026", game_type="REG", week=str(wk), away_team=a, home_team=h, away_score="10", home_score="20"))
+    T = stakes.table(rows, 2026)
+    assert all(v["left"] == 0 for v in T.values()), "17 games played means none left"
+    assert all(v["status"] in ("bye", "div", "out", "in", "live") for v in T.values())
+    assert T[teams[1]]["rec"] == "17-0" and T[teams[0]]["rec"] == "0-17", "records come from the scores"
+    W = stakes.table(rows, 2026, before_week=1)                  # replaying week 1: nothing played, nothing can be claimed
+    assert all(v["status"] == "live" and v["rec"] == "0-0" and v["left"] == 17 for v in W.values()), "before the season everyone is in the hunt"
+    for c in ("AFC", "NFC"):
+        assert sum(1 for t, v in T.items() if stakes.DIV[t][0] == c and v["status"] == "bye") <= 1, "one #1 seed per conference"
+    print("stakes ok")
 
 
 if __name__ == "__main__":
