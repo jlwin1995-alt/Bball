@@ -73,3 +73,8 @@ details.gsec>summary{cursor:pointer;padding:8px 0;list-style:none}details.gsec>s
 .cmpgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:0 28px}.cmpgrid .cmp{max-width:none}
 .star{color:var(--acc)}
 
+
+/* Game page: stack the two teams full width so every column fits without sideways scrolling; the team tables grow with their rows instead of scrolling inside a box. */
+.two.gteams{grid-template-columns:minmax(0,1fr)}.gteams>div{min-width:0}
+.gteams .tw{max-height:none;overflow-x:auto}
+@media (min-width:1500px){.gteams th,.gteams td{padding:2px 8px}}
