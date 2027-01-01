@@ -5745,3 +5745,402 @@ commence,game,player_id,name,team,stat,cons_line,cons_p_over,n_books,pp_line,ud_
 2026-12-24T02:00:00Z,Liberty @ New Mexico,5088336,Makai Jackson,Liberty,rec,3.5,0.4858,1,3.5,3.5,2026-12-23T13:01:15+00:00,17
 2026-12-24T02:00:00Z,Liberty @ New Mexico,5088336,Makai Jackson,Liberty,recY,53.5,0.5,1,53.5,53.5,2026-12-23T13:01:15+00:00,17
 2026-12-24T02:00:00Z,Liberty @ New Mexico,5150694,Tripp Walsh,New Mexico,recY,,,,8.5,8.5,2026-12-23T13:01:15+00:00,17
+2026-12-24T19:30:00Z,Wyoming @ Tulane,5079686,Bredell Richardson,Tulane,rec,2.5,0.5191,2,,,2026-12-24T16:26:08+00:00,17
+2026-12-24T19:30:00Z,Wyoming @ Tulane,5079686,Bredell Richardson,Tulane,recY,24.5,0.5,1,24.5,24.5,2026-12-24T16:26:08+00:00,17
+2026-12-24T19:30:00Z,Wyoming @ Tulane,5150834,Destyn Hill,Tulane,rec,4.5,0.5454,2,4.5,,2026-12-24T16:26:08+00:00,17
+2026-12-24T19:30:00Z,Wyoming @ Tulane,5150834,Destyn Hill,Tulane,recY,57.5,0.5,1,57.5,57.5,2026-12-24T16:26:08+00:00,17
+2026-12-24T19:30:00Z,Wyoming @ Tulane,5296622,Eric Richardson,Wyoming,rec,2.5,0.5061,2,2.5,2.5,2026-12-24T16:26:08+00:00,17
+2026-12-24T19:30:00Z,Wyoming @ Tulane,5296622,Eric Richardson,Wyoming,recY,23.5,0.5,1,23.5,23.5,2026-12-24T16:26:08+00:00,17
+2026-12-24T19:30:00Z,Wyoming @ Tulane,5193325,Jake Wilson,Wyoming,rec,2.5,0.4392,2,,,2026-12-24T16:26:08+00:00,17
+2026-12-24T19:30:00Z,Wyoming @ Tulane,5193325,Jake Wilson,Wyoming,recY,22.5,0.5,1,22.5,22.5,2026-12-24T16:26:08+00:00,17
+2026-12-24T19:30:00Z,Wyoming @ Tulane,4871148,Jaylin Lucas,Tulane,rec,2.5,0.5,1,2.5,,2026-12-24T16:26:08+00:00,17
+2026-12-24T19:30:00Z,Wyoming @ Tulane,4871148,Jaylin Lucas,Tulane,recY,18.5,0.5,1,18.5,,2026-12-24T16:26:08+00:00,17
+2026-12-24T19:30:00Z,Wyoming @ Tulane,4871148,Jaylin Lucas,Tulane,rushY,22.5,0.502,2,22.5,22.5,2026-12-24T16:26:08+00:00,17
+2026-12-24T19:30:00Z,Wyoming @ Tulane,5215395,Kyle Frendt,Wyoming,rec,2.5,0.5579,2,3.0,,2026-12-24T16:26:08+00:00,17
+2026-12-24T19:30:00Z,Wyoming @ Tulane,5215395,Kyle Frendt,Wyoming,recY,29.5,0.5,1,29.5,29.5,2026-12-24T16:26:08+00:00,17
+2026-12-24T19:30:00Z,Wyoming @ Tulane,5215501,Oliver Mitchell Jr.,Tulane,rec,1.5,0.5282,1,1.5,,2026-12-24T16:26:08+00:00,17
+2026-12-24T19:30:00Z,Wyoming @ Tulane,5215501,Oliver Mitchell Jr.,Tulane,recY,16.5,0.503,1,15.5,17.5,2026-12-24T16:26:08+00:00,17
+2026-12-24T19:30:00Z,Wyoming @ Tulane,5291713,Trace Johnson,Tulane,passY,208.5,0.5005,2,210.5,208.5,2026-12-24T16:26:08+00:00,17
+2026-12-24T19:30:00Z,Wyoming @ Tulane,5291713,Trace Johnson,Tulane,rushY,12.5,0.4995,2,12.5,12.5,2026-12-24T16:26:08+00:00,17
+2026-12-24T19:30:00Z,Wyoming @ Tulane,4838536,Tyler Hughes,Wyoming,passY,166.5,0.4985,2,167.5,166.5,2026-12-24T16:26:08+00:00,17
+2026-12-24T19:30:00Z,Wyoming @ Tulane,4838536,Tyler Hughes,Wyoming,rushY,68.5,0.5,1,68.5,68.5,2026-12-24T16:26:08+00:00,17
+2026-12-24T19:30:00Z,Wyoming @ Tulane,5079501,Zycarl Lewis Jr.,Tulane,rec,1.5,0.6249,2,,,2026-12-24T16:26:08+00:00,17
+2026-12-24T19:30:00Z,Wyoming @ Tulane,5079501,Zycarl Lewis Jr.,Tulane,recY,20.5,0.5,1,20.5,20.5,2026-12-24T16:26:08+00:00,17
+2026-12-25T00:00:00Z,San Diego State @ UNLV,5302266,Donovan Brown,San Diego State,recY,,,,28.5,28.5,2026-12-24T20:13:59+00:00,17
+2026-12-25T00:00:00Z,San Diego State @ UNLV,4870607,Jackson Arnold,UNLV,passY,203.5,0.5,1,203.5,203.5,2026-12-24T20:13:59+00:00,17
+2026-12-25T00:00:00Z,San Diego State @ UNLV,4870607,Jackson Arnold,UNLV,rushY,61.5,0.5005,2,61.5,61.5,2026-12-24T20:13:59+00:00,17
+2026-12-25T00:00:00Z,San Diego State @ UNLV,5125754,Jai'Den Thomas,UNLV,recY,14.5,0.5005,2,14.5,14.5,2026-12-24T20:13:59+00:00,17
+2026-12-25T00:00:00Z,San Diego State @ UNLV,5125754,Jai'Den Thomas,UNLV,rushY,69.5,0.4995,2,69.5,69.5,2026-12-24T20:13:59+00:00,17
+2026-12-25T00:00:00Z,San Diego State @ UNLV,5254150,Javion Kinnard,San Diego State,recY,8.5,0.495,1,9.5,9.5,2026-12-24T20:13:59+00:00,17
+2026-12-25T00:00:00Z,San Diego State @ UNLV,5254150,Javion Kinnard,San Diego State,rushY,78.5,0.5,1,78.5,78.5,2026-12-24T20:13:59+00:00,17
+2026-12-25T00:00:00Z,San Diego State @ UNLV,4808744,Jaylon Glover,UNLV,rushY,29.5,0.5,1,29.5,29.5,2026-12-24T20:13:59+00:00,17
+2026-12-25T00:00:00Z,San Diego State @ UNLV,5149831,Kayden McGee,UNLV,rec,2.5,0.4292,2,,,2026-12-24T20:13:59+00:00,17
+2026-12-25T00:00:00Z,San Diego State @ UNLV,5149831,Kayden McGee,UNLV,recY,38.5,0.498,2,38.5,38.5,2026-12-24T20:13:59+00:00,17
+2026-12-25T00:00:00Z,San Diego State @ UNLV,4685289,Keyan Burnett,UNLV,rec,2.5,0.4125,2,,,2026-12-24T20:13:59+00:00,17
+2026-12-25T00:00:00Z,San Diego State @ UNLV,4685289,Keyan Burnett,UNLV,recY,21.5,0.5025,2,21.5,21.5,2026-12-24T20:13:59+00:00,17
+2026-12-25T00:00:00Z,San Diego State @ UNLV,4912453,Lucky Sutton,San Diego State,recY,,,,3.5,3.5,2026-12-24T20:13:59+00:00,17
+2026-12-25T00:00:00Z,San Diego State @ UNLV,4912453,Lucky Sutton,San Diego State,rushY,73.5,0.498,2,71.5,73.5,2026-12-24T20:13:59+00:00,17
+2026-12-25T00:00:00Z,San Diego State @ UNLV,5082315,Nathan Acevedo,San Diego State,rec,4.5,0.4286,2,,,2026-12-24T20:13:59+00:00,17
+2026-12-25T00:00:00Z,San Diego State @ UNLV,5082315,Nathan Acevedo,San Diego State,recY,50.5,0.5015,2,50.5,50.5,2026-12-24T20:13:59+00:00,17
+2026-12-25T00:00:00Z,San Diego State @ UNLV,5141664,Stone Saunders,San Diego State,passY,158.5,0.5,1,158.5,158.5,2026-12-24T20:13:59+00:00,17
+2026-12-25T00:00:00Z,San Diego State @ UNLV,5141664,Stone Saunders,San Diego State,rushY,4.5,0.5,1,7.5,4.5,2026-12-24T20:13:59+00:00,17
+2026-12-25T00:00:00Z,San Diego State @ UNLV,4940235,Taeshaun Lyons,UNLV,rec,3.5,0.5,2,3.5,3.5,2026-12-24T20:13:59+00:00,17
+2026-12-25T00:00:00Z,San Diego State @ UNLV,4940235,Taeshaun Lyons,UNLV,recY,49.5,0.5,1,49.5,49.5,2026-12-24T20:13:59+00:00,17
+2026-12-26T17:00:00Z,Virginia @ Northwestern,4685696,Beau Pribula,Virginia,passY,175.5,0.5,1,175.5,175.5,2026-12-26T07:38:37+00:00,17
+2026-12-26T17:00:00Z,Virginia @ Northwestern,4685696,Beau Pribula,Virginia,rushY,29.5,0.5,1,29.5,29.5,2026-12-26T07:38:37+00:00,17
+2026-12-26T17:00:00Z,Virginia @ Northwestern,5078244,Caleb Komolafe,Northwestern,rushY,84.5,0.502,2,84.5,84.5,2026-12-26T07:38:37+00:00,17
+2026-12-26T17:00:00Z,Virginia @ Northwestern,4685594,Dakota Twitty,Virginia,rec,,,,1.5,1.5,2026-12-26T07:38:37+00:00,17
+2026-12-26T17:00:00Z,Virginia @ Northwestern,4685594,Dakota Twitty,Virginia,recY,,,,14.5,14.5,2026-12-26T07:38:37+00:00,17
+2026-12-26T17:00:00Z,Virginia @ Northwestern,5222394,Dashawn Martin,Virginia,rec,3.5,0.446,2,3.0,,2026-12-26T07:38:37+00:00,17
+2026-12-26T17:00:00Z,Virginia @ Northwestern,5222394,Dashawn Martin,Virginia,recY,37.5,0.502,2,37.5,37.5,2026-12-26T07:38:37+00:00,17
+2026-12-26T17:00:00Z,Virginia @ Northwestern,5222752,Drew Wagner,Northwestern,rec,2.5,0.5673,2,,,2026-12-26T07:38:37+00:00,17
+2026-12-26T17:00:00Z,Virginia @ Northwestern,5222752,Drew Wagner,Northwestern,recY,23.5,0.5,1,23.5,23.5,2026-12-26T07:38:37+00:00,17
+2026-12-26T17:00:00Z,Virginia @ Northwestern,5154734,Griffin Wilde,Northwestern,rec,4.5,0.4415,1,4.0,,2026-12-26T07:38:37+00:00,17
+2026-12-26T17:00:00Z,Virginia @ Northwestern,5154734,Griffin Wilde,Northwestern,recY,61.5,0.5005,2,61.5,61.5,2026-12-26T07:38:37+00:00,17
+2026-12-26T17:00:00Z,Virginia @ Northwestern,5141657,Isaiah Robinson,Virginia,recY,,,,,13.5,2026-12-26T07:38:37+00:00,17
+2026-12-26T17:00:00Z,Virginia @ Northwestern,5121721,Jekail Middlebrook,Virginia,rushY,35.5,0.496,2,35.5,35.5,2026-12-26T07:38:37+00:00,17
+2026-12-26T17:00:00Z,Virginia @ Northwestern,5328488,Luke Dehnicke,Northwestern,rec,2.5,0.5862,2,,,2026-12-26T07:38:37+00:00,17
+2026-12-26T17:00:00Z,Virginia @ Northwestern,5328488,Luke Dehnicke,Northwestern,recY,42.5,0.4995,2,42.5,42.5,2026-12-26T07:38:37+00:00,17
+2026-12-26T17:00:00Z,Virginia @ Northwestern,4685459,Nicco Marchiol,Northwestern,passY,169.5,0.5,1,169.5,169.5,2026-12-26T07:38:37+00:00,17
+2026-12-26T17:00:00Z,Virginia @ Northwestern,4685459,Nicco Marchiol,Northwestern,rushY,32.5,0.5005,2,32.5,32.5,2026-12-26T07:38:37+00:00,17
+2026-12-26T17:00:00Z,Virginia @ Northwestern,4873442,Xavier Brown,Virginia,rushY,49.5,0.502,2,49.5,49.5,2026-12-26T07:38:37+00:00,17
+2026-12-26T19:00:00Z,James Madison @ Pittsburgh,5083135,Carson Kent,Pittsburgh,rec,2.5,0.5592,2,3.0,,2026-12-26T18:43:54+00:00,17
+2026-12-26T19:00:00Z,James Madison @ Pittsburgh,5083135,Carson Kent,Pittsburgh,recY,23.5,0.5061,1,21.5,,2026-12-26T18:43:54+00:00,17
+2026-12-26T19:00:00Z,James Madison @ Pittsburgh,5102556,Cataurus Hicks,Pittsburgh,rec,2.5,0.5001,2,,,2026-12-26T18:43:54+00:00,17
+2026-12-26T19:00:00Z,James Madison @ Pittsburgh,5102556,Cataurus Hicks,Pittsburgh,recY,36.5,0.5,1,,,2026-12-26T18:43:54+00:00,17
+2026-12-26T19:00:00Z,James Madison @ Pittsburgh,5089539,Censere Lee,Pittsburgh,rec,2.5,0.4489,2,,,2026-12-26T18:43:54+00:00,17
+2026-12-26T19:00:00Z,James Madison @ Pittsburgh,5089539,Censere Lee,Pittsburgh,recY,19.5,0.5,2,19.5,,2026-12-26T18:43:54+00:00,17
+2026-12-26T19:00:00Z,James Madison @ Pittsburgh,5301871,Cole Keller,James Madison,rec,2.5,0.497,2,2.5,,2026-12-26T18:43:54+00:00,17
+2026-12-26T19:00:00Z,James Madison @ Pittsburgh,5301871,Cole Keller,James Madison,recY,34.5,0.5015,2,34.5,,2026-12-26T18:43:54+00:00,17
+2026-12-26T19:00:00Z,James Madison @ Pittsburgh,5165803,Corey Scott,James Madison,rec,4.5,0.4555,2,4.5,,2026-12-26T18:43:54+00:00,17
+2026-12-26T19:00:00Z,James Madison @ Pittsburgh,5165803,Corey Scott,James Madison,recY,62.5,0.5005,2,62.5,,2026-12-26T18:43:54+00:00,17
+2026-12-26T19:00:00Z,James Madison @ Pittsburgh,5172036,JC Evans,James Madison,passY,235.5,0.499,1,236.5,,2026-12-26T18:43:54+00:00,17
+2026-12-26T19:00:00Z,James Madison @ Pittsburgh,5172036,JC Evans,James Madison,rushY,41.5,0.5,1,41.5,,2026-12-26T18:43:54+00:00,17
+2026-12-26T19:00:00Z,James Madison @ Pittsburgh,5141677,Ja'Kyrian Turner,Pittsburgh,rushY,43.5,0.5,1,43.5,,2026-12-26T18:43:54+00:00,17
+2026-12-26T19:00:00Z,James Madison @ Pittsburgh,5301873,Jeremiah Harrison,James Madison,rec,3.5,0.4338,2,3.0,,2026-12-26T18:43:54+00:00,17
+2026-12-26T19:00:00Z,James Madison @ Pittsburgh,5301873,Jeremiah Harrison,James Madison,recY,42.5,0.502,2,42.5,,2026-12-26T18:43:54+00:00,17
+2026-12-26T19:00:00Z,James Madison @ Pittsburgh,5089549,Malik Knight,Pittsburgh,rec,2.5,0.5144,2,2.5,,2026-12-26T18:43:54+00:00,17
+2026-12-26T19:00:00Z,James Madison @ Pittsburgh,5089549,Malik Knight,Pittsburgh,recY,31.5,0.498,2,31.5,,2026-12-26T18:43:54+00:00,17
+2026-12-26T19:00:00Z,James Madison @ Pittsburgh,5225335,Noah Grevious,James Madison,rec,2.5,0.4548,1,,,2026-12-26T18:43:54+00:00,17
+2026-12-26T19:00:00Z,James Madison @ Pittsburgh,5225335,Noah Grevious,James Madison,recY,24.5,0.506,2,24.5,,2026-12-26T18:43:54+00:00,17
+2026-12-26T20:30:00Z,Illinois @ North Carolina,4827047,Aidan Laughery,Illinois,rec,1.5,0.6028,1,,,2026-12-26T18:43:54+00:00,17
+2026-12-26T20:30:00Z,Illinois @ North Carolina,4827047,Aidan Laughery,Illinois,recY,10.5,0.4985,2,10.5,10.5,2026-12-26T18:43:54+00:00,17
+2026-12-26T20:30:00Z,Illinois @ North Carolina,4827047,Aidan Laughery,Illinois,rushY,75.5,0.497,1,71.5,77.5,2026-12-26T18:43:54+00:00,17
+2026-12-26T20:30:00Z,Illinois @ North Carolina,5008017,Benjamin Hall,North Carolina,rec,1.5,0.5412,1,1.5,,2026-12-26T18:43:54+00:00,17
+2026-12-26T20:30:00Z,Illinois @ North Carolina,5008017,Benjamin Hall,North Carolina,recY,10.5,0.4995,2,10.5,10.5,2026-12-26T18:43:54+00:00,17
+2026-12-26T20:30:00Z,Illinois @ North Carolina,5008017,Benjamin Hall,North Carolina,rushY,44.5,0.498,2,44.5,44.5,2026-12-26T18:43:54+00:00,17
+2026-12-26T20:30:00Z,Illinois @ North Carolina,5211769,Brayden Trimble,Illinois,rec,4.5,0.4647,2,4.0,,2026-12-26T18:43:54+00:00,17
+2026-12-26T20:30:00Z,Illinois @ North Carolina,5211769,Brayden Trimble,Illinois,recY,48.5,0.5,1,48.5,48.5,2026-12-26T18:43:54+00:00,17
+2026-12-26T20:30:00Z,Illinois @ North Carolina,5076651,Christian Abney,Illinois,recY,,,,4.5,6.5,2026-12-26T18:43:54+00:00,17
+2026-12-26T20:30:00Z,Illinois @ North Carolina,5369892,Dane Eisenmenger,Illinois,passY,,,,,174.5,2026-12-26T18:43:54+00:00,17
+2026-12-26T20:30:00Z,Illinois @ North Carolina,5228607,Demon June,North Carolina,rushY,39.5,0.4995,2,39.5,39.5,2026-12-26T18:43:54+00:00,17
+2026-12-26T20:30:00Z,Illinois @ North Carolina,4826636,Jordan Anderson,Illinois,rushY,29.5,0.497,2,29.5,29.5,2026-12-26T18:43:54+00:00,17
+2026-12-26T20:30:00Z,Illinois @ North Carolina,5079687,Jordan Shipp,North Carolina,rec,6.5,0.5804,2,7.0,,2026-12-26T18:43:54+00:00,17
+2026-12-26T20:30:00Z,Illinois @ North Carolina,5079687,Jordan Shipp,North Carolina,recY,96.5,0.5005,2,96.5,96.5,2026-12-26T18:43:54+00:00,17
+2026-12-26T20:30:00Z,Illinois @ North Carolina,5152717,Mason Humphrey,North Carolina,rec,1.5,0.4673,2,,,2026-12-26T18:43:54+00:00,17
+2026-12-26T20:30:00Z,Illinois @ North Carolina,5152717,Mason Humphrey,North Carolina,recY,15.5,0.4985,2,15.5,15.5,2026-12-26T18:43:54+00:00,17
+2026-12-26T20:30:00Z,Illinois @ North Carolina,4870709,Shamar Easter,North Carolina,rec,1.5,0.5744,2,,,2026-12-26T18:43:54+00:00,17
+2026-12-26T20:30:00Z,Illinois @ North Carolina,4870709,Shamar Easter,North Carolina,recY,22.5,0.5,2,22.5,22.5,2026-12-26T18:43:54+00:00,17
+2026-12-26T20:30:00Z,Illinois @ North Carolina,5199937,Travis Burgess,North Carolina,passY,250.5,0.5,1,251.5,250.5,2026-12-26T18:43:54+00:00,17
+2026-12-26T20:30:00Z,Illinois @ North Carolina,5199937,Travis Burgess,North Carolina,rushY,,,,27.5,27.5,2026-12-26T18:43:54+00:00,17
+2026-12-26T20:30:00Z,Illinois @ North Carolina,5077266,Trech Kekahuna,North Carolina,rec,3.5,0.4755,2,3.5,,2026-12-26T18:43:54+00:00,17
+2026-12-26T20:30:00Z,Illinois @ North Carolina,5077266,Trech Kekahuna,North Carolina,recY,36.5,0.5,1,36.5,36.5,2026-12-26T18:43:54+00:00,17
+2026-12-26T20:30:00Z,Illinois @ North Carolina,4689721,Ty Robinson,Illinois,rec,,,,2.5,2.5,2026-12-26T18:43:54+00:00,17
+2026-12-26T20:30:00Z,Illinois @ North Carolina,4689721,Ty Robinson,Illinois,recY,,,,29.5,29.5,2026-12-26T18:43:54+00:00,17
+2026-12-26T22:30:00Z,Marshall @ Central Michigan,5216575,Braylen Naves,Central Michigan,rec,2.5,0.5403,2,,,2026-12-26T18:43:54+00:00,17
+2026-12-26T22:30:00Z,Marshall @ Central Michigan,5216575,Braylen Naves,Central Michigan,recY,35.5,0.499,1,36.5,36.5,2026-12-26T18:43:54+00:00,17
+2026-12-26T22:30:00Z,Marshall @ Central Michigan,4432691,Carlos Del Rio-Wilson,Marshall,passY,149.5,0.5,1,149.5,149.5,2026-12-26T18:43:54+00:00,17
+2026-12-26T22:30:00Z,Marshall @ Central Michigan,4432691,Carlos Del Rio-Wilson,Marshall,rushY,39.5,0.4985,2,36.5,39.5,2026-12-26T18:43:54+00:00,17
+2026-12-26T22:30:00Z,Marshall @ Central Michigan,4899472,Chris Culliver,Marshall,recY,,,,22.5,22.5,2026-12-26T18:43:54+00:00,17
+2026-12-26T22:30:00Z,Marshall @ Central Michigan,5157391,Jayden Clerveaux,Central Michigan,rushY,45.5,0.5,1,45.5,45.5,2026-12-26T18:43:54+00:00,17
+2026-12-26T22:30:00Z,Marshall @ Central Michigan,5084210,Joshon Barbie,Marshall,recY,,,,5.5,5.5,2026-12-26T18:43:54+00:00,17
+2026-12-26T22:30:00Z,Marshall @ Central Michigan,5084210,Joshon Barbie,Marshall,rushY,43.5,0.4995,2,43.5,43.5,2026-12-26T18:43:54+00:00,17
+2026-12-26T22:30:00Z,Marshall @ Central Michigan,5161776,Judah Price,Marshall,recY,,,,7.5,7.5,2026-12-26T18:43:54+00:00,17
+2026-12-26T22:30:00Z,Marshall @ Central Michigan,5161776,Judah Price,Marshall,rushY,31.5,0.5,1,31.5,31.5,2026-12-26T18:43:54+00:00,17
+2026-12-26T22:30:00Z,Marshall @ Central Michigan,5295488,Justin Ruffin Jr.,Central Michigan,rec,2.5,0.5544,2,,,2026-12-26T18:43:54+00:00,17
+2026-12-26T22:30:00Z,Marshall @ Central Michigan,5295488,Justin Ruffin Jr.,Central Michigan,recY,39.5,0.499,1,40.5,40.5,2026-12-26T18:43:54+00:00,17
+2026-12-26T22:30:00Z,Marshall @ Central Michigan,5295480,Marcus Beamon,Central Michigan,passY,145.5,0.5,1,137.5,145.5,2026-12-26T18:43:54+00:00,17
+2026-12-26T22:30:00Z,Marshall @ Central Michigan,5295480,Marcus Beamon,Central Michigan,rushY,28.5,0.5,1,28.5,28.5,2026-12-26T18:43:54+00:00,17
+2026-12-26T22:30:00Z,Marshall @ Central Michigan,5225343,Owen Sweeney,Marshall,rec,2.5,0.5563,2,,,2026-12-26T18:43:54+00:00,17
+2026-12-26T22:30:00Z,Marshall @ Central Michigan,5225343,Owen Sweeney,Marshall,recY,33.5,0.4995,2,33.5,33.5,2026-12-26T18:43:54+00:00,17
+2026-12-26T22:30:00Z,Marshall @ Central Michigan,4869602,Toby Payne,Marshall,recY,,,,9.5,9.5,2026-12-26T18:43:54+00:00,17
+2026-12-26T22:30:00Z,Marshall @ Central Michigan,5081172,Xayvion Turner-Bradshaw,Marshall,rec,2.5,0.5282,1,2.5,,2026-12-26T18:43:54+00:00,17
+2026-12-26T22:30:00Z,Marshall @ Central Michigan,5081172,Xayvion Turner-Bradshaw,Marshall,recY,29.5,0.498,2,26.5,29.5,2026-12-26T18:43:54+00:00,17
+2026-12-27T00:40:00Z,Minnesota @ UCF,5148656,Caden Piening,UCF,rec,2.5,0.4349,2,,,2026-12-27T00:36:59+00:00,17
+2026-12-27T00:40:00Z,Minnesota @ UCF,5148656,Caden Piening,UCF,recY,17.5,0.4995,2,17.5,17.5,2026-12-27T00:36:59+00:00,17
+2026-12-27T00:40:00Z,Minnesota @ UCF,4920901,Darius Taylor,Minnesota,rec,2.5,0.5516,2,,,2026-12-27T00:36:59+00:00,17
+2026-12-27T00:40:00Z,Minnesota @ UCF,4920901,Darius Taylor,Minnesota,recY,,,,17.5,17.5,2026-12-27T00:36:59+00:00,17
+2026-12-27T00:40:00Z,Minnesota @ UCF,4920901,Darius Taylor,Minnesota,rushY,44.5,0.5,1,44.5,44.5,2026-12-27T00:36:59+00:00,17
+2026-12-27T00:40:00Z,Minnesota @ UCF,5151048,Duane Thomas Jr.,UCF,recY,,,,20.5,20.5,2026-12-27T00:36:59+00:00,17
+2026-12-27T00:40:00Z,Minnesota @ UCF,5136049,Duke Watson,UCF,recY,,,,,3.5,2026-12-27T00:36:59+00:00,17
+2026-12-27T00:40:00Z,Minnesota @ UCF,5136049,Duke Watson,UCF,rushY,67.5,0.5005,2,67.5,67.5,2026-12-27T00:36:59+00:00,17
+2026-12-27T00:40:00Z,Minnesota @ UCF,4922996,Dylan Wade,UCF,rec,1.5,0.5299,2,,,2026-12-27T00:36:59+00:00,17
+2026-12-27T00:40:00Z,Minnesota @ UCF,4922996,Dylan Wade,UCF,recY,9.5,0.4939,1,10.5,,2026-12-27T00:36:59+00:00,17
+2026-12-27T00:40:00Z,Minnesota @ UCF,5144962,Jalen Smith,Minnesota,rec,,,,,3.5,2026-12-27T00:36:59+00:00,17
+2026-12-27T00:40:00Z,Minnesota @ UCF,5144962,Jalen Smith,Minnesota,recY,,,,35.5,,2026-12-27T00:36:59+00:00,17
+2026-12-27T00:40:00Z,Minnesota @ UCF,4831976,Javon Tracy,Minnesota,recY,,,,44.5,44.5,2026-12-27T00:36:59+00:00,17
+2026-12-27T00:40:00Z,Minnesota @ UCF,5164749,Noah Jennings,Minnesota,rec,,,,,3.5,2026-12-27T00:36:59+00:00,17
+2026-12-27T00:40:00Z,Minnesota @ UCF,5164749,Noah Jennings,Minnesota,recY,,,,34.5,,2026-12-27T00:36:59+00:00,17
+2026-12-27T00:40:00Z,Minnesota @ UCF,5224792,TJ Thomas Jr.,Minnesota,rushY,,,,25.5,25.5,2026-12-27T00:36:59+00:00,17
+2026-12-27T00:40:00Z,Minnesota @ UCF,5141668,Taevion Swint,UCF,rushY,18.5,0.4995,2,18.5,,2026-12-27T00:36:59+00:00,17
+2026-12-27T00:40:00Z,Minnesota @ UCF,5385726,Tyren Hornes,UCF,rec,,,,3.5,,2026-12-27T00:36:59+00:00,17
+2026-12-27T00:40:00Z,Minnesota @ UCF,5385726,Tyren Hornes,UCF,recY,,,,39.5,39.5,2026-12-27T00:36:59+00:00,17
+2026-12-28T19:00:00Z,Army @ Virginia Tech,5150333,Parker Poloskey,Army,rec,2.5,0.417,1,,,2026-12-27T21:19:34+00:00,17
+2026-12-28T19:00:00Z,Army @ Virginia Tech,5293684,Bryson Luter,Army,rushY,54.5,0.5,1,54.5,54.5,2026-12-28T06:38:42+00:00,17
+2026-12-28T19:00:00Z,Army @ Virginia Tech,5150297,Cale Hellums,Army,passY,53.5,0.5,1,53.5,54.5,2026-12-28T06:38:42+00:00,17
+2026-12-28T19:00:00Z,Army @ Virginia Tech,5150297,Cale Hellums,Army,rushY,74.5,0.5,1,74.5,74.5,2026-12-28T06:38:42+00:00,17
+2026-12-28T19:00:00Z,Army @ Virginia Tech,5144078,Ethan Grunkemeyer,Virginia Tech,passY,194.5,0.5,1,194.5,194.5,2026-12-28T06:38:42+00:00,17
+2026-12-28T19:00:00Z,Army @ Virginia Tech,5293685,Godspower Nwawuihe,Army,rushY,61.5,0.5,1,61.5,61.5,2026-12-28T06:38:42+00:00,17
+2026-12-28T19:00:00Z,Army @ Virginia Tech,5214409,Jeffrey Overton Jr.,Virginia Tech,rec,1.5,0.5585,1,,,2026-12-28T06:38:42+00:00,17
+2026-12-28T19:00:00Z,Army @ Virginia Tech,5214409,Jeffrey Overton Jr.,Virginia Tech,recY,10.5,0.5,1,10.5,,2026-12-28T06:38:42+00:00,17
+2026-12-28T19:00:00Z,Army @ Virginia Tech,5214409,Jeffrey Overton Jr.,Virginia Tech,rushY,77.5,0.5,1,77.5,77.5,2026-12-28T06:38:42+00:00,17
+2026-12-28T19:00:00Z,Army @ Virginia Tech,5138451,Luke Reynolds,Virginia Tech,rec,5.5,0.4858,1,5.5,,2026-12-28T06:38:42+00:00,17
+2026-12-28T19:00:00Z,Army @ Virginia Tech,5138451,Luke Reynolds,Virginia Tech,recY,49.5,0.5,1,49.5,49.5,2026-12-28T06:38:42+00:00,17
+2026-12-28T19:00:00Z,Army @ Virginia Tech,5092787,Marlion Jackson,Virginia Tech,rec,2.5,0.4542,1,,,2026-12-28T06:38:42+00:00,17
+2026-12-28T19:00:00Z,Army @ Virginia Tech,5092787,Marlion Jackson,Virginia Tech,recY,25.5,0.5,1,25.5,,2026-12-28T06:38:42+00:00,17
+2026-12-28T19:00:00Z,Army @ Virginia Tech,5150333,Parker Poloskey,Army,recY,,,,15.5,,2026-12-28T06:38:42+00:00,17
+2026-12-28T19:00:00Z,Army @ Virginia Tech,5218787,Que'Sean Brown,Virginia Tech,rec,5.5,0.4718,1,5.5,,2026-12-28T06:38:42+00:00,17
+2026-12-28T19:00:00Z,Army @ Virginia Tech,5218787,Que'Sean Brown,Virginia Tech,recY,55.5,0.5,1,55.5,55.5,2026-12-28T06:38:42+00:00,17
+2026-12-28T22:00:00Z,Duke @ Arizona,5161004,Brody Keefe,Duke,recY,,,,9.5,9.5,2026-12-28T06:38:42+00:00,17
+2026-12-28T22:00:00Z,Duke @ Arizona,5093837,Chris Hunter,Arizona,rec,2.5,0.5282,1,2.5,,2026-12-28T06:38:42+00:00,17
+2026-12-28T22:00:00Z,Duke @ Arizona,5093837,Chris Hunter,Arizona,recY,32.5,0.5,1,32.5,32.5,2026-12-28T06:38:42+00:00,17
+2026-12-28T22:00:00Z,Duke @ Arizona,5185699,Dan Mahan,Duke,passY,170.5,0.5,1,170.5,170.5,2026-12-28T06:38:42+00:00,17
+2026-12-28T22:00:00Z,Duke @ Arizona,5217700,Gio Richardson,Arizona,rec,6.5,0.4718,1,6.5,,2026-12-28T06:38:42+00:00,17
+2026-12-28T22:00:00Z,Duke @ Arizona,5217700,Gio Richardson,Arizona,recY,79.5,0.5,1,79.5,79.5,2026-12-28T06:38:42+00:00,17
+2026-12-28T22:00:00Z,Duke @ Arizona,5198318,Isaiah Mizell,Arizona,rec,4.5,0.5405,2,,,2026-12-28T06:38:42+00:00,17
+2026-12-28T22:00:00Z,Duke @ Arizona,5198318,Isaiah Mizell,Arizona,recY,73.5,0.5,1,73.5,73.5,2026-12-28T06:38:42+00:00,17
+2026-12-28T22:00:00Z,Duke @ Arizona,5081131,Javen Nicholas,Duke,recY,,,,23.5,23.5,2026-12-28T06:38:42+00:00,17
+2026-12-28T22:00:00Z,Duke @ Arizona,4869728,Jeremiah Hasley,Duke,rec,2.5,0.6141,1,,,2026-12-28T06:38:42+00:00,17
+2026-12-28T22:00:00Z,Duke @ Arizona,4869728,Jeremiah Hasley,Duke,recY,28.5,0.5,1,28.5,,2026-12-28T06:38:42+00:00,17
+2026-12-28T22:00:00Z,Duke @ Arizona,4879192,Jonah Burton,Duke,rec,2.5,0.4621,1,,,2026-12-28T06:38:42+00:00,17
+2026-12-28T22:00:00Z,Duke @ Arizona,4879192,Jonah Burton,Duke,recY,28.5,0.5,1,28.5,28.5,2026-12-28T06:38:42+00:00,17
+2026-12-28T22:00:00Z,Duke @ Arizona,4899361,Kedrick Reescano,Arizona,rushY,33.5,0.4939,1,33.5,33.5,2026-12-28T06:38:42+00:00,17
+2026-12-28T22:00:00Z,Duke @ Arizona,5164332,Nate Sheppard,Duke,rec,2.5,0.4718,1,2.5,,2026-12-28T06:38:42+00:00,17
+2026-12-28T22:00:00Z,Duke @ Arizona,5164332,Nate Sheppard,Duke,recY,18.5,0.5,1,18.5,,2026-12-28T06:38:42+00:00,17
+2026-12-28T22:00:00Z,Duke @ Arizona,5164332,Nate Sheppard,Duke,rushY,88.5,0.5,1,88.5,88.5,2026-12-28T06:38:42+00:00,17
+2026-12-28T22:00:00Z,Duke @ Arizona,4801717,Noah Fifita,Arizona,passY,298.5,0.5,1,296.5,,2026-12-28T06:38:42+00:00,17
+2026-12-28T22:00:00Z,Duke @ Arizona,4801717,Noah Fifita,Arizona,rushY,14.5,0.4939,1,15.5,15.5,2026-12-28T06:38:42+00:00,17
+2026-12-30T16:30:00Z,Louisville @ Auburn,4880272,Byrum Brown,Auburn,passY,193.5,0.5,1,193.5,193.5,2026-12-30T02:58:53+00:00,18
+2026-12-30T16:30:00Z,Louisville @ Auburn,4880272,Byrum Brown,Auburn,rushY,87.5,0.5,1,87.5,87.5,2026-12-30T02:58:53+00:00,18
+2026-12-30T16:30:00Z,Louisville @ Auburn,5081367,Chas Nimrod,Auburn,rec,3.5,0.5282,1,,,2026-12-30T02:58:53+00:00,18
+2026-12-30T16:30:00Z,Louisville @ Auburn,5081367,Chas Nimrod,Auburn,recY,45.5,0.5,1,45.5,45.5,2026-12-30T02:58:53+00:00,18
+2026-12-30T16:30:00Z,Louisville @ Auburn,5209337,DeShawn Spencer,Auburn,rec,2.5,0.433,1,,,2026-12-30T02:58:53+00:00,18
+2026-12-30T16:30:00Z,Louisville @ Auburn,5209337,DeShawn Spencer,Auburn,recY,24.5,0.5,1,24.5,24.5,2026-12-30T02:58:53+00:00,18
+2026-12-30T16:30:00Z,Louisville @ Auburn,4870642,Jeremiah Cobb,Auburn,rec,,,,1.5,1.5,2026-12-30T02:58:53+00:00,18
+2026-12-30T16:30:00Z,Louisville @ Auburn,4870642,Jeremiah Cobb,Auburn,recY,,,,8.5,8.5,2026-12-30T02:58:53+00:00,18
+2026-12-30T16:30:00Z,Louisville @ Auburn,4870642,Jeremiah Cobb,Auburn,rushY,41.5,0.5,1,41.5,41.5,2026-12-30T02:58:53+00:00,18
+2026-12-30T16:30:00Z,Louisville @ Auburn,5121879,Keshaun Singleton,Auburn,rec,5.5,0.433,1,,,2026-12-30T02:58:53+00:00,18
+2026-12-30T16:30:00Z,Louisville @ Auburn,5121879,Keshaun Singleton,Auburn,recY,67.5,0.5,1,67.5,67.5,2026-12-30T02:58:53+00:00,18
+2026-12-30T16:30:00Z,Louisville @ Auburn,4923046,Keyjuan Brown,Louisville,rushY,51.5,0.5061,1,51.5,51.5,2026-12-30T02:58:53+00:00,18
+2026-12-30T16:30:00Z,Louisville @ Auburn,5086096,Lawayne McCoy,Louisville,rec,4.5,0.417,1,,,2026-12-30T02:58:53+00:00,18
+2026-12-30T16:30:00Z,Louisville @ Auburn,5086096,Lawayne McCoy,Louisville,recY,56.5,0.5,1,56.5,56.5,2026-12-30T02:58:53+00:00,18
+2026-12-30T16:30:00Z,Louisville @ Auburn,5141420,Marquise Davis,Louisville,rushY,25.5,0.5,1,25.5,25.5,2026-12-30T02:58:53+00:00,18
+2026-12-30T16:30:00Z,Louisville @ Auburn,5217041,Omar Mabson Ii,Auburn,rushY,23.5,0.5,1,23.5,23.5,2026-12-30T02:58:53+00:00,18
+2026-12-30T16:30:00Z,Louisville @ Auburn,5085609,Treyshun Hurry,Louisville,rec,4.5,0.4542,1,,,2026-12-30T02:58:53+00:00,18
+2026-12-30T16:30:00Z,Louisville @ Auburn,5085609,Treyshun Hurry,Louisville,recY,40.5,0.4939,1,40.5,40.5,2026-12-30T02:58:53+00:00,18
+2026-12-30T20:00:00Z,Penn State @ Kentucky,4870608,Benjamin Brahmer,Penn State,recY,32.5,0.5,1,32.5,32.5,2026-12-30T02:58:53+00:00,18
+2026-12-30T20:00:00Z,Penn State @ Kentucky,5148535,Brett Eskildsen,Penn State,rec,,,,2.5,,2026-12-30T02:58:53+00:00,18
+2026-12-30T20:00:00Z,Penn State @ Kentucky,5148535,Brett Eskildsen,Penn State,recY,,,,38.5,38.5,2026-12-30T02:58:53+00:00,18
+2026-12-30T20:00:00Z,Penn State @ Kentucky,5121541,Cam Wallace,Penn State,rushY,43.5,0.5,1,43.5,43.5,2026-12-30T02:58:53+00:00,18
+2026-12-30T20:00:00Z,Penn State @ Kentucky,5077502,Carson Hansen,Penn State,rushY,52.5,0.5,1,52.5,52.5,2026-12-30T02:58:53+00:00,18
+2026-12-30T20:00:00Z,Penn State @ Kentucky,5294137,DJ Miller,Kentucky,recY,,,,37.5,,2026-12-30T02:58:53+00:00,18
+2026-12-30T20:00:00Z,Penn State @ Kentucky,5215172,Kenny Darby,Kentucky,rec,,,,4.5,4.5,2026-12-30T02:58:53+00:00,18
+2026-12-30T20:00:00Z,Penn State @ Kentucky,5215172,Kenny Darby,Kentucky,recY,,,,43.5,,2026-12-30T02:58:53+00:00,18
+2026-12-30T20:00:00Z,Penn State @ Kentucky,4699866,Nic Anderson,Kentucky,recY,,,,21.5,21.5,2026-12-30T02:58:53+00:00,18
+2026-12-30T20:00:00Z,Penn State @ Kentucky,4801299,Rocco Becht,Penn State,passY,172.5,0.5,1,172.5,172.5,2026-12-30T02:58:53+00:00,18
+2026-12-30T20:00:00Z,Penn State @ Kentucky,5136838,Willie Rodriguez,Kentucky,recY,,,,38.5,,2026-12-30T02:58:53+00:00,18
+2026-12-31T00:30:00Z,Miami @ Utah,4869422,Braden Pegan,Utah,rec,4.5,0.5566,3,5.0,,2026-12-30T02:58:53+00:00,18
+2026-12-31T00:30:00Z,Miami @ Utah,4869422,Braden Pegan,Utah,recY,83.5,0.501,1,84.5,80.5,2026-12-30T02:58:53+00:00,18
+2026-12-31T00:30:00Z,Miami @ Utah,4804878,Cooper Barkate,Miami,rec,4.5,0.4299,3,4.0,,2026-12-30T02:58:53+00:00,18
+2026-12-31T00:30:00Z,Miami @ Utah,4804878,Cooper Barkate,Miami,recY,47.5,0.4831,1,49.5,45.5,2026-12-30T02:58:53+00:00,18
+2026-12-31T00:30:00Z,Miami @ Utah,4871040,Creed Whittemore,Utah,rec,2.5,0.5707,2,3.0,,2026-12-30T02:58:53+00:00,18
+2026-12-31T00:30:00Z,Miami @ Utah,4871040,Creed Whittemore,Utah,recY,40.5,0.499,1,39.5,39.5,2026-12-30T02:58:53+00:00,18
+2026-12-31T00:30:00Z,Miami @ Utah,5203476,Daniel Bray,Utah,rec,1.5,0.5,1,1.5,1.5,2026-12-30T02:58:53+00:00,18
+2026-12-31T00:30:00Z,Miami @ Utah,5203476,Daniel Bray,Utah,recY,8.5,0.4975,2,8.5,8.5,2026-12-30T02:58:53+00:00,18
+2026-12-31T00:30:00Z,Miami @ Utah,5203476,Daniel Bray,Utah,rushY,11.5,0.5,1,11.5,11.5,2026-12-30T02:58:53+00:00,18
+2026-12-31T00:30:00Z,Miami @ Utah,5121169,Darian Mensah,Miami,passY,302.5,0.501,1,300.5,300.5,2026-12-30T02:58:53+00:00,18
+2026-12-31T00:30:00Z,Miami @ Utah,5121169,Darian Mensah,Miami,rushY,12.5,0.498,2,12.5,12.5,2026-12-30T02:58:53+00:00,18
+2026-12-31T00:30:00Z,Miami @ Utah,5164365,Daylyn Upshaw,Miami,rec,2.5,0.4221,3,,,2026-12-30T02:58:53+00:00,18
+2026-12-31T00:30:00Z,Miami @ Utah,5164365,Daylyn Upshaw,Miami,recY,24.5,0.5183,2,24.5,24.5,2026-12-30T02:58:53+00:00,18
+2026-12-31T00:30:00Z,Miami @ Utah,5105849,Devon Dampier,Utah,passY,254.5,0.5051,2,250.5,254.5,2026-12-30T02:58:53+00:00,18
+2026-12-31T00:30:00Z,Miami @ Utah,5105849,Devon Dampier,Utah,rushY,69.5,0.5061,4,69.5,69.5,2026-12-30T02:58:53+00:00,18
+2026-12-31T00:30:00Z,Miami @ Utah,5079503,Elija Lofton,Miami,rec,3.5,0.4256,3,3.0,,2026-12-30T02:58:53+00:00,18
+2026-12-31T00:30:00Z,Miami @ Utah,5079503,Elija Lofton,Miami,recY,31.5,0.5,1,33.5,31.5,2026-12-30T02:58:53+00:00,18
+2026-12-31T00:30:00Z,Miami @ Utah,5148821,Hunter Andrews,Utah,rec,1.5,0.3439,1,,,2026-12-30T02:58:53+00:00,18
+2026-12-31T00:30:00Z,Miami @ Utah,5148821,Hunter Andrews,Utah,recY,6.5,0.5051,2,6.5,6.5,2026-12-30T02:58:53+00:00,18
+2026-12-31T00:30:00Z,Miami @ Utah,5160496,Javian Mallory,Miami,rec,1.5,0.4324,2,,,2026-12-30T02:58:53+00:00,18
+2026-12-31T00:30:00Z,Miami @ Utah,5160496,Javian Mallory,Miami,recY,7.5,0.506,2,7.5,7.5,2026-12-30T02:58:53+00:00,18
+2026-12-31T00:30:00Z,Miami @ Utah,5160496,Javian Mallory,Miami,rushY,12.5,0.5,1,12.5,12.5,2026-12-30T02:58:53+00:00,18
+2026-12-31T00:30:00Z,Miami @ Utah,4685704,Larry Simmons,Utah,rec,2.5,0.3991,3,2.0,,2026-12-30T02:58:53+00:00,18
+2026-12-31T00:30:00Z,Miami @ Utah,4685704,Larry Simmons,Utah,recY,23.5,0.501,1,22.5,22.5,2026-12-30T02:58:53+00:00,18
+2026-12-31T00:30:00Z,Miami @ Utah,5159175,Malachi Toney,Miami,rec,10.5,0.4674,3,10.0,,2026-12-30T02:58:53+00:00,18
+2026-12-31T00:30:00Z,Miami @ Utah,5159175,Malachi Toney,Miami,recY,124.5,0.499,1,122.5,122.5,2026-12-30T02:58:53+00:00,18
+2026-12-31T00:30:00Z,Miami @ Utah,4870736,Mark Fletcher Jr.,Miami,rec,2.5,0.4683,3,,,2026-12-30T02:58:53+00:00,18
+2026-12-31T00:30:00Z,Miami @ Utah,4870736,Mark Fletcher Jr.,Miami,recY,15.5,0.5037,3,15.5,14.5,2026-12-30T02:58:53+00:00,18
+2026-12-31T00:30:00Z,Miami @ Utah,4870736,Mark Fletcher Jr.,Miami,rushY,55.5,0.502,2,54.5,54.5,2026-12-30T02:58:53+00:00,18
+2026-12-31T00:30:00Z,Miami @ Utah,4900351,Noah Bennee,Utah,rec,1.5,0.5867,2,2.0,,2026-12-30T02:58:53+00:00,18
+2026-12-31T00:30:00Z,Miami @ Utah,4900351,Noah Bennee,Utah,recY,26.5,0.498,2,28.5,25.5,2026-12-30T02:58:53+00:00,18
+2026-12-31T00:30:00Z,Miami @ Utah,5132652,Ricky Johnson,Utah,rec,1.5,0.3487,1,,,2026-12-30T02:58:53+00:00,18
+2026-12-31T00:30:00Z,Miami @ Utah,5132652,Ricky Johnson,Utah,recY,14.5,0.4983,3,14.5,14.5,2026-12-30T02:58:53+00:00,18
+2026-12-31T00:30:00Z,Miami @ Utah,5173431,Wayshawn Parker,Utah,rec,2.5,0.5283,3,,,2026-12-30T02:58:53+00:00,18
+2026-12-31T00:30:00Z,Miami @ Utah,5173431,Wayshawn Parker,Utah,recY,20.5,0.5036,2,20.5,19.5,2026-12-30T02:58:53+00:00,18
+2026-12-31T00:30:00Z,Miami @ Utah,5173431,Wayshawn Parker,Utah,rushY,50.5,0.5,2,50.5,50.5,2026-12-30T02:58:53+00:00,18
+2026-12-31T17:00:00Z,Florida @ Nebraska,5132812,Aaron Philo,Florida,passY,183.5,0.5,1,183.5,183.5,2026-12-31T15:27:22+00:00,18
+2026-12-31T17:00:00Z,Florida @ Nebraska,5132812,Aaron Philo,Florida,rushY,34.5,0.5,1,34.5,34.5,2026-12-31T15:27:22+00:00,18
+2026-12-31T17:00:00Z,Florida @ Nebraska,5044387,Anthony Colandrea,Nebraska,passY,199.5,0.5,1,197.5,199.5,2026-12-31T15:27:22+00:00,18
+2026-12-31T17:00:00Z,Florida @ Nebraska,5044387,Anthony Colandrea,Nebraska,rushY,29.5,0.5,1,29.5,29.5,2026-12-31T15:27:22+00:00,18
+2026-12-31T17:00:00Z,Florida @ Nebraska,5141723,Dallas Wilson,Florida,rec,4.5,0.5544,1,,,2026-12-31T15:27:22+00:00,18
+2026-12-31T17:00:00Z,Florida @ Nebraska,5141723,Dallas Wilson,Florida,recY,55.5,0.5,1,57.5,55.5,2026-12-31T15:27:22+00:00,18
+2026-12-31T17:00:00Z,Florida @ Nebraska,5295815,Duke Clark,Florida,rec,2.5,0.4033,1,,,2026-12-31T15:27:22+00:00,18
+2026-12-31T17:00:00Z,Florida @ Nebraska,5295815,Duke Clark,Florida,recY,14.5,0.4896,1,14.5,,2026-12-31T15:27:22+00:00,18
+2026-12-31T17:00:00Z,Florida @ Nebraska,5295815,Duke Clark,Florida,rushY,66.5,0.5,1,66.5,66.5,2026-12-31T15:27:22+00:00,18
+2026-12-31T17:00:00Z,Florida @ Nebraska,5095360,Eric Singleton Jr.,Florida,rec,3.5,0.4369,1,3.5,3.5,2026-12-31T15:27:22+00:00,18
+2026-12-31T17:00:00Z,Florida @ Nebraska,5095360,Eric Singleton Jr.,Florida,recY,47.5,0.5,1,47.5,47.5,2026-12-31T15:27:22+00:00,18
+2026-12-31T17:00:00Z,Florida @ Nebraska,5141607,Isaiah Mozee,Nebraska,recY,,,,15.5,15.5,2026-12-31T15:27:22+00:00,18
+2026-12-31T17:00:00Z,Florida @ Nebraska,5141607,Isaiah Mozee,Nebraska,rushY,15.5,0.5,1,15.5,15.5,2026-12-31T15:27:22+00:00,18
+2026-12-31T17:00:00Z,Florida @ Nebraska,5290565,Jamal Rule,Nebraska,recY,,,,,3.5,2026-12-31T15:27:22+00:00,18
+2026-12-31T17:00:00Z,Florida @ Nebraska,5290565,Jamal Rule,Nebraska,rushY,77.5,0.5,1,77.5,77.5,2026-12-31T15:27:22+00:00,18
+2026-12-31T17:00:00Z,Florida @ Nebraska,5127885,Kwazi Gilmer,Nebraska,rec,4.5,0.4033,1,4.0,,2026-12-31T15:27:22+00:00,18
+2026-12-31T17:00:00Z,Florida @ Nebraska,5127885,Kwazi Gilmer,Nebraska,recY,48.5,0.5,1,48.5,48.5,2026-12-31T15:27:22+00:00,18
+2026-12-31T17:00:00Z,Florida @ Nebraska,5218907,Luke Harpring,Florida,rec,,,,1.5,,2026-12-31T15:27:22+00:00,18
+2026-12-31T17:00:00Z,Florida @ Nebraska,5218907,Luke Harpring,Florida,recY,,,,15.5,15.5,2026-12-31T15:27:22+00:00,18
+2026-12-31T17:00:00Z,Florida @ Nebraska,5081107,Luke Lindenmeyer,Nebraska,rec,4.5,0.4033,1,,,2026-12-31T15:27:22+00:00,18
+2026-12-31T17:00:00Z,Florida @ Nebraska,5081107,Luke Lindenmeyer,Nebraska,recY,42.5,0.4959,1,39.5,42.5,2026-12-31T15:27:22+00:00,18
+2026-12-31T17:00:00Z,Florida @ Nebraska,5078312,Nyziah Hunter,Nebraska,rec,3.5,0.477,1,3.5,,2026-12-31T15:27:22+00:00,18
+2026-12-31T17:00:00Z,Florida @ Nebraska,5078312,Nyziah Hunter,Nebraska,recY,28.5,0.5,1,28.5,28.5,2026-12-31T15:27:22+00:00,18
+2026-12-31T19:00:00Z,SMU @ UCLA,4917945,Aidan Mizell,UCLA,rec,3.5,0.433,1,,,2026-12-31T15:27:22+00:00,18
+2026-12-31T19:00:00Z,SMU @ UCLA,4917945,Aidan Mizell,UCLA,recY,45.5,0.5,1,43.5,45.5,2026-12-31T15:27:22+00:00,18
+2026-12-31T19:00:00Z,SMU @ UCLA,4869442,Brayden Loftin,UCLA,rec,2.5,0.3831,1,,,2026-12-31T15:27:22+00:00,18
+2026-12-31T19:00:00Z,SMU @ UCLA,4869442,Brayden Loftin,UCLA,recY,12.5,0.5,1,12.5,12.5,2026-12-31T15:27:22+00:00,18
+2026-12-31T19:00:00Z,SMU @ UCLA,5209464,Brian Rowe Jr.,UCLA,rec,2.5,0.3676,1,,,2026-12-31T15:27:22+00:00,18
+2026-12-31T19:00:00Z,SMU @ UCLA,5209464,Brian Rowe Jr.,UCLA,recY,21.5,0.5,1,21.5,21.5,2026-12-31T15:27:22+00:00,18
+2026-12-31T19:00:00Z,SMU @ UCLA,5244759,Christian Rhodes,SMU,rushY,35.5,0.5,1,33.5,35.5,2026-12-31T15:27:22+00:00,18
+2026-12-31T19:00:00Z,SMU @ UCLA,5207927,Dramekco Green,SMU,rushY,28.5,0.5,1,28.5,28.5,2026-12-31T15:27:22+00:00,18
+2026-12-31T19:00:00Z,SMU @ UCLA,5207842,Jalen Cooper,SMU,rec,3.5,0.5282,1,3.5,,2026-12-31T15:27:22+00:00,18
+2026-12-31T19:00:00Z,SMU @ UCLA,5207842,Jalen Cooper,SMU,recY,52.5,0.5,1,47.5,52.5,2026-12-31T15:27:22+00:00,18
+2026-12-31T19:00:00Z,SMU @ UCLA,4870776,Jalen Hale,SMU,rec,2.5,0.5,1,2.5,2.5,2026-12-31T15:27:22+00:00,18
+2026-12-31T19:00:00Z,SMU @ UCLA,4870776,Jalen Hale,SMU,recY,28.5,0.5,1,28.5,,2026-12-31T15:27:22+00:00,18
+2026-12-31T19:00:00Z,SMU @ UCLA,5084084,Kevin Jennings,SMU,passY,203.5,0.5,1,210.5,203.5,2026-12-31T15:27:22+00:00,18
+2026-12-31T19:00:00Z,SMU @ UCLA,5153994,Landon Ellis,UCLA,rec,1.5,0.5905,1,,,2026-12-31T15:27:22+00:00,18
+2026-12-31T19:00:00Z,SMU @ UCLA,5153994,Landon Ellis,UCLA,recY,15.5,0.5,1,15.5,15.5,2026-12-31T15:27:22+00:00,18
+2026-12-31T19:00:00Z,SMU @ UCLA,4899366,Semaj Morgan,UCLA,rec,5.5,0.4718,1,5.5,,2026-12-31T15:27:22+00:00,18
+2026-12-31T19:00:00Z,SMU @ UCLA,4899366,Semaj Morgan,UCLA,recY,54.5,0.5,1,54.5,54.5,2026-12-31T15:27:22+00:00,18
+2026-12-31T19:00:00Z,SMU @ UCLA,5092275,Ty Dieffenbach,UCLA,passY,223.5,0.5,1,223.5,222.5,2026-12-31T15:27:22+00:00,18
+2026-12-31T19:00:00Z,SMU @ UCLA,5092275,Ty Dieffenbach,UCLA,rushY,,,,7.5,7.5,2026-12-31T15:27:22+00:00,18
+2026-12-31T19:00:00Z,SMU @ UCLA,4912342,Wayne Knight,UCLA,rec,2.5,0.3993,1,,,2026-12-31T15:27:22+00:00,18
+2026-12-31T19:00:00Z,SMU @ UCLA,4912342,Wayne Knight,UCLA,recY,11.5,0.5,1,11.5,11.5,2026-12-31T15:27:22+00:00,18
+2026-12-31T19:00:00Z,SMU @ UCLA,4912342,Wayne Knight,UCLA,rushY,72.5,0.5061,1,72.5,72.5,2026-12-31T15:27:22+00:00,18
+2026-12-31T19:00:00Z,SMU @ UCLA,5121750,Yamir Knight,SMU,rec,6.5,0.417,1,6.0,,2026-12-31T15:27:22+00:00,18
+2026-12-31T19:00:00Z,SMU @ UCLA,5121750,Yamir Knight,SMU,recY,61.5,0.5,1,61.5,61.5,2026-12-31T15:27:22+00:00,18
+2026-12-31T19:00:00Z,SMU @ UCLA,5155519,Yannick Smith,SMU,recY,,,,34.5,,2026-12-31T15:27:22+00:00,18
+2026-12-31T20:45:00Z,USC @ Ole Miss,5079647,Caleb Odom,Ole Miss,rec,3.5,0.5585,1,,,2026-12-31T15:27:22+00:00,18
+2026-12-31T20:45:00Z,USC @ Ole Miss,5079647,Caleb Odom,Ole Miss,recY,46.5,0.5,1,46.5,46.5,2026-12-31T15:27:22+00:00,18
+2026-12-31T20:45:00Z,USC @ Ole Miss,5152158,Deuce Alexander,Ole Miss,rec,5.5,0.4718,1,5.5,,2026-12-31T15:27:22+00:00,18
+2026-12-31T20:45:00Z,USC @ Ole Miss,5152158,Deuce Alexander,Ole Miss,recY,66.5,0.5,1,66.5,66.5,2026-12-31T15:27:22+00:00,18
+2026-12-31T20:45:00Z,USC @ Ole Miss,4711408,Horatio Fields,Ole Miss,rec,4.5,0.4248,1,,,2026-12-31T15:27:22+00:00,18
+2026-12-31T20:45:00Z,USC @ Ole Miss,4711408,Horatio Fields,Ole Miss,recY,49.5,0.5,1,49.5,49.5,2026-12-31T15:27:22+00:00,18
+2026-12-31T20:45:00Z,USC @ Ole Miss,5125900,Joshua Dye,Ole Miss,recY,,,,20.5,20.5,2026-12-31T15:27:22+00:00,18
+2026-12-31T20:45:00Z,USC @ Ole Miss,5125900,Joshua Dye,Ole Miss,rushY,,,,75.5,,2026-12-31T15:27:22+00:00,18
+2026-12-31T20:45:00Z,USC @ Ole Miss,5161013,Kayden Dixon-Wyatt,USC,recY,,,,42.5,,2026-12-31T15:27:22+00:00,18
+2026-12-31T20:45:00Z,USC @ Ole Miss,5233016,King Miller,USC,rushY,47.5,0.5,1,47.5,47.5,2026-12-31T15:27:22+00:00,18
+2026-12-31T20:45:00Z,USC @ Ole Miss,5264686,Mark Bowman,USC,rec,3.5,0.417,1,,,2026-12-31T15:27:22+00:00,18
+2026-12-31T20:45:00Z,USC @ Ole Miss,5264686,Mark Bowman,USC,recY,38.5,0.4939,1,38.5,38.5,2026-12-31T15:27:22+00:00,18
+2026-12-31T20:45:00Z,USC @ Ole Miss,5214395,Shekai Mills-Knight,Ole Miss,rushY,,,,42.5,,2026-12-31T15:27:22+00:00,18
+2026-12-31T20:45:00Z,USC @ Ole Miss,5141975,Tanook Hines,USC,rec,2.5,0.5585,1,,,2026-12-31T15:27:22+00:00,18
+2026-12-31T20:45:00Z,USC @ Ole Miss,5141975,Tanook Hines,USC,recY,33.5,0.5,1,33.5,33.5,2026-12-31T15:27:22+00:00,18
+2026-12-31T20:45:00Z,USC @ Ole Miss,5160469,Trent Mosley,USC,rec,5.5,0.4858,1,5.5,5.5,2026-12-31T15:27:22+00:00,18
+2026-12-31T20:45:00Z,USC @ Ole Miss,5160469,Trent Mosley,USC,recY,71.5,0.5,1,67.5,71.5,2026-12-31T15:27:22+00:00,18
+2026-12-31T20:45:00Z,USC @ Ole Miss,4911529,Trinidad Chambliss,Ole Miss,passY,262.5,0.5,1,268.5,262.5,2026-12-31T15:27:22+00:00,18
+2026-12-31T20:45:00Z,USC @ Ole Miss,4911529,Trinidad Chambliss,Ole Miss,rushY,20.5,0.5,1,20.5,20.5,2026-12-31T15:27:22+00:00,18
+2026-12-31T20:45:00Z,USC @ Ole Miss,5295318,Waymond Jordan,USC,recY,,,,11.5,11.5,2026-12-31T15:27:22+00:00,18
+2026-12-31T20:45:00Z,USC @ Ole Miss,5295318,Waymond Jordan,USC,rushY,68.5,0.5,1,68.5,70.5,2026-12-31T15:27:22+00:00,18
+2027-01-01T00:30:00Z,Baylor @ Missouri,4921116,Jamal Roberts,Missouri,rushY,,,,70.5,,2026-12-31T15:27:22+00:00,18
+2027-01-01T17:00:00Z,Iowa @ Notre Dame,4873456,Addison Ostrenga,Iowa,rec,,,,0.5,,2026-12-31T15:27:22+00:00,18
+2027-01-01T00:30:00Z,Baylor @ Missouri,5197065,Ahmad Hardy,Missouri,rushY,,,,15.5,15.5,2026-12-31T21:02:05+00:00,18
+2027-01-01T00:30:00Z,Baylor @ Missouri,4870858,Cayden Lee,Missouri,recY,,,,62.5,,2026-12-31T21:02:05+00:00,18
+2027-01-01T00:30:00Z,Baylor @ Missouri,4921517,Dawson Pendergrass,Baylor,rushY,,,,29.5,29.5,2026-12-31T21:02:05+00:00,18
+2027-01-01T00:30:00Z,Baylor @ Missouri,5141582,Donovan Olugbode,Missouri,recY,,,,50.5,,2026-12-31T21:02:05+00:00,18
+2027-01-01T00:30:00Z,Baylor @ Missouri,4896289,Gavin Freeman,Baylor,rec,6.5,0.4309,2,,,2026-12-31T21:02:05+00:00,18
+2027-01-01T00:30:00Z,Baylor @ Missouri,4896289,Gavin Freeman,Baylor,recY,65.5,0.5,1,65.5,65.5,2026-12-31T21:02:05+00:00,18
+2027-01-01T00:30:00Z,Baylor @ Missouri,5079627,Jadon Porter,Baylor,rec,2.5,0.3608,2,,,2026-12-31T21:02:05+00:00,18
+2027-01-01T00:30:00Z,Baylor @ Missouri,5079627,Jadon Porter,Baylor,recY,27.5,0.5,1,27.5,27.5,2026-12-31T21:02:05+00:00,18
+2027-01-01T00:30:00Z,Baylor @ Missouri,4883774,Jayden McGowan,Baylor,rec,1.5,0.5282,1,1.5,,2026-12-31T21:02:05+00:00,18
+2027-01-01T00:30:00Z,Baylor @ Missouri,4883774,Jayden McGowan,Baylor,recY,18.5,0.5,1,18.5,18.5,2026-12-31T21:02:05+00:00,18
+2027-01-01T00:30:00Z,Baylor @ Missouri,4896389,Louis Brown,Baylor,recY,,,,21.5,21.5,2026-12-31T21:02:05+00:00,18
+2027-01-01T00:30:00Z,Baylor @ Missouri,5195300,Matt Zollers,Missouri,passY,,,,187.5,,2026-12-31T21:02:05+00:00,18
+2027-01-01T00:30:00Z,Baylor @ Missouri,5141584,Naeshaun Montgomery,Missouri,rec,,,,2.5,,2026-12-31T21:02:05+00:00,18
+2027-01-01T00:30:00Z,Baylor @ Missouri,5141584,Naeshaun Montgomery,Missouri,recY,,,,31.5,,2026-12-31T21:02:05+00:00,18
+2027-01-01T00:30:00Z,Baylor @ Missouri,5159106,Ryelan Morris,Baylor,rushY,38.5,0.5,1,38.5,38.5,2026-12-31T21:02:05+00:00,18
+2027-01-01T17:00:00Z,Iowa @ Notre Dame,4873456,Addison Ostrenga,Iowa,recY,,,,1.5,,2026-12-31T21:02:05+00:00,18
+2027-01-01T17:00:00Z,Iowa @ Notre Dame,5295539,Braeden Jackson,Iowa,rec,,,,1.5,,2026-12-31T21:02:05+00:00,18
+2027-01-01T17:00:00Z,Iowa @ Notre Dame,5295539,Braeden Jackson,Iowa,recY,,,,11.5,,2026-12-31T21:02:05+00:00,18
+2027-01-01T17:00:00Z,Iowa @ Notre Dame,5295539,Braeden Jackson,Iowa,rushY,,,,6.5,,2026-12-31T21:02:05+00:00,18
+2027-01-01T17:00:00Z,Iowa @ Notre Dame,5079369,C.J. Carr,Notre Dame,passY,234.5,0.5011,2,232.5,,2026-12-31T21:02:05+00:00,18
+2027-01-01T17:00:00Z,Iowa @ Notre Dame,5079369,C.J. Carr,Notre Dame,rushY,,,,3.5,,2026-12-31T21:02:05+00:00,18
+2027-01-01T17:00:00Z,Iowa @ Notre Dame,5218931,DJ Vonnahme,Iowa,rec,3.5,0.4067,2,3.0,,2026-12-31T21:02:05+00:00,18
+2027-01-01T17:00:00Z,Iowa @ Notre Dame,5218931,DJ Vonnahme,Iowa,recY,32.5,0.504,1,31.5,,2026-12-31T21:02:05+00:00,18
+2027-01-01T17:00:00Z,Iowa @ Notre Dame,5089314,Hank Brown,Iowa,passY,164.5,0.5,1,166.5,,2026-12-31T21:02:05+00:00,18
+2027-01-01T17:00:00Z,Iowa @ Notre Dame,5089314,Hank Brown,Iowa,rushY,21.5,0.4907,2,22.5,,2026-12-31T21:02:05+00:00,18
+2027-01-01T17:00:00Z,Iowa @ Notre Dame,4870768,Jaden Greathouse,Notre Dame,rec,1.5,0.572,3,,,2026-12-31T21:02:05+00:00,18
+2027-01-01T17:00:00Z,Iowa @ Notre Dame,4870768,Jaden Greathouse,Notre Dame,recY,25.5,0.4916,2,25.5,,2026-12-31T21:02:05+00:00,18
+2027-01-01T17:00:00Z,Iowa @ Notre Dame,5159087,Jonaz Walton,Notre Dame,recY,,,,2.5,,2026-12-31T21:02:05+00:00,18
+2027-01-01T17:00:00Z,Iowa @ Notre Dame,5159087,Jonaz Walton,Notre Dame,rushY,48.5,0.499,2,48.5,,2026-12-31T21:02:05+00:00,18
+2027-01-01T17:00:00Z,Iowa @ Notre Dame,5150424,Jordan Faison,Notre Dame,rec,4.5,0.5714,2,5.0,,2026-12-31T21:02:05+00:00,18
+2027-01-01T17:00:00Z,Iowa @ Notre Dame,5150424,Jordan Faison,Notre Dame,recY,66.5,0.5015,2,65.5,,2026-12-31T21:02:05+00:00,18
+2027-01-01T17:00:00Z,Iowa @ Notre Dame,5155048,L.J. Phillips Jr.,Iowa,recY,,,,5.5,,2026-12-31T21:02:05+00:00,18
+2027-01-01T17:00:00Z,Iowa @ Notre Dame,5155048,L.J. Phillips Jr.,Iowa,rushY,69.5,0.5203,1,71.5,,2026-12-31T21:02:05+00:00,18
+2027-01-01T17:00:00Z,Iowa @ Notre Dame,5079475,Micah Gilbert,Notre Dame,rec,3.5,0.529,3,,,2026-12-31T21:02:05+00:00,18
+2027-01-01T17:00:00Z,Iowa @ Notre Dame,5079475,Micah Gilbert,Notre Dame,recY,55.5,0.5,1,55.5,,2026-12-31T21:02:05+00:00,18
+2027-01-01T17:00:00Z,Iowa @ Notre Dame,5189515,Nolan James Jr.,Notre Dame,rec,1.5,0.4532,2,,,2026-12-31T21:02:05+00:00,18
+2027-01-01T17:00:00Z,Iowa @ Notre Dame,5189515,Nolan James Jr.,Notre Dame,recY,9.5,0.5061,1,9.5,,2026-12-31T21:02:05+00:00,18
+2027-01-01T17:00:00Z,Iowa @ Notre Dame,5189515,Nolan James Jr.,Notre Dame,rushY,66.5,0.504,1,64.5,,2026-12-31T21:02:05+00:00,18
+2027-01-01T17:00:00Z,Iowa @ Notre Dame,5138293,Reece Vander Zee,Iowa,rec,2.5,0.5687,3,,,2026-12-31T21:02:05+00:00,18
+2027-01-01T17:00:00Z,Iowa @ Notre Dame,5138293,Reece Vander Zee,Iowa,recY,33.5,0.5101,1,32.5,,2026-12-31T21:02:05+00:00,18
+2027-01-01T17:00:00Z,Iowa @ Notre Dame,5300856,Tony Diaz,Iowa,rec,3.5,0.4929,3,3.5,,2026-12-31T21:02:05+00:00,18
+2027-01-01T17:00:00Z,Iowa @ Notre Dame,5300856,Tony Diaz,Iowa,recY,44.5,0.502,2,43.5,,2026-12-31T21:02:05+00:00,18
+2027-01-01T21:00:00Z,BYU @ Georgia,5141367,Bear Bachmeier,BYU,passY,178.5,0.5,1,177.5,177.5,2026-12-31T21:02:05+00:00,18
+2027-01-01T21:00:00Z,BYU @ Georgia,5141367,Bear Bachmeier,BYU,rushY,38.5,0.4964,3,38.5,38.5,2026-12-31T21:02:05+00:00,18
+2027-01-01T21:00:00Z,BYU @ Georgia,5263766,Craig Dandridge,Georgia,rec,2.5,0.5387,3,,,2026-12-31T21:02:05+00:00,18
+2027-01-01T21:00:00Z,BYU @ Georgia,5263766,Craig Dandridge,Georgia,recY,39.5,0.4963,3,39.5,38.5,2026-12-31T21:02:05+00:00,18
+2027-01-01T21:00:00Z,BYU @ Georgia,5079561,Dwight Phillips Jr.,Georgia,rushY,43.5,0.5015,2,43.5,43.5,2026-12-31T21:02:05+00:00,18
+2027-01-01T21:00:00Z,BYU @ Georgia,4685578,Gunner Stockton,Georgia,passY,226.5,0.5005,2,225.5,223.5,2026-12-31T21:02:05+00:00,18
+2027-01-01T21:00:00Z,BYU @ Georgia,4685578,Gunner Stockton,Georgia,rushY,23.5,0.5003,3,23.5,23.5,2026-12-31T21:02:05+00:00,18
+2027-01-01T21:00:00Z,BYU @ Georgia,5132253,Isiah Canion,Georgia,rec,2.5,0.4073,3,,,2026-12-31T21:02:05+00:00,18
+2027-01-01T21:00:00Z,BYU @ Georgia,5132253,Isiah Canion,Georgia,recY,28.5,0.498,3,28.5,28.5,2026-12-31T21:02:05+00:00,18
+2027-01-01T21:00:00Z,BYU @ Georgia,5218582,Jaden Reddell,Georgia,recY,12.5,0.503,2,12.5,12.5,2026-12-31T21:02:05+00:00,18
+2027-01-01T21:00:00Z,BYU @ Georgia,4870876,Kyler Kasper,BYU,rec,2.5,0.561,3,3.0,,2026-12-31T21:02:05+00:00,18
+2027-01-01T21:00:00Z,BYU @ Georgia,4870876,Kyler Kasper,BYU,recY,40.5,0.5,1,36.5,36.5,2026-12-31T21:02:05+00:00,18
+2027-01-01T21:00:00Z,BYU @ Georgia,4918126,LJ Martin,BYU,recY,,,,5.5,5.5,2026-12-31T21:02:05+00:00,18
+2027-01-01T21:00:00Z,BYU @ Georgia,4918126,LJ Martin,BYU,rushY,47.5,0.5,1,47.5,47.5,2026-12-31T21:02:05+00:00,18
+2027-01-01T21:00:00Z,BYU @ Georgia,4870874,Lawson Luckie,Georgia,recY,14.5,0.4987,3,14.5,14.5,2026-12-31T21:02:05+00:00,18
+2027-01-01T21:00:00Z,BYU @ Georgia,5279329,Legend Glasker,BYU,rec,3.5,0.5101,3,3.5,3.5,2026-12-31T21:02:05+00:00,18
+2027-01-01T21:00:00Z,BYU @ Georgia,5279329,Legend Glasker,BYU,recY,43.5,0.5,1,42.5,42.5,2026-12-31T21:02:05+00:00,18
+2027-01-01T21:00:00Z,BYU @ Georgia,5078453,London Humphreys,Georgia,rec,,,,1.5,,2026-12-31T21:02:05+00:00,18
+2027-01-01T21:00:00Z,BYU @ Georgia,5078453,London Humphreys,Georgia,recY,13.5,0.4946,2,12.5,12.5,2026-12-31T21:02:05+00:00,18
+2027-01-01T21:00:00Z,BYU @ Georgia,5084047,Nate Frazier,Georgia,rushY,66.5,0.497,1,66.5,65.5,2026-12-31T21:02:05+00:00,18
+2027-01-01T21:00:00Z,BYU @ Georgia,5141671,Talyn Taylor,Georgia,rec,3.5,0.4468,3,,,2026-12-31T21:02:05+00:00,18
+2027-01-01T21:00:00Z,BYU @ Georgia,5141671,Talyn Taylor,Georgia,recY,52.5,0.5,2,52.5,52.5,2026-12-31T21:02:05+00:00,18
+2027-01-01T21:00:00Z,BYU @ Georgia,5221043,Walker Lyons,BYU,rec,3.5,0.502,3,3.5,3.5,2026-12-31T21:02:05+00:00,18
+2027-01-01T21:00:00Z,BYU @ Georgia,5221043,Walker Lyons,BYU,recY,39.5,0.498,3,39.5,37.5,2026-12-31T21:02:05+00:00,18
+2027-01-02T01:00:00Z,Texas @ Wake Forest,5099305,Antonio Meeks,Wake Forest,rec,2.5,0.4561,3,,,2026-12-31T21:02:05+00:00,18
+2027-01-02T01:00:00Z,Texas @ Wake Forest,5099305,Antonio Meeks,Wake Forest,recY,24.5,0.4975,2,23.5,23.5,2026-12-31T21:02:05+00:00,18
+2027-01-02T01:00:00Z,Texas @ Wake Forest,4870906,Arch Manning,Texas,passY,211.5,0.492,1,209.5,209.5,2026-12-31T21:02:05+00:00,18
+2027-01-02T01:00:00Z,Texas @ Wake Forest,4870906,Arch Manning,Texas,rushY,20.5,0.497,2,21.5,20.5,2026-12-31T21:02:05+00:00,18
+2027-01-02T01:00:00Z,Texas @ Wake Forest,5079376,Cam Coleman,Texas,rec,2.5,0.4297,3,,,2026-12-31T21:02:05+00:00,18
+2027-01-02T01:00:00Z,Texas @ Wake Forest,5079376,Cam Coleman,Texas,recY,36.5,0.4985,2,36.5,36.5,2026-12-31T21:02:05+00:00,18
+2027-01-02T01:00:00Z,Texas @ Wake Forest,5153074,Carlos Hernandez,Wake Forest,rec,6.5,0.4358,3,6.0,,2026-12-31T21:02:05+00:00,18
+2027-01-02T01:00:00Z,Texas @ Wake Forest,5153074,Carlos Hernandez,Wake Forest,recY,82.5,0.5,1,82.5,82.5,2026-12-31T21:02:05+00:00,18
+2027-01-02T01:00:00Z,Texas @ Wake Forest,5203606,Derrek Cooper,Texas,rushY,,,,46.5,46.5,2026-12-31T21:02:05+00:00,18
+2027-01-02T01:00:00Z,Texas @ Wake Forest,5382529,Deuce Lawrence,Wake Forest,recY,,,,11.5,11.5,2026-12-31T21:02:05+00:00,18
+2027-01-02T01:00:00Z,Texas @ Wake Forest,5382529,Deuce Lawrence,Wake Forest,rushY,51.5,0.5,1,51.5,51.5,2026-12-31T21:02:05+00:00,18
+2027-01-02T01:00:00Z,Texas @ Wake Forest,5079613,Emmett Mosley V,Texas,rec,3.5,0.526,3,3.5,,2026-12-31T21:02:05+00:00,18
+2027-01-02T01:00:00Z,Texas @ Wake Forest,5079613,Emmett Mosley V,Texas,recY,43.5,0.496,1,42.5,42.5,2026-12-31T21:02:05+00:00,18
+2027-01-02T01:00:00Z,Texas @ Wake Forest,5239156,Jack Foley,Wake Forest,rec,2.5,0.449,3,,,2026-12-31T21:02:05+00:00,18
+2027-01-02T01:00:00Z,Texas @ Wake Forest,5239156,Jack Foley,Wake Forest,recY,29.5,0.4936,3,29.5,29.5,2026-12-31T21:02:05+00:00,18
+2027-01-02T01:00:00Z,Texas @ Wake Forest,5216505,Jamar Searcy,Wake Forest,rushY,17.5,0.5005,2,17.5,17.5,2026-12-31T21:02:05+00:00,18
+2027-01-02T01:00:00Z,Texas @ Wake Forest,5161011,Jermaine Bishop Jr.,Texas,rec,2.5,0.4378,3,,,2026-12-31T21:02:05+00:00,18
+2027-01-02T01:00:00Z,Texas @ Wake Forest,5161011,Jermaine Bishop Jr.,Texas,recY,19.5,0.4859,2,18.5,18.5,2026-12-31T21:02:05+00:00,18
+2027-01-02T01:00:00Z,Texas @ Wake Forest,4685268,Raleek Brown,Texas,recY,,,,10.5,10.5,2026-12-31T21:02:05+00:00,18
+2027-01-02T01:00:00Z,Texas @ Wake Forest,4685268,Raleek Brown,Texas,rushY,,,,32.5,32.5,2026-12-31T21:02:05+00:00,18
+2027-01-02T01:00:00Z,Texas @ Wake Forest,5218633,Ryan Wingo,Texas,rec,6.5,0.3968,2,6.0,,2026-12-31T21:02:05+00:00,18
+2027-01-02T01:00:00Z,Texas @ Wake Forest,5218633,Ryan Wingo,Texas,recY,66.5,0.497,1,64.5,64.5,2026-12-31T21:02:05+00:00,18
