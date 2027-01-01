@@ -1,0 +1,18 @@
+date,slip,league,player,team,prop,side,line,source,est_pct,actual,result,note
+2026-12-29,flex5-giannis,NBA,Giannis Antetokounmpo,MIL,PRA,O,35.5,taco,,25,miss,only over on slip
+2026-12-29,flex5-giannis,NBA,Brayden Burries,MIL,PA,U,20.5,nba-model,,28,miss,line 19.5 at close
+2026-12-29,flex5-giannis,NBA,Wagler,LAC,PA,U,18.5,nba-model,,22,miss,
+2026-12-29,flex5-giannis,NBA,Cameron Boozer,,PRA,U,25.5,nba-model,,10,hit,
+2026-12-29,flex5-giannis,NBA,Jabari Smith Jr.,HOU,PR,U,19.5,nba-model,,18,hit,
+2026-12-30,combined-flex5,NBA,Jabari Smith Jr.,HOU,PRA,U,25.5,nba-model,,33,miss,
+2026-12-30,combined-flex5,CBB,Cameron Boozer,Duke,AST,U,5.5,cbb-observed,,5,hit,
+2026-12-30,combined-flex5,CBB,Lowe,Georgetown,AST,U,7.5,cbb-observed,,6,hit,
+2026-12-30,combined-flex5,CBB,Harper,VCU,PTS,U,17,cbb-observed,,16,hit,
+2026-12-30,combined-flex5,CBB,Hammond,VT,PTS,U,16,cbb-observed,,5,hit,
+2026-12-31,combined-flex5,CBB,Adrien Stevens,Creighton,PTS,U,12.5,cbb-observed,60.8,9,hit,
+2026-12-31,combined-flex5,CBB,Na'jai Hines,Butler,PTS,U,13.5,cbb-observed,60.8,17,miss,
+2026-12-31,combined-flex5,CBB,Isiah Harwell,Gonzaga,PTS,U,10.5,cbb-observed,56.2,10,hit,
+2026-12-31,combined-flex5,NBA,Davion Mitchell,MIA,PRA,U,23.5,nba-model,53.7,22,hit,
+2026-12-31,combined-flex5,NBA,Dylan Harper,SA,PRA,U,29.5,nba-model,53.4,19,hit,
+2026-12-31,backup,NBA,Mikel Brown Jr.,BKN,PA,U,22.5,nba-model,52.9,23,miss,not entered
+2026-12-31,backup,NBA,Ryan Dunn,PHX,RA,U,6.5,nba-model,52.7,6,hit,not entered
