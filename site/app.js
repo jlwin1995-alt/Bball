@@ -642,6 +642,9 @@ const pages = {
         f: r => `<input class="ovr" data-pid="${esc(r.pid)}" value="${OVR[r.pid]?.min ?? ""}" placeholder="${num(r.min)}">`},
       {k: "cmin", h: "Min", c: "opt", v: r => r.c.min, f: r => num(r.c.min)},
       ...STATS.map(s => ({k: "c" + s, h: LABEL[s], v: r => r.c[s], f: r => num(r.c[s], 1) + (["pts", "reb", "ast", "fg3m"].includes(s) ? rangeLine(s, r.c[s]) : "")})),
+      // Display-only shooting lines (recency-weighted per-minute rates x projected minutes; not in the model or the FP). Same as the Game page.
+      {k: "cfgm", h: "FGM", t: "Projected field goals made = projected minutes x his recency-weighted FGM per minute (display only, not in the model).", v: r => r.dr_fgm == null ? null : r.c.min * r.dr_fgm, f: r => r.dr_fgm == null ? "" : num(r.c.min * r.dr_fgm)},
+      {k: "cftm", h: "FTM/FTA", t: "Projected free throws made / attempted = projected minutes x his recency-weighted FTM and FTA per minute (display only, not in the model). Sorts by attempts.", v: r => r.dr_fta == null ? null : r.c.min * r.dr_fta, f: r => r.dr_fta == null ? "" : `${num(r.c.min * r.dr_ftm)}/${num(r.c.min * r.dr_fta)}`},
       {k: "cfp", h: CFG.mean ? "Mean FP" : "Proj FP", v: r => r.c.fp, f: r => `<b>${num(r.c.fp)}</b>` + rangeLine("fp", r.c.fp)},
       {k: "cons", h: "Consistency", c: "opt", t: "Steady / Average / Volatile = bottom / middle / top third of his game-to-game spread in fantasy points, against players at a similar level. Volatile players are tagged Spiky (big games outnumber duds), Dud-prone or Boom/bust. Hover for floor, ceiling and spike share. Display only.", v: consSort, f: consCell},
       {k: "apts", h: "Pts Adj", c: "opt", t: "Opponent multiplier on scoring, after damping", v: r => r.adj_pts, f: r => pct(r.adj_pts)},
