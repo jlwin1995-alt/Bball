@@ -60,6 +60,13 @@ def main(raw="data/raw", out="site/data"):
 
     # --- Projections / Game Board ------------------------------------------------
     cols = ["pid", "name", "pos", "team", "opp", "home", "rest", "status", "g", "min", "min_s", "min_r"]
+    # Display-only per-minute shooting rates (FGM, FTM, FTA) for the Game Board: recency-weighted box-score rates, NOT fed to the model.
+    DR = ("fgm", "ftm", "fta")
+    gw = g.copy()
+    for s_ in DR:
+        gw["_w" + s_] = gw["w"] * pd.to_numeric(gw[s_], errors="coerce").fillna(0.0)
+    gw["_wmin"] = gw["w"] * gw["min"]
+    dsum = gw.groupby("pid")[["_wmin"] + ["_w" + s_ for s_ in DR]].sum()
     proj = []
     for _, p in P.iterrows():
         row = {c: (r(p[c]) if isinstance(p[c], (float, np.floating)) else p[c]) for c in cols}
@@ -72,6 +79,9 @@ def main(raw="data/raw", out="site/data"):
             row["rate_" + s] = r(p["rate_" + s], 5)
             row["adj_" + s] = r(p["adj_" + s], 4)
             row["pm_" + s] = r(p["pm_" + s], 5)
+        ds = dsum.loc[p["pid"]] if p["pid"] in dsum.index else None
+        for s_ in DR:                                                    # needs ~100 weighted minutes to show a rate
+            row["dr_" + s_] = r(ds["_w" + s_] / ds["_wmin"], 5) if ds is not None and ds["_wmin"] >= 100 else None
         proj.append(row)
     dump(proj, out, "projections.json")
     AP = all_players(games, ros, mult, fb)                              # for the Live tab: anyone in any game, not just today's slate
