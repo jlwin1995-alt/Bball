@@ -71,6 +71,10 @@ def build(data="site/data", asof=None):
     P = {p["id"]: p for p in json.load(open(f"{data}/projections.json"))}
     H = json.load(open(f"{data}/hist.json"))
     G = {g["game"]: g for g in json.load(open(f"{data}/games.json"))}
+    try:
+        STK = json.load(open(f"{data}/stakes.json"))
+    except OSError:
+        STK = {}
     now = asof or datetime.now(timezone.utc).isoformat()
     qb_new = swapped_teams(P)
     week = int(json.load(open(f"{data}/meta.json")).get("week") or 0)
@@ -105,7 +109,7 @@ def build(data="site/data", asof=None):
         g = G.get(p["game"]) or {}
         own = None if g.get("spread") is None else (g["spread"] if p.get("home") else -g["spread"])      # the team's own spread: + = favoured (games.json spread is + when the home team is favoured)
         tm = [(n, a) for n, a in tm_out.get(p["team"], []) if n != p["name"]] if s in STATS else []
-        out.append(dict(tm=tm, own=own, total=g.get("total"), name=p["name"], team=p["team"], game=r["game"], stat=s, side=side, line=line, proj=round(m, 1), conf=conf, market=mk,
+        out.append(dict(stk=(STK.get(p["team"]) or {}).get("status"), tm=tm, own=own, total=g.get("total"), name=p["name"], team=p["team"], game=r["game"], stat=s, side=side, line=line, proj=round(m, 1), conf=conf, market=mk,
                         blend=blend, cleared=cl, n=len(h), books=c["n_books"], why=why))
     return out
 
@@ -113,6 +117,9 @@ def build(data="site/data", asof=None):
 def tag(x):
     """display-only script tag: DOG = the player's team is an underdog of 6+ (Unders on big underdogs hit 50% against 59% for the rest, README 2026-11-22, n 56)"""
     t = "".join(f"  [TEAMMATE OUT: {n} {a:.1f} tgt]" for n, a in x.get("tm") or [])
+    k = x.get("stk")
+    if k in ("bye", "div", "in", "out"):        # display only: the team's playoff stakes, counted from the schedule (README 2026-12-31)
+        t += f"  [STAKES: {dict(bye='#1 seed clinched', div='division clinched', **{'in': 'playoffs clinched'}, out='eliminated')[k]}]"
     o = x.get("own")
     if o is None:
         return t
