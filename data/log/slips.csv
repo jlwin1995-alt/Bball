@@ -1,4 +1,71 @@
 date,slip,league,player,team,prop,side,line,source,est_pct,actual,result,note
+2026-12-08,dec8-mixed,NBA,Jalen Johnson,ATL,PRA,O,29.5,taco,,25,miss,slip assignment A/B uncertain; only slip B paid as Flex 3
+2026-12-08,dec8-mixed,NBA,De'Aaron Fox,,PA,U,19.5,nba-model,,20,miss,
+2026-12-08,dec8-mixed,NBA,Neemias Queta,BOS,PTS,U,10.5,nba-model,,8,hit,
+2026-12-08,dec8-mixed,NBA,Victor Wembanyama,SA,PTS,O,24.5,taco,,35,hit,
+2026-12-08,dec8-mixed,NBA,Aaron Wiggins,OKC,PTS,U,14.5,nba-model,,16,miss,
+2026-12-08,dec8-mixed,CBB,Braylon Mullins,UConn,PTS,U,17.5,cbb-model,,19,miss,
+2026-12-08,dec8-mixed,CBB,Mercy Miller,Houston,PTS,U,18.5,cbb-model,,6,hit,
+2026-12-09,cbb-flex5,CBB,Trey McKenney,Michigan,PTS,U,17.5,cbb-model,,30,miss,Michigan pair correlation
+2026-12-09,cbb-flex5,CBB,Adrien Stevens,Marquette,PTS,U,12,cbb-model,,11,hit,
+2026-12-09,cbb-flex5,CBB,Jeremy Fears Jr.,Michigan State,PTS,U,17.5,cbb-model,,23,miss,
+2026-12-09,cbb-flex5,CBB,Robert Wright III,BYU,PTS,U,20.5,cbb-model,,16,hit,
+2026-12-09,cbb-flex5,CBB,Elliot Cadeau,Michigan,PTS,U,13.5,cbb-model,,17,miss,
+2026-12-10,nba-flex5,NBA,Davion Mitchell,MIA,PA,U,23.5,nba-model,,12,hit,
+2026-12-10,nba-flex5,NBA,Khaman Maluach,PHX,RA,U,8.5,nba-model,,9,miss,by 0.5
+2026-12-10,nba-flex5,NBA,Yaxel Lendeborg,GS,PRA,U,30.5,nba-model,,42,miss,
+2026-12-10,nba-flex5,NBA,Jalen Green,NO,PR,U,16.5,nba-model,,16,hit,
+2026-12-10,nba-flex5,NBA,Fred VanVleet,HOU,PA,U,17.5,nba-model,,14,hit,
+2026-12-11,mixed-flex5,NBA,Jayson Tatum,BOS,PRA,U,40.5,nba-model,,39,hit,
+2026-12-11,mixed-flex5,NBA,Victor Wembanyama,SA,PR,U,43.5,nba-model,,44,miss,by 0.5
+2026-12-11,mixed-flex5,NBA,De'Aaron Fox,SA,PTS,U,13.5,nba-model,,3,hit,left hurt but played
+2026-12-11,mixed-flex5,CBB,Antione West Jr,Tennessee,PRA,U,20.5,cbb-model,,12,hit,
+2026-12-11,mixed-flex5,CBB,Tae Simmons,Montana State,PRA,U,18.5,cbb-model,,17,hit,
+2026-12-12,mixed-flex5,NBA,Khaman Maluach,PHX,PRA,U,17.5,nba-model,,5,hit,
+2026-12-12,mixed-flex5,NBA,Bones Hyland,MIN,PA,U,21.5,nba-model,,34,miss,3 MIN rotation players out
+2026-12-12,mixed-flex5,NBA,Davion Mitchell,MIA,PA,U,21.5,nba-model,,22,miss,by 0.5
+2026-12-12,mixed-flex5,CBB,Braylon Mullins,Kansas,PRA,U,24.5,cbb-model,,20,hit,
+2026-12-12,mixed-flex5,CBB,BJ Davis,Gonzaga,PRA,U,26.5,cbb-model,,30,miss,
+2026-12-14,flex5,NBA,Cam Spencer,,PRA,U,28.5,nba-model,,19,hit,
+2026-12-14,flex5,NBA,Davion Mitchell,MIA,PTS,U,14.5,nba-model,,10,hit,
+2026-12-14,flex5,NBA,Marcus Smart,HOU,PRA,U,17.5,nba-model,,18,miss,
+2026-12-14,flex5,NBA,Cooper Flagg,DAL,PA,U,36.5,nba-model,,46,miss,
+2026-12-14,flex5,NBA,Khaman Maluach,PHX,PRA,U,16.5,nba-model,,25,miss,25 in 24 min
+2026-12-14,backup,NBA,Flemings,,PA,U,17.5,nba-model,,24,miss,not entered
+2026-12-15,flex6,NBA,Victor Wembanyama,SA,PRA,O,42.5,taco,,52,hit,Flex 6; one leg not recoverable from notes
+2026-12-15,flex6,NBA,Jayson Kent,POR,PRA,U,12.5,nba-model,,16,miss,
+2026-12-15,flex6,CBB,Aleksas Bieliauskas,South Carolina,PTS,U,12.5,cbb-model,,0,hit,
+2026-12-15,flex6,CBB,Jayden Ross,UConn,PTS,U,10.5,cbb-model,,15,miss,
+2026-12-15,flex6,CBB,King Grace,Mississippi State,REB,U,4,cbb-model,,3,hit,
+2026-12-21,flex5,NBA,LeBron James,LAL,PTS,O,13.5,taco,,21,hit,regular line 17.5
+2026-12-21,flex5,NBA,Tyler Kolek,,PA,U,17.5,nba-model,,15,hit,
+2026-12-21,flex5,NBA,Cam Spencer,,PRA,U,28.5,nba-model,,24,hit,
+2026-12-21,flex5,NBA,Rui Hachimura,LAL,PRA,U,19.5,nba-model,,29,miss,
+2026-12-21,flex5,NBA,Naz Reid,MIN,PR,U,24.5,nba-model,,33,miss,
+2026-12-22,flex5,NBA,Shai Gilgeous-Alexander,OKC,PTS,O,26.5,taco,,31,hit,
+2026-12-22,flex5,NBA,Allen Graves,,RA,U,7.5,nba-model,,4,hit,
+2026-12-22,flex5,NBA,Ausar Thompson,DET,RA,U,14,nba-model,,18,miss,
+2026-12-22,flex5,NBA,Isaiah Joe,OKC,PA,U,17.5,nba-model,,22,miss,
+2026-12-22,flex5,NBA,Kyshawn George,WSH,PA,U,19.5,nba-model,,26,miss,26 in 37 min vs proj 30
+2026-12-22,backup,NBA,Collin Murray-Boyles,TOR,PR,U,20.5,nba-model,,33,miss,not entered
+2026-12-25,flex5,NBA,Stephen Curry,GS,PTS,O,17.5,taco,,23,hit,
+2026-12-25,flex5,NBA,Davion Mitchell,MIA,PR,U,15.5,nba-model,,7,hit,
+2026-12-25,flex5,NBA,Giannis Antetokounmpo,MIL,REB,U,12.5,nba-model,,7,hit,
+2026-12-25,flex5,NBA,Dylan Harper,SA,PRA,U,28.5,nba-model,,16,hit,
+2026-12-25,flex5,NBA,Victor Wembanyama,SA,PTS,U,30.5,nba-model,,41,miss,
+2026-12-25,backup,NBA,Ausar Thompson,DET,PA,U,15.5,nba-model,,4,hit,not entered
+2026-12-26,flex5,NBA,Ausar Thompson,DET,PRA,U,26.5,nba-model,,20,hit,
+2026-12-26,flex5,NBA,Keaton Wagler,LAC,PTS,U,15.5,nba-model,,7,hit,
+2026-12-26,flex5,NBA,Isaiah Joe,OKC,PRA,U,21.5,nba-model,,31,miss,
+2026-12-26,flex5,NBA,Dyson Daniels,ATL,RA,U,14.5,nba-model,,18,miss,
+2026-12-26,flex5,NBA,Allen Graves,,PTS,U,8.5,nba-model,,9,miss,
+2026-12-26,backup,NBA,Carter Jr.,,RA,U,10.5,nba-model,,16,miss,not entered
+2026-12-28,flex5,NBA,Derrick Jones Jr.,DEN,PR,U,15.5,nba-model,,6,void,void (6 min)
+2026-12-28,flex5,NBA,Paul George,PHI,PA,U,22.5,nba-model,,26,miss,
+2026-12-28,flex5,NBA,Christian Braun,DEN,RA,U,6.5,nba-model,,7,miss,by 0.5
+2026-12-28,flex5,NBA,Khaman Maluach,PHX,PRA,U,16.5,nba-model,,13,hit,
+2026-12-28,flex5,NBA,Neemias Queta,BOS,PA,U,13.5,nba-model,,17,miss,
+2026-12-28,backup,NBA,Strawther,DEN,PR,U,14.5,nba-model,,10,hit,not entered
 2026-12-29,flex5-giannis,NBA,Giannis Antetokounmpo,MIL,PRA,O,35.5,taco,,25,miss,only over on slip
 2026-12-29,flex5-giannis,NBA,Brayden Burries,MIL,PA,U,20.5,nba-model,,28,miss,line 19.5 at close
 2026-12-29,flex5-giannis,NBA,Wagler,LAC,PA,U,18.5,nba-model,,22,miss,
