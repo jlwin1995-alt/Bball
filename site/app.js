@@ -98,6 +98,7 @@ document.addEventListener("input", e => {
 });
 document.addEventListener("change", e => {
   if (e.target.id === "rng") { F.range = e.target.checked; render(true); }
+  if (e.target.id === "gctx") { F.gctx = e.target.checked; render(true); }
   if (e.target.id === "pos") { F.pos = e.target.value; render(true); }
   if (e.target.id === "ming") { F.ming = +e.target.value || 0; render(true); }
   if (e.target.id === "lstat") { F.lstat = e.target.value; render(true); }
@@ -652,8 +653,8 @@ const pages = {
       {k: "aast", h: "Ast Adj", c: "opt", v: r => r.adj_ast, f: r => pct(r.adj_ast)}];
     return `<h2>Projections — ${esc(D.coverage.slate_date || "no slate")}</h2>
       <p class="sub">${CFG.mean ? "Mean" : "Median-style"} projection per player with a game. Shaded <b>Min OVR</b> is yours; everything recalculates instantly. Scoring: ${esc(CFG.preset)}.</p>
-      ${filters(`${rangeBox()}<button id="clr">Clear overrides</button>`)}
-      ${table(cols, rows, {id: "proj", sort: {key: "cfp"}, rowClass: r => r.c.min === 0 ? "out" : ""})}`;
+      ${filters(`${rangeBox()}<label title="Consistency and the Pts / Reb / Ast opponent adjustments. Off keeps the table on one screen."><input type="checkbox" id="gctx" ${F.gctx ? "checked" : ""}> show context columns</label><button id="clr">Clear overrides</button>`)}
+      ${table(F.gctx ? cols : cols.filter(c => !["cons", "apts", "areb", "aast"].includes(c.k)), rows, {id: "proj", tight: true, sort: {key: "cfp"}, rowClass: r => r.c.min === 0 ? "out" : ""})}`;
   },
 
   "Game"() {
@@ -733,17 +734,17 @@ const pages = {
         {k: "cvs", h: "Opp vs pos", c: "opt", l: 1, t: "Where the opposing defence ranks against his position (guards / forwards / centers) on that stat: ▲ = among the softest 10 of 30, ▼ = among the toughest 10; the number is the rank. Grey = split-half reliability under 0.2 (mostly noise). Display only: it is not in the projections.", v: r => { const x = vsRank[r.opp]?.[r.pos + "_pts"]; return x ? x.rank : 99; }, f: vsCell},
         {k: "csp", h: "Over proj vs this D", c: "opt", l: 1, t: "Games he beat his own pregame projection against defences like tonight's: ▲ = opponent is among the softest 10 for that stat, ▼ = among the toughest 10; over / games, since 2024-25. Grey = under 5 games. Display only: a 2024-25 / 2025-26 test found this record does not predict his next game.", f: splitCell}];
       const st = (D.absence?.stars?.[t] || []).map(x => `${esc(x.name)} (${num(x.min)} min)`).join(", ");
-      return `<div><h3>${esc(t)} ${t === home ? "(home)" : "(away)"}</h3>${startersStrip(t)}${st ? `<p class="sub">Rotation out: ${st}</p>` : ""}${table(cols, rows, {id: "gb" + t, tight: true, sort: {key: "cfp"}, rowClass: r => r.c.min === 0 ? "out" : ""})}</div>`;
+      return `<div><h3>${esc(t)} ${t === home ? "(home)" : "(away)"}</h3>${startersStrip(t)}${st ? `<p class="sub">Rotation out: ${st}</p>` : ""}${table(F.gctx ? cols : cols.filter(c => c.c !== "opt"), rows, {id: "gb" + t, tight: true, sort: {key: "cfp"}, rowClass: r => r.c.min === 0 ? "out" : ""})}</div>`;
     };
     const h0 = D.projections.find(p => p.team === home && p.exp_margin != null);
     const env = h0 ? ` Expected margin ${esc(home)} ${h0.exp_margin >= 0 ? "+" : ""}${num(h0.exp_margin)} (from each team's average point differential, a stand-in for the spread); pace ${h0.pace_f >= 1 ? "+" : ""}${num((h0.pace_f - 1) * 100)}% vs league.` : "";
     const gname = `${away} @ ${home}`, hasLines = (D.lines?.rows || []).some(r => r.game === gname);
     const sect = (id, title, hint, body, open) => `<details class="gsec" data-gs="${id}" ${open ? "open" : ""}><summary><b>${title}</b> <span class="mut">${hint}</span></summary>${body}</details>`;
     return `<h2>Game</h2><p class="sub">Pick a game once: the matchup, both teams' players with projections beside the posted lines, and every line for the game, all on this page. Both teams ranked by projected fantasy points. [Line] = consensus, else PrizePicks; <b class="good">O</b> / <b class="bad">U</b> = a side past your edge threshold; grey = projection ± a typical miss (Methodology). <b>Opp vs pos</b> flags up to two stats where the opposing defence is among the softest (▲) or toughest (▼) 10 against his position, reliable ones first; grey means the stat is mostly noise so far. <b>Without his teammate</b> shows how he has done when a rotation teammate who is out tonight has missed games (small samples; display only).${env}</p>
-      <div class="bar">${rangeBox()}<select id="game">${games.map(g => `<option value="${g}" ${g === F.game ? "selected" : ""}>${g.split("|")[1]} @ ${g.split("|")[0]}</option>`).join("")}</select></div>
+      <div class="bar">${rangeBox()}<label title="Consistency, Without his teammate, Opp vs pos and Over proj vs this D: wide context columns. Off keeps the table on one screen."><input type="checkbox" id="gctx" ${F.gctx ? "checked" : ""}> show context columns</label><select id="game">${games.map(g => `<option value="${g}" ${g === F.game ? "selected" : ""}>${g.split("|")[1]} @ ${g.split("|")[0]}</option>`).join("")}</select></div>
       ${D.team_stats ? sect("cmp", "Team comparison", unitBrief(away) + " &nbsp;vs&nbsp; " + unitBrief(home) + " <span class='mut'>(click to open: scored and allowed, vs position)</span>", teamCompare({embed: true, away, home}), F.gcmp === true) : ""}
       <h3>Players</h3>
-      <div class="two">${mk(away)}${mk(home)}</div>
+      <div class="two gteams">${mk(away)}${mk(home)}</div>
       ${hasLines ? sect("lines", "All lines for this game", "every stat and combo: books, PrizePicks, model edge and pick", liveLines({game: gname}), F.glines !== false) : ""}`;
   },
 
