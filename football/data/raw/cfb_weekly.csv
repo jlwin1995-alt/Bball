@@ -20760,6 +20760,27 @@ week,playerId,player,position,team,conference,opponent,home,carries,rushing_yard
 18,5159106,Ryelan Morris,RB,Baylor,Big 12,Missouri,0,10.0,109.0,2.0,4.0,38.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 18,5160471,Quinn Murphy,QB,Baylor,Big 12,Missouri,0,0.0,0.0,0.0,0.0,0.0,0.0,2.0,2.0,8.0,0.0,0.0,0.0
 18,5295724,Michael Turner,RB,Baylor,Big 12,Missouri,0,9.0,32.0,1.0,5.0,22.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,4685578,Gunner Stockton,QB,Georgia,SEC,BYU,1,9.0,22.0,0.0,0.0,0.0,0.0,18.0,27.0,167.0,2.0,1.0,0.0
+18,4870874,Lawson Luckie,TE,Georgia,SEC,BYU,1,0.0,0.0,0.0,1.0,6.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5079335,Chauncey Bowens,RB,Georgia,SEC,BYU,1,0.0,0.0,0.0,1.0,7.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5079561,Dwight Phillips Jr.,RB,Georgia,SEC,BYU,1,7.0,46.0,0.0,1.0,14.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5084047,Nate Frazier,RB,Georgia,SEC,BYU,1,19.0,83.0,1.0,3.0,23.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5105269,Sacovie White,WR,Georgia,SEC,BYU,1,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5132253,Isiah Canion,WR,Georgia,SEC,BYU,1,0.0,0.0,0.0,5.0,44.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5141371,Ethan Barbour,TE,Georgia,SEC,BYU,1,0.0,0.0,0.0,2.0,10.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5141671,Talyn Taylor,WR,Georgia,SEC,BYU,1,0.0,0.0,0.0,3.0,26.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5218582,Jaden Reddell,TE,Georgia,SEC,BYU,1,1.0,40.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5263766,Craig Dandridge,WR,Georgia,SEC,BYU,1,1.0,8.0,0.0,2.0,37.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,-6047, Team,,Georgia,SEC,BYU,1,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,4870876,Kyler Kasper,WR,BYU,Big 12,Georgia,0,0.0,0.0,0.0,1.0,4.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,4918126,LJ Martin,RB,BYU,Big 12,Georgia,0,11.0,50.0,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5092200,Preston Rex,RB,BYU,Big 12,Georgia,0,0.0,0.0,0.0,4.0,17.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5141367,Bear Bachmeier,QB,BYU,Big 12,Georgia,0,15.0,71.0,1.0,0.0,0.0,0.0,16.0,28.0,133.0,1.0,1.0,0.0
+18,5160955,Jojo Phillips,WR,BYU,Big 12,Georgia,0,0.0,0.0,0.0,2.0,38.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5182121,Jaron Pula,WR,BYU,Big 12,Georgia,0,0.0,0.0,0.0,1.0,5.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5219659,Noah Moeaki,TE,BYU,Big 12,Georgia,0,0.0,0.0,0.0,1.0,9.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5221043,Walker Lyons,TE,BYU,Big 12,Georgia,0,0.0,0.0,0.0,3.0,42.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+18,5279329,Legend Glasker,WR,BYU,Big 12,Georgia,0,1.0,3.0,0.0,3.0,15.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 18,4922988,Jamari Johnson,TE,Oregon,Big Ten,Houston,1,2.0,-1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 18,5079519,Jeremiah McClellan,WR,Oregon,Big Ten,Houston,1,0.0,0.0,0.0,8.0,128.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0
 18,5079572,Dylan Raiola,QB,Oregon,Big Ten,Houston,1,2.0,-6.0,0.0,0.0,0.0,0.0,23.0,36.0,292.0,1.0,0.0,0.0
@@ -20896,6 +20917,30 @@ week,playerId,player,position,team,conference,opponent,home,carries,rushing_yard
 18,5164316,Alex Manske,QB,Penn State,Big Ten,Kentucky,0,9.0,16.0,0.0,0.0,0.0,0.0,6.0,16.0,73.0,1.0,1.0,0.0
 18,5296212,Zay Robinson,WR,Penn State,Big Ten,Kentucky,0,1.0,5.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 18,-7088, Team,,Penn State,Big Ten,Kentucky,0,1.0,-4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,4870733,Cooper Flanagan,TE,Notre Dame,FBS Independents,Iowa,1,0.0,0.0,0.0,1.0,3.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,4870768,Jaden Greathouse,WR,Notre Dame,FBS Independents,Iowa,1,0.0,0.0,0.0,6.0,52.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5079369,C.J. Carr,QB,Notre Dame,FBS Independents,Iowa,1,6.0,-15.0,0.0,0.0,0.0,0.0,29.0,37.0,311.0,3.0,1.0,1.0
+18,5079475,Micah Gilbert,WR,Notre Dame,FBS Independents,Iowa,1,0.0,0.0,0.0,3.0,69.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5079742,Aneyas Williams,RB,Notre Dame,FBS Independents,Iowa,1,0.0,0.0,0.0,2.0,6.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5150424,Jordan Faison,WR,Notre Dame,FBS Independents,Iowa,1,1.0,3.0,0.0,8.0,133.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5159087,Jonaz Walton,RB,Notre Dame,FBS Independents,Iowa,1,10.0,55.0,1.0,1.0,6.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+18,5189515,Nolan James Jr.,RB,Notre Dame,FBS Independents,Iowa,1,23.0,115.0,0.0,2.0,12.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5198104,Elijah Burress,WR,Notre Dame,FBS Independents,Iowa,1,0.0,0.0,0.0,2.0,13.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5210543,Ian Premer,TE,Notre Dame,FBS Independents,Iowa,1,1.0,9.0,0.0,1.0,4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5218514,Jack Larsen,TE,Notre Dame,FBS Independents,Iowa,1,0.0,0.0,0.0,3.0,13.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,-6965, Team,,Notre Dame,FBS Independents,Iowa,1,2.0,-2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,4873456,Addison Ostrenga,TE,Iowa,Big Ten,Notre Dame,0,0.0,0.0,0.0,1.0,5.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5079353,Cam Buffington,,Iowa,Big Ten,Notre Dame,0,1.0,0.0,0.0,1.0,32.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5089314,Hank Brown,QB,Iowa,Big Ten,Notre Dame,0,7.0,27.0,0.0,0.0,0.0,0.0,16.0,29.0,172.0,0.0,1.0,0.0
+18,5138293,Reece Vander Zee,WR,Iowa,Big Ten,Notre Dame,0,0.0,0.0,0.0,3.0,50.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5142226,Xavier Williams,RB,Iowa,Big Ten,Notre Dame,0,4.0,7.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5155048,L.J. Phillips Jr.,RB,Iowa,Big Ten,Notre Dame,0,14.0,67.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5218931,DJ Vonnahme,TE,Iowa,Big Ten,Notre Dame,0,0.0,0.0,0.0,5.0,26.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5295539,Braeden Jackson,RB,Iowa,Big Ten,Notre Dame,0,2.0,3.0,0.0,4.0,43.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5300482,Evan James,WR,Iowa,Big Ten,Notre Dame,0,0.0,0.0,0.0,1.0,34.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5300856,Tony Diaz,WR,Iowa,Big Ten,Notre Dame,0,0.0,0.0,0.0,2.0,14.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,5369931,Boston Everitt,,Iowa,Big Ten,Notre Dame,0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,32.0,0.0,0.0,0.0
+18,-6246, Team,,Iowa,Big Ten,Notre Dame,0,1.0,-1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 18,4819226,Brody Foley,TE,Louisville,ACC,Auburn,0,0.0,0.0,0.0,1.0,20.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 18,4836476,Davin Wydner,QB,Louisville,ACC,Auburn,0,4.0,38.0,0.0,0.0,0.0,0.0,4.0,6.0,53.0,0.0,0.0,1.0
 18,4923046,Keyjuan Brown,RB,Louisville,ACC,Auburn,0,12.0,58.0,1.0,4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
