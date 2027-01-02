@@ -83,3 +83,10 @@ date,slip,league,player,team,prop,side,line,source,est_pct,actual,result,note
 2026-12-31,combined-flex5,NBA,Dylan Harper,SA,PRA,U,29.5,nba-model,53.4,19,hit,
 2026-12-31,backup,NBA,Mikel Brown Jr.,BKN,PA,U,22.5,nba-model,52.9,23,miss,not entered
 2026-12-31,backup,NBA,Ryan Dunn,PHX,RA,U,6.5,nba-model,52.7,6,hit,not entered
+2027-01-01,combined-flex5,NBA,Naji Marshall,DAL,PA,U,19.5,nba-model,56.4,16,hit,22->27 min; Dallas teammate-out risk did not bite
+2027-01-01,combined-flex5,NBA,Ja'Kobe Walter,TOR,PRA,U,18.5,nba-model,54.4,22,miss,
+2027-01-01,combined-flex5,NBA,Kel'el Ware,MIL,PA,U,18.5,nba-model,53.5,18,hit,Rollins out later; dropped from 23:59Z re-price
+2027-01-01,combined-flex5,NBA,Baylor Scheierman,BOS,PR,U,15.5,nba-model,53.2,9,hit,
+2027-01-01,combined-flex5,NBA,Dylan Harper,SA,PA,U,28.5,nba-model,52.9,33,miss,Castle/Champagnie/Johnson out
+2027-01-01,backup,NBA,Ausar Thompson,DET,RA,U,12.5,nba-model,52.5,16,miss,not entered
+2027-01-01,backup,NBA,Collin Murray-Boyles,TOR,PA,U,20,nba-model,54.2,30,miss,not entered; 23:59Z re-price leg
