@@ -1,107 +1,189 @@
 ts,event,commence,game,home,away,player,stat,book,line,over,under
-2026-12-31T20:52:15+00:00,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Baylor @ Missouri,Missouri,Baylor,Jayden McGowan,recY,fanduel,18.5,-114,-114
-2026-12-31T20:52:15+00:00,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Baylor @ Missouri,Missouri,Baylor,Jadon Porter,recY,fanduel,27.5,-114,-114
-2026-12-31T20:52:15+00:00,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Baylor @ Missouri,Missouri,Baylor,Gavin Freeman,recY,fanduel,65.5,-114,-114
-2026-12-31T20:52:15+00:00,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Baylor @ Missouri,Missouri,Baylor,Jayden McGowan,rec,fanduel,1.5,-130,-102
-2026-12-31T20:52:15+00:00,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Baylor @ Missouri,Missouri,Baylor,Jadon Porter,rec,fanduel,2.5,162,-220
-2026-12-31T20:52:15+00:00,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Baylor @ Missouri,Missouri,Baylor,Gavin Freeman,rec,fanduel,6.5,116,-154
-2026-12-31T20:52:15+00:00,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Baylor @ Missouri,Missouri,Baylor,Ryelan Morris,rushY,fanduel,38.5,-114,-114
-2026-12-31T20:52:15+00:00,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Baylor @ Missouri,Missouri,Baylor,Gavin Freeman,recY,williamhill_us,65.5,-114,
-2026-12-31T20:52:15+00:00,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Baylor @ Missouri,Missouri,Baylor,Jadon Porter,recY,williamhill_us,27.5,-113,
-2026-12-31T20:52:15+00:00,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Baylor @ Missouri,Missouri,Baylor,Donovan Olugbode,recY,williamhill_us,52.5,-114,
-2026-12-31T20:52:15+00:00,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Baylor @ Missouri,Missouri,Baylor,Cayden Lee,recY,williamhill_us,70.5,-114,
-2026-12-31T20:52:15+00:00,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Baylor @ Missouri,Missouri,Baylor,Jadon Porter,rec,williamhill_us,2.5,156,-213
-2026-12-31T20:52:15+00:00,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Baylor @ Missouri,Missouri,Baylor,Gavin Freeman,rec,williamhill_us,6.5,118,-157
-2026-12-31T20:52:15+00:00,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Baylor @ Missouri,Missouri,Baylor,Ryelan Morris,rushY,williamhill_us,39.5,-122,
-2026-12-31T20:52:15+00:00,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Baylor @ Missouri,Missouri,Baylor,Matt Zollers,passY,betrivers,206.5,-130,
-2026-12-31T20:52:15+00:00,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Baylor @ Missouri,Missouri,Baylor,Nate Bennett,passY,betrivers,216.5,-129,
-2026-12-31T20:52:15+00:00,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Baylor @ Missouri,Missouri,Baylor,Jadon Porter,recY,betrivers,25.5,-124,
-2026-12-31T20:52:15+00:00,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Baylor @ Missouri,Missouri,Baylor,Naeshaun Montgomery,recY,betrivers,42.5,-122,
-2026-12-31T20:52:15+00:00,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Baylor @ Missouri,Missouri,Baylor,Donovan Olugbode,recY,betrivers,53.5,-124,
-2026-12-31T20:52:15+00:00,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Baylor @ Missouri,Missouri,Baylor,Cayden Lee,recY,betrivers,74.5,-125,
-2026-12-31T20:52:15+00:00,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Baylor @ Missouri,Missouri,Baylor,Louis Brown IV,recY,betrivers,22.5,-118,
-2026-12-31T20:52:15+00:00,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Baylor @ Missouri,Missouri,Baylor,Gavin Freeman,recY,betrivers,68.5,-127,
-2026-12-31T20:52:15+00:00,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Baylor @ Missouri,Missouri,Baylor,Jayden McGowan,recY,betrivers,18.5,-121,
-2026-12-31T20:52:15+00:00,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Baylor @ Missouri,Missouri,Baylor,Ryelan Morris,rushY,betrivers,36.5,-120,
-2026-12-31T20:52:15+00:00,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Baylor @ Missouri,Missouri,Baylor,Ahmad Hardy,rushY,betrivers,17.5,-122,
-2026-12-31T20:52:15+00:00,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Baylor @ Missouri,Missouri,Baylor,Jamal Roberts,rushY,betrivers,93.5,-122,
-2026-12-31T20:52:15+00:00,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Baylor @ Missouri,Missouri,Baylor,Jadon Porter,recY,underdog,27.5,-137,-137
-2026-12-31T20:52:15+00:00,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Baylor @ Missouri,Missouri,Baylor,Jayden McGowan,recY,underdog,18.5,-137,-137
-2026-12-31T20:52:15+00:00,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Baylor @ Missouri,Missouri,Baylor,Gavin Freeman,recY,underdog,65.5,-137,-137
-2026-12-31T20:52:15+00:00,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Baylor @ Missouri,Missouri,Baylor,Louis Brown IV,recY,underdog,21.5,-137,
-2026-12-31T20:52:15+00:00,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Baylor @ Missouri,Missouri,Baylor,Dawson Pendergrass,rushY,underdog,29.5,-137,
-2026-12-31T20:52:15+00:00,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Baylor @ Missouri,Missouri,Baylor,Ahmad Hardy,rushY,underdog,15.5,-137,
-2026-12-31T20:52:15+00:00,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Baylor @ Missouri,Missouri,Baylor,Ryelan Morris,rushY,underdog,38.5,-137,-137
-2026-12-31T20:52:15+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,CJ Carr,passY,fanduel,235.5,-114,-114
-2026-12-31T20:52:15+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Hank Brown,passY,fanduel,164.5,-114,-114
-2026-12-31T20:52:15+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Jordan Faison,recY,fanduel,65.5,-114,-114
-2026-12-31T20:52:15+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Nolan James Jr.,recY,fanduel,9.5,-118,-112
-2026-12-31T20:52:15+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Tony Diaz,recY,fanduel,43.5,-114,-114
-2026-12-31T20:52:15+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,DJ Vonnahme,recY,fanduel,31.5,-114,-114
-2026-12-31T20:52:15+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Micah Gilbert,recY,fanduel,55.5,-114,-114
-2026-12-31T20:52:15+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Reece Vander Zee,recY,fanduel,32.5,-114,-114
-2026-12-31T20:52:15+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Jaden Greathouse,recY,fanduel,25.5,-118,-112
-2026-12-31T20:52:15+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,DJ Vonnahme,rec,fanduel,3.5,130,-174
-2026-12-31T20:52:15+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Nolan James Jr.,rec,fanduel,1.5,106,-140
-2026-12-31T20:52:15+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Micah Gilbert,rec,fanduel,3.5,-130,-102
-2026-12-31T20:52:15+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Reece Vander Zee,rec,fanduel,2.5,-154,116
-2026-12-31T20:52:15+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Tony Diaz,rec,fanduel,3.5,-114,-114
-2026-12-31T20:52:15+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Jordan Faison,rec,fanduel,4.5,-158,118
-2026-12-31T20:52:15+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Jaden Greathouse,rec,fanduel,1.5,-158,118
-2026-12-31T20:52:15+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Nolan James Jr.,rushY,fanduel,64.5,-114,-114
-2026-12-31T20:52:15+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Hank Brown,rushY,fanduel,21.5,-114,-114
-2026-12-31T20:52:15+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Jonaz Walton,rushY,fanduel,48.5,-118,-112
-2026-12-31T20:52:15+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,L.J. Phillips Jr.,rushY,fanduel,71.5,-114,-114
-2026-12-31T20:52:15+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Hank Brown,passY,williamhill_us,165.5,-114,-115
-2026-12-31T20:52:15+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,CJ Carr,passY,williamhill_us,234.5,-112,-120
-2026-12-31T20:52:15+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Jordan Faison,recY,williamhill_us,66.5,-117,-114
-2026-12-31T20:52:15+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,DJ Vonnahme,recY,williamhill_us,32.5,-117,-113
-2026-12-31T20:52:15+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Nolan James Jr.,recY,williamhill_us,10.5,-114,-115
-2026-12-31T20:52:15+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Tony Diaz,recY,williamhill_us,44.5,-117,-113
-2026-12-31T20:52:15+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Micah Gilbert,recY,williamhill_us,56.5,-117,-114
-2026-12-31T20:52:15+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Jaden Greathouse,recY,williamhill_us,25.5,-105,-128
-2026-12-31T20:52:15+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Reece Vander Zee,recY,williamhill_us,34.5,-113,-117
-2026-12-31T20:52:15+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Jaden Greathouse,rec,williamhill_us,1.5,-157,119
-2026-12-31T20:52:15+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Micah Gilbert,rec,williamhill_us,3.5,-130,-102
-2026-12-31T20:52:15+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Tony Diaz,rec,williamhill_us,3.5,-114,-115
-2026-12-31T20:52:15+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Reece Vander Zee,rec,williamhill_us,2.5,-154,116
-2026-12-31T20:52:15+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Jordan Faison,rec,williamhill_us,4.5,-157,118
-2026-12-31T20:52:15+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Nolan James Jr.,rec,williamhill_us,1.5,107,-141
-2026-12-31T20:52:15+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,DJ Vonnahme,rec,williamhill_us,3.5,130,-173
-2026-12-31T20:52:15+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Hank Brown,rushY,williamhill_us,21.5,-108,-127
-2026-12-31T20:52:15+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Jonaz Walton,rushY,williamhill_us,48.5,-112,-120
-2026-12-31T20:52:15+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,L.J. Phillips Jr.,rushY,williamhill_us,71.5,-117,-114
-2026-12-31T20:52:15+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Nolan James Jr.,rushY,williamhill_us,66.5,-117,-113
-2026-12-31T20:52:15+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Hank Brown,passY,betmgm,163.5,-115,-115
-2026-12-31T20:52:15+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,CJ Carr,passY,betmgm,226.5,-115,-115
-2026-12-31T20:52:15+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Reece Vander Zee,recY,betmgm,34.5,-115,-115
-2026-12-31T20:52:15+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Tony Diaz,recY,betmgm,45.5,-115,-115
-2026-12-31T20:52:15+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Micah Gilbert,recY,betmgm,54.5,-115,-115
-2026-12-31T20:52:15+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,DJ Vonnahme,recY,betmgm,33.5,-115,-115
-2026-12-31T20:52:15+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Jordan Faison,recY,betmgm,66.5,-115,-115
-2026-12-31T20:52:15+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,L.J. Phillips Jr.,rushY,betmgm,65.5,-125,-105
-2026-12-31T20:52:15+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Nolan James Jr.,rushY,betmgm,68.5,-115,-115
-2026-12-31T20:52:15+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Jonaz Walton,rushY,betmgm,46.5,-115,-115
-2026-12-31T20:52:15+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,CJ Carr,passY,espnbet,234.5,-120,-110
-2026-12-31T20:52:15+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Hank Brown,passY,espnbet,169.5,-110,-120
-2026-12-31T20:52:15+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Micah Gilbert,recY,espnbet,59.5,-105,-125
-2026-12-31T20:52:15+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Jordan Faison,recY,espnbet,69.5,-115,-115
-2026-12-31T20:52:15+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Tony Diaz,recY,espnbet,44.5,-115,-115
-2026-12-31T20:52:15+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Reece Vander Zee,recY,espnbet,33.5,-120,-110
-2026-12-31T20:52:15+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,DJ Vonnahme,recY,espnbet,34.5,-105,-125
-2026-12-31T20:52:15+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Jaden Greathouse,recY,espnbet,24.5,-110,-120
-2026-12-31T20:52:15+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,James Flanigan,recY,espnbet,11.5,100,-130
-2026-12-31T20:52:15+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Jordan Faison,rec,espnbet,5.5,115,-150
-2026-12-31T20:52:15+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Micah Gilbert,rec,espnbet,3.5,-130,100
-2026-12-31T20:52:15+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,DJ Vonnahme,rec,espnbet,2.5,-160,125
-2026-12-31T20:52:15+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Reece Vander Zee,rec,espnbet,2.5,-155,120
-2026-12-31T20:52:15+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Tony Diaz,rec,espnbet,3.5,-105,-125
-2026-12-31T20:52:15+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,James Flanigan,rec,espnbet,1.5,105,-135
-2026-12-31T20:52:15+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Jaden Greathouse,rec,espnbet,1.5,-155,120
-2026-12-31T20:52:15+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,James Flanigan,rushY,espnbet,69.5,-105,-125
-2026-12-31T20:52:15+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,L.J. Phillips Jr.,rushY,espnbet,69.5,-125,-105
-2026-12-31T20:52:15+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Jonaz Walton,rushY,espnbet,49.5,100,-130
-2026-12-31T20:52:15+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Hank Brown,rushY,espnbet,24.5,100,-130
+2027-01-02T01:56:02+00:00,497a309c88d6879588346836f8b74c4f,2027-01-02T17:00:00Z,Oklahoma @ Wisconsin,Wisconsin,Oklahoma,Colton Joseph,passY,fanduel,148.5,-114,-114
+2027-01-02T01:56:02+00:00,497a309c88d6879588346836f8b74c4f,2027-01-02T17:00:00Z,Oklahoma @ Wisconsin,Wisconsin,Oklahoma,John Mateer,passY,fanduel,208.5,-114,-114
+2027-01-02T01:56:02+00:00,497a309c88d6879588346836f8b74c4f,2027-01-02T17:00:00Z,Oklahoma @ Wisconsin,Wisconsin,Oklahoma,Jacob Harris,recY,fanduel,25.5,-114,-114
+2027-01-02T01:56:02+00:00,497a309c88d6879588346836f8b74c4f,2027-01-02T17:00:00Z,Oklahoma @ Wisconsin,Wisconsin,Oklahoma,Darrion Dupree,recY,fanduel,9.5,-114,-114
+2027-01-02T01:56:02+00:00,497a309c88d6879588346836f8b74c4f,2027-01-02T17:00:00Z,Oklahoma @ Wisconsin,Wisconsin,Oklahoma,Lloyd Avant,recY,fanduel,9.5,-110,-120
+2027-01-02T01:56:02+00:00,497a309c88d6879588346836f8b74c4f,2027-01-02T17:00:00Z,Oklahoma @ Wisconsin,Wisconsin,Oklahoma,Jaylon Domingeaux,recY,fanduel,27.5,-118,-112
+2027-01-02T01:56:02+00:00,497a309c88d6879588346836f8b74c4f,2027-01-02T17:00:00Z,Oklahoma @ Wisconsin,Wisconsin,Oklahoma,Jacob Harris,rec,fanduel,2.5,140,-188
+2027-01-02T01:56:02+00:00,497a309c88d6879588346836f8b74c4f,2027-01-02T17:00:00Z,Oklahoma @ Wisconsin,Wisconsin,Oklahoma,Darrion Dupree,rec,fanduel,1.5,-130,-102
+2027-01-02T01:56:02+00:00,497a309c88d6879588346836f8b74c4f,2027-01-02T17:00:00Z,Oklahoma @ Wisconsin,Wisconsin,Oklahoma,Jaylon Domingeaux,rec,fanduel,2.5,106,-140
+2027-01-02T01:56:02+00:00,497a309c88d6879588346836f8b74c4f,2027-01-02T17:00:00Z,Oklahoma @ Wisconsin,Wisconsin,Oklahoma,Lloyd Avant,rec,fanduel,2.5,130,-174
+2027-01-02T01:56:02+00:00,497a309c88d6879588346836f8b74c4f,2027-01-02T17:00:00Z,Oklahoma @ Wisconsin,Wisconsin,Oklahoma,Lloyd Avant,rushY,fanduel,39.5,-114,-114
+2027-01-02T01:56:02+00:00,497a309c88d6879588346836f8b74c4f,2027-01-02T17:00:00Z,Oklahoma @ Wisconsin,Wisconsin,Oklahoma,Darrion Dupree,rushY,fanduel,64.5,-114,-114
+2027-01-02T01:56:02+00:00,497a309c88d6879588346836f8b74c4f,2027-01-02T17:00:00Z,Oklahoma @ Wisconsin,Wisconsin,Oklahoma,Colton Joseph,rushY,fanduel,44.5,-114,-114
+2027-01-02T01:56:02+00:00,497a309c88d6879588346836f8b74c4f,2027-01-02T17:00:00Z,Oklahoma @ Wisconsin,Wisconsin,Oklahoma,John Mateer,rushY,fanduel,29.5,-114,-114
+2027-01-02T01:56:02+00:00,497a309c88d6879588346836f8b74c4f,2027-01-02T17:00:00Z,Oklahoma @ Wisconsin,Wisconsin,Oklahoma,John Mateer,passY,williamhill_us,209.5,-114,
+2027-01-02T01:56:02+00:00,497a309c88d6879588346836f8b74c4f,2027-01-02T17:00:00Z,Oklahoma @ Wisconsin,Wisconsin,Oklahoma,Colton Joseph,passY,williamhill_us,149.5,-115,
+2027-01-02T01:56:02+00:00,497a309c88d6879588346836f8b74c4f,2027-01-02T17:00:00Z,Oklahoma @ Wisconsin,Wisconsin,Oklahoma,Parker Livingstone,recY,williamhill_us,42.5,-117,
+2027-01-02T01:56:02+00:00,497a309c88d6879588346836f8b74c4f,2027-01-02T17:00:00Z,Oklahoma @ Wisconsin,Wisconsin,Oklahoma,Jacob Harris,recY,williamhill_us,26.5,-114,
+2027-01-02T01:56:02+00:00,497a309c88d6879588346836f8b74c4f,2027-01-02T17:00:00Z,Oklahoma @ Wisconsin,Wisconsin,Oklahoma,Darrion Dupree,recY,williamhill_us,9.5,-113,
+2027-01-02T01:56:02+00:00,497a309c88d6879588346836f8b74c4f,2027-01-02T17:00:00Z,Oklahoma @ Wisconsin,Wisconsin,Oklahoma,Jaylon Domingeaux,recY,williamhill_us,28.5,-114,
+2027-01-02T01:56:02+00:00,497a309c88d6879588346836f8b74c4f,2027-01-02T17:00:00Z,Oklahoma @ Wisconsin,Wisconsin,Oklahoma,Darrion Dupree,rushY,williamhill_us,65.5,-117,
+2027-01-02T01:56:02+00:00,497a309c88d6879588346836f8b74c4f,2027-01-02T17:00:00Z,Oklahoma @ Wisconsin,Wisconsin,Oklahoma,Lloyd Avant,rushY,williamhill_us,40.5,-113,
+2027-01-02T01:56:02+00:00,497a309c88d6879588346836f8b74c4f,2027-01-02T17:00:00Z,Oklahoma @ Wisconsin,Wisconsin,Oklahoma,John Mateer,rushY,williamhill_us,30.5,-112,
+2027-01-02T01:56:02+00:00,497a309c88d6879588346836f8b74c4f,2027-01-02T17:00:00Z,Oklahoma @ Wisconsin,Wisconsin,Oklahoma,Colton Joseph,rushY,williamhill_us,45.5,-114,
+2027-01-02T01:56:02+00:00,497a309c88d6879588346836f8b74c4f,2027-01-02T17:00:00Z,Oklahoma @ Wisconsin,Wisconsin,Oklahoma,Colton Joseph,passY,underdog,148.5,-137,-137
+2027-01-02T01:56:02+00:00,497a309c88d6879588346836f8b74c4f,2027-01-02T17:00:00Z,Oklahoma @ Wisconsin,Wisconsin,Oklahoma,John Mateer,passY,underdog,208.5,-137,-137
+2027-01-02T01:56:02+00:00,497a309c88d6879588346836f8b74c4f,2027-01-02T17:00:00Z,Oklahoma @ Wisconsin,Wisconsin,Oklahoma,Lloyd Avant,recY,underdog,9.5,-137,-137
+2027-01-02T01:56:02+00:00,497a309c88d6879588346836f8b74c4f,2027-01-02T17:00:00Z,Oklahoma @ Wisconsin,Wisconsin,Oklahoma,Darrion Dupree,recY,underdog,9.5,-137,-137
+2027-01-02T01:56:02+00:00,497a309c88d6879588346836f8b74c4f,2027-01-02T17:00:00Z,Oklahoma @ Wisconsin,Wisconsin,Oklahoma,Jaylon Domingeaux,recY,underdog,27.5,-137,-137
+2027-01-02T01:56:02+00:00,497a309c88d6879588346836f8b74c4f,2027-01-02T17:00:00Z,Oklahoma @ Wisconsin,Wisconsin,Oklahoma,Eugene Hilton Jr.,recY,underdog,19.5,-137,
+2027-01-02T01:56:02+00:00,497a309c88d6879588346836f8b74c4f,2027-01-02T17:00:00Z,Oklahoma @ Wisconsin,Wisconsin,Oklahoma,Chris Brooks Jr.,recY,underdog,18.5,-137,
+2027-01-02T01:56:02+00:00,497a309c88d6879588346836f8b74c4f,2027-01-02T17:00:00Z,Oklahoma @ Wisconsin,Wisconsin,Oklahoma,Jacob Harris,recY,underdog,25.5,-137,-137
+2027-01-02T01:56:02+00:00,497a309c88d6879588346836f8b74c4f,2027-01-02T17:00:00Z,Oklahoma @ Wisconsin,Wisconsin,Oklahoma,Colton Joseph,rushY,underdog,44.5,-137,-137
+2027-01-02T01:56:02+00:00,497a309c88d6879588346836f8b74c4f,2027-01-02T17:00:00Z,Oklahoma @ Wisconsin,Wisconsin,Oklahoma,John Mateer,rushY,underdog,29.5,-137,-137
+2027-01-02T01:56:02+00:00,497a309c88d6879588346836f8b74c4f,2027-01-02T17:00:00Z,Oklahoma @ Wisconsin,Wisconsin,Oklahoma,Lloyd Avant,rushY,underdog,39.5,-137,-137
+2027-01-02T01:56:02+00:00,497a309c88d6879588346836f8b74c4f,2027-01-02T17:00:00Z,Oklahoma @ Wisconsin,Wisconsin,Oklahoma,Darrion Dupree,rushY,underdog,64.5,-137,-137
+2027-01-02T01:56:02+00:00,500a7e732e1d2743b1e412c987f7a7be,2027-01-02T21:00:00Z,Memphis @ Louisiana Tech,Louisiana Tech,Memphis,Air Noland,passY,underdog,227.5,-137,
+2027-01-02T01:56:02+00:00,500a7e732e1d2743b1e412c987f7a7be,2027-01-02T21:00:00Z,Memphis @ Louisiana Tech,Louisiana Tech,Memphis,Jermane Hayes,recY,underdog,57.5,-137,
+2027-01-02T01:56:02+00:00,500a7e732e1d2743b1e412c987f7a7be,2027-01-02T21:00:00Z,Memphis @ Louisiana Tech,Louisiana Tech,Memphis,Jemyri Davis,recY,underdog,60.5,-137,
+2027-01-02T01:56:02+00:00,500a7e732e1d2743b1e412c987f7a7be,2027-01-02T21:00:00Z,Memphis @ Louisiana Tech,Louisiana Tech,Memphis,Jay Wilkerson,recY,underdog,29.5,-137,
+2027-01-02T01:56:02+00:00,500a7e732e1d2743b1e412c987f7a7be,2027-01-02T21:00:00Z,Memphis @ Louisiana Tech,Louisiana Tech,Memphis,Marcus Calwise Jr.,recY,underdog,72.5,-137,
+2027-01-02T01:56:02+00:00,500a7e732e1d2743b1e412c987f7a7be,2027-01-02T21:00:00Z,Memphis @ Louisiana Tech,Louisiana Tech,Memphis,Luke Watkins,recY,underdog,41.5,-137,
+2027-01-02T01:56:02+00:00,500a7e732e1d2743b1e412c987f7a7be,2027-01-02T21:00:00Z,Memphis @ Louisiana Tech,Louisiana Tech,Memphis,Hunter Tipton,recY,underdog,23.5,-137,
+2027-01-02T01:56:02+00:00,500a7e732e1d2743b1e412c987f7a7be,2027-01-02T21:00:00Z,Memphis @ Louisiana Tech,Louisiana Tech,Memphis,Jaylin Carter,recY,underdog,7.5,-137,
+2027-01-02T01:56:02+00:00,500a7e732e1d2743b1e412c987f7a7be,2027-01-02T21:00:00Z,Memphis @ Louisiana Tech,Louisiana Tech,Memphis,Jermane Hayes,rec,underdog,4.5,-137,
+2027-01-02T01:56:02+00:00,500a7e732e1d2743b1e412c987f7a7be,2027-01-02T21:00:00Z,Memphis @ Louisiana Tech,Louisiana Tech,Memphis,Marcus Calwise Jr.,rec,underdog,5.5,-137,
+2027-01-02T01:56:02+00:00,500a7e732e1d2743b1e412c987f7a7be,2027-01-02T21:00:00Z,Memphis @ Louisiana Tech,Louisiana Tech,Memphis,Hunter Tipton,rec,underdog,2.5,-137,
+2027-01-02T01:56:02+00:00,500a7e732e1d2743b1e412c987f7a7be,2027-01-02T21:00:00Z,Memphis @ Louisiana Tech,Louisiana Tech,Memphis,Air Noland,rushY,underdog,24.5,-137,
+2027-01-02T01:56:02+00:00,500a7e732e1d2743b1e412c987f7a7be,2027-01-02T21:00:00Z,Memphis @ Louisiana Tech,Louisiana Tech,Memphis,Manny Covey,rushY,underdog,36.5,-137,
+2027-01-02T01:56:02+00:00,500a7e732e1d2743b1e412c987f7a7be,2027-01-02T21:00:00Z,Memphis @ Louisiana Tech,Louisiana Tech,Memphis,Jaylin Carter,rushY,underdog,104.5,-137,
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Gio Lopez,passY,fanduel,220.5,-114,-114
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Arch Manning,passY,fanduel,237.5,-114,-114
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Carlos Hernandez,recY,fanduel,92.5,-114,-114
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Emaree Winston,recY,fanduel,6.5,-114,-114
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Antonio Meeks,recY,fanduel,20.5,-114,-114
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Jack Foley,recY,fanduel,37.5,-114,-114
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Cam Coleman,recY,fanduel,36.5,-114,-114
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Ryan Wingo,recY,fanduel,68.5,-114,-114
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Emmett Mosley V,recY,fanduel,44.5,-114,-114
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Jermaine Bishop Jr.,recY,fanduel,22.5,-114,-114
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Deuce Lawrence,recY,fanduel,14.5,-118,-112
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Kam Shanks,recY,fanduel,14.5,-114,-114
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Carlos Hernandez,rec,fanduel,6.5,-130,-102
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Antonio Meeks,rec,fanduel,2.5,116,-154
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Jermaine Bishop Jr.,rec,fanduel,2.5,124,-166
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Jack Foley,rec,fanduel,2.5,-114,-114
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Cam Coleman,rec,fanduel,2.5,112,-148
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Emmett Mosley V,rec,fanduel,3.5,-130,-102
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Deuce Lawrence,rec,fanduel,1.5,-140,106
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Kam Shanks,rec,fanduel,1.5,162,-220
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Emaree Winston,rec,fanduel,0.5,-275,198
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Ryan Wingo,rec,fanduel,6.5,-102,-130
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Arch Manning,rushY,fanduel,19.5,-118,-112
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Jamar Searcy,rushY,fanduel,17.5,-114,-114
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Gio Lopez,rushY,fanduel,29.5,-114,-114
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Derrek Cooper,rushY,fanduel,58.5,-118,-112
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Deuce Lawrence,rushY,fanduel,48.5,-114,-114
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Gio Lopez,passY,williamhill_us,223.5,-115,-114
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Arch Manning,passY,williamhill_us,238.5,-107,-127
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Carlos Hernandez,recY,williamhill_us,91.5,-113,-117
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Deuce Lawrence,recY,williamhill_us,15.5,-108,-125
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Cam Coleman,recY,williamhill_us,36.5,-114,-117
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Jermaine Bishop Jr.,recY,williamhill_us,22.5,-115,-114
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Ryan Wingo,recY,williamhill_us,69.5,-114,-117
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Jack Foley,recY,williamhill_us,38.5,-115,-114
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Antonio Meeks,recY,williamhill_us,21.5,-113,-117
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Kam Shanks,recY,williamhill_us,14.5,-113,-117
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Emaree Winston,recY,williamhill_us,5.5,-112,-118
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Emmett Mosley V,recY,williamhill_us,45.5,-113,-117
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Jermaine Bishop Jr.,rec,williamhill_us,2.5,121,-160
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Deuce Lawrence,rec,williamhill_us,1.5,-141,107
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Kam Shanks,rec,williamhill_us,1.5,161,-218
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Jack Foley,rec,williamhill_us,2.5,-112,-118
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Carlos Hernandez,rec,williamhill_us,6.5,-125,-106
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Ryan Wingo,rec,williamhill_us,6.5,-102,-130
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Cam Coleman,rec,williamhill_us,2.5,110,-145
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Emmett Mosley V,rec,williamhill_us,3.5,-125,-106
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Antonio Meeks,rec,williamhill_us,2.5,118,
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Arch Manning,rushY,williamhill_us,20.5,-112,-120
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Gio Lopez,rushY,williamhill_us,29.5,-121,-111
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Jamar Searcy,rushY,williamhill_us,18.5,-115,-114
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Deuce Lawrence,rushY,williamhill_us,49.5,-114,-115
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Derrek Cooper,rushY,williamhill_us,59.5,-115,-114
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Arch Manning,passY,espnbet,238.5,-115,-115
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Gio Lopez,passY,espnbet,224.5,-115,-115
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Ryan Wingo,recY,espnbet,69.5,-130,100
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Carlos Hernandez,recY,espnbet,89.5,-110,-120
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Jack Foley,recY,espnbet,34.5,-130,100
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Cam Coleman,recY,espnbet,34.5,-125,-105
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Emmett Mosley V,recY,espnbet,42.5,-130,100
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Antonio Meeks,recY,espnbet,23.5,-115,-115
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Jermaine Bishop Jr.,recY,espnbet,24.5,100,-130
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Kam Shanks,recY,espnbet,15.5,-120,-110
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Deuce Lawrence,recY,espnbet,15.5,-110,-120
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Carlos Hernandez,rec,espnbet,6.5,-130,100
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Ryan Wingo,rec,espnbet,6.5,110,-140
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Emmett Mosley V,rec,espnbet,3.5,-130,100
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Jack Foley,rec,espnbet,2.5,100,-130
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Cam Coleman,rec,espnbet,2.5,130,-170
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Kam Shanks,rec,espnbet,1.5,160,-220
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Antonio Meeks,rec,espnbet,2.5,120,-155
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Jermaine Bishop Jr.,rec,espnbet,2.5,125,-160
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Deuce Lawrence,rec,espnbet,1.5,-140,110
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Deuce Lawrence,rushY,espnbet,49.5,-115,-115
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Gio Lopez,rushY,espnbet,29.5,-125,-105
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Derrek Cooper,rushY,espnbet,59.5,-125,-105
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Arch Manning,rushY,espnbet,18.5,-115,-115
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Jamar Searcy,rushY,espnbet,19.5,-105,-125
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Arch Manning,passY,underdog,237.5,-137,-137
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Gio Lopez,passY,underdog,220.5,-137,-137
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Raleek Brown,recY,underdog,8.5,-137,
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Ryan Wingo,recY,underdog,68.5,-137,-137
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Antonio Meeks,recY,underdog,20.5,-137,-137
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Kam Shanks,recY,underdog,14.5,-137,-137
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Emmett Mosley V,recY,underdog,44.5,-137,-137
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Carlos Hernandez,recY,underdog,92.5,-137,-137
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Jack Foley,recY,underdog,37.5,-137,-137
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Cam Coleman,recY,underdog,36.5,-137,-137
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Emaree Winston,recY,underdog,6.5,-137,-137
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Deuce Lawrence,recY,underdog,14.5,-137,-137
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Jermaine Bishop Jr.,recY,underdog,22.5,-137,-137
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Raleek Brown,rec,underdog,1.5,-137,
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Jack Foley,rec,underdog,2.5,-137,-137
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Arch Manning,rushY,underdog,19.5,-137,-137
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Gio Lopez,rushY,underdog,29.5,-137,-137
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Jamar Searcy,rushY,underdog,17.5,-137,-137
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Raleek Brown,rushY,underdog,25.5,-137,
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Ryan Wingo,rushY,underdog,1.5,-137,
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Deuce Lawrence,rushY,underdog,48.5,-137,-137
+2027-01-02T01:56:02+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Derrek Cooper,rushY,underdog,58.5,-137,-137
+2027-01-02T01:56:02+00:00,93abbd32f55bb5a1000a9fb5cb0081dd,2027-01-02T21:30:00Z,Ohio @ North Dakota State,North Dakota State,Ohio,Dom Dorwart,recY,fanduel,42.5,-114,-114
+2027-01-02T01:56:02+00:00,93abbd32f55bb5a1000a9fb5cb0081dd,2027-01-02T21:30:00Z,Ohio @ North Dakota State,North Dakota State,Ohio,Mekhi Collins,recY,fanduel,37.5,-114,-114
+2027-01-02T01:56:02+00:00,93abbd32f55bb5a1000a9fb5cb0081dd,2027-01-02T21:30:00Z,Ohio @ North Dakota State,North Dakota State,Ohio,Jackson Williams,recY,fanduel,56.5,-114,-114
+2027-01-02T01:56:02+00:00,93abbd32f55bb5a1000a9fb5cb0081dd,2027-01-02T21:30:00Z,Ohio @ North Dakota State,North Dakota State,Ohio,Preston Bowman,recY,fanduel,50.5,-118,-112
+2027-01-02T01:56:02+00:00,93abbd32f55bb5a1000a9fb5cb0081dd,2027-01-02T21:30:00Z,Ohio @ North Dakota State,North Dakota State,Ohio,Mekhi Collins,rec,fanduel,2.5,-102,-130
+2027-01-02T01:56:02+00:00,93abbd32f55bb5a1000a9fb5cb0081dd,2027-01-02T21:30:00Z,Ohio @ North Dakota State,North Dakota State,Ohio,Jackson Williams,rec,fanduel,4.5,102,-136
+2027-01-02T01:56:02+00:00,93abbd32f55bb5a1000a9fb5cb0081dd,2027-01-02T21:30:00Z,Ohio @ North Dakota State,North Dakota State,Ohio,Dom Dorwart,rec,fanduel,3.5,112,-148
+2027-01-02T01:56:02+00:00,93abbd32f55bb5a1000a9fb5cb0081dd,2027-01-02T21:30:00Z,Ohio @ North Dakota State,North Dakota State,Ohio,Preston Bowman,rec,fanduel,3.5,-146,110
+2027-01-02T01:56:02+00:00,93abbd32f55bb5a1000a9fb5cb0081dd,2027-01-02T21:30:00Z,Ohio @ North Dakota State,North Dakota State,Ohio,Duncan Brune,rushY,fanduel,46.5,-114,-114
+2027-01-02T01:56:02+00:00,93abbd32f55bb5a1000a9fb5cb0081dd,2027-01-02T21:30:00Z,Ohio @ North Dakota State,North Dakota State,Ohio,Preston Bowman,recY,williamhill_us,50.5,-117,-113
+2027-01-02T01:56:02+00:00,93abbd32f55bb5a1000a9fb5cb0081dd,2027-01-02T21:30:00Z,Ohio @ North Dakota State,North Dakota State,Ohio,Jackson Williams,recY,williamhill_us,57.5,-115,-114
+2027-01-02T01:56:02+00:00,93abbd32f55bb5a1000a9fb5cb0081dd,2027-01-02T21:30:00Z,Ohio @ North Dakota State,North Dakota State,Ohio,Duncan Brune,rushY,williamhill_us,46.5,-115,-114
+2027-01-02T01:56:02+00:00,6e7f804bac7b9e6f87abf27f6a6c065f,2027-01-03T00:50:00Z,Iowa State @ LSU,LSU,Iowa State,Sam Leavitt,passY,fanduel,252.5,-114,-114
+2027-01-02T01:56:02+00:00,6e7f804bac7b9e6f87abf27f6a6c065f,2027-01-03T00:50:00Z,Iowa State @ LSU,LSU,Iowa State,Jaylen Raynor,passY,fanduel,177.5,-114,-114
+2027-01-02T01:56:02+00:00,6e7f804bac7b9e6f87abf27f6a6c065f,2027-01-03T00:50:00Z,Iowa State @ LSU,LSU,Iowa State,Aiden Flora,recY,fanduel,12.5,-114,-114
+2027-01-02T01:56:02+00:00,6e7f804bac7b9e6f87abf27f6a6c065f,2027-01-03T00:50:00Z,Iowa State @ LSU,LSU,Iowa State,Aiden Flora,rec,fanduel,2.5,116,-154
+2027-01-02T01:56:02+00:00,6e7f804bac7b9e6f87abf27f6a6c065f,2027-01-03T00:50:00Z,Iowa State @ LSU,LSU,Iowa State,Jaylen Raynor,rushY,fanduel,22.5,-114,-114
+2027-01-02T01:56:02+00:00,6e7f804bac7b9e6f87abf27f6a6c065f,2027-01-03T00:50:00Z,Iowa State @ LSU,LSU,Iowa State,Sam Leavitt,rushY,fanduel,22.5,-114,-114
+2027-01-02T01:56:02+00:00,6e7f804bac7b9e6f87abf27f6a6c065f,2027-01-03T00:50:00Z,Iowa State @ LSU,LSU,Iowa State,Aiden Flora,rushY,fanduel,107.5,-114,-114
+2027-01-02T01:56:02+00:00,6e7f804bac7b9e6f87abf27f6a6c065f,2027-01-03T00:50:00Z,Iowa State @ LSU,LSU,Iowa State,Sam Leavitt,passY,williamhill_us,251.5,-114,
+2027-01-02T01:56:02+00:00,6e7f804bac7b9e6f87abf27f6a6c065f,2027-01-03T00:50:00Z,Iowa State @ LSU,LSU,Iowa State,Jaylen Raynor,passY,williamhill_us,179.5,-115,
+2027-01-02T01:56:02+00:00,6e7f804bac7b9e6f87abf27f6a6c065f,2027-01-03T00:50:00Z,Iowa State @ LSU,LSU,Iowa State,Aiden Flora,recY,williamhill_us,12.5,-118,
+2027-01-02T01:56:02+00:00,6e7f804bac7b9e6f87abf27f6a6c065f,2027-01-03T00:50:00Z,Iowa State @ LSU,LSU,Iowa State,Aiden Flora,rec,williamhill_us,2.5,100,
+2027-01-02T01:56:02+00:00,6e7f804bac7b9e6f87abf27f6a6c065f,2027-01-03T00:50:00Z,Iowa State @ LSU,LSU,Iowa State,Aiden Flora,rushY,williamhill_us,106.5,-115,
+2027-01-02T01:56:02+00:00,6e7f804bac7b9e6f87abf27f6a6c065f,2027-01-03T00:50:00Z,Iowa State @ LSU,LSU,Iowa State,Sam Leavitt,rushY,williamhill_us,22.5,-114,
+2027-01-02T01:56:02+00:00,6e7f804bac7b9e6f87abf27f6a6c065f,2027-01-03T00:50:00Z,Iowa State @ LSU,LSU,Iowa State,Jaylen Raynor,rushY,williamhill_us,22.5,-113,
+2027-01-02T01:56:02+00:00,6e7f804bac7b9e6f87abf27f6a6c065f,2027-01-03T00:50:00Z,Iowa State @ LSU,LSU,Iowa State,Sam Leavitt,passY,underdog,252.5,-137,-137
+2027-01-02T01:56:02+00:00,6e7f804bac7b9e6f87abf27f6a6c065f,2027-01-03T00:50:00Z,Iowa State @ LSU,LSU,Iowa State,Jaylen Raynor,passY,underdog,177.5,-137,-137
+2027-01-02T01:56:02+00:00,6e7f804bac7b9e6f87abf27f6a6c065f,2027-01-03T00:50:00Z,Iowa State @ LSU,LSU,Iowa State,Aiden Flora,recY,underdog,12.5,-137,-137
+2027-01-02T01:56:02+00:00,6e7f804bac7b9e6f87abf27f6a6c065f,2027-01-03T00:50:00Z,Iowa State @ LSU,LSU,Iowa State,Dilin Jones,recY,underdog,23.5,-137,
+2027-01-02T01:56:02+00:00,6e7f804bac7b9e6f87abf27f6a6c065f,2027-01-03T00:50:00Z,Iowa State @ LSU,LSU,Iowa State,Eugene Wilson III,recY,underdog,50.5,-137,
+2027-01-02T01:56:02+00:00,6e7f804bac7b9e6f87abf27f6a6c065f,2027-01-03T00:50:00Z,Iowa State @ LSU,LSU,Iowa State,Sam Leavitt,rushY,underdog,22.5,-137,-137
+2027-01-02T01:56:02+00:00,6e7f804bac7b9e6f87abf27f6a6c065f,2027-01-03T00:50:00Z,Iowa State @ LSU,LSU,Iowa State,Jaylen Raynor,rushY,underdog,22.5,-137,-137
+2027-01-02T01:56:02+00:00,6e7f804bac7b9e6f87abf27f6a6c065f,2027-01-03T00:50:00Z,Iowa State @ LSU,LSU,Iowa State,Aiden Flora,rushY,underdog,107.5,-137,-137
+2027-01-02T01:56:02+00:00,6e7f804bac7b9e6f87abf27f6a6c065f,2027-01-03T00:50:00Z,Iowa State @ LSU,LSU,Iowa State,Dilin Jones,rushY,underdog,85.5,-137,
 2026-12-31T20:52:15+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Bear Bachmeier,passY,fanduel,177.5,-114,-114
 2026-12-31T20:52:15+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Gunner Stockton,passY,fanduel,223.5,-114,-114
 2026-12-31T20:52:15+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Lawson Luckie,recY,fanduel,14.5,-114,-114
@@ -200,372 +282,95 @@ ts,event,commence,game,home,away,player,stat,book,line,over,under
 2026-12-31T20:52:15+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,LJ Martin,rushY,underdog,47.5,-137,-137
 2026-12-31T20:52:15+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Dwight Phillips Jr.,rushY,underdog,43.5,-137,-137
 2026-12-31T20:52:15+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Nate Frazier,rushY,underdog,65.5,-137,-137
-2026-12-31T20:52:15+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Gio Lopez,passY,fanduel,201.5,-114,-114
-2026-12-31T20:52:15+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Arch Manning,passY,fanduel,209.5,-114,-114
-2026-12-31T20:52:15+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Carlos Hernandez,recY,fanduel,82.5,-114,-114
-2026-12-31T20:52:15+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Antonio Meeks,recY,fanduel,23.5,-112,-118
-2026-12-31T20:52:15+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Jack Foley,recY,fanduel,29.5,-114,-114
-2026-12-31T20:52:15+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Cam Coleman,recY,fanduel,36.5,-114,-114
-2026-12-31T20:52:15+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Ryan Wingo,recY,fanduel,64.5,-114,-114
-2026-12-31T20:52:15+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Emmett Mosley V,recY,fanduel,42.5,-114,-114
-2026-12-31T20:52:15+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Jermaine Bishop Jr.,recY,fanduel,18.5,-114,-114
-2026-12-31T20:52:15+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Carlos Hernandez,rec,fanduel,6.5,116,-154
-2026-12-31T20:52:15+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Antonio Meeks,rec,fanduel,2.5,106,-140
-2026-12-31T20:52:15+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Jermaine Bishop Jr.,rec,fanduel,2.5,112,-148
-2026-12-31T20:52:15+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Jack Foley,rec,fanduel,2.5,106,-140
-2026-12-31T20:52:15+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Cam Coleman,rec,fanduel,2.5,120,-160
-2026-12-31T20:52:15+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Emmett Mosley V,rec,fanduel,3.5,-130,-102
-2026-12-31T20:52:15+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Ryan Wingo,rec,fanduel,6.5,134,-180
-2026-12-31T20:52:15+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Arch Manning,rushY,fanduel,20.5,-114,-114
-2026-12-31T20:52:15+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Jamar Searcy,rushY,fanduel,17.5,-114,-114
-2026-12-31T20:52:15+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Gio Lopez,rushY,fanduel,29.5,-114,-114
-2026-12-31T20:52:15+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Deuce Lawrence,rushY,fanduel,51.5,-114,-114
-2026-12-31T20:52:15+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Gio Lopez,passY,williamhill_us,202.5,-115,-114
-2026-12-31T20:52:15+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Arch Manning,passY,williamhill_us,211.5,-112,-120
-2026-12-31T20:52:15+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Carlos Hernandez,recY,williamhill_us,83.5,-113,-117
-2026-12-31T20:52:15+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Cam Coleman,recY,williamhill_us,36.5,-114,-117
-2026-12-31T20:52:15+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Jermaine Bishop Jr.,recY,williamhill_us,19.5,-112,-120
-2026-12-31T20:52:15+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Ryan Wingo,recY,williamhill_us,66.5,-114,-117
-2026-12-31T20:52:15+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Jack Foley,recY,williamhill_us,29.5,-115,-114
-2026-12-31T20:52:15+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Antonio Meeks,recY,williamhill_us,24.5,-113,-118
-2026-12-31T20:52:15+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Emmett Mosley V,recY,williamhill_us,43.5,-113,-117
-2026-12-31T20:52:15+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Jermaine Bishop Jr.,rec,williamhill_us,2.5,115,-152
-2026-12-31T20:52:15+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Jack Foley,rec,williamhill_us,2.5,105,-139
-2026-12-31T20:52:15+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Carlos Hernandez,rec,williamhill_us,6.5,114,-150
-2026-12-31T20:52:15+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Ryan Wingo,rec,williamhill_us,6.5,138,-182
-2026-12-31T20:52:15+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Cam Coleman,rec,williamhill_us,2.5,114,-152
-2026-12-31T20:52:15+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Emmett Mosley V,rec,williamhill_us,3.5,-125,-106
-2026-12-31T20:52:15+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Antonio Meeks,rec,williamhill_us,2.5,106,-139
-2026-12-31T20:52:15+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Arch Manning,rushY,williamhill_us,20.5,-112,-118
-2026-12-31T20:52:15+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Gio Lopez,rushY,williamhill_us,29.5,-115,-114
-2026-12-31T20:52:15+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Jamar Searcy,rushY,williamhill_us,17.5,-115,-114
-2026-12-31T20:52:15+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Deuce Lawrence,rushY,williamhill_us,52.5,-114,-115
-2026-12-31T20:52:15+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Arch Manning,passY,espnbet,214.5,-105,-125
-2026-12-31T20:52:15+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Gio Lopez,passY,espnbet,204.5,-110,-120
-2026-12-31T20:52:15+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Ryan Wingo,recY,espnbet,69.5,-110,-120
-2026-12-31T20:52:15+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Carlos Hernandez,recY,espnbet,79.5,-125,-105
-2026-12-31T20:52:15+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Jack Foley,recY,espnbet,29.5,-105,-125
-2026-12-31T20:52:15+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Cam Coleman,recY,espnbet,34.5,-120,-110
-2026-12-31T20:52:15+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Emmett Mosley V,recY,espnbet,44.5,-110,-120
-2026-12-31T20:52:15+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Antonio Meeks,recY,espnbet,24.5,-115,-115
-2026-12-31T20:52:15+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Jermaine Bishop Jr.,recY,espnbet,19.5,-105,-125
-2026-12-31T20:52:15+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Carlos Hernandez,rec,espnbet,6.5,115,-150
-2026-12-31T20:52:15+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Ryan Wingo,rec,espnbet,5.5,-135,105
-2026-12-31T20:52:15+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Emmett Mosley V,rec,espnbet,3.5,-130,100
-2026-12-31T20:52:15+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Jack Foley,rec,espnbet,2.5,115,-150
-2026-12-31T20:52:15+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Cam Coleman,rec,espnbet,2.5,120,-155
-2026-12-31T20:52:15+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Antonio Meeks,rec,espnbet,2.5,105,-135
-2026-12-31T20:52:15+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Jermaine Bishop Jr.,rec,espnbet,2.5,115,-150
-2026-12-31T20:52:15+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Deuce Lawrence,rushY,espnbet,50.5,-125,-105
-2026-12-31T20:52:15+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Gio Lopez,rushY,espnbet,29.5,-105,-125
-2026-12-31T20:52:15+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Arch Manning,rushY,espnbet,19.5,-115,-115
-2026-12-31T20:52:15+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Jamar Searcy,rushY,espnbet,19.5,-105,-125
-2026-12-31T20:52:15+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Gio Lopez,passY,underdog,201.5,-137,-137
-2026-12-31T20:52:15+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Arch Manning,passY,underdog,209.5,-137,-137
-2026-12-31T20:52:15+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Raleek Brown,recY,underdog,10.5,-137,
-2026-12-31T20:52:15+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Antonio Meeks,recY,underdog,23.5,-137,-137
-2026-12-31T20:52:15+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Ryan Wingo,recY,underdog,64.5,-137,-137
-2026-12-31T20:52:15+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Cam Coleman,recY,underdog,36.5,-137,-137
-2026-12-31T20:52:15+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Emmett Mosley V,recY,underdog,42.5,-137,-137
-2026-12-31T20:52:15+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Jack Foley,recY,underdog,29.5,-137,-137
-2026-12-31T20:52:15+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Carlos Hernandez,recY,underdog,82.5,-137,-137
-2026-12-31T20:52:15+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Deuce Lawrence,recY,underdog,11.5,-137,
-2026-12-31T20:52:15+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Jermaine Bishop Jr.,recY,underdog,18.5,-137,-137
-2026-12-31T20:52:15+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Gio Lopez,rushY,underdog,29.5,-137,-137
-2026-12-31T20:52:15+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Arch Manning,rushY,underdog,20.5,-137,-137
-2026-12-31T20:52:15+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Jamar Searcy,rushY,underdog,17.5,-137,-137
-2026-12-31T20:52:15+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Raleek Brown,rushY,underdog,32.5,-137,
-2026-12-31T20:52:15+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Deuce Lawrence,rushY,underdog,51.5,-137,-137
-2026-12-31T20:52:15+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Derrek Cooper,rushY,underdog,46.5,-137,
-2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Anthony Colandrea,passY,fanduel,199.5,-112,-112
-2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Aaron Philo,passY,fanduel,183.5,-112,-112
-2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Dallas Wilson,recY,fanduel,55.5,-112,-112
-2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Eric Singleton Jr.,recY,fanduel,47.5,-112,-112
-2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Luke Lindenmeyer,recY,fanduel,42.5,-112,-116
-2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Kwazi Gilmer,recY,fanduel,48.5,-112,-112
-2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Duke Clark,recY,fanduel,14.5,-108,-118
-2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Nyziah Hunter,recY,fanduel,28.5,-112,-112
-2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Dallas Wilson,rec,fanduel,4.5,-142,112
-2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Duke Clark,rec,fanduel,2.5,134,-172
-2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Eric Singleton Jr.,rec,fanduel,3.5,116,-148
-2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Luke Lindenmeyer,rec,fanduel,4.5,134,-172
-2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Kwazi Gilmer,rec,fanduel,4.5,134,-172
-2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Nyziah Hunter,rec,fanduel,3.5,-102,-124
-2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Anthony Colandrea,rushY,fanduel,29.5,-112,-112
-2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Duke Clark,rushY,fanduel,66.5,-112,-112
-2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Isaiah Mozee,rushY,fanduel,15.5,-112,-112
-2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Jamal Rule,rushY,fanduel,77.5,-112,-112
-2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Aaron Philo,rushY,fanduel,34.5,-112,-112
-2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Anthony Colandrea,passY,williamhill_us,199.5,-115,
-2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Aaron Philo,passY,williamhill_us,185.5,-115,
-2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Kwazi Gilmer,recY,williamhill_us,48.5,-115,
-2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Eric Singleton Jr.,recY,williamhill_us,47.5,-115,
-2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Duke Clark,recY,williamhill_us,14.5,-113,
-2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Nyziah Hunter,recY,williamhill_us,29.5,-115,
-2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Luke Lindenmeyer,recY,williamhill_us,42.5,-113,
-2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Dallas Wilson,recY,williamhill_us,56.5,-115,
-2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Duke Clark,rec,williamhill_us,2.5,141,
-2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Dallas Wilson,rec,williamhill_us,4.5,-145,
-2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Luke Lindenmeyer,rec,williamhill_us,4.5,130,
-2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Nyziah Hunter,rec,williamhill_us,3.5,-106,
-2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Kwazi Gilmer,rec,williamhill_us,4.5,126,
-2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Anthony Colandrea,rushY,williamhill_us,30.5,-114,
-2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Isaiah Mozee,rushY,williamhill_us,14.5,-118,
-2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Aaron Philo,rushY,williamhill_us,35.5,-115,
-2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Duke Clark,rushY,williamhill_us,68.5,-115,
-2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Jamal Rule,rushY,williamhill_us,77.5,-114,
-2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Aaron Philo,passY,underdog,183.5,-137,-137
-2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Anthony Colandrea,passY,underdog,199.5,-137,-137
-2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Isaiah Mozee,recY,underdog,15.5,-137,
-2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Dallas Wilson,recY,underdog,55.5,-137,-137
-2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Kwazi Gilmer,recY,underdog,48.5,-137,-137
-2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Eric Singleton Jr.,recY,underdog,47.5,-137,-137
-2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Nyziah Hunter,recY,underdog,28.5,-137,-137
-2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Luke Lindenmeyer,recY,underdog,42.5,-137,-137
-2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Luke Harpring,recY,underdog,15.5,-137,
-2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Jamal Rule,recY,underdog,3.5,-137,
-2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Eric Singleton Jr.,rec,underdog,3.5,-137,-137
-2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Aaron Philo,rushY,underdog,34.5,-137,-137
-2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Anthony Colandrea,rushY,underdog,29.5,-137,-137
-2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Isaiah Mozee,rushY,underdog,15.5,-137,-137
-2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Duke Clark,rushY,underdog,66.5,-137,-137
-2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Jamal Rule,rushY,underdog,77.5,-137,-137
-2026-12-31T15:27:19+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Eric Singleton Jr.,rec,prizepicks,3.5,-137,-137
-2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Ty Dieffenbach,passY,fanduel,223.5,-114,-114
-2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Kevin Jennings,passY,fanduel,203.5,-114,-114
-2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Jalen Hale,recY,fanduel,28.5,-114,-114
-2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Brayden Loftin,recY,fanduel,12.5,-114,-114
-2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Brian Rowe Jr.,recY,fanduel,21.5,-114,-114
-2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Jalen Cooper,recY,fanduel,52.5,-114,-114
-2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Landon Ellis,recY,fanduel,15.5,-114,-114
-2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Aidan Mizell,recY,fanduel,45.5,-114,-114
-2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Wayne Knight,recY,fanduel,11.5,-114,-114
-2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Yamir Knight,recY,fanduel,61.5,-114,-114
-2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Semaj Morgan,recY,fanduel,54.5,-114,-114
-2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Landon Ellis,rec,fanduel,1.5,-172,128
-2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Brian Rowe Jr.,rec,fanduel,2.5,154,-210
-2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Jalen Hale,rec,fanduel,2.5,-114,-114
-2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Brayden Loftin,rec,fanduel,2.5,144,-194
-2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Jalen Cooper,rec,fanduel,3.5,-130,-102
-2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Wayne Knight,rec,fanduel,2.5,134,-180
-2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Aidan Mizell,rec,fanduel,3.5,116,-154
-2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Semaj Morgan,rec,fanduel,5.5,-102,-130
-2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Yamir Knight,rec,fanduel,6.5,124,-166
-2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Wayne Knight,rushY,fanduel,72.5,-118,-112
-2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Christian Rhodes,rushY,fanduel,35.5,-114,-114
-2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Dramekco Green,rushY,fanduel,28.5,-114,-114
-2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Kevin Jennings,passY,williamhill_us,205.5,-114,
-2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Ty Dieffenbach,passY,williamhill_us,224.5,-115,
-2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Brayden Loftin,recY,williamhill_us,12.5,-117,
-2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Semaj Morgan,recY,williamhill_us,55.5,-115,
-2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Aidan Mizell,recY,williamhill_us,46.5,-117,
-2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Jalen Hale,recY,williamhill_us,28.5,-118,
-2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Wayne Knight,recY,williamhill_us,11.5,-112,
-2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Landon Ellis,recY,williamhill_us,15.5,-113,
-2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Yamir Knight,recY,williamhill_us,62.5,-117,
-2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Brian Rowe Jr.,recY,williamhill_us,22.5,-113,
-2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Jalen Cooper,recY,williamhill_us,51.5,-113,
-2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Semaj Morgan,rec,williamhill_us,5.5,-104,
-2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Wayne Knight,rec,williamhill_us,2.5,139,
-2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Yamir Knight,rec,williamhill_us,6.5,124,
-2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Brian Rowe Jr.,rec,williamhill_us,2.5,145,
-2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Jalen Hale,rec,williamhill_us,2.5,-105,
-2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Aidan Mizell,rec,williamhill_us,3.5,117,
-2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Landon Ellis,rec,williamhill_us,1.5,-152,
-2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Jalen Cooper,rec,williamhill_us,3.5,-130,
-2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Brayden Loftin,rec,williamhill_us,2.5,138,
-2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Christian Rhodes,rushY,williamhill_us,35.5,-113,
-2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Wayne Knight,rushY,williamhill_us,74.5,-122,
-2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Dramekco Green,rushY,williamhill_us,28.5,-118,
-2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Kevin Jennings,passY,underdog,203.5,-137,-137
-2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Ty Dieffenbach,passY,underdog,222.5,-137,-137
-2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Wayne Knight,recY,underdog,11.5,-137,-137
-2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Brian Rowe Jr.,recY,underdog,21.5,-137,-137
-2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Landon Ellis,recY,underdog,15.5,-137,-137
-2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Semaj Morgan,recY,underdog,54.5,-137,-137
-2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Yamir Knight,recY,underdog,61.5,-137,-137
-2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Aidan Mizell,recY,underdog,45.5,-137,-137
-2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Jalen Cooper,recY,underdog,52.5,-137,-137
-2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Brayden Loftin,recY,underdog,12.5,-137,-137
-2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Jalen Hale,rec,underdog,2.5,-137,-137
-2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Ty Dieffenbach,rushY,underdog,7.5,-137,
-2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Wayne Knight,rushY,underdog,72.5,-137,-137
-2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Dramekco Green,rushY,underdog,28.5,-137,-137
-2026-12-31T15:27:19+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Christian Rhodes,rushY,underdog,35.5,-137,-137
-2026-12-31T15:27:19+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Trinidad Chambliss,passY,fanduel,262.5,-114,-114
-2026-12-31T15:27:19+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Trent Mosley,recY,fanduel,71.5,-114,-114
-2026-12-31T15:27:19+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Deuce Alexander,recY,fanduel,66.5,-114,-114
-2026-12-31T15:27:19+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Mark Bowman,recY,fanduel,38.5,-112,-118
-2026-12-31T15:27:19+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Tanook Hines,recY,fanduel,33.5,-114,-114
-2026-12-31T15:27:19+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Caleb Odom,recY,fanduel,46.5,-114,-114
-2026-12-31T15:27:19+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Horatio Fields,recY,fanduel,49.5,-114,-114
-2026-12-31T15:27:19+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Trent Mosley,rec,fanduel,5.5,-108,-122
-2026-12-31T15:27:19+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Deuce Alexander,rec,fanduel,5.5,-102,-130
-2026-12-31T15:27:19+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Caleb Odom,rec,fanduel,3.5,-148,112
-2026-12-31T15:27:19+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Mark Bowman,rec,fanduel,3.5,124,-166
-2026-12-31T15:27:19+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Tanook Hines,rec,fanduel,2.5,-148,112
-2026-12-31T15:27:19+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Horatio Fields,rec,fanduel,4.5,120,-160
-2026-12-31T15:27:19+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,King Miller,rushY,fanduel,47.5,-114,-114
-2026-12-31T15:27:19+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Waymond Jordan,rushY,fanduel,68.5,-114,-114
-2026-12-31T15:27:19+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Trinidad Chambliss,rushY,fanduel,20.5,-114,-114
-2026-12-31T15:27:19+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Trinidad Chambliss,passY,williamhill_us,263.5,-114,
-2026-12-31T15:27:19+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Trent Mosley,recY,williamhill_us,70.5,-114,
-2026-12-31T15:27:19+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Horatio Fields,recY,williamhill_us,51.5,-117,
-2026-12-31T15:27:19+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Deuce Alexander,recY,williamhill_us,67.5,-113,
-2026-12-31T15:27:19+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Tanook Hines,recY,williamhill_us,34.5,-115,
-2026-12-31T15:27:19+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Caleb Odom,recY,williamhill_us,47.5,-115,
-2026-12-31T15:27:19+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Mark Bowman,recY,williamhill_us,39.5,-117,
-2026-12-31T15:27:19+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Horatio Fields,rec,williamhill_us,4.5,112,
-2026-12-31T15:27:19+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Trent Mosley,rec,williamhill_us,5.5,101,
-2026-12-31T15:27:19+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Deuce Alexander,rec,williamhill_us,5.5,-104,
-2026-12-31T15:27:19+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Mark Bowman,rec,williamhill_us,3.5,127,
-2026-12-31T15:27:19+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Tanook Hines,rec,williamhill_us,2.5,-132,
-2026-12-31T15:27:19+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Caleb Odom,rec,williamhill_us,3.5,-141,
-2026-12-31T15:27:19+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Trinidad Chambliss,rushY,williamhill_us,20.5,-110,
-2026-12-31T15:27:19+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Waymond Jordan,rushY,williamhill_us,68.5,-115,
-2026-12-31T15:27:19+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,King Miller,rushY,williamhill_us,48.5,-117,
-2026-12-31T15:27:19+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Trinidad Chambliss,passY,underdog,262.5,-137,-137
-2026-12-31T15:27:19+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Joshua Dye,recY,underdog,20.5,-137,
-2026-12-31T15:27:19+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Waymond Jordan,recY,underdog,11.5,-137,
-2026-12-31T15:27:19+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Caleb Odom,recY,underdog,46.5,-137,-137
-2026-12-31T15:27:19+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Deuce Alexander,recY,underdog,66.5,-137,-137
-2026-12-31T15:27:19+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Horatio Fields,recY,underdog,49.5,-137,-137
-2026-12-31T15:27:19+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Tanook Hines,recY,underdog,33.5,-137,-137
-2026-12-31T15:27:19+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Trent Mosley,recY,underdog,71.5,-137,-137
-2026-12-31T15:27:19+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Mark Bowman,recY,underdog,38.5,-137,-137
-2026-12-31T15:27:19+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Trent Mosley,rec,underdog,5.5,-137,-137
-2026-12-31T15:27:19+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Trinidad Chambliss,rushY,underdog,20.5,-137,-137
-2026-12-31T15:27:19+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Waymond Jordan,rushY,underdog,70.5,-137,-137
-2026-12-31T15:27:19+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,King Miller,rushY,underdog,47.5,-137,-137
-2026-12-31T15:27:22+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Isaiah Mozee,rushY,prizepicks,15.5,-137,-137
-2026-12-31T15:27:22+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Landon Ellis,recY,prizepicks,15.5,-137,-137
-2026-12-31T15:27:22+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Semaj Morgan,recY,prizepicks,54.5,-137,-137
-2026-12-31T15:27:22+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Yannick Smith,recY,prizepicks,34.5,-137,-137
-2026-12-31T15:27:22+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Kwazi Gilmer,rec,prizepicks,4.0,-137,-137
-2026-12-31T15:27:22+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Kayden Dixon-Wyatt,recY,prizepicks,42.5,-137,-137
-2026-12-31T15:27:22+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Horatio Fields,recY,prizepicks,49.5,-137,-137
-2026-12-31T15:27:22+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Tanook Hines,recY,prizepicks,33.5,-137,-137
-2026-12-31T15:27:22+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Duke Clark,rushY,prizepicks,66.5,-137,-137
-2026-12-31T15:27:22+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Trinidad Chambliss,passY,prizepicks,268.5,-137,-137
-2026-12-31T15:27:22+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Dramekco Green,rushY,prizepicks,28.5,-137,-137
-2026-12-31T15:27:22+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Brayden Loftin,recY,prizepicks,12.5,-137,-137
-2026-12-31T15:27:22+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Yamir Knight,rec,prizepicks,6.0,-137,-137
-2026-12-31T15:27:22+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Brian Rowe Jr.,recY,prizepicks,21.5,-137,-137
-2026-12-31T15:27:22+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Trinidad Chambliss,rushY,prizepicks,20.5,-137,-137
-2026-12-31T15:27:22+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Jalen Hale,recY,prizepicks,28.5,-137,-137
-2026-12-31T15:27:22+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Jamal Rule,rushY,prizepicks,77.5,-137,-137
-2026-12-31T15:27:22+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Nyziah Hunter,recY,prizepicks,28.5,-137,-137
-2026-12-31T15:27:22+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Kwazi Gilmer,recY,prizepicks,48.5,-137,-137
-2026-12-31T15:27:22+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Semaj Morgan,rec,prizepicks,5.5,-137,-137
-2026-12-31T15:27:22+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Duke Clark,recY,prizepicks,14.5,-137,-137
-2026-12-31T15:27:22+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Aaron Philo,rushY,prizepicks,34.5,-137,-137
-2026-12-31T15:27:22+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Dallas Wilson,recY,prizepicks,57.5,-137,-137
-2026-12-31T15:27:22+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Anthony Colandrea,passY,prizepicks,197.5,-137,-137
-2026-12-31T15:27:22+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Nyziah Hunter,rec,prizepicks,3.5,-137,-137
-2026-12-31T15:27:22+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Yamir Knight,recY,prizepicks,61.5,-137,-137
-2026-12-31T15:27:22+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Wayne Knight,recY,prizepicks,11.5,-137,-137
-2026-12-31T15:27:22+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Ty Dieffenbach,rushY,prizepicks,7.5,-137,-137
-2026-12-31T15:27:22+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Christian Rhodes,rushY,prizepicks,33.5,-137,-137
-2026-12-31T15:27:22+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Aidan Mizell,recY,prizepicks,43.5,-137,-137
-2026-12-31T15:27:22+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Jalen Cooper,recY,prizepicks,47.5,-137,-137
-2026-12-31T15:27:22+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Mark Bowman,recY,prizepicks,38.5,-137,-137
-2026-12-31T15:27:22+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Aaron Philo,passY,prizepicks,183.5,-137,-137
-2026-12-31T15:27:22+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Trent Mosley,rec,prizepicks,5.5,-137,-137
-2026-12-31T15:27:22+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Eric Singleton Jr.,recY,prizepicks,47.5,-137,-137
-2026-12-31T15:27:22+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Luke Lindenmeyer,recY,prizepicks,39.5,-137,-137
-2026-12-31T15:27:22+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Wayne Knight,rushY,prizepicks,72.5,-137,-137
-2026-12-31T15:27:22+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Jalen Cooper,rec,prizepicks,3.5,-137,-137
-2026-12-31T15:27:22+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,King Miller,rushY,prizepicks,47.5,-137,-137
-2026-12-31T15:27:22+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Deuce Alexander,recY,prizepicks,66.5,-137,-137
-2026-12-31T15:27:22+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Ty Dieffenbach,passY,prizepicks,223.5,-137,-137
-2026-12-31T15:27:22+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Luke Harpring,rec,prizepicks,1.5,-137,-137
-2026-12-31T15:27:22+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Isaiah Mozee,recY,prizepicks,15.5,-137,-137
-2026-12-31T15:27:22+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Caleb Odom,recY,prizepicks,46.5,-137,-137
-2026-12-31T15:27:22+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Joshua Dye,recY,prizepicks,20.5,-137,-137
-2026-12-31T15:27:22+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Waymond Jordan,recY,prizepicks,11.5,-137,-137
-2026-12-31T15:27:22+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Trent Mosley,recY,prizepicks,67.5,-137,-137
-2026-12-31T15:27:22+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Shekai Mills-Knight,rushY,prizepicks,42.5,-137,-137
-2026-12-31T15:27:22+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Joshua Dye,rushY,prizepicks,75.5,-137,-137
-2026-12-31T15:27:22+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Waymond Jordan,rushY,prizepicks,68.5,-137,-137
-2026-12-31T15:27:22+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Anthony Colandrea,rushY,prizepicks,29.5,-137,-137
-2026-12-31T15:27:22+00:00,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,USC @ Ole Miss,Ole Miss,USC,Deuce Alexander,rec,prizepicks,5.5,-137,-137
-2026-12-31T15:27:22+00:00,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Florida @ Nebraska,Nebraska,Florida,Luke Harpring,recY,prizepicks,15.5,-137,-137
-2026-12-31T15:27:22+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Kevin Jennings,passY,prizepicks,210.5,-137,-137
-2026-12-31T15:27:22+00:00,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,SMU @ UCLA,UCLA,SMU,Jalen Hale,rec,prizepicks,2.5,-137,-137
-2026-12-31T21:02:05+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,DJ Vonnahme,recY,prizepicks,31.5,-137,-137
-2026-12-31T21:02:05+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Jamar Searcy,rushY,prizepicks,17.5,-137,-137
-2026-12-31T21:02:05+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Carlos Hernandez,rec,prizepicks,6.0,-137,-137
-2026-12-31T21:02:05+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Ryan Wingo,rec,prizepicks,6.0,-137,-137
 2026-12-31T21:02:05+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,London Humphreys,rec,prizepicks,1.5,-137,-137
-2026-12-31T21:02:05+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Jordan Faison,rec,prizepicks,5.0,-137,-137
-2026-12-31T21:02:05+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Gio Lopez,rushY,prizepicks,29.5,-137,-137
-2026-12-31T21:02:05+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Deuce Lawrence,rushY,prizepicks,51.5,-137,-137
-2026-12-31T21:02:05+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,L.J. Phillips Jr.,rushY,prizepicks,71.5,-137,-137
 2026-12-31T21:02:05+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Gunner Stockton,rushY,prizepicks,23.5,-137,-137
 2026-12-31T21:02:05+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,LJ Martin,rushY,prizepicks,47.5,-137,-137
-2026-12-31T21:02:05+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Tony Diaz,recY,prizepicks,43.5,-137,-137
-2026-12-31T21:02:05+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Micah Gilbert,recY,prizepicks,55.5,-137,-137
 2026-12-31T21:02:05+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Kyler Kasper,rec,prizepicks,3.0,-137,-137
-2026-12-31T21:02:05+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Nolan James Jr.,rushY,prizepicks,64.5,-137,-137
-2026-12-31T21:02:05+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,DJ Vonnahme,rec,prizepicks,3.0,-137,-137
 2026-12-31T21:02:05+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Talyn Taylor,recY,prizepicks,52.5,-137,-137
 2026-12-31T21:02:05+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Bear Bachmeier,rushY,prizepicks,38.5,-137,-137
 2026-12-31T21:02:05+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Bear Bachmeier,passY,prizepicks,177.5,-137,-137
-2026-12-31T21:02:05+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Hank Brown,passY,prizepicks,166.5,-137,-137
-2026-12-31T21:02:05+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Cam Coleman,recY,prizepicks,36.5,-137,-137
 2026-12-31T21:02:05+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Isiah Canion,recY,prizepicks,28.5,-137,-137
-2026-12-31T21:02:05+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Jonaz Walton,rushY,prizepicks,48.5,-137,-137
-2026-12-31T21:02:05+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Jermaine Bishop Jr.,recY,prizepicks,18.5,-137,-137
 2026-12-31T21:02:05+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Dwight Phillips Jr.,rushY,prizepicks,43.5,-137,-137
 2026-12-31T21:02:05+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Jaden Reddell,recY,prizepicks,12.5,-137,-137
-2026-12-31T21:02:05+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,CJ Carr,passY,prizepicks,232.5,-137,-137
 2026-12-31T21:02:05+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Legend Glasker,rec,prizepicks,3.5,-137,-137
 2026-12-31T21:02:05+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Gunner Stockton,passY,prizepicks,225.5,-137,-137
-2026-12-31T21:02:05+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Hank Brown,rushY,prizepicks,22.5,-137,-137
 2026-12-31T21:02:05+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Nate Frazier,rushY,prizepicks,66.5,-137,-137
-2026-12-31T21:02:05+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Derrek Cooper,rushY,prizepicks,46.5,-137,-137
-2026-12-31T21:02:05+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Arch Manning,rushY,prizepicks,21.5,-137,-137
 2026-12-31T21:02:05+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Craig Dandridge,recY,prizepicks,39.5,-137,-137
-2026-12-31T21:02:05+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Emmett Mosley V,recY,prizepicks,42.5,-137,-137
-2026-12-31T21:02:05+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Gio Lopez,passY,prizepicks,201.5,-137,-137
-2026-12-31T21:02:05+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Jack Foley,recY,prizepicks,29.5,-137,-137
-2026-12-31T21:02:05+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Carlos Hernandez,recY,prizepicks,82.5,-137,-137
-2026-12-31T21:02:05+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Arch Manning,passY,prizepicks,209.5,-137,-137
 2026-12-31T21:02:05+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Walker Lyons,rec,prizepicks,3.5,-137,-137
-2026-12-31T21:02:05+00:00,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Baylor @ Missouri,Missouri,Baylor,Jadon Porter,recY,prizepicks,27.5,-137,-137
-2026-12-31T21:02:05+00:00,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Baylor @ Missouri,Missouri,Baylor,Jayden McGowan,recY,prizepicks,18.5,-137,-137
-2026-12-31T21:02:05+00:00,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Baylor @ Missouri,Missouri,Baylor,Ryelan Morris,rushY,prizepicks,38.5,-137,-137
-2026-12-31T21:02:05+00:00,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Baylor @ Missouri,Missouri,Baylor,Gavin Freeman,recY,prizepicks,65.5,-137,-137
-2026-12-31T21:02:05+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Jordan Faison,recY,prizepicks,65.5,-137,-137
-2026-12-31T21:02:05+00:00,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Baylor @ Missouri,Missouri,Baylor,Donovan Olugbode,recY,prizepicks,50.5,-137,-137
-2026-12-31T21:02:05+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Emmett Mosley V,rec,prizepicks,3.5,-137,-137
-2026-12-31T21:02:05+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Tony Diaz,rec,prizepicks,3.5,-137,-137
-2026-12-31T21:02:05+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Reece Vander Zee,recY,prizepicks,32.5,-137,-137
-2026-12-31T21:02:05+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Nolan James Jr.,recY,prizepicks,9.5,-137,-137
-2026-12-31T21:02:05+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Ryan Wingo,recY,prizepicks,64.5,-137,-137
-2026-12-31T21:02:05+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Raleek Brown,recY,prizepicks,10.5,-137,-137
-2026-12-31T21:02:05+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Raleek Brown,rushY,prizepicks,32.5,-137,-137
-2026-12-31T21:02:05+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Antonio Meeks,recY,prizepicks,23.5,-137,-137
-2026-12-31T21:02:05+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Deuce Lawrence,recY,prizepicks,11.5,-137,-137
-2026-12-31T21:02:05+00:00,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Baylor @ Missouri,Missouri,Baylor,Matt Zollers,passY,prizepicks,187.5,-137,-137
-2026-12-31T21:02:05+00:00,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Baylor @ Missouri,Missouri,Baylor,Ahmad Hardy,rushY,prizepicks,15.5,-137,-137
-2026-12-31T21:02:05+00:00,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Baylor @ Missouri,Missouri,Baylor,Naeshaun Montgomery,rec,prizepicks,2.5,-137,-137
-2026-12-31T21:02:05+00:00,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Baylor @ Missouri,Missouri,Baylor,Louis Brown IV,recY,prizepicks,21.5,-137,-137
-2026-12-31T21:02:05+00:00,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Baylor @ Missouri,Missouri,Baylor,Naeshaun Montgomery,recY,prizepicks,31.5,-137,-137
-2026-12-31T21:02:05+00:00,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Baylor @ Missouri,Missouri,Baylor,Dawson Pendergrass,rushY,prizepicks,29.5,-137,-137
-2026-12-31T21:02:05+00:00,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Baylor @ Missouri,Missouri,Baylor,Cayden Lee,recY,prizepicks,62.5,-137,-137
-2026-12-31T21:02:05+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Braeden Jackson,rec,prizepicks,1.5,-137,-137
-2026-12-31T21:02:05+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,CJ Carr,rushY,prizepicks,3.5,-137,-137
-2026-12-31T21:02:05+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Jonaz Walton,recY,prizepicks,2.5,-137,-137
-2026-12-31T21:02:05+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,L.J. Phillips Jr.,recY,prizepicks,5.5,-137,-137
-2026-12-31T21:02:05+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Braeden Jackson,recY,prizepicks,11.5,-137,-137
-2026-12-31T21:02:05+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Addison Ostrenga,recY,prizepicks,1.5,-137,-137
-2026-12-31T21:02:05+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Jaden Greathouse,recY,prizepicks,25.5,-137,-137
-2026-12-31T21:02:05+00:00,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Iowa @ Notre Dame,Notre Dame,Iowa,Braeden Jackson,rushY,prizepicks,6.5,-137,-137
 2026-12-31T21:02:05+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,LJ Martin,recY,prizepicks,5.5,-137,-137
 2026-12-31T21:02:05+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Lawson Luckie,recY,prizepicks,14.5,-137,-137
 2026-12-31T21:02:05+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,London Humphreys,recY,prizepicks,12.5,-137,-137
 2026-12-31T21:02:05+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Legend Glasker,recY,prizepicks,42.5,-137,-137
 2026-12-31T21:02:05+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Walker Lyons,recY,prizepicks,39.5,-137,-137
 2026-12-31T21:02:05+00:00,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,BYU @ Georgia,Georgia,BYU,Kyler Kasper,recY,prizepicks,36.5,-137,-137
-2026-12-31T21:02:05+00:00,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Baylor @ Missouri,Missouri,Baylor,Jayden McGowan,rec,prizepicks,1.5,-137,-137
+2027-01-02T01:56:08+00:00,6e7f804bac7b9e6f87abf27f6a6c065f,2027-01-03T00:50:00Z,Iowa State @ LSU,LSU,Iowa State,Aiden Flora,recY,prizepicks,12.5,-137,-137
+2027-01-02T01:56:08+00:00,6e7f804bac7b9e6f87abf27f6a6c065f,2027-01-03T00:50:00Z,Iowa State @ LSU,LSU,Iowa State,Jaylen Raynor,rushY,prizepicks,22.5,-137,-137
+2027-01-02T01:56:08+00:00,6e7f804bac7b9e6f87abf27f6a6c065f,2027-01-03T00:50:00Z,Iowa State @ LSU,LSU,Iowa State,Jaylen Raynor,passY,prizepicks,177.5,-137,-137
+2027-01-02T01:56:08+00:00,497a309c88d6879588346836f8b74c4f,2027-01-02T17:00:00Z,Oklahoma @ Wisconsin,Wisconsin,Oklahoma,John Mateer,passY,prizepicks,211.5,-137,-137
+2027-01-02T01:56:08+00:00,497a309c88d6879588346836f8b74c4f,2027-01-02T17:00:00Z,Oklahoma @ Wisconsin,Wisconsin,Oklahoma,Colton Joseph,rushY,prizepicks,44.5,-137,-137
+2027-01-02T01:56:08+00:00,497a309c88d6879588346836f8b74c4f,2027-01-02T17:00:00Z,Oklahoma @ Wisconsin,Wisconsin,Oklahoma,Colton Joseph,passY,prizepicks,148.5,-137,-137
+2027-01-02T01:56:08+00:00,497a309c88d6879588346836f8b74c4f,2027-01-02T17:00:00Z,Oklahoma @ Wisconsin,Wisconsin,Oklahoma,Lloyd Avant,rushY,prizepicks,39.5,-137,-137
+2027-01-02T01:56:08+00:00,497a309c88d6879588346836f8b74c4f,2027-01-02T17:00:00Z,Oklahoma @ Wisconsin,Wisconsin,Oklahoma,John Mateer,rushY,prizepicks,29.5,-137,-137
+2027-01-02T01:56:08+00:00,497a309c88d6879588346836f8b74c4f,2027-01-02T17:00:00Z,Oklahoma @ Wisconsin,Wisconsin,Oklahoma,Jacob Harris,recY,prizepicks,25.5,-137,-137
+2027-01-02T01:56:08+00:00,6e7f804bac7b9e6f87abf27f6a6c065f,2027-01-03T00:50:00Z,Iowa State @ LSU,LSU,Iowa State,Sam Leavitt,passY,prizepicks,252.5,-137,-137
+2027-01-02T01:56:08+00:00,497a309c88d6879588346836f8b74c4f,2027-01-02T17:00:00Z,Oklahoma @ Wisconsin,Wisconsin,Oklahoma,Jaylon Domingeaux,recY,prizepicks,27.5,-137,-137
+2027-01-02T01:56:08+00:00,497a309c88d6879588346836f8b74c4f,2027-01-02T17:00:00Z,Oklahoma @ Wisconsin,Wisconsin,Oklahoma,Lloyd Avant,recY,prizepicks,9.5,-137,-137
+2027-01-02T01:56:08+00:00,6e7f804bac7b9e6f87abf27f6a6c065f,2027-01-03T00:50:00Z,Iowa State @ LSU,LSU,Iowa State,Sam Leavitt,rushY,prizepicks,22.5,-137,-137
+2027-01-02T01:56:08+00:00,497a309c88d6879588346836f8b74c4f,2027-01-02T17:00:00Z,Oklahoma @ Wisconsin,Wisconsin,Oklahoma,Darrion Dupree,recY,prizepicks,9.5,-137,-137
+2027-01-02T01:56:08+00:00,497a309c88d6879588346836f8b74c4f,2027-01-02T17:00:00Z,Oklahoma @ Wisconsin,Wisconsin,Oklahoma,Parker Livingstone,recY,prizepicks,40.5,-137,-137
+2027-01-02T01:56:08+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Arch Manning,passY,prizepicks,237.5,-137,-137
+2027-01-02T01:56:08+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Carlos Hernandez,recY,prizepicks,92.5,-137,-137
+2027-01-02T01:56:08+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Ryan Wingo,recY,prizepicks,68.5,-137,-137
+2027-01-02T01:56:08+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Deuce Lawrence,rushY,prizepicks,48.5,-137,-137
+2027-01-02T01:56:08+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Emmett Mosley V,recY,prizepicks,44.5,-137,-137
+2027-01-02T01:56:08+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Cam Coleman,recY,prizepicks,36.5,-137,-137
+2027-01-02T01:56:08+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Gio Lopez,rushY,prizepicks,29.5,-137,-137
+2027-01-02T01:56:08+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Arch Manning,rushY,prizepicks,19.5,-137,-137
+2027-01-02T01:56:08+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Jamar Searcy,rushY,prizepicks,17.5,-137,-137
+2027-01-02T01:56:08+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Raleek Brown,recY,prizepicks,10.5,-137,-137
+2027-01-02T01:56:08+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Carlos Hernandez,rec,prizepicks,6.5,-137,-137
+2027-01-02T01:56:08+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Derrek Cooper,rushY,prizepicks,58.5,-137,-137
+2027-01-02T01:56:08+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Deuce Lawrence,recY,prizepicks,14.5,-137,-137
+2027-01-02T01:56:08+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Antonio Meeks,recY,prizepicks,20.5,-137,-137
+2027-01-02T01:56:08+00:00,500a7e732e1d2743b1e412c987f7a7be,2027-01-02T21:00:00Z,Memphis @ Louisiana Tech,Louisiana Tech,Memphis,JD Davis,recY,prizepicks,60.5,-137,-137
+2027-01-02T01:56:08+00:00,500a7e732e1d2743b1e412c987f7a7be,2027-01-02T21:00:00Z,Memphis @ Louisiana Tech,Louisiana Tech,Memphis,Jermane Hayes,recY,prizepicks,54.5,-137,-137
+2027-01-02T01:56:08+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Jermaine Bishop Jr.,recY,prizepicks,22.5,-137,-137
+2027-01-02T01:56:08+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Emmett Mosley V,rec,prizepicks,3.5,-137,-137
+2027-01-02T01:56:08+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Jack Foley,recY,prizepicks,37.5,-137,-137
+2027-01-02T01:56:08+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Ryan Wingo,rec,prizepicks,6.5,-137,-137
+2027-01-02T01:56:08+00:00,93abbd32f55bb5a1000a9fb5cb0081dd,2027-01-02T21:30:00Z,Ohio @ North Dakota State,North Dakota State,Ohio,Mekhi Collins,recY,prizepicks,37.5,-137,-137
+2027-01-02T01:56:08+00:00,497a309c88d6879588346836f8b74c4f,2027-01-02T17:00:00Z,Oklahoma @ Wisconsin,Wisconsin,Oklahoma,Chris Brooks Jr.,recY,prizepicks,18.5,-137,-137
+2027-01-02T01:56:08+00:00,497a309c88d6879588346836f8b74c4f,2027-01-02T17:00:00Z,Oklahoma @ Wisconsin,Wisconsin,Oklahoma,Rocky Beers,recY,prizepicks,52.5,-137,-137
+2027-01-02T01:56:08+00:00,497a309c88d6879588346836f8b74c4f,2027-01-02T17:00:00Z,Oklahoma @ Wisconsin,Wisconsin,Oklahoma,Eugene Hilton Jr.,recY,prizepicks,19.5,-137,-137
+2027-01-02T01:56:08+00:00,93abbd32f55bb5a1000a9fb5cb0081dd,2027-01-02T21:30:00Z,Ohio @ North Dakota State,North Dakota State,Ohio,AJ Miller,recY,prizepicks,8.5,-137,-137
+2027-01-02T01:56:08+00:00,93abbd32f55bb5a1000a9fb5cb0081dd,2027-01-02T21:30:00Z,Ohio @ North Dakota State,North Dakota State,Ohio,Andrew Metzger,recY,prizepicks,0.5,-137,-137
+2027-01-02T01:56:08+00:00,93abbd32f55bb5a1000a9fb5cb0081dd,2027-01-02T21:30:00Z,Ohio @ North Dakota State,North Dakota State,Ohio,Duncan Brune,recY,prizepicks,8.5,-137,-137
+2027-01-02T01:56:08+00:00,500a7e732e1d2743b1e412c987f7a7be,2027-01-02T21:00:00Z,Memphis @ Louisiana Tech,Louisiana Tech,Memphis,Jaylin Carter,recY,prizepicks,7.5,-137,-137
+2027-01-02T01:56:08+00:00,500a7e732e1d2743b1e412c987f7a7be,2027-01-02T21:00:00Z,Memphis @ Louisiana Tech,Louisiana Tech,Memphis,Air Noland,rushY,prizepicks,24.5,-137,-137
+2027-01-02T01:56:08+00:00,500a7e732e1d2743b1e412c987f7a7be,2027-01-02T21:00:00Z,Memphis @ Louisiana Tech,Louisiana Tech,Memphis,Hunter Tipton,rec,prizepicks,2.5,-137,-137
+2027-01-02T01:56:08+00:00,500a7e732e1d2743b1e412c987f7a7be,2027-01-02T21:00:00Z,Memphis @ Louisiana Tech,Louisiana Tech,Memphis,Jay Wilkerson,recY,prizepicks,29.5,-137,-137
+2027-01-02T01:56:08+00:00,6e7f804bac7b9e6f87abf27f6a6c065f,2027-01-03T00:50:00Z,Iowa State @ LSU,LSU,Iowa State,Aiden Flora,rushY,prizepicks,106.5,-137,-137
+2027-01-02T01:56:08+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Kam Shanks,recY,prizepicks,14.5,-137,-137
+2027-01-02T01:56:08+00:00,497a309c88d6879588346836f8b74c4f,2027-01-02T17:00:00Z,Oklahoma @ Wisconsin,Wisconsin,Oklahoma,Darrion Dupree,rushY,prizepicks,64.5,-137,-137
+2027-01-02T01:56:08+00:00,500a7e732e1d2743b1e412c987f7a7be,2027-01-02T21:00:00Z,Memphis @ Louisiana Tech,Louisiana Tech,Memphis,Jermane Hayes,rec,prizepicks,4.5,-137,-137
+2027-01-02T01:56:08+00:00,500a7e732e1d2743b1e412c987f7a7be,2027-01-02T21:00:00Z,Memphis @ Louisiana Tech,Louisiana Tech,Memphis,Manny Covey,rushY,prizepicks,36.5,-137,-137
+2027-01-02T01:56:08+00:00,500a7e732e1d2743b1e412c987f7a7be,2027-01-02T21:00:00Z,Memphis @ Louisiana Tech,Louisiana Tech,Memphis,Hunter Tipton,recY,prizepicks,23.5,-137,-137
+2027-01-02T01:56:08+00:00,500a7e732e1d2743b1e412c987f7a7be,2027-01-02T21:00:00Z,Memphis @ Louisiana Tech,Louisiana Tech,Memphis,Air Noland,passY,prizepicks,224.5,-137,-137
+2027-01-02T01:56:08+00:00,500a7e732e1d2743b1e412c987f7a7be,2027-01-02T21:00:00Z,Memphis @ Louisiana Tech,Louisiana Tech,Memphis,Marcus Calwise Jr.,recY,prizepicks,72.5,-137,-137
+2027-01-02T01:56:08+00:00,500a7e732e1d2743b1e412c987f7a7be,2027-01-02T21:00:00Z,Memphis @ Louisiana Tech,Louisiana Tech,Memphis,Marcus Calwise Jr.,rec,prizepicks,5.5,-137,-137
+2027-01-02T01:56:08+00:00,500a7e732e1d2743b1e412c987f7a7be,2027-01-02T21:00:00Z,Memphis @ Louisiana Tech,Louisiana Tech,Memphis,Jaylin Carter,rushY,prizepicks,104.5,-137,-137
+2027-01-02T01:56:08+00:00,500a7e732e1d2743b1e412c987f7a7be,2027-01-02T21:00:00Z,Memphis @ Louisiana Tech,Louisiana Tech,Memphis,Luke Watkins,recY,prizepicks,41.5,-137,-137
+2027-01-02T01:56:08+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Gio Lopez,passY,prizepicks,227.5,-137,-137
+2027-01-02T01:56:08+00:00,93abbd32f55bb5a1000a9fb5cb0081dd,2027-01-02T21:30:00Z,Ohio @ North Dakota State,North Dakota State,Ohio,Jackson Williams,recY,prizepicks,56.5,-137,-137
+2027-01-02T01:56:08+00:00,93abbd32f55bb5a1000a9fb5cb0081dd,2027-01-02T21:30:00Z,Ohio @ North Dakota State,North Dakota State,Ohio,Jackson Williams,rec,prizepicks,4.5,-137,-137
+2027-01-02T01:56:08+00:00,6e7f804bac7b9e6f87abf27f6a6c065f,2027-01-03T00:50:00Z,Iowa State @ LSU,LSU,Iowa State,Dilin Jones,rushY,prizepicks,85.5,-137,-137
+2027-01-02T01:56:08+00:00,6e7f804bac7b9e6f87abf27f6a6c065f,2027-01-03T00:50:00Z,Iowa State @ LSU,LSU,Iowa State,Eugene Wilson III,recY,prizepicks,50.5,-137,-137
+2027-01-02T01:56:08+00:00,6e7f804bac7b9e6f87abf27f6a6c065f,2027-01-03T00:50:00Z,Iowa State @ LSU,LSU,Iowa State,Dilin Jones,recY,prizepicks,23.5,-137,-137
+2027-01-02T01:56:08+00:00,93abbd32f55bb5a1000a9fb5cb0081dd,2027-01-02T21:30:00Z,Ohio @ North Dakota State,North Dakota State,Ohio,Duncan Brune,rushY,prizepicks,46.5,-137,-137
+2027-01-02T01:56:08+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Ryan Wingo,rushY,prizepicks,1.5,-137,-137
+2027-01-02T01:56:08+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Raleek Brown,rec,prizepicks,1.5,-137,-137
+2027-01-02T01:56:08+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Raleek Brown,rushY,prizepicks,25.5,-137,-137
+2027-01-02T01:56:08+00:00,93abbd32f55bb5a1000a9fb5cb0081dd,2027-01-02T21:30:00Z,Ohio @ North Dakota State,North Dakota State,Ohio,Dom Dorwart,recY,prizepicks,42.5,-137,-137
+2027-01-02T01:56:08+00:00,93abbd32f55bb5a1000a9fb5cb0081dd,2027-01-02T21:30:00Z,Ohio @ North Dakota State,North Dakota State,Ohio,Mekhi Collins,rec,prizepicks,2.5,-137,-137
+2027-01-02T01:56:08+00:00,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Texas @ Wake Forest,Wake Forest,Texas,Emaree Winston,recY,prizepicks,6.5,-137,-137
+2027-01-02T01:56:08+00:00,93abbd32f55bb5a1000a9fb5cb0081dd,2027-01-02T21:30:00Z,Ohio @ North Dakota State,North Dakota State,Ohio,Preston Bowman,recY,prizepicks,50.5,-137,-137

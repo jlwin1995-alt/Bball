@@ -6122,25 +6122,82 @@ commence,game,player_id,name,team,stat,cons_line,cons_p_over,n_books,pp_line,ud_
 2027-01-01T21:00:00Z,BYU @ Georgia,5141671,Talyn Taylor,Georgia,recY,52.5,0.5,2,52.5,52.5,2026-12-31T21:02:05+00:00,18
 2027-01-01T21:00:00Z,BYU @ Georgia,5221043,Walker Lyons,BYU,rec,3.5,0.502,3,3.5,3.5,2026-12-31T21:02:05+00:00,18
 2027-01-01T21:00:00Z,BYU @ Georgia,5221043,Walker Lyons,BYU,recY,39.5,0.498,3,39.5,37.5,2026-12-31T21:02:05+00:00,18
-2027-01-02T01:00:00Z,Texas @ Wake Forest,5099305,Antonio Meeks,Wake Forest,rec,2.5,0.4561,3,,,2026-12-31T21:02:05+00:00,18
-2027-01-02T01:00:00Z,Texas @ Wake Forest,5099305,Antonio Meeks,Wake Forest,recY,24.5,0.4975,2,23.5,23.5,2026-12-31T21:02:05+00:00,18
-2027-01-02T01:00:00Z,Texas @ Wake Forest,4870906,Arch Manning,Texas,passY,211.5,0.492,1,209.5,209.5,2026-12-31T21:02:05+00:00,18
-2027-01-02T01:00:00Z,Texas @ Wake Forest,4870906,Arch Manning,Texas,rushY,20.5,0.497,2,21.5,20.5,2026-12-31T21:02:05+00:00,18
-2027-01-02T01:00:00Z,Texas @ Wake Forest,5079376,Cam Coleman,Texas,rec,2.5,0.4297,3,,,2026-12-31T21:02:05+00:00,18
-2027-01-02T01:00:00Z,Texas @ Wake Forest,5079376,Cam Coleman,Texas,recY,36.5,0.4985,2,36.5,36.5,2026-12-31T21:02:05+00:00,18
-2027-01-02T01:00:00Z,Texas @ Wake Forest,5153074,Carlos Hernandez,Wake Forest,rec,6.5,0.4358,3,6.0,,2026-12-31T21:02:05+00:00,18
-2027-01-02T01:00:00Z,Texas @ Wake Forest,5153074,Carlos Hernandez,Wake Forest,recY,82.5,0.5,1,82.5,82.5,2026-12-31T21:02:05+00:00,18
-2027-01-02T01:00:00Z,Texas @ Wake Forest,5203606,Derrek Cooper,Texas,rushY,,,,46.5,46.5,2026-12-31T21:02:05+00:00,18
-2027-01-02T01:00:00Z,Texas @ Wake Forest,5382529,Deuce Lawrence,Wake Forest,recY,,,,11.5,11.5,2026-12-31T21:02:05+00:00,18
-2027-01-02T01:00:00Z,Texas @ Wake Forest,5382529,Deuce Lawrence,Wake Forest,rushY,51.5,0.5,1,51.5,51.5,2026-12-31T21:02:05+00:00,18
-2027-01-02T01:00:00Z,Texas @ Wake Forest,5079613,Emmett Mosley V,Texas,rec,3.5,0.526,3,3.5,,2026-12-31T21:02:05+00:00,18
-2027-01-02T01:00:00Z,Texas @ Wake Forest,5079613,Emmett Mosley V,Texas,recY,43.5,0.496,1,42.5,42.5,2026-12-31T21:02:05+00:00,18
-2027-01-02T01:00:00Z,Texas @ Wake Forest,5239156,Jack Foley,Wake Forest,rec,2.5,0.449,3,,,2026-12-31T21:02:05+00:00,18
-2027-01-02T01:00:00Z,Texas @ Wake Forest,5239156,Jack Foley,Wake Forest,recY,29.5,0.4936,3,29.5,29.5,2026-12-31T21:02:05+00:00,18
-2027-01-02T01:00:00Z,Texas @ Wake Forest,5216505,Jamar Searcy,Wake Forest,rushY,17.5,0.5005,2,17.5,17.5,2026-12-31T21:02:05+00:00,18
-2027-01-02T01:00:00Z,Texas @ Wake Forest,5161011,Jermaine Bishop Jr.,Texas,rec,2.5,0.4378,3,,,2026-12-31T21:02:05+00:00,18
-2027-01-02T01:00:00Z,Texas @ Wake Forest,5161011,Jermaine Bishop Jr.,Texas,recY,19.5,0.4859,2,18.5,18.5,2026-12-31T21:02:05+00:00,18
-2027-01-02T01:00:00Z,Texas @ Wake Forest,4685268,Raleek Brown,Texas,recY,,,,10.5,10.5,2026-12-31T21:02:05+00:00,18
-2027-01-02T01:00:00Z,Texas @ Wake Forest,4685268,Raleek Brown,Texas,rushY,,,,32.5,32.5,2026-12-31T21:02:05+00:00,18
-2027-01-02T01:00:00Z,Texas @ Wake Forest,5218633,Ryan Wingo,Texas,rec,6.5,0.3968,2,6.0,,2026-12-31T21:02:05+00:00,18
-2027-01-02T01:00:00Z,Texas @ Wake Forest,5218633,Ryan Wingo,Texas,recY,66.5,0.497,1,64.5,64.5,2026-12-31T21:02:05+00:00,18
+2027-01-02T17:00:00Z,Oklahoma @ Wisconsin,4917172,Chris Brooks Jr.,Wisconsin,recY,,,,18.5,18.5,2027-01-02T01:56:08+00:00,18
+2027-01-02T17:00:00Z,Oklahoma @ Wisconsin,5125715,Colton Joseph,Wisconsin,passY,148.5,0.5,1,148.5,148.5,2027-01-02T01:56:08+00:00,18
+2027-01-02T17:00:00Z,Oklahoma @ Wisconsin,5125715,Colton Joseph,Wisconsin,rushY,44.5,0.5,1,44.5,44.5,2027-01-02T01:56:08+00:00,18
+2027-01-02T17:00:00Z,Oklahoma @ Wisconsin,5079378,Darrion Dupree,Wisconsin,rec,1.5,0.5282,1,,,2027-01-02T01:56:08+00:00,18
+2027-01-02T17:00:00Z,Oklahoma @ Wisconsin,5079378,Darrion Dupree,Wisconsin,recY,9.5,0.5,1,9.5,9.5,2027-01-02T01:56:08+00:00,18
+2027-01-02T17:00:00Z,Oklahoma @ Wisconsin,5079378,Darrion Dupree,Wisconsin,rushY,64.5,0.5,1,64.5,64.5,2027-01-02T01:56:08+00:00,18
+2027-01-02T17:00:00Z,Oklahoma @ Wisconsin,5141505,Eugene Hilton Jr.,Wisconsin,recY,,,,19.5,19.5,2027-01-02T01:56:08+00:00,18
+2027-01-02T17:00:00Z,Oklahoma @ Wisconsin,5122018,Jacob Harris,Wisconsin,rec,2.5,0.3896,1,,,2027-01-02T01:56:08+00:00,18
+2027-01-02T17:00:00Z,Oklahoma @ Wisconsin,5122018,Jacob Harris,Wisconsin,recY,25.5,0.5,1,25.5,25.5,2027-01-02T01:56:08+00:00,18
+2027-01-02T17:00:00Z,Oklahoma @ Wisconsin,5154809,Jaylon Domingeaux,Wisconsin,rec,2.5,0.4542,1,,,2027-01-02T01:56:08+00:00,18
+2027-01-02T17:00:00Z,Oklahoma @ Wisconsin,5154809,Jaylon Domingeaux,Wisconsin,recY,27.5,0.5061,1,27.5,27.5,2027-01-02T01:56:08+00:00,18
+2027-01-02T17:00:00Z,Oklahoma @ Wisconsin,4915980,John Mateer,Oklahoma,passY,208.5,0.5,1,211.5,208.5,2027-01-02T01:56:08+00:00,18
+2027-01-02T17:00:00Z,Oklahoma @ Wisconsin,4915980,John Mateer,Oklahoma,rushY,29.5,0.5,1,29.5,29.5,2027-01-02T01:56:08+00:00,18
+2027-01-02T17:00:00Z,Oklahoma @ Wisconsin,5079298,Lloyd Avant,Oklahoma,rec,2.5,0.4064,1,,,2027-01-02T01:56:08+00:00,18
+2027-01-02T17:00:00Z,Oklahoma @ Wisconsin,5079298,Lloyd Avant,Oklahoma,recY,9.5,0.4899,1,9.5,9.5,2027-01-02T01:56:08+00:00,18
+2027-01-02T17:00:00Z,Oklahoma @ Wisconsin,5079298,Lloyd Avant,Oklahoma,rushY,39.5,0.5,1,39.5,39.5,2027-01-02T01:56:08+00:00,18
+2027-01-02T17:00:00Z,Oklahoma @ Wisconsin,5079556,Parker Livingstone,Oklahoma,recY,,,,40.5,,2027-01-02T01:56:08+00:00,18
+2027-01-02T17:00:00Z,Oklahoma @ Wisconsin,4907786,Rocky Beers,Oklahoma,recY,,,,52.5,,2027-01-02T01:56:08+00:00,18
+2027-01-02T21:00:00Z,Memphis @ Louisiana Tech,5079548,Air Noland,Memphis,passY,,,,224.5,227.5,2027-01-02T01:56:08+00:00,18
+2027-01-02T21:00:00Z,Memphis @ Louisiana Tech,5079548,Air Noland,Memphis,rushY,,,,24.5,24.5,2027-01-02T01:56:08+00:00,18
+2027-01-02T21:00:00Z,Texas @ Wake Forest,5099305,Antonio Meeks,Wake Forest,rec,2.5,0.4304,2,,,2027-01-02T01:56:08+00:00,18
+2027-01-02T21:00:00Z,Texas @ Wake Forest,5099305,Antonio Meeks,Wake Forest,recY,21.5,0.496,1,20.5,20.5,2027-01-02T01:56:08+00:00,18
+2027-01-02T21:00:00Z,Texas @ Wake Forest,4870906,Arch Manning,Texas,passY,238.5,0.4901,2,237.5,237.5,2027-01-02T01:56:08+00:00,18
+2027-01-02T21:00:00Z,Texas @ Wake Forest,4870906,Arch Manning,Texas,rushY,19.5,0.5061,1,19.5,19.5,2027-01-02T01:56:08+00:00,18
+2027-01-02T21:00:00Z,Texas @ Wake Forest,5079376,Cam Coleman,Texas,rec,2.5,0.4319,3,,,2027-01-02T01:56:08+00:00,18
+2027-01-02T21:00:00Z,Texas @ Wake Forest,5079376,Cam Coleman,Texas,recY,36.5,0.4985,2,36.5,36.5,2027-01-02T01:56:08+00:00,18
+2027-01-02T21:00:00Z,Texas @ Wake Forest,5153074,Carlos Hernandez,Wake Forest,rec,6.5,0.526,3,6.5,,2027-01-02T01:56:08+00:00,18
+2027-01-02T21:00:00Z,Texas @ Wake Forest,5153074,Carlos Hernandez,Wake Forest,recY,91.5,0.496,1,92.5,92.5,2027-01-02T01:56:08+00:00,18
+2027-01-02T21:00:00Z,Texas @ Wake Forest,5203606,Derrek Cooper,Texas,rushY,59.5,0.5107,2,58.5,58.5,2027-01-02T01:56:08+00:00,18
+2027-01-02T21:00:00Z,Texas @ Wake Forest,5382529,Deuce Lawrence,Wake Forest,rec,1.5,0.548,3,,,2027-01-02T01:56:08+00:00,18
+2027-01-02T21:00:00Z,Texas @ Wake Forest,5382529,Deuce Lawrence,Wake Forest,recY,15.5,0.4865,2,14.5,14.5,2027-01-02T01:56:08+00:00,18
+2027-01-02T21:00:00Z,Texas @ Wake Forest,5382529,Deuce Lawrence,Wake Forest,rushY,49.5,0.4995,2,48.5,48.5,2027-01-02T01:56:08+00:00,18
+2027-01-02T21:00:00Z,Texas @ Wake Forest,5141757,Emaree Winston,Texas,rec,0.5,0.6861,1,,,2027-01-02T01:56:08+00:00,18
+2027-01-02T21:00:00Z,Texas @ Wake Forest,5141757,Emaree Winston,Texas,recY,5.5,0.4939,1,6.5,6.5,2027-01-02T01:56:08+00:00,18
+2027-01-02T21:00:00Z,Texas @ Wake Forest,5079613,Emmett Mosley V,Texas,rec,3.5,0.526,3,3.5,,2027-01-02T01:56:08+00:00,18
+2027-01-02T21:00:00Z,Texas @ Wake Forest,5079613,Emmett Mosley V,Texas,recY,44.5,0.5,1,44.5,44.5,2027-01-02T01:56:08+00:00,18
+2027-01-02T21:00:00Z,Memphis @ Louisiana Tech,5220352,Hunter Tipton,Memphis,rec,,,,2.5,2.5,2027-01-02T01:56:08+00:00,18
+2027-01-02T21:00:00Z,Memphis @ Louisiana Tech,5220352,Hunter Tipton,Memphis,recY,,,,23.5,23.5,2027-01-02T01:56:08+00:00,18
+2027-01-02T21:00:00Z,Texas @ Wake Forest,5239156,Jack Foley,Wake Forest,rec,2.5,0.4878,3,,2.5,2027-01-02T01:56:08+00:00,18
+2027-01-02T21:00:00Z,Texas @ Wake Forest,5239156,Jack Foley,Wake Forest,recY,37.5,0.5,1,37.5,37.5,2027-01-02T01:56:08+00:00,18
+2027-01-02T21:00:00Z,Texas @ Wake Forest,5216505,Jamar Searcy,Wake Forest,rushY,18.5,0.501,1,17.5,17.5,2027-01-02T01:56:08+00:00,18
+2027-01-02T21:00:00Z,Memphis @ Louisiana Tech,4431484,Jay Wilkerson,Louisiana Tech,recY,,,,29.5,29.5,2027-01-02T01:56:08+00:00,18
+2027-01-02T21:00:00Z,Memphis @ Louisiana Tech,5222671,Jaylin Carter,Memphis,recY,,,,7.5,7.5,2027-01-02T01:56:08+00:00,18
+2027-01-02T21:00:00Z,Memphis @ Louisiana Tech,5222671,Jaylin Carter,Memphis,rushY,,,,104.5,104.5,2027-01-02T01:56:08+00:00,18
+2027-01-02T21:00:00Z,Memphis @ Louisiana Tech,5294438,Jemyri Davis,Memphis,recY,,,,,60.5,2027-01-02T01:56:08+00:00,18
+2027-01-02T21:00:00Z,Texas @ Wake Forest,5161011,Jermaine Bishop Jr.,Texas,rec,2.5,0.42,3,,,2027-01-02T01:56:08+00:00,18
+2027-01-02T21:00:00Z,Texas @ Wake Forest,5161011,Jermaine Bishop Jr.,Texas,recY,22.5,0.5005,2,22.5,22.5,2027-01-02T01:56:08+00:00,18
+2027-01-02T21:00:00Z,Memphis @ Louisiana Tech,5264658,Jermane Hayes,Memphis,rec,,,,4.5,4.5,2027-01-02T01:56:08+00:00,18
+2027-01-02T21:00:00Z,Memphis @ Louisiana Tech,5264658,Jermane Hayes,Memphis,recY,,,,54.5,57.5,2027-01-02T01:56:08+00:00,18
+2027-01-02T21:00:00Z,Memphis @ Louisiana Tech,4922983,Manny Covey,Memphis,rushY,,,,36.5,36.5,2027-01-02T01:56:08+00:00,18
+2027-01-02T21:00:00Z,Memphis @ Louisiana Tech,5224217,Marcus Calwise Jr.,Louisiana Tech,rec,,,,5.5,5.5,2027-01-02T01:56:08+00:00,18
+2027-01-02T21:00:00Z,Memphis @ Louisiana Tech,5224217,Marcus Calwise Jr.,Louisiana Tech,recY,,,,72.5,72.5,2027-01-02T01:56:08+00:00,18
+2027-01-02T21:00:00Z,Texas @ Wake Forest,4685268,Raleek Brown,Texas,rec,,,,1.5,1.5,2027-01-02T01:56:08+00:00,18
+2027-01-02T21:00:00Z,Texas @ Wake Forest,4685268,Raleek Brown,Texas,recY,,,,10.5,8.5,2027-01-02T01:56:08+00:00,18
+2027-01-02T21:00:00Z,Texas @ Wake Forest,4685268,Raleek Brown,Texas,rushY,,,,25.5,25.5,2027-01-02T01:56:08+00:00,18
+2027-01-02T21:00:00Z,Texas @ Wake Forest,5218633,Ryan Wingo,Texas,rec,6.5,0.4644,3,6.5,,2027-01-02T01:56:08+00:00,18
+2027-01-02T21:00:00Z,Texas @ Wake Forest,5218633,Ryan Wingo,Texas,recY,69.5,0.5138,2,68.5,68.5,2027-01-02T01:56:08+00:00,18
+2027-01-02T21:00:00Z,Texas @ Wake Forest,5218633,Ryan Wingo,Texas,rushY,,,,1.5,1.5,2027-01-02T01:56:08+00:00,18
+2027-01-02T21:30:00Z,Ohio @ North Dakota State,5228783,AJ Miller,Ohio,recY,,,,8.5,,2027-01-02T01:56:08+00:00,18
+2027-01-02T21:30:00Z,Ohio @ North Dakota State,5193110,Dom Dorwart,Ohio,rec,3.5,0.4415,1,,,2027-01-02T01:56:08+00:00,18
+2027-01-02T21:30:00Z,Ohio @ North Dakota State,5193110,Dom Dorwart,Ohio,recY,42.5,0.5,1,42.5,,2027-01-02T01:56:08+00:00,18
+2027-01-02T21:30:00Z,Ohio @ North Dakota State,5167252,Duncan Brune,Ohio,recY,,,,8.5,,2027-01-02T01:56:08+00:00,18
+2027-01-02T21:30:00Z,Ohio @ North Dakota State,5167252,Duncan Brune,Ohio,rushY,46.5,0.5005,2,46.5,,2027-01-02T01:56:08+00:00,18
+2027-01-02T21:30:00Z,Ohio @ North Dakota State,5228002,Jackson Williams,North Dakota State,rec,4.5,0.4621,1,4.5,,2027-01-02T01:56:08+00:00,18
+2027-01-02T21:30:00Z,Ohio @ North Dakota State,5228002,Jackson Williams,North Dakota State,recY,56.5,0.5,1,56.5,,2027-01-02T01:56:08+00:00,18
+2027-01-02T21:30:00Z,Ohio @ North Dakota State,4832952,Mekhi Collins,North Dakota State,rec,2.5,0.4718,1,2.5,,2027-01-02T01:56:08+00:00,18
+2027-01-02T21:30:00Z,Ohio @ North Dakota State,4832952,Mekhi Collins,North Dakota State,recY,37.5,0.5,1,37.5,,2027-01-02T01:56:08+00:00,18
+2027-01-02T21:30:00Z,Ohio @ North Dakota State,5211691,Preston Bowman,Ohio,rec,3.5,0.5548,1,,,2027-01-02T01:56:08+00:00,18
+2027-01-02T21:30:00Z,Ohio @ North Dakota State,5211691,Preston Bowman,Ohio,recY,50.5,0.5051,2,50.5,,2027-01-02T01:56:08+00:00,18
+2027-01-03T00:50:00Z,Iowa State @ LSU,5219258,Aiden Flora,Iowa State,rec,2.5,0.433,1,,,2027-01-02T01:56:08+00:00,18
+2027-01-03T00:50:00Z,Iowa State @ LSU,5219258,Aiden Flora,Iowa State,recY,12.5,0.5,1,12.5,12.5,2027-01-02T01:56:08+00:00,18
+2027-01-03T00:50:00Z,Iowa State @ LSU,5219258,Aiden Flora,Iowa State,rushY,107.5,0.5,1,106.5,107.5,2027-01-02T01:56:08+00:00,18
+2027-01-03T00:50:00Z,Iowa State @ LSU,5079482,Dilin Jones,LSU,recY,,,,23.5,23.5,2027-01-02T01:56:08+00:00,18
+2027-01-03T00:50:00Z,Iowa State @ LSU,5079482,Dilin Jones,LSU,rushY,,,,85.5,85.5,2027-01-02T01:56:08+00:00,18
+2027-01-03T00:50:00Z,Iowa State @ LSU,4921154,Eugene Wilson,LSU,recY,,,,50.5,50.5,2027-01-02T01:56:08+00:00,18
+2027-01-03T00:50:00Z,Iowa State @ LSU,5080403,Jaylen Raynor,Iowa State,passY,177.5,0.5,1,177.5,177.5,2027-01-02T01:56:08+00:00,18
+2027-01-03T00:50:00Z,Iowa State @ LSU,5080403,Jaylen Raynor,Iowa State,rushY,22.5,0.5,1,22.5,22.5,2027-01-02T01:56:08+00:00,18
+2027-01-03T00:50:00Z,Iowa State @ LSU,5078810,Sam Leavitt,LSU,passY,252.5,0.5,1,252.5,252.5,2027-01-02T01:56:08+00:00,18
+2027-01-03T00:50:00Z,Iowa State @ LSU,5078810,Sam Leavitt,LSU,rushY,22.5,0.5,1,22.5,22.5,2027-01-02T01:56:08+00:00,18
